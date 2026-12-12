@@ -45,6 +45,7 @@ jobs:
           key: hf-vox-voxcpm15
       - name: Install
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio soundfile faster-whisper
           git clone -q --depth 1 https://github.com/OpenBMB/VoxCPM.git /tmp/VoxCPM
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e /tmp/VoxCPM
