@@ -72,3 +72,25 @@ jobs:
           name: tune-${{ matrix.seed }}
           path: /tmp/out
           retention-days: 1
+  save:
+    needs: tune
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tune-*
+          path: /tmp/in
+      - name: Save clips to the branch (test only, deleted after review)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p tune/out
+          for d in /tmp/in/tune-*; do
+            cp "$d/asr.json" "tune/out/asr-$(basename $d).json"
+            for f in "$d"/*.wav; do ffmpeg -y -loglevel error -i "$f" "tune/out/$(basename "$f" .wav).flac"; done
+          done
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add tune/out && git commit -qm "Test clips: voice settings [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1
