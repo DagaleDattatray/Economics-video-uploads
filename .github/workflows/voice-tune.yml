@@ -3,7 +3,7 @@ name: Try voice settings
 # Clips go to short-lived artifacts (1 day). Private voice files handled as in my-voice.yml.
 on:
   push:
-    paths: ["tune/**"]
+    paths: ["tune/run.txt"]
 permissions:
   contents: read
 env:
