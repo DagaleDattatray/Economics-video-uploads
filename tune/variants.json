@@ -1,0 +1,10 @@
+[
+ {"name": "A-base-cfg2.0-steps10"},
+ {"name": "B-cfg1.5-steps10", "cfg": 1.5},
+ {"name": "C-cfg2.5-steps10", "cfg": 2.5},
+ {"name": "D-cfg2.0-steps20", "steps": 20},
+ {"name": "E-cfg1.7-steps20", "cfg": 1.7, "steps": 20},
+ {"name": "F-cfg2.3-steps16", "cfg": 2.3, "steps": 16},
+ {"name": "G-one-sentence-per-call", "chunk": 1},
+ {"name": "H-whole-clip-one-call-steps20", "chunk": 1000, "steps": 20}
+]
