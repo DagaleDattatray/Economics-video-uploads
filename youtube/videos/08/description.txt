@@ -1,0 +1,49 @@
+India keeps about 700 billion dollars in a reserve it hopes never to use. In June 1991 the same reserve, not counting gold, was just over 1 billion dollars. This video explains what foreign exchange reserves are, what is inside them, the three reasons India keeps so much, and what it costs to hold them, using one picture: a dam.
+
+Chapters
+0:00 $700 billion vs $1 billion
+0:16 What forex reserves are
+0:28 Why India needs dollars
+0:47 The dam
+1:03 What is inside the reserves
+1:41 Reason 1: paying for imports
+1:58 The 1991 crisis
+2:21 Filling the dam again
+2:37 Reason 2: calming the rupee
+2:58 What happened in 2022
+3:18 Reason 3: trust
+3:28 The cost of a big dam
+3:48 China, Japan and India
+4:05 Recap
+4:26 One thing to take with you
+
+The words, in plain English
+- Foreign exchange (forex) reserves: savings a country's central bank keeps in other countries' money, in gold and with the IMF.
+- Reserve Bank of India (RBI): India's central bank. It holds the reserves, not the government's budget.
+- Foreign currency assets: the biggest part of the reserves, mostly safe bonds of other governments and deposits with other central banks.
+- Special drawing rights (SDR): a reserve asset that the International Monetary Fund creates and gives to its members.
+- Import cover: how many months of imports the reserves could pay for.
+- Intervention: when the RBI sells dollars and buys rupees (or the other way round) to slow sudden swings in the rupee.
+- Valuation change: when reserves rise or fall because the value of the other currencies and bonds they hold changes, with no buying or selling.
+
+The numbers in this video
+- India's reserves, week ended 27 Nov 2026 (RBI): about $699 billion in total; foreign currency assets about $585 billion; gold about $91 billion; SDRs about $18 billion; reserve position in the IMF about $5 billion
+- Import cover: about 10 months (RBI Governor, policy statement, 5 Dec 2026)
+- Reserves excluding gold (IMF via FRED): June 1991 about $1.2 billion; Dec 2000 about $38 billion; Dec 2010 about $275 billion; Sep 2026 about $632 billion
+- Aug 2021 to Sep 2022: reserves excluding gold fell from about $603 billion to about $495 billion
+- July 1991: the RBI pledged 46.91 tonnes of gold with the Bank of Japan and the Bank of England to borrow about $405 million
+- 2026, reserves excluding gold (IMF via FRED): China about $3.5 trillion (June), Japan about $1.1 trillion (Sep)
+
+Sources
+- Reserve Bank of India weekly statistical supplement for the week ended 27 Nov 2026, as reported by All India Radio News (5 Dec 2026): https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/
+- RBI Governor Sanjay Malhotra on import cover, as reported by Free Press Journal (5 Dec 2026): https://freepressjournal.in/business/indias-forex-reserves-fall-below-700-billion-rbi-governor-sanjay-malhotra-says-buffers-remain-adequate
+- IMF International Financial Statistics, total reserves excluding gold, via FRED: India https://fred.stlouisfed.org/series/TRESEGINM052N ; China https://fred.stlouisfed.org/series/TRESEGCNM052N ; Japan https://fred.stlouisfed.org/series/TRESEGJPM052N
+- Business Standard, "When gold saved the day for India" (4 Sep 2013): https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html
+
+The river and the dam are a picture made up to explain the idea, and the rupee and cost scenes use made-up examples. They are marked EXAMPLE on screen.
+
+This video explains an economic idea using official data. It does not support or criticise any government or party, and it does not say what size of reserves is right.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

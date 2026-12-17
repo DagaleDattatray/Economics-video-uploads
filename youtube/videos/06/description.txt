@@ -1,0 +1,45 @@
+For every 100 Indians of working age, there are about 46 children and older people to support. In Japan it is about 70. That gap is India's demographic dividend, a bonus that comes with a deadline. This video explains what it is, when it ends, and what decides whether India actually collects it.
+
+Chapters
+0:00 India's bonus, with a deadline
+0:22 What a demographic dividend is
+1:06 India's load is falling
+1:30 Why the bonus ends
+1:46 Japan, China and South Korea
+2:18 India's window
+2:34 A bonus is only a chance
+3:09 The condition: jobs
+3:23 Where India stands today
+3:42 Musical chairs: jobs needed
+4:07 Skills and health
+4:20 Recap
+4:43 One thing to take with you
+The words, in plain English
+- Demographic dividend: the boost a country can get when it has many people of working age and fewer children and older people to support. Like a family where three people earn instead of one.
+- Working age: 15 to 64 years old, the age group the United Nations uses.
+- Dependents: children under 15 and adults aged 65 and above.
+- Dependency ratio: how many dependents there are for every 100 people of working age. In this video, each dependent is one bag carried by the porters.
+- Projection: the United Nations' best estimate of the future based on today's trends. It is not a promise.
+- Labour force participation: the share of people aged 15 and above who are working or looking for work.
+- Youth unemployment: among young people aged 15 to 29 who want work, the share who cannot find it.
+
+The numbers in this video
+- Dependents per 100 people of working age (UN): India about 74 (1990), 46 (2025), lowest about 44 around 2034 (projected), about 48 in 2050 (projected); Japan about 70 (2025), 94 by 2050 (projected)
+- Lowest points: Japan about 43 (1992), China about 37 (2010), South Korea about 36 (2016); South Korea about 103 by 2060 (projected)
+- Average income per person, current US dollars (World Bank): South Korea $282 (1970) to $30,832 (2016); China about $320 (1990) to about $4,600 (2010)
+- India, 2025 (Ministry of Statistics): 59 of every 100 people aged 15+ working or looking for work; about 10 of every 100 young people (15 to 29) who wanted work could not find it
+- Jobs needed (Economic Survey 2023-24): nearly 78.5 lakh (7.85 million) new non-farm jobs a year until 2030
+
+Sources
+- United Nations World Population Prospects (medium variant) via Our World in Data, age dependency ratio: https://ourworldindata.org/grapher/age-dependency-ratio-projected-to-2100
+- World Bank GDP per person (current US$) via FRED, South Korea: https://fred.stlouisfed.org/series/PCAGDPKRA646NWDB ; China: https://fred.stlouisfed.org/series/PCAGDPCNA646NWDB
+- Ministry of Statistics and Programme Implementation, PLFS annual report 2025, press note (27 Mar 2026): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf
+- Press Information Bureau, Economic Survey 2023-24 highlights (22 Jul 2024): https://pib.gov.in/PressReleasePage.aspx?PRID=2034952
+
+The family of five and the valley road are made up to explain the idea. They are marked EXAMPLE on screen.
+
+This video explains an economic idea using official data. It does not support or criticise any government or party and does not predict what will happen. Numbers after 2024 are UN projections.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

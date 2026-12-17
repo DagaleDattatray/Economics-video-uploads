@@ -1,0 +1,47 @@
+In 2024-25, the companies that bring electricity to Indian homes made a combined profit of about ₹2,700 crore, a year after losing about ₹25,500 crore. This video explains, with a string of 100 festival lights, why these power companies lose money, how much the leak shrank, and why they are still in trouble.
+
+Chapters
+0:00 A profit after years of losses
+0:23 The festival lights
+0:51 Three questions
+0:59 Where the money leaks
+1:51 How much the leak shrank
+3:05 Why they are still in trouble
+4:05 Recap
+4:28 One thing to take with you
+
+The words, in plain English
+- Discom (distribution company): the company that buys electricity from power plants and sells it to homes, shops and farms. Most are owned by state governments.
+- AT&C losses (aggregate technical and commercial losses): the share of electricity a discom paid for but never got paid for. It covers power lost as heat in wires, theft and missing meters, and bills that are never paid.
+- Billing efficiency: the share of the power supplied that a bill was sent for.
+- Collection efficiency: the share of the billed money that was actually collected.
+- ACS-ARR gap: the gap between the average cost of supplying one unit of power and the average money earned from it.
+- Legacy dues: old unpaid bills that discoms owed to power plants.
+- Smart meter: an electricity meter that records use and sends it automatically, and can work on prepaid recharge.
+
+The numbers in this video
+- Discoms' combined profit: about ₹2,701 crore in 2024-25, after a loss of about ₹25,553 crore in 2023-24 (PIB, Ministry of Power, 18 January 2026)
+- AT&C losses: about 21.91% in 2020-21, about 15.04% in 2024-25; billing efficiency up from about 84% to about 88%, collection efficiency up from about 93% to about 97%; target under the scheme 12 to 15% (PIB, Ministry of Power, 30 March 2026)
+- Gap between cost and revenue per unit: about 69 paise in 2020-21, about 6 paise in 2024-25 (PIB, Ministry of Power, 12 March 2026)
+- Time taken to pay power plants: about 113 days, down from about 178 days (PIB, Ministry of Power, 18 January 2026)
+- Old unpaid bills to power plants: about ₹1,39,947 crore in 2022, about ₹3,330 crore by March 2026 (Lok Sabha answer, 2 April 2026)
+- Smart meters: about 20.33 crore approved under the central scheme; about 7.24 crore installed across all schemes by June 2026 (Rajya Sabha answer, 27 July 2026)
+- Discoms' accumulated losses: about ₹6.47 lakh crore by March 2025; borrowings about ₹7.26 lakh crore (Rajya Sabha answer, 9 February 2026)
+- The 2024-25 profit counts subsidy that states billed; on the basis of subsidy actually received it would be a loss (PRS Legislative Research, citing PFC data, 2026)
+
+Sources
+- Press Information Bureau, Ministry of Power, 18 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215761
+- Press Information Bureau, Ministry of Power, 30 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2246897
+- Press Information Bureau, Ministry of Power, 12 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2238919
+- Rajya Sabha answer, Ministry of Power, 9 February 2026: https://powermin.gov.in/sites/default/files/uploads/RS09022026_Eng.pdf
+- Lok Sabha answer, Ministry of Power, 2 April 2026: https://powermin.gov.in/sites/default/files/uploads/LS02042026_Eng.pdf
+- Rajya Sabha answer, Ministry of Power, 27 July 2026: https://www.powermin.gov.in/static/uploads/2026/07/f59419a881df9acc24bed8753f6d9fda.pdf
+- PRS Legislative Research, Demand for Grants analysis 2026-27, Power: https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Power.pdf
+
+The string of festival lights, the backpacks, the calendar and the coin stacks are pictures of the idea. Which bulbs are dark is only an example; the count of dark bulbs follows the official loss figures.
+
+This video explains the finances of electricity distribution companies using official data. It does not support or criticise any government, party, state or scheme, and does not predict anything.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

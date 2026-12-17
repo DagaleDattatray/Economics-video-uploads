@@ -1,0 +1,46 @@
+In 2014, India had about 3 gigawatts of solar power. By October 2026, it had about 175. And yet more than 70 out of every 100 units of electricity still come from coal. How did solar grow so fast, and why has it not replaced coal? This video explains it with two ways to cook: a gas stove and a solar cooker.
+
+Chapters
+0:00 3 GW to 175 GW
+0:21 Two ways to cook
+0:46 Three questions
+0:54 How big is India's solar power
+1:49 Why solar got so cheap
+2:59 Why coal still matters
+4:02 Recap
+4:27 One thing to take with you
+
+The words, in plain English
+- Watt and gigawatt: a watt measures power. One gigawatt is 100 crore watts.
+- Capacity: how much power the plants could make at once if all ran at full strength.
+- Unit: one kilowatt hour of electricity, the unit on your electricity bill.
+- Non-fossil sources: sources that do not burn coal, oil or gas, such as solar, wind, water and nuclear.
+- Auction: companies compete to offer the lowest price for selling power.
+- Pumped storage: water is pumped uphill when power is plentiful and let down through turbines when it is needed.
+
+The numbers in this video
+- Solar capacity: about 2.8 to 3 GW in 2014; about 175 GW at the end of October 2026 (PIB, 13 Nov 2026)
+- Total installed power capacity: around 560 GW in October 2026; non-fossil sources about 55 out of 100 (PIB, 13 Nov 2026)
+- Coal: over 70 out of 100 units of electricity generation (PIB, 13 Aug 2026)
+- Rooftop solar connected to the grid: 27.88 GW (PIB, 2 Aug 2026)
+- PM Surya Ghar: 65.26 lakh households as of 2 November 2026 (PIB, 13 Nov 2026)
+- Solar price: about Rs 18 per unit around 2010; Rs 2.44 at the Bhadla auction in 2017 (PIB, 2 Aug 2026)
+- Cost to produce power from large solar plants, 2025: India about 35 dollars per megawatt hour, world average about 44 (PIB, 2 Aug 2026)
+- Solar parks: 54 approved as of February 2026; Bhadla 2,245 MW (PIB, 2 Aug 2026)
+- Solar module factory capacity: 2.3 GW in 2014 to about 172 GW as of 31 March 2026 (PIB, 2 Aug 2026)
+- Solar added in 2025: more than 37 GW, second largest market for new solar that year (PIB, 13 Nov 2026)
+- 29 July 2025: renewable sources met 51.5 out of 100 units of electricity demand (PIB, 29 Oct 2025)
+
+Sources
+- Press Information Bureau, India's Renewable Energy Journey (13 November 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335742&reg=48&lang=2
+- Press Information Bureau, India's Solar Growth Enters a New Era (2 August 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202682940901.pdf
+- Press Information Bureau, India's Energy Journey (13 August 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298869&reg=48&lang=1
+- Press Information Bureau, power sector milestone (29 October 2025): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2183866&reg=48&lang=2
+
+The gas stove and the solar cooker are made-up examples, marked EXAMPLE on screen.
+
+This video explains India's solar power using official data. It does not support or criticise any government or party, does not predict future capacity or prices, and does not recommend any company or investment.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

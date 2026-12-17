@@ -1,0 +1,42 @@
+In India, 43 out of every 100 workers work in farming, but farming produces only about 18 out of every 100 rupees the economy earns. Why does almost half the workforce share less than a fifth of the income? This video explains it with one picture: a cart on a slope that needs three people, being pushed by five.
+
+Chapters
+0:00 43 workers, 18 rupees
+0:17 Five people, one cart
+0:47 Three questions
+0:53 How many people farm
+1:18 What farming produces
+1:51 How much land
+2:17 Why farms keep shrinking
+3:00 Where the extra hands can go
+3:27 Back to the cart
+4:00 Recap
+4:26 One thing to take with you
+
+The words, in plain English
+- Disguised unemployment: people who look busy, but whose work adds almost nothing, because there are more hands than the work needs.
+- Value added (GVA): the value a sector creates in a year, after taking out what it used up.
+- Operational holding: one farm as it is actually run, owned or rented.
+- Hectare: 10,000 square metres, about one and a third football grounds.
+- Productivity: how much one person's work produces.
+
+The numbers in this video
+- Share of workers by sector, 2025, usual status (MoSPI, PLFS annual report 2025): agriculture 43.0 (44.8 in 2024), trade, hotels and restaurants 12.9, other services 13.1, construction 12.0, manufacturing 12.1
+- Value added by agriculture, livestock, forestry and fishing, 2025-26, current prices (MoSPI Second Advance Estimates): about ₹56.1 lakh crore of ₹313.6 lakh crore, about 18 out of 100 (my calculation)
+- Output per worker in farming compared with outside farming: about 18/43 against 82/57, less than a third (my calculation from the two numbers above)
+- Average farm size (11th Agricultural Census, 2021-22): 0.96 hectare, down from 1.08 hectares in 2015-16
+- Number of operational holdings, 2021-22: about 16.8 crore (168.11 million); more than 71 out of 100 are under one hectare
+
+Sources
+- MoSPI, Periodic Labour Force Survey annual report 2025, press note: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf
+- MoSPI, Second Advance Estimates of GDP 2025-26 (27 Feb 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf
+- 11th Agricultural Census 2021-22, results as reported by All India Radio News on release: https://newsonair.gov.in/womens-share-in-agricultural-landholdings-rises-to-19-5-from-13-96-in-six-years/
+- Ministry of Agriculture, about the Agricultural Census 2021-22 (PIB): https://pib.gov.in/PressReleasePage.aspx?PRID=2287251
+
+The cart, the five pushers and the grandfather's field are made-up examples, marked EXAMPLE on screen.
+
+This video explains an economic idea using official data. It does not support or criticise any government or party.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

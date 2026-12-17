@@ -1,0 +1,57 @@
+Japan's government owes about twice what its whole economy makes in a year. Sri Lanka owed less, and yet in 2022 Sri Lanka stopped paying its foreign loans. So the size of a debt is not the whole story. This video explains why governments borrow, how debt is measured, and three signs that tell you when debt becomes a problem.
+
+In this video: what a government bond is, three reasons governments borrow, debt as a share of the economy, the countries that owe the most, three warning signs (interest, growth, who is owed), what happened in Sri Lanka, debt around the world, and where India stands.
+
+Chapters
+0:00 Japan and Sri Lanka
+0:18 Why governments borrow
+0:55 Three reasons
+1:29 Measuring debt
+1:46 Who owes the most
+2:17 Warning sign 1: interest
+2:56 Warning sign 2: growth
+3:24 Warning sign 3: who is owed
+3:47 What happened in Sri Lanka
+4:40 The whole world
+5:01 Where India stands
+5:25 Three questions to ask
+
+The words, in plain English
+- Deficit: when a government spends more in a year than it collects, the gap is the deficit. It borrows to fill it.
+- Bond: a written promise from the government. You lend it money, it pays you interest every year and returns the money on a fixed date.
+- GDP: the value of everything a country makes in a year. Think of it as the country's yearly income.
+- Debt to GDP: how much the government owes compared with that yearly income. 100% means it owes one full year of income.
+- Interest: the rent a borrower pays for using someone else's money.
+- Foreign currency debt: a loan that must be repaid in another country's money, like US dollars. A government cannot print that money.
+- Reserves: the stock of dollars and other foreign money a country keeps to pay for imports and foreign loans.
+- Default: when a borrower stops paying what it promised.
+
+The numbers in this video
+- Government debt in 2025, % of each economy: Germany 63, India 84 (centre and states), China 99, US 124, Italy 137, Japan 207 (IMF Fiscal Monitor, April 2026)
+- Sri Lanka's public debt: about 128% of its economy in 2022 (IMF, March 2023). It suspended foreign debt payments in April 2022.
+- Sri Lanka's foreign exchange reserves: about $7.6 billion in 2019, about $1.9 billion at the end of 2022 (IMF, March 2023). IMF loan of about $3 billion approved in March 2023.
+- India's general government debt: about 75% of the economy in 2019, about 88% in 2020 (IMF data via FRED)
+- India's central government: about ₹40 of every ₹100 of revenue goes to interest (2026-27 budget estimate, RBI Bulletin, February 2026)
+- About 95% of India's central government debt is owed at home (RBI Handbook of Statistics, 2026)
+- Foreign investors hold about 13% of Japan's government bonds and bills (Japan Ministry of Finance, June 2026, preliminary)
+- Government debt worldwide: about 94% of the world economy in 2025; the IMF expects it to pass 100% by 2029 (IMF Fiscal Monitor, April 2026)
+- Developing countries owed a record $9.4 trillion to foreign lenders in 2025 (World Bank, November 2026)
+- India's central government debt: about 56% of the economy in 2026-27, with a goal of about 50% by March 2031 (RBI Bulletin, February 2026)
+
+Sources
+- IMF Fiscal Monitor, April 2026, Chapter 1: https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/ch1.pdf
+- IMF Press Release 23/79, Sri Lanka (20 March 2023): https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka
+- IMF Working Paper WP/25/175, Sri Lanka's debt restructuring (September 2025): https://www.imf.org/en/publications/wp/issues/2025/09/05/sri-lankas-sovereign-debt-restructuring-lessons-from-complex-processes-570102
+- Reserve Bank of India Bulletin, Union Budget 2026-27: An Assessment (20 February 2026): https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23979
+- RBI Handbook of Statistics on the Indian Economy: https://rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook+of+Statistics+on+Indian+Economy
+- Japan Ministry of Finance, JGB holdings by holder: https://www.mof.go.jp/english/policy/jgbs/reference/Others/holdings01.pdf
+- World Bank press release (5 November 2026): https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion
+- IMF data on India's government debt, via FRED: https://fred.stlouisfed.org/series/GGGDTAINA188N
+
+The family home loan, the ₹10 lakh loan against two incomes, and the thali are made-up examples to explain the idea. They are marked EXAMPLE on screen.
+
+This video explains how government debt works. It does not support or criticise any government or party.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

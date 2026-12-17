@@ -1,0 +1,43 @@
+In March 2018, out of every 100 rupees Indian banks had lent, more than 11 had gone bad. By March 2026, that number had fallen below 2, the lowest in decades. What is a bad loan, how did so many pile up, and how did the banks clean them up? This video explains it with a fruit seller's crate of mangoes.
+
+Chapters
+0:00 From 11% to under 2%
+0:19 A crate of mangoes
+0:41 Three questions
+0:48 What makes a loan go bad
+1:26 Why so many went bad
+2:14 How the banks cleaned up
+2:58 Where things stand now
+3:59 Recap
+4:17 One thing to take with you
+
+The words, in plain English
+- Bad loan (non performing asset, NPA): a loan where the borrower has not paid interest or instalments for 90 days.
+- Gross bad loan ratio (GNPA ratio): how many rupees out of every 100 lent have stopped paying.
+- Slippage: new loans that turn bad during the year.
+- Provision: money a bank sets aside to cover losses it expects on bad loans.
+- Capital: the bank's own money, which absorbs losses before depositors are touched.
+- Stress test: a check of what would happen to banks in hard times, like a fire drill.
+
+The numbers in this video
+- Gross bad loan ratio: 11.18 out of 100 in March 2018 (peak) (PIB, Ministry of Finance, December 2025)
+- Gross bad loan ratio: 1.8 out of 100 in March 2026, a multi-decadal low (RBI Financial Stability Report, June 2026)
+- New loans turning bad (slippage ratio), 2025-26: 1.2 (RBI FSR, June 2026)
+- Provisions for every 100 rupees of bad loans (provision coverage ratio), March 2026: 75.6 (RBI FSR, June 2026)
+- Capital to risk-weighted assets ratio, March 2026: 17.7 (RBI FSR, June 2026)
+- Bank credit growth, 2025-26: 14.5 out of 100 (RBI FSR, June 2026)
+- Farm loans' bad loan ratio, March 2026: 5.1 (RBI FSR, June 2026)
+- Stress test: 1.9 by March 2028 in the baseline; above 4 in the toughest scenario (RBI FSR, June 2026)
+- Asset Quality Review 2015; Insolvency and Bankruptcy Code 2016; public sector banks from 27 to 12 by 2020 (PIB, December 2025)
+
+Sources
+- Reserve Bank of India, Financial Stability Report, June 2026: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1319
+- Press Information Bureau, Ministry of Finance, 10 December 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201357
+
+The fruit seller, the crate of mangoes and the tenant are made-up examples, marked EXAMPLE on screen.
+
+This video explains bank bad loans using official data. It does not support or criticise any government, bank or party, does not predict anything, and does not recommend any bank, stock or product.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

@@ -1,0 +1,65 @@
+In 1990 the average person in India earned more than the average person in China. Today the average person in China earns about five times as much, and a big part of that gap was built in factories. This video explains how China became the world's factory, using four simple gears, and where India stands today.
+
+Chapters
+0:00 India and China, 1990 and today
+0:17 Made in China
+0:42 What value added means
+0:56 Four gears
+1:07 Gear 1: people
+1:26 Gear 2: opening up
+1:53 Gear 3: roads, power and ports
+2:24 Gear 4: the world market
+2:46 All four gears together
+3:20 Where India stands
+3:58 Mobile phones and PLI
+4:36 Made here, or put together here?
+4:59 Can India catch up?
+5:32 One thing to take with you
+
+The words, in plain English
+- Value added: what a factory adds on top of what it buys. A sweet shop that buys milk and sugar for ₹300 and sells pedas for ₹500 adds ₹200 of value.
+- Manufacturing: making things in factories, from shirts to phones.
+- Special economic zone: an area where companies can set up factories under simpler rules than the rest of the country.
+- Container (TEU): the standard steel box ships carry goods in, counted in twenty-foot units.
+- World Trade Organization (WTO): the group that sets the rules of trade between its members.
+- Extreme poverty: living on less than a very low daily amount set by the World Bank.
+- GDP: the value of everything a country makes in a year. Think of it as the country's yearly income.
+- PLI (Production Linked Incentive): government schemes that pay companies extra for making more in India.
+
+The numbers in this video
+- Income per person: India $371, China $319 (1990); India $2,702, China $13,862 (2025)
+- Share of value added by the world's factories: China 5% (1995) to 32% (2023); India 1.5% to 3%
+- China's farm workers: 60 of every 100 (1991), 22 (2025)
+- Shenzhen: first special economic zone, August 1980; 3.46 trillion yuan (2023)
+- Shanghai port: more than 55 million containers (2025), busiest for 16 years; Jawaharlal Nehru Port: 7.3 million (2024-25)
+- China joined the WTO on 11 December 2001; exports grew more than 4x from 2000 to 2007
+- World goods exports, 2025: China 14.4%, US 8.3%, Germany 6.7%, Vietnam 1.8%, India 1.7%
+- Close to 800 million fewer people in extreme poverty in China over forty years
+- Manufacturing, % of GDP: India 17% (1990), 13% (2025); China 31% (2010), 25% (2025)
+- Indian workers, 2025: 43 of 100 in agriculture, 12 in manufacturing
+- Phones made in India: ₹18,000 crore (2014-15) to ₹5.45 lakh crore (2024-25); ₹2 lakh crore exported; 18-20% of electronics value added in India
+- PLI: 14 sectors since 2020, ₹2.58 lakh crore invested by June 2026
+
+Sources
+- World Bank data via FRED, India: https://fred.stlouisfed.org/series/PCAGDPINA646NWDB
+- World Bank data via FRED, China: https://fred.stlouisfed.org/series/PCAGDPCNA646NWDB
+- NITI Aayog, Key Sectors to Position India as a Global Manufacturing Hub (13 Aug 2026): https://www.niti.gov.in/whats-new/key-sectors-position-india-global-manufacturing-hub
+- Our World in Data, employment in agriculture in China: https://ourworldindata.org/data-insights/in-china-more-than-one-in-five-workers-is-still-employed-in-agriculture
+- Shenzhen Government Online, city profile: https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_11666623.html
+- Shanghai Municipal Government (7 Jan 2026): https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260107/981624ec9df14b6a9810893afcf1cad8.html
+- JNPA Administration Report 2024-25: https://www.jnport.gov.in/uploads/content_manager/26_November_2025_Administration_Report.pdf
+- WTO, China: https://www.wto.org/english/thewto_e/countries_e/china_e.htm
+- WTO Global Trade Outlook and Statistics (Oct 2026): https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf
+- World Bank press release (1 Apr 2022): https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience
+- Our World in Data, manufacturing value added (% of GDP): https://ourworldindata.org/grapher/manufacturing-value-added-to-gdp
+- MoSPI, PLFS Annual Report 2025 press note: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf
+- Ministry of Electronics and IT, via PIB (1 Apr 2026): https://pib.gov.in/PressReleasePage.aspx?PRID=2247771
+- PIB Backgrounder on PLI schemes (13 Nov 2026): https://pib.gov.in/PressReleasePage.aspx?PRID=2335931
+
+The sweet shop is a made-up example to explain the idea. It is marked EXAMPLE on screen.
+
+This video explains how manufacturing grew in China and where India stands. It does not support or criticise any government or party, and it does not predict what will happen.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

@@ -1,0 +1,48 @@
+How many Indians live in towns and cities? India's own count says about 36 in every 100. A new United Nations method says only about 1 in 6 Indians lives in a rural area. Both numbers count the same people. This video explains why they differ: how India decides what a town is, what happens to big villages that fall between the lines, and why the count matters for money, planning and the services people get.
+
+Chapters
+0:00 36% urban or 5 in 6?
+0:19 Three questions
+0:32 How India counts a town
+1:04 Towns in the census
+1:32 The UN method
+2:13 Which number is right
+2:24 A village on a highway
+2:45 Run like a village
+3:05 Why it matters: money
+3:31 Being close together
+3:51 Planning and the future
+4:08 The costs of crowding
+4:17 Recap
+4:41 One thing to take with you
+
+The words, in plain English
+- Urbanisation: the share of people who live in towns and cities.
+- Statutory town: a place the state government has declared urban, with a municipality or a corporation.
+- Census town: a place with no municipality that passes three census tests (at least 5,000 people, at least 400 people per square kilometre, at least three in four working men in work other than farming).
+- Gram panchayat: a village council.
+- Degree of Urbanisation: the United Nations method that cuts the map into 1 km squares and sorts places by how many people live close together.
+- Agglomeration: the gains that come when people, shops and firms are close together.
+
+The numbers in this video
+- Census 2011: about 4,041 statutory towns and 3,894 census towns; 2001: 1,362 census towns. About 31 in 100 Indians urban in 2011
+- World Bank estimate based on India's definition: about 36 in 100 urban (2025)
+- UN World Urbanization Prospects 2025 (one rule for all countries): about 589 million Indians in cities (about 4 in 10), about 44 in 100 in towns, about 1 in 6 rural. The India figures are as reported by the press on the report's release
+- Household spending per person per month, 2023-24 (HCES): urban about ₹6,996, rural about ₹4,122, a gap of about 70%, down from 84% in 2011-12
+
+Sources
+- UN DESA, World Urbanization Prospects 2025: https://www.un.org/development/desa/pd/world-urbanization-prospects-2025
+- UN DESA, World Urbanization Prospects 2025, frequently asked questions: https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_faq_wup25.pdf
+- India figures from the UN report, as reported by PTI (Siasat, 19 Nov 2025): https://www.siasat.com/indian-city-population-to-add-over-500-million-residents-by-2050-un-3298581/
+- World Bank, Urban population (% of total population), India: https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+- Census of India towns, 2001 and 2011 (e-PG Pathshala, Defining the Urban in India): https://ebooks.inflibnet.ac.in/socp07/chapter/defining-the-urban-in-india/
+- Census town tests (Arthapedia, Indian Economic Service): https://ies.gov.in/arthapedia/concept/urban
+- MoSPI, Household Consumption Expenditure Survey 2023-24, PIB release: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088390
+
+The big village on a highway is a made-up example, marked EXAMPLE on screen.
+
+This video explains an economic idea using official data. It does not support or criticise any government or party.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.

@@ -1,0 +1,47 @@
+In 2025, India's economy and Britain's economy were almost the same size, about 4 trillion dollars each. But the average person in Britain had about 21 times more income than the average person in India. How can both be true? This video explains GDP and GDP per person using one picture: a wedding feast, where the pot is the economy, the line of guests is the population, and the plate is what each person gets.
+
+Chapters
+0:00 Same size, 21 times apart
+0:20 The wedding feast
+0:50 Three questions
+0:55 The pot
+1:14 Fourth or sixth?
+1:32 The line
+1:49 The plate
+2:28 In rupees
+2:46 Adjusting for prices
+3:19 Why the plate is small
+4:02 Recap
+4:24 One thing to take with you
+
+The words, in plain English
+- GDP (gross domestic product): the value of everything a country produces in a year. In this video, the size of the pot.
+- Population: how many people share it. The length of the line.
+- GDP per person (per capita): GDP divided by population. What lands on each plate.
+- Purchasing power parity (PPP): a way to compare countries after adjusting for local prices.
+- Productivity: how much one person's work produces.
+
+The numbers in this video
+- GDP, 2025, current US dollars (World Bank): United States about $30.8 trillion, China about $19.5 trillion, Germany about $5.05 trillion, Japan about $4.44 trillion, Britain about $4.00 trillion, India about $3.96 trillion (sixth)
+- GDP per person, 2025, current US dollars (World Bank): India about $2,700, Bangladesh about $2,600, Sri Lanka about $5,000, Vietnam about $5,070, China about $13,900, Britain about $57,600, United States about $90,000
+- GDP per person, PPP, 2025 (World Bank, current international dollars): India about $11,700, Britain about $64,600
+- Population, 2025 (World Bank): India about 146 crore (1,464 million), Britain about 7 crore (69.5 million)
+- Per person net national income, 2025-26, India (MoSPI Second Advance Estimates, 27 Feb 2026): about ₹2,07,600 a year, about ₹17,000 a month
+- Share of workers in farming, 2025 (MoSPI, PLFS annual report 2025): 43.0 out of 100
+- Farming, livestock, forestry and fishing in gross value added, 2025-26 (MoSPI): about 18 out of every 100 rupees (₹56.1 lakh crore of ₹313.6 lakh crore, my calculation)
+- "Fourth largest" headlines come from IMF projections, which can differ from the World Bank's final numbers and move with the exchange rate
+
+Sources
+- World Bank data, mirrored by FRED (St. Louis Fed), GDP per person for India: https://fred.stlouisfed.org/data/PCAGDPINA646NWDB
+- World Bank data, mirrored by FRED, GDP for India: https://fred.stlouisfed.org/series/MKTGDPINA646NWDB
+- World Bank, World Development Indicators (GDP, GDP per person, GDP per person PPP, population): https://data.worldbank.org/country/india
+- MoSPI, Second Advance Estimates of GDP 2025-26 (27 Feb 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf
+- MoSPI, Periodic Labour Force Survey annual report 2025, press note: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf
+
+The wedding feast, the haircut and the plate of food are made-up examples, marked EXAMPLE on screen.
+
+This video explains an economic idea using official data. It does not support or criticise any government or party.
+
+Narration is my own voice, produced with a voice model trained on my recordings. All graphics, music and sound effects were made for this channel.
+
+For learning only, not financial advice.
