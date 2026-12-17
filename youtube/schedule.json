@@ -1,6 +1,7 @@
 {
   "approved": false,
   "note": "Set approved to true only after Dattatray says yes to this schedule.",
+  "expected_channel_id": "UCUdaIrWyAh6ZCfv25HRcyMA",
   "contains_synthetic_media": false,
   "videos": [
     {

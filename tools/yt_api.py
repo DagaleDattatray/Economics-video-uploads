@@ -134,6 +134,15 @@ def schedule():
     if not tok:
         save("last-run.json", {"mode": "schedule", "token_refresh": info})
         return 1
+    want = sched.get("expected_channel_id")
+    st, _, raw = http("GET", API + "/channels?part=snippet&mine=true", tok)
+    ids = [c["id"] for c in json.loads(raw).get("items", [])] if st == 200 else []
+    if not want or want not in ids:
+        msg = {"mode": "schedule", "stopped": "channel not confirmed, uploaded nothing",
+               "channels_list_status": st, "channel_ids_seen": ids}
+        save("last-run.json", msg)
+        print(json.dumps(msg, indent=2))
+        return 1
     log = []
     limit = int(os.environ.get("MAX_UPLOADS", "60"))
     now = time.time()
