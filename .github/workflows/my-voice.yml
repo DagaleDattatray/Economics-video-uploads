@@ -100,10 +100,10 @@ jobs:
         run: |
           nproc; free -g | head -2
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu faster-whisper soundfile
           git clone -q --depth 1 https://github.com/OpenBMB/VoxCPM.git /tmp/VoxCPM
-          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e /tmp/VoxCPM
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e /tmp/VoxCPM torch==2.15.0 torchaudio==2.11.1
       - name: Speak
         run: python tools/voxcpm_speak.py $MODEL /tmp/parts/part${{ matrix.part }}.txt $REF /tmp/part${{ matrix.part }}.wav
       - name: Delete private voice files
