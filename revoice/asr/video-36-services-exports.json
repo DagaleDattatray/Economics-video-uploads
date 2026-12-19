@@ -1,44 +1,44 @@
 {
 "model": "large-v3-turbo",
-"duration": 318.9209375,
+"duration": 319.319375,
 "segments": [
 {
 "s": 0.0,
 "e": 6.12,
 "text": " In 2025-26, India sold about $442 billion of goods to the world.",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 6.92,
+"s": 6.88,
 "e": 12.62,
 "text": " In the same year, it sold about $421 billion of something you cannot touch.",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 13.4,
+"s": 13.36,
 "e": 16.48,
 "text": " Software, support, design, accounts and advice.",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 17.28,
-"e": 21.9,
+"s": 17.24,
+"e": 21.92,
 "text": " India's services exports are now almost as large as all its goods exports.",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 22.52,
+"s": 22.48,
 "e": 24.76,
 "text": " So what is a services export?",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
@@ -46,361 +46,377 @@
 "s": 24.98,
 "e": 26.36,
 "text": " How big has it become?",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 26.56,
+"s": 26.6,
 "e": 28.0,
 "text": " And what are its limits?",
-"lp": -0.232,
+"lp": -0.233,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
 "s": 28.96,
 "e": 35.12,
-"text": " Picture the floor of the ocean far below the ships. Thin cables run along the seabed,",
-"lp": -0.06,
+"text": " Picture the floor of the ocean, far below the ships. Thin cables run along the seabed,",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.56
 },
 {
 "s": 35.3,
-"e": 41.08,
-"text": " linking India to the rest of the world. Ships on the surface carry steel, foams,",
-"lp": -0.06,
+"e": 41.24,
+"text": " linking India to the rest of the world. Ships on the surface carry steel, phones,",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.56
 },
 {
-"s": 41.18,
-"e": 47.96,
+"s": 41.56,
+"e": 48.36,
 "text": " rice and medicines in containers. But the cables carry something else. Lines of code,",
-"lp": -0.06,
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.56
 },
 {
-"s": 48.28,
-"e": 53.94,
+"s": 48.68,
+"e": 54.34,
 "text": " finished designs, checked accounts and answers to customer calls. That is work",
-"lp": -0.06,
+"lp": -0.067,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 54.34,
+"e": 61.12,
+"text": " sent across the sea without a single box. No port, no crane, and no customs check,",
+"lp": -0.137,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 61.34,
+"e": 68.56,
+"text": " yet the money still comes home to India. So, three questions. What is a services export,",
+"lp": -0.137,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 68.84,
+"e": 75.0,
+"text": " how big has it become, and where are the limits? First, what a services export is.",
+"lp": -0.137,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 75.72,
+"e": 80.66,
+"text": " A goods export is a thing that leaves the country, like a car or a bag of rice.",
+"lp": -0.137,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 80.66,
+"e": 86.24,
+"text": " A services export is work done in India and paid for by someone abroad.",
+"lp": -0.2,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 86.7,
+"e": 92.92,
+"text": " When an engineer in Pune writes software for a bank in London, India earns from a services export.",
+"lp": -0.2,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 93.44,
+"e": 100.04,
+"text": " When a team in Hyderabad handles payroll for a company in Germany, that is a services export too.",
+"lp": -0.2,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 100.94,
+"e": 106.02,
+"text": " So is a foreign tourist's hotel bill in Goa or a shipping company's freight charge?",
+"lp": -0.2,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 106.76,
+"e": 108.84,
+"text": " Second, how big it has become.",
+"lp": -0.2,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 109.8,
+"e": 117.74,
+"text": " The government says India's services exports rose from about $388 billion in 2024-25",
+"lp": -0.1,
+"nsp": 0.0,
+"cr": 1.44
+},
+{
+"s": 118.28,
+"e": 126.4,
+"text": " to about $421 billion in 2025-26. That was growth of close to 9%.",
+"lp": -0.1,
+"nsp": 0.0,
+"cr": 1.44
+},
+{
+"s": 127.4,
+"e": 131.18,
+"text": " Goods exports grew by less than 1% in the same year.",
+"lp": -0.1,
+"nsp": 0.0,
+"cr": 1.44
+},
+{
+"s": 131.76,
+"e": 136.26,
+"text": " Services now make up close to half of everything India sells abroad.",
+"lp": -0.1,
+"nsp": 0.0,
+"cr": 1.44
+},
+{
+"s": 137.06,
+"e": 143.2,
+"text": " The largest part is computer, telecom and information services, about $207 billion,",
+"lp": -0.113,
+"nsp": 0.0,
+"cr": 1.52
+},
+{
+"s": 143.88,
+"e": 150.74,
+"text": " or roughly half of all services exports. Business services, such as accounting, consulting,",
+"lp": -0.113,
+"nsp": 0.0,
+"cr": 1.52
+},
+{
+"s": 151.04,
+"e": 159.12,
+"text": " research and design, add about $124 billion. Big foreign companies have also set up their own",
+"lp": -0.113,
+"nsp": 0.0,
+"cr": 1.52
+},
+{
+"s": 159.12,
+"e": 165.1,
+"text": " offices in India, called Global Capability Centres. The government says there are more than",
+"lp": -0.113,
+"nsp": 0.0,
+"cr": 1.52
+},
+{
+"s": 165.1,
+"e": 172.02,
+"text": " 1,700 of them, employing over 19 lakh people. This matters a lot for the balance with the",
+"lp": -0.081,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 53.94,
-"e": 62.04,
-"text": " sent across the sea without a single box. No port, no crane and no customs check yet the money still",
-"lp": -0.102,
+"s": 172.02,
+"e": 179.48,
+"text": " rest of the world. The Reserve Bank says that in 2025-26, India bought far more goods than it sold,",
+"lp": -0.081,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 179.68,
+"e": 187.76,
+"text": " a gap of about 337 billion dollars. But services earned about 217 billion dollars",
+"lp": -0.081,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 187.76,
+"e": 194.04,
+"text": " more than India spent on services from abroad. The cables under the sea filled much of the hole",
+"lp": -0.081,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 194.04,
+"e": 200.58,
+"text": " left by the ships. That is one reason India's overall gap with the world, the current account",
+"lp": -0.101,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 200.58,
+"e": 207.82,
+"text": " deficit, was only about 0.6% of the economy that year. On the world stage, the World Trade",
+"lp": -0.101,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 207.82,
+"e": 215.1,
+"text": " Organization ranks India 8th among exporters of commercial services in 2025, with about 4%",
+"lp": -0.101,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 215.1,
+"e": 220.62,
+"text": " of the world total. The economic survey says India's share of world services trade was",
+"lp": -0.101,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 220.62,
+"e": 226.5,
+"text": " about 2% in 2005. At home too, services are the biggest part",
+"lp": -0.157,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 226.5,
+"e": 233.08,
+"text": " of the economy, about 56 rupees of every 100 rupees of value India produces, according",
+"lp": -0.157,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 233.08,
+"e": 239.06,
+"text": " to the economic survey. Third, where the limits are, services exports",
+"lp": -0.157,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 239.06,
+"e": 245.76,
+"text": " are concentrated. About half comes from one area computer and information services. If",
+"lp": -0.157,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 245.76,
+"e": 251.26,
+"text": " big customers in America or Europe cut their spending on that work, India feels it quickly.",
+"lp": -0.05,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 62.04,
-"e": 70.52,
-"text": " comes home to India. So three questions. What is a services export? How big has it become and where",
-"lp": -0.102,
+"s": 251.68,
+"e": 258.5,
+"text": " New technology is another question. Artificial intelligence can now do some of the routine tasks",
+"lp": -0.05,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 70.52,
-"e": 78.32,
-"text": " are the limits? First, what a services export is. A goods export is a thing that leaves the country",
-"lp": -0.102,
+"s": 258.5,
+"e": 264.24,
+"text": " that service firms were paid for. The government has started talking with the industry about how",
+"lp": -0.05,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 78.32,
-"e": 85.28,
-"text": " like a car or a bag of rice. A services export is work done in India and paid for by someone",
-"lp": -0.075,
-"nsp": 0.0,
-"cr": 1.64
-},
-{
-"s": 85.28,
-"e": 91.94,
-"text": " abroad. When an engineer in Pune writes software for a bank in London, India earns from a services",
-"lp": -0.075,
-"nsp": 0.0,
-"cr": 1.64
-},
-{
-"s": 91.94,
-"e": 98.82,
-"text": " export. When a team in Hyderabad handles payroll for a company in Germany, that is a services",
-"lp": -0.075,
-"nsp": 0.0,
-"cr": 1.64
-},
-{
-"s": 98.82,
-"e": 105.58,
-"text": " export too. So is a foreign tourist's hotel bill in Goa or a shipping company's freight charge?",
-"lp": -0.075,
-"nsp": 0.0,
-"cr": 1.64
-},
-{
-"s": 106.3,
-"e": 112.68,
-"text": " Second, how big it has become. The government says India's services exports rose from",
-"lp": -0.114,
-"nsp": 0.0,
-"cr": 1.4
-},
-{
-"s": 112.68,
-"e": 125.08,
-"text": " about $388 billion in 2024-25 to about $421 billion in 2025-26. That was growth of close",
-"lp": -0.114,
-"nsp": 0.0,
-"cr": 1.4
-},
-{
-"s": 125.08,
-"e": 133.18,
-"text": " to 9%. Goods exports grew by less than 1% in the same year. Services now make up close",
-"lp": -0.114,
-"nsp": 0.0,
-"cr": 1.4
-},
-{
-"s": 133.18,
-"e": 139.86,
-"text": " to half of everything India sells abroad. The largest part is computer, telecom and information",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 139.86,
-"e": 148.94,
-"text": " services, about $207 billion or roughly half of all services exports. Business services such as",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 148.94,
-"e": 157.5,
-"text": " accounting, consulting, research and design add about $124 billion. Big foreign companies have",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 157.5,
-"e": 163.78,
-"text": " also set up their own offices in India, called Global Capability Centers. The government says",
-"lp": -0.073,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 163.78,
-"e": 170.94,
-"text": " there are more than 1,700 of them, employing over 19 lakh people. This matters a lot for the",
-"lp": -0.073,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 170.94,
-"e": 178.06,
-"text": " balance with the rest of the world. The Reserve Bank says that in 2025-26, India bought far more",
-"lp": -0.073,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 178.06,
-"e": 186.92,
-"text": " goods than it sold, a gap of about 337 billion dollars. But services earned about 217 billion",
-"lp": -0.073,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 186.92,
-"e": 193.16,
-"text": " dollars more than India spent on services from abroad. The cables under the sea filled much of",
-"lp": -0.075,
+"s": 264.24,
+"e": 270.68,
+"text": " this will change the work. And services exports create good jobs, but mostly for people with",
+"lp": -0.05,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 193.16,
-"e": 199.86,
-"text": " the hole left by the ships. That is one reason India's overall gap with the world, the current",
-"lp": -0.075,
+"s": 270.68,
+"e": 277.46,
+"text": " strong education and skills. Millions of Indians still work on farms and in small shops, and they",
+"lp": -0.097,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.59
 },
 {
-"s": 199.86,
-"e": 206.56,
-"text": " account deficit, was only about 0.6% of the economy that year. On the world stage,",
-"lp": -0.075,
+"s": 277.46,
+"e": 283.6,
+"text": " need jobs that do not depend on a computer science degree. That is why many economists say India",
+"lp": -0.097,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.59
 },
 {
-"s": 206.86,
-"e": 212.96,
-"text": " the World Trade Organization ranks India 8th among exporters of commercial services in 2025,",
-"lp": -0.075,
+"s": 283.6,
+"e": 291.7,
+"text": " needs strong factories as well as strong services. Let us put it together. India sold about $421",
+"lp": -0.097,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.59
 },
 {
-"s": 212.96,
-"e": 218.88,
-"text": " with about 4% of the world total. The economic survey says India's share of",
-"lp": -0.148,
+"s": 291.7,
+"e": 300.32,
+"text": " billion of services in 2025-26, almost as much as its goods. Services grew much faster than goods,",
+"lp": -0.097,
 "nsp": 0.0,
-"cr": 1.67
+"cr": 1.59
 },
 {
-"s": 218.88,
-"e": 225.42,
-"text": " world services trade was about 2% in 2005. At home too, services are the",
-"lp": -0.148,
+"s": 300.68,
+"e": 306.22,
+"text": " their surplus covered much of the goods gap. But the earnings depend heavily on software",
+"lp": -0.133,
 "nsp": 0.0,
-"cr": 1.67
+"cr": 1.42
 },
 {
-"s": 225.42,
-"e": 230.58,
-"text": " biggest part of the economy, about 56 rupees of every hundred rupees of value",
-"lp": -0.148,
+"s": 306.22,
+"e": 311.24,
+"text": " and the jobs need high skills. So here is one thing to take with you.",
+"lp": -0.133,
 "nsp": 0.0,
-"cr": 1.67
+"cr": 1.42
 },
 {
-"s": 230.58,
-"e": 236.1,
-"text": " India produces, according to the economic survey. Third, where the limits",
-"lp": -0.148,
+"s": 311.6,
+"e": 317.66,
+"text": " A country can export without shipping a single box and India's biggest export today is its",
+"lp": -0.133,
 "nsp": 0.0,
-"cr": 1.67
+"cr": 1.42
 },
 {
-"s": 236.1,
-"e": 242.74,
-"text": " are, services exports are concentrated. About half comes from one area, computer",
-"lp": -0.148,
+"s": 317.66,
+"e": 318.54,
+"text": " people's work.",
+"lp": -0.392,
 "nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 242.74,
-"e": 249.12,
-"text": " and information services. If big customers in America or Europe cut their spending on that work,",
-"lp": -0.06,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 249.3,
-"e": 256.96,
-"text": " India feels it quickly. New technology is another question. Artificial intelligence can now do some",
-"lp": -0.06,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 256.96,
-"e": 262.76,
-"text": " of the routine tasks that service firms were paid for. The government has started talking with the",
-"lp": -0.06,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 262.76,
-"e": 269.72,
-"text": " industry about how this will change the work. And services exports create good jobs, but mostly for",
-"lp": -0.06,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 269.72,
-"e": 276.48,
-"text": " people with strong education and skills. Millions of Indians still work on farms and in small shops",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 276.48,
-"e": 280.14,
-"text": " and they need jobs that do not depend on a computer science degree.",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 280.68,
-"e": 285.74,
-"text": " That is why many economists say India needs strong factories as well as strong services.",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 286.48,
-"e": 294.7,
-"text": " Let us put it together. India sold about 421 billion dollars of services in 2025-26,",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 294.7,
-"e": 300.6,
-"text": " almost as much as its goods. Services grew much faster than goods and their",
-"lp": -0.158,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 300.6,
-"e": 305.3,
-"text": " surplus covered much of the goods gap. But the earnings depend heavily on",
-"lp": -0.158,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 305.3,
-"e": 310.84,
-"text": " software and the jobs need high skills. So here is one thing to take with you.",
-"lp": -0.158,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 311.26,
-"e": 316.34,
-"text": " A country can export without shipping a single box and India's biggest export",
-"lp": -0.158,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 316.34,
-"e": 318.12,
-"text": " today is its people's work.",
-"lp": -0.158,
-"nsp": 0.0,
-"cr": 1.56
+"cr": 0.64
 }
 ],
 "words": [
@@ -408,29 +424,29 @@
 "w": "In",
 "s": 0.0,
 "e": 0.18,
-"p": 0.749
+"p": 0.709
 },
 {
 "w": "2025",
 "s": 0.18,
-"e": 0.8,
-"p": 0.982
+"e": 0.78,
+"p": 0.98
 },
 {
 "w": "-26,",
-"s": 0.8,
+"s": 0.78,
 "e": 1.7,
-"p": 0.767
+"p": 0.762
 },
 {
 "w": "India",
 "s": 2.08,
-"e": 2.36,
-"p": 0.997
+"e": 2.38,
+"p": 0.996
 },
 {
 "w": "sold",
-"s": 2.36,
+"s": 2.38,
 "e": 2.74,
 "p": 0.996
 },
@@ -438,7 +454,7 @@
 "w": "about",
 "s": 2.74,
 "e": 3.0,
-"p": 0.979
+"p": 0.977
 },
 {
 "w": "$442",
@@ -450,13 +466,13 @@
 "w": "billion",
 "s": 4.24,
 "e": 4.68,
-"p": 0.927
+"p": 0.905
 },
 {
 "w": "of",
 "s": 4.68,
 "e": 5.2,
-"p": 0.972
+"p": 0.968
 },
 {
 "w": "goods",
@@ -480,13 +496,13 @@
 "w": "world.",
 "s": 5.8,
 "e": 6.12,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "In",
-"s": 6.92,
+"s": 6.88,
 "e": 7.48,
-"p": 0.981
+"p": 0.979
 },
 {
 "w": "the",
@@ -510,19 +526,19 @@
 "w": "it",
 "s": 8.26,
 "e": 8.28,
-"p": 0.989
+"p": 0.988
 },
 {
 "w": "sold",
 "s": 8.28,
 "e": 8.56,
-"p": 0.968
+"p": 0.972
 },
 {
 "w": "about",
 "s": 8.56,
 "e": 8.84,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "$421",
@@ -540,19 +556,19 @@
 "w": "of",
 "s": 10.78,
 "e": 11.42,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "something",
 "s": 11.42,
 "e": 11.74,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "you",
 "s": 11.74,
 "e": 11.94,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "cannot",
@@ -568,25 +584,25 @@
 },
 {
 "w": "Software,",
-"s": 13.4,
+"s": 13.36,
 "e": 13.96,
-"p": 0.783
+"p": 0.665
 },
 {
 "w": "support,",
 "s": 14.24,
-"e": 14.54,
-"p": 0.95
+"e": 14.52,
+"p": 0.939
 },
 {
 "w": "design,",
-"s": 14.8,
+"s": 14.82,
 "e": 15.12,
 "p": 0.998
 },
 {
 "w": "accounts",
-"s": 15.4,
+"s": 15.34,
 "e": 15.76,
 "p": 0.992
 },
@@ -594,7 +610,7 @@
 "w": "and",
 "s": 15.76,
 "e": 16.02,
-"p": 0.641
+"p": 0.591
 },
 {
 "w": "advice.",
@@ -604,21 +620,21 @@
 },
 {
 "w": "India's",
-"s": 17.28,
+"s": 17.24,
 "e": 17.84,
-"p": 0.97
+"p": 0.972
 },
 {
 "w": "services",
 "s": 17.84,
-"e": 18.16,
-"p": 0.957
+"e": 18.18,
+"p": 0.966
 },
 {
 "w": "exports",
-"s": 18.16,
+"s": 18.18,
 "e": 18.8,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "are",
@@ -630,7 +646,7 @@
 "w": "now",
 "s": 19.04,
 "e": 19.2,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "almost",
@@ -654,77 +670,77 @@
 "w": "as",
 "s": 20.28,
 "e": 20.52,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "all",
 "s": 20.52,
-"e": 20.8,
+"e": 20.78,
 "p": 0.997
 },
 {
 "w": "its",
-"s": 20.8,
+"s": 20.78,
 "e": 21.02,
-"p": 0.983
+"p": 0.984
 },
 {
 "w": "goods",
 "s": 21.02,
 "e": 21.32,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "exports.",
 "s": 21.32,
-"e": 21.9,
+"e": 21.92,
 "p": 0.993
 },
 {
 "w": "So",
-"s": 22.52,
+"s": 22.48,
 "e": 23.08,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "what",
 "s": 23.08,
 "e": 23.36,
-"p": 0.766
+"p": 0.809
 },
 {
 "w": "is",
 "s": 23.36,
 "e": 23.52,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "a",
 "s": 23.52,
 "e": 23.64,
-"p": 0.958
+"p": 0.96
 },
 {
 "w": "services",
 "s": 23.64,
 "e": 24.1,
-"p": 0.95
+"p": 0.944
 },
 {
 "w": "export?",
 "s": 24.1,
 "e": 24.76,
-"p": 0.994
+"p": 0.996
 },
 {
 "w": "How",
 "s": 24.98,
-"e": 25.36,
+"e": 25.34,
 "p": 0.998
 },
 {
 "w": "big",
-"s": 25.36,
+"s": 25.34,
 "e": 25.64,
 "p": 1.0
 },
@@ -732,7 +748,7 @@
 "w": "has",
 "s": 25.64,
 "e": 25.86,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "it",
@@ -748,15 +764,15 @@
 },
 {
 "w": "And",
-"s": 26.56,
+"s": 26.6,
 "e": 26.9,
-"p": 0.976
+"p": 0.981
 },
 {
 "w": "what",
 "s": 26.9,
 "e": 27.12,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "are",
@@ -768,7 +784,7 @@
 "w": "its",
 "s": 27.36,
 "e": 27.6,
-"p": 0.982
+"p": 0.99
 },
 {
 "w": "limits?",
@@ -780,7 +796,7 @@
 "w": "Picture",
 "s": 28.96,
 "e": 29.4,
-"p": 0.727
+"p": 0.782
 },
 {
 "w": "the",
@@ -792,7 +808,7 @@
 "w": "floor",
 "s": 29.64,
 "e": 29.96,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "of",
@@ -804,23 +820,23 @@
 "w": "the",
 "s": 30.12,
 "e": 30.24,
-"p": 0.997
+"p": 0.996
 },
 {
-"w": "ocean",
+"w": "ocean,",
 "s": 30.24,
 "e": 30.64,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "far",
-"s": 30.64,
-"e": 31.2,
-"p": 0.514
+"s": 31.08,
+"e": 31.24,
+"p": 0.998
 },
 {
 "w": "below",
-"s": 31.2,
+"s": 31.24,
 "e": 31.56,
 "p": 0.998
 },
@@ -834,53 +850,53 @@
 "w": "ships.",
 "s": 31.72,
 "e": 32.02,
-"p": 0.964
+"p": 0.972
 },
 {
 "w": "Thin",
-"s": 32.58,
+"s": 32.64,
 "e": 33.3,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "cables",
 "s": 33.3,
-"e": 33.74,
-"p": 0.968
+"e": 33.76,
+"p": 0.964
 },
 {
 "w": "run",
-"s": 33.74,
-"e": 34.04,
+"s": 33.76,
+"e": 34.06,
 "p": 0.997
 },
 {
 "w": "along",
-"s": 34.04,
-"e": 34.32,
-"p": 0.997
+"s": 34.06,
+"e": 34.34,
+"p": 0.996
 },
 {
 "w": "the",
-"s": 34.32,
+"s": 34.34,
 "e": 34.56,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "seabed,",
 "s": 34.56,
 "e": 35.12,
-"p": 0.938
+"p": 0.934
 },
 {
 "w": "linking",
 "s": 35.3,
-"e": 35.68,
-"p": 0.999
+"e": 35.7,
+"p": 0.998
 },
 {
 "w": "India",
-"s": 35.68,
+"s": 35.7,
 "e": 36.18,
 "p": 0.998
 },
@@ -888,13 +904,13 @@
 "w": "to",
 "s": 36.18,
 "e": 36.54,
-"p": 0.986
+"p": 0.982
 },
 {
 "w": "the",
 "s": 36.54,
 "e": 36.64,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "rest",
@@ -917,3896 +933,3884 @@
 {
 "w": "world.",
 "s": 37.16,
-"e": 37.5,
+"e": 37.52,
 "p": 0.998
 },
 {
 "w": "Ships",
-"s": 38.14,
-"e": 38.86,
+"s": 38.04,
+"e": 38.8,
 "p": 0.994
 },
 {
 "w": "on",
-"s": 38.86,
-"e": 39.02,
-"p": 0.995
+"s": 38.8,
+"e": 39.0,
+"p": 0.996
 },
 {
 "w": "the",
-"s": 39.02,
-"e": 39.16,
+"s": 39.0,
+"e": 39.14,
 "p": 0.995
 },
 {
 "w": "surface",
-"s": 39.16,
-"e": 39.62,
+"s": 39.14,
+"e": 39.56,
 "p": 0.998
 },
 {
 "w": "carry",
-"s": 39.62,
-"e": 40.04,
-"p": 0.99
+"s": 39.56,
+"e": 40.0,
+"p": 0.971
 },
 {
 "w": "steel,",
-"s": 40.04,
-"e": 40.52,
-"p": 0.981
+"s": 40.0,
+"e": 40.44,
+"p": 0.979
 },
 {
-"w": "foams,",
-"s": 40.74,
-"e": 41.08,
-"p": 0.997
+"w": "phones,",
+"s": 40.76,
+"e": 41.24,
+"p": 0.92
 },
 {
 "w": "rice",
-"s": 41.18,
-"e": 41.48,
-"p": 0.997
+"s": 41.56,
+"e": 41.94,
+"p": 0.998
 },
 {
 "w": "and",
-"s": 41.48,
-"e": 41.72,
-"p": 0.863
+"s": 41.94,
+"e": 42.16,
+"p": 0.898
 },
 {
 "w": "medicines",
-"s": 41.72,
-"e": 42.18,
-"p": 0.977
+"s": 42.16,
+"e": 42.62,
+"p": 0.979
 },
 {
 "w": "in",
-"s": 42.18,
-"e": 42.48,
-"p": 0.994
+"s": 42.62,
+"e": 42.9,
+"p": 0.995
 },
 {
 "w": "containers.",
-"s": 42.48,
-"e": 42.98,
+"s": 42.9,
+"e": 43.42,
 "p": 0.995
 },
 {
 "w": "But",
-"s": 43.42,
-"e": 44.14,
-"p": 0.987
+"s": 43.94,
+"e": 44.54,
+"p": 0.984
 },
 {
 "w": "the",
-"s": 44.14,
-"e": 44.26,
-"p": 0.99
+"s": 44.54,
+"e": 44.66,
+"p": 0.988
 },
 {
 "w": "cables",
-"s": 44.26,
-"e": 44.68,
-"p": 0.995
+"s": 44.66,
+"e": 45.08,
+"p": 0.994
 },
 {
 "w": "carry",
-"s": 44.68,
-"e": 45.06,
-"p": 0.992
+"s": 45.08,
+"e": 45.46,
+"p": 0.991
 },
 {
 "w": "something",
-"s": 45.06,
-"e": 45.46,
+"s": 45.46,
+"e": 45.86,
 "p": 0.999
 },
 {
 "w": "else.",
-"s": 45.46,
-"e": 45.96,
+"s": 45.86,
+"e": 46.36,
 "p": 0.999
 },
 {
 "w": "Lines",
-"s": 46.72,
-"e": 47.44,
-"p": 0.996
+"s": 47.08,
+"e": 47.84,
+"p": 0.995
 },
 {
 "w": "of",
-"s": 47.44,
-"e": 47.58,
-"p": 0.998
+"s": 47.84,
+"e": 47.98,
+"p": 0.997
 },
 {
 "w": "code,",
-"s": 47.58,
-"e": 47.96,
-"p": 0.992
-},
-{
-"w": "finished",
-"s": 48.28,
-"e": 48.68,
-"p": 0.979
-},
-{
-"w": "designs,",
-"s": 48.68,
-"e": 49.2,
+"s": 47.98,
+"e": 48.36,
 "p": 0.99
 },
 {
+"w": "finished",
+"s": 48.68,
+"e": 49.08,
+"p": 0.983
+},
+{
+"w": "designs,",
+"s": 49.08,
+"e": 49.6,
+"p": 0.985
+},
+{
 "w": "checked",
-"s": 49.66,
-"e": 49.84,
-"p": 0.991
+"s": 50.06,
+"e": 50.24,
+"p": 0.992
 },
 {
 "w": "accounts",
-"s": 49.84,
-"e": 50.28,
+"s": 50.24,
+"e": 50.7,
 "p": 0.997
 },
 {
 "w": "and",
-"s": 50.28,
-"e": 50.64,
-"p": 0.846
+"s": 50.7,
+"e": 51.06,
+"p": 0.81
 },
 {
 "w": "answers",
-"s": 50.64,
-"e": 51.08,
-"p": 0.975
+"s": 51.06,
+"e": 51.48,
+"p": 0.977
 },
 {
 "w": "to",
-"s": 51.08,
-"e": 51.26,
+"s": 51.48,
+"e": 51.66,
 "p": 0.999
 },
 {
 "w": "customer",
-"s": 51.26,
-"e": 51.68,
-"p": 0.983
+"s": 51.66,
+"e": 52.06,
+"p": 0.98
 },
 {
 "w": "calls.",
-"s": 51.68,
-"e": 52.14,
+"s": 52.06,
+"e": 52.54,
 "p": 0.997
 },
 {
 "w": "That",
-"s": 52.54,
-"e": 53.26,
-"p": 0.978
+"s": 52.92,
+"e": 53.68,
+"p": 0.974
 },
 {
 "w": "is",
-"s": 53.26,
-"e": 53.48,
-"p": 0.98
+"s": 53.68,
+"e": 53.88,
+"p": 0.981
 },
 {
 "w": "work",
-"s": 53.48,
-"e": 53.94,
-"p": 0.961
+"s": 53.88,
+"e": 54.34,
+"p": 0.956
 },
 {
 "w": "sent",
-"s": 53.94,
-"e": 54.48,
-"p": 0.855
+"s": 54.34,
+"e": 54.9,
+"p": 0.871
 },
 {
 "w": "across",
-"s": 54.48,
-"e": 54.9,
-"p": 0.999
+"s": 54.9,
+"e": 55.3,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 54.9,
-"e": 55.14,
+"s": 55.3,
+"e": 55.54,
 "p": 0.999
 },
 {
 "w": "sea",
-"s": 55.14,
-"e": 55.46,
-"p": 0.999
+"s": 55.54,
+"e": 55.86,
+"p": 1.0
 },
 {
 "w": "without",
-"s": 55.46,
-"e": 55.8,
-"p": 0.969
+"s": 55.86,
+"e": 56.2,
+"p": 0.963
 },
 {
 "w": "a",
-"s": 55.8,
-"e": 56.08,
+"s": 56.2,
+"e": 56.48,
 "p": 1.0
 },
 {
 "w": "single",
-"s": 56.08,
-"e": 56.44,
+"s": 56.48,
+"e": 56.84,
 "p": 1.0
 },
 {
 "w": "box.",
-"s": 56.44,
-"e": 56.9,
+"s": 56.84,
+"e": 57.3,
 "p": 0.999
 },
 {
 "w": "No",
-"s": 57.46,
-"e": 58.06,
+"s": 57.9,
+"e": 58.46,
 "p": 0.997
 },
 {
 "w": "port,",
-"s": 58.06,
-"e": 58.46,
-"p": 0.994
+"s": 58.46,
+"e": 58.86,
+"p": 0.996
 },
 {
 "w": "no",
-"s": 58.64,
-"e": 58.9,
+"s": 59.06,
+"e": 59.3,
 "p": 1.0
 },
 {
-"w": "crane",
-"s": 58.9,
-"e": 59.26,
+"w": "crane,",
+"s": 59.3,
+"e": 59.66,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 59.26,
-"e": 59.72,
-"p": 0.445
+"s": 60.02,
+"e": 60.14,
+"p": 0.999
 },
 {
 "w": "no",
-"s": 59.72,
-"e": 59.96,
+"s": 60.14,
+"e": 60.34,
 "p": 1.0
 },
 {
 "w": "customs",
-"s": 59.96,
-"e": 60.38,
+"s": 60.34,
+"e": 60.78,
 "p": 0.997
 },
 {
-"w": "check",
-"s": 60.38,
-"e": 60.74,
-"p": 0.993
+"w": "check,",
+"s": 60.78,
+"e": 61.12,
+"p": 0.996
 },
 {
 "w": "yet",
-"s": 60.74,
-"e": 61.14,
-"p": 0.129
-},
-{
-"w": "the",
-"s": 61.14,
-"e": 61.46,
-"p": 0.986
-},
-{
-"w": "money",
-"s": 61.46,
-"e": 61.72,
+"s": 61.34,
+"e": 61.58,
 "p": 0.999
 },
 {
+"w": "the",
+"s": 61.58,
+"e": 61.86,
+"p": 0.996
+},
+{
+"w": "money",
+"s": 61.86,
+"e": 62.14,
+"p": 1.0
+},
+{
 "w": "still",
-"s": 61.72,
-"e": 62.04,
-"p": 0.997
+"s": 62.14,
+"e": 62.44,
+"p": 0.999
 },
 {
 "w": "comes",
-"s": 62.04,
-"e": 62.42,
+"s": 62.44,
+"e": 62.82,
 "p": 1.0
 },
 {
 "w": "home",
-"s": 62.42,
-"e": 62.64,
-"p": 0.997
+"s": 62.82,
+"e": 63.04,
+"p": 0.999
 },
 {
 "w": "to",
-"s": 62.64,
-"e": 62.84,
+"s": 63.04,
+"e": 63.22,
 "p": 1.0
 },
 {
 "w": "India.",
-"s": 62.84,
-"e": 63.22,
-"p": 0.999
+"s": 63.22,
+"e": 63.62,
+"p": 1.0
 },
 {
-"w": "So",
-"s": 63.8,
-"e": 64.34,
-"p": 0.993
+"w": "So,",
+"s": 64.18,
+"e": 64.74,
+"p": 0.996
 },
 {
 "w": "three",
-"s": 64.34,
-"e": 64.94,
-"p": 0.377
+"s": 65.06,
+"e": 65.34,
+"p": 0.92
 },
 {
 "w": "questions.",
-"s": 64.94,
-"e": 65.48,
+"s": 65.34,
+"e": 65.86,
 "p": 1.0
 },
 {
 "w": "What",
-"s": 66.18,
-"e": 66.86,
-"p": 0.712
+"s": 66.7,
+"e": 67.26,
+"p": 0.574
 },
 {
 "w": "is",
-"s": 66.86,
-"e": 67.02,
-"p": 0.999
+"s": 67.26,
+"e": 67.42,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 67.02,
-"e": 67.16,
-"p": 0.967
+"s": 67.42,
+"e": 67.56,
+"p": 0.999
 },
 {
 "w": "services",
-"s": 67.16,
-"e": 67.6,
-"p": 0.959
+"s": 67.56,
+"e": 67.98,
+"p": 0.971
 },
 {
-"w": "export?",
-"s": 67.6,
-"e": 68.18,
+"w": "export,",
+"s": 67.98,
+"e": 68.56,
 "p": 0.999
 },
 {
-"w": "How",
-"s": 68.46,
-"e": 68.72,
-"p": 0.999
+"w": "how",
+"s": 68.84,
+"e": 69.12,
+"p": 1.0
 },
 {
 "w": "big",
-"s": 68.72,
-"e": 69.0,
-"p": 1.0
-},
-{
-"w": "has",
-"s": 69.0,
-"e": 69.26,
-"p": 1.0
-},
-{
-"w": "it",
-"s": 69.26,
+"s": 69.12,
 "e": 69.4,
 "p": 1.0
 },
 {
-"w": "become",
+"w": "has",
 "s": 69.4,
-"e": 69.78,
+"e": 69.66,
+"p": 1.0
+},
+{
+"w": "it",
+"s": 69.66,
+"e": 69.8,
+"p": 1.0
+},
+{
+"w": "become,",
+"s": 69.8,
+"e": 70.18,
 "p": 1.0
 },
 {
 "w": "and",
-"s": 69.78,
-"e": 70.24,
-"p": 0.4
+"s": 70.32,
+"e": 70.64,
+"p": 1.0
 },
 {
 "w": "where",
-"s": 70.24,
-"e": 70.52,
-"p": 0.999
+"s": 70.64,
+"e": 70.9,
+"p": 1.0
 },
 {
 "w": "are",
-"s": 70.52,
-"e": 70.74,
+"s": 70.9,
+"e": 71.12,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 70.74,
-"e": 70.86,
+"s": 71.12,
+"e": 71.26,
 "p": 1.0
 },
 {
 "w": "limits?",
-"s": 70.86,
-"e": 71.2,
+"s": 71.26,
+"e": 71.6,
 "p": 0.999
 },
 {
 "w": "First,",
-"s": 72.06,
-"e": 72.6,
-"p": 0.997
-},
-{
-"w": "what",
-"s": 72.86,
-"e": 72.98,
+"s": 72.44,
+"e": 73.0,
 "p": 0.995
 },
 {
+"w": "what",
+"s": 73.2,
+"e": 73.4,
+"p": 0.999
+},
+{
 "w": "a",
-"s": 72.98,
-"e": 73.12,
-"p": 0.993
+"s": 73.4,
+"e": 73.52,
+"p": 0.997
 },
 {
 "w": "services",
-"s": 73.12,
-"e": 73.6,
-"p": 0.992
+"s": 73.52,
+"e": 73.98,
+"p": 0.996
 },
 {
 "w": "export",
-"s": 73.6,
-"e": 74.18,
+"s": 73.98,
+"e": 74.62,
 "p": 1.0
 },
 {
 "w": "is.",
-"s": 74.18,
-"e": 74.6,
+"s": 74.62,
+"e": 75.0,
 "p": 1.0
 },
 {
 "w": "A",
-"s": 75.26,
-"e": 75.88,
+"s": 75.72,
+"e": 76.28,
 "p": 0.999
 },
 {
 "w": "goods",
-"s": 75.88,
-"e": 76.18,
-"p": 0.999
+"s": 76.28,
+"e": 76.56,
+"p": 1.0
 },
 {
 "w": "export",
-"s": 76.18,
-"e": 76.64,
+"s": 76.56,
+"e": 77.04,
 "p": 1.0
 },
 {
 "w": "is",
-"s": 76.64,
-"e": 76.9,
+"s": 77.04,
+"e": 77.3,
 "p": 1.0
 },
 {
 "w": "a",
-"s": 76.9,
-"e": 77.04,
-"p": 0.998
+"s": 77.3,
+"e": 77.42,
+"p": 0.999
 },
 {
 "w": "thing",
-"s": 77.04,
-"e": 77.26,
+"s": 77.42,
+"e": 77.66,
 "p": 1.0
 },
 {
 "w": "that",
-"s": 77.26,
-"e": 77.48,
+"s": 77.66,
+"e": 77.88,
 "p": 1.0
 },
 {
 "w": "leaves",
-"s": 77.48,
-"e": 77.78,
+"s": 77.88,
+"e": 78.18,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 77.78,
-"e": 77.96,
+"s": 78.18,
+"e": 78.36,
 "p": 1.0
 },
 {
-"w": "country",
-"s": 77.96,
-"e": 78.32,
+"w": "country,",
+"s": 78.36,
+"e": 78.72,
 "p": 1.0
 },
 {
 "w": "like",
-"s": 78.32,
-"e": 78.74,
-"p": 0.55
+"s": 78.92,
+"e": 79.16,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 78.74,
-"e": 78.88,
-"p": 0.996
+"s": 79.16,
+"e": 79.28,
+"p": 1.0
 },
 {
 "w": "car",
-"s": 78.88,
-"e": 79.22,
-"p": 0.998
+"s": 79.28,
+"e": 79.64,
+"p": 1.0
 },
 {
 "w": "or",
-"s": 79.22,
-"e": 79.44,
-"p": 0.997
+"s": 79.64,
+"e": 79.82,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 79.44,
-"e": 79.6,
-"p": 0.979
+"s": 79.82,
+"e": 79.96,
+"p": 0.999
 },
 {
 "w": "bag",
-"s": 79.6,
-"e": 79.74,
+"s": 79.96,
+"e": 80.14,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 79.74,
-"e": 79.9,
-"p": 1.0
-},
-{
-"w": "rice.",
-"s": 79.9,
+"s": 80.14,
 "e": 80.3,
 "p": 1.0
 },
 {
+"w": "rice.",
+"s": 80.3,
+"e": 80.66,
+"p": 1.0
+},
+{
 "w": "A",
-"s": 80.78,
-"e": 81.38,
-"p": 0.983
+"s": 80.66,
+"e": 81.76,
+"p": 0.603
 },
 {
 "w": "services",
-"s": 81.38,
-"e": 81.76,
-"p": 0.954
+"s": 81.76,
+"e": 82.16,
+"p": 0.955
 },
 {
 "w": "export",
-"s": 81.76,
-"e": 82.4,
-"p": 0.999
+"s": 82.16,
+"e": 82.8,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 82.4,
-"e": 82.7,
+"s": 82.8,
+"e": 83.12,
 "p": 1.0
 },
 {
 "w": "work",
-"s": 82.7,
-"e": 83.02,
+"s": 83.12,
+"e": 83.44,
 "p": 0.998
 },
 {
 "w": "done",
-"s": 83.02,
-"e": 83.26,
+"s": 83.44,
+"e": 83.66,
 "p": 1.0
 },
 {
 "w": "in",
-"s": 83.26,
-"e": 83.52,
-"p": 1.0
-},
-{
-"w": "India",
-"s": 83.52,
+"s": 83.66,
 "e": 83.9,
 "p": 1.0
 },
 {
-"w": "and",
+"w": "India",
 "s": 83.9,
-"e": 84.28,
-"p": 0.99
-},
-{
-"w": "paid",
-"s": 84.28,
-"e": 84.58,
-"p": 0.998
-},
-{
-"w": "for",
-"s": 84.58,
-"e": 84.8,
+"e": 84.3,
 "p": 0.999
 },
 {
-"w": "by",
-"s": 84.8,
+"w": "and",
+"s": 84.3,
+"e": 84.68,
+"p": 0.983
+},
+{
+"w": "paid",
+"s": 84.68,
 "e": 84.96,
 "p": 0.999
 },
 {
-"w": "someone",
+"w": "for",
 "s": 84.96,
-"e": 85.28,
+"e": 85.2,
+"p": 1.0
+},
+{
+"w": "by",
+"s": 85.2,
+"e": 85.36,
+"p": 0.999
+},
+{
+"w": "someone",
+"s": 85.36,
+"e": 85.68,
 "p": 0.999
 },
 {
 "w": "abroad.",
-"s": 85.28,
-"e": 85.84,
-"p": 0.999
-},
-{
-"w": "When",
-"s": 86.34,
-"e": 86.94,
-"p": 0.999
-},
-{
-"w": "an",
-"s": 86.94,
-"e": 87.1,
+"s": 85.68,
+"e": 86.24,
 "p": 1.0
 },
 {
+"w": "When",
+"s": 86.7,
+"e": 87.34,
+"p": 0.994
+},
+{
+"w": "an",
+"s": 87.34,
+"e": 87.5,
+"p": 0.999
+},
+{
 "w": "engineer",
-"s": 87.1,
-"e": 87.58,
+"s": 87.5,
+"e": 87.98,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 87.58,
-"e": 87.8,
-"p": 0.997
+"s": 87.98,
+"e": 88.2,
+"p": 0.998
 },
 {
 "w": "Pune",
-"s": 87.8,
-"e": 88.06,
-"p": 0.92
+"s": 88.2,
+"e": 88.46,
+"p": 0.934
 },
 {
 "w": "writes",
-"s": 88.06,
-"e": 88.38,
-"p": 0.957
+"s": 88.46,
+"e": 88.78,
+"p": 0.976
 },
 {
 "w": "software",
-"s": 88.38,
-"e": 88.86,
+"s": 88.78,
+"e": 89.24,
 "p": 1.0
 },
 {
 "w": "for",
-"s": 88.86,
-"e": 89.12,
+"s": 89.24,
+"e": 89.52,
 "p": 1.0
 },
 {
 "w": "a",
-"s": 89.12,
-"e": 89.3,
+"s": 89.52,
+"e": 89.66,
 "p": 1.0
 },
 {
 "w": "bank",
-"s": 89.3,
-"e": 89.58,
+"s": 89.66,
+"e": 89.96,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 89.58,
-"e": 89.74,
+"s": 89.96,
+"e": 90.14,
 "p": 1.0
 },
 {
 "w": "London,",
-"s": 89.74,
-"e": 90.12,
+"s": 90.14,
+"e": 90.52,
 "p": 1.0
 },
 {
 "w": "India",
-"s": 90.54,
-"e": 90.82,
+"s": 90.92,
+"e": 91.22,
 "p": 1.0
 },
 {
 "w": "earns",
-"s": 90.82,
-"e": 91.22,
+"s": 91.22,
+"e": 91.62,
 "p": 0.999
 },
 {
 "w": "from",
-"s": 91.22,
-"e": 91.4,
+"s": 91.62,
+"e": 91.8,
 "p": 1.0
 },
 {
 "w": "a",
-"s": 91.4,
-"e": 91.52,
+"s": 91.8,
+"e": 91.92,
 "p": 0.999
 },
 {
 "w": "services",
-"s": 91.52,
-"e": 91.94,
-"p": 0.998
-},
-{
-"w": "export.",
-"s": 91.94,
-"e": 92.5,
+"s": 91.92,
+"e": 92.34,
 "p": 0.999
 },
 {
-"w": "When",
-"s": 93.08,
-"e": 93.68,
+"w": "export.",
+"s": 92.34,
+"e": 92.92,
 "p": 1.0
 },
 {
+"w": "When",
+"s": 93.44,
+"e": 94.08,
+"p": 0.999
+},
+{
 "w": "a",
-"s": 93.68,
-"e": 93.8,
+"s": 94.08,
+"e": 94.2,
 "p": 1.0
 },
 {
 "w": "team",
-"s": 93.8,
-"e": 94.06,
+"s": 94.2,
+"e": 94.48,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 94.06,
-"e": 94.22,
+"s": 94.48,
+"e": 94.62,
 "p": 1.0
 },
 {
 "w": "Hyderabad",
-"s": 94.22,
-"e": 94.76,
-"p": 0.995
+"s": 94.62,
+"e": 95.14,
+"p": 0.996
 },
 {
 "w": "handles",
-"s": 94.76,
-"e": 95.38,
+"s": 95.14,
+"e": 95.78,
 "p": 1.0
 },
 {
 "w": "payroll",
-"s": 95.38,
-"e": 95.92,
+"s": 95.78,
+"e": 96.28,
 "p": 0.998
 },
 {
 "w": "for",
-"s": 95.92,
-"e": 96.2,
+"s": 96.28,
+"e": 96.6,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 96.2,
-"e": 96.34,
+"s": 96.6,
+"e": 96.74,
 "p": 1.0
 },
 {
 "w": "company",
-"s": 96.34,
-"e": 96.7,
+"s": 96.74,
+"e": 97.1,
 "p": 0.998
 },
 {
 "w": "in",
-"s": 96.7,
-"e": 96.92,
+"s": 97.1,
+"e": 97.32,
 "p": 1.0
 },
 {
 "w": "Germany,",
-"s": 96.92,
-"e": 97.42,
+"s": 97.32,
+"e": 97.82,
 "p": 1.0
 },
 {
 "w": "that",
-"s": 97.86,
-"e": 98.12,
+"s": 98.22,
+"e": 98.52,
 "p": 0.999
 },
 {
 "w": "is",
-"s": 98.12,
-"e": 98.26,
-"p": 0.987
+"s": 98.52,
+"e": 98.66,
+"p": 0.992
 },
 {
 "w": "a",
-"s": 98.26,
-"e": 98.4,
-"p": 0.999
+"s": 98.66,
+"e": 98.8,
+"p": 1.0
 },
 {
 "w": "services",
-"s": 98.4,
-"e": 98.82,
-"p": 0.995
+"s": 98.8,
+"e": 99.22,
+"p": 0.997
 },
 {
 "w": "export",
-"s": 98.82,
-"e": 99.4,
-"p": 0.999
+"s": 99.22,
+"e": 99.8,
+"p": 1.0
 },
 {
 "w": "too.",
-"s": 99.4,
-"e": 99.64,
-"p": 0.979
+"s": 99.8,
+"e": 100.04,
+"p": 0.98
 },
 {
 "w": "So",
-"s": 100.54,
-"e": 101.14,
-"p": 0.994
+"s": 100.94,
+"e": 101.52,
+"p": 0.978
 },
 {
 "w": "is",
-"s": 101.14,
-"e": 101.34,
-"p": 0.795
+"s": 101.52,
+"e": 101.74,
+"p": 0.703
 },
 {
 "w": "a",
-"s": 101.34,
-"e": 101.46,
-"p": 0.999
+"s": 101.74,
+"e": 101.86,
+"p": 0.998
 },
 {
 "w": "foreign",
-"s": 101.46,
-"e": 101.82,
+"s": 101.86,
+"e": 102.22,
 "p": 0.996
 },
 {
 "w": "tourist's",
-"s": 101.82,
-"e": 102.46,
-"p": 0.839
+"s": 102.22,
+"e": 102.86,
+"p": 0.86
 },
 {
 "w": "hotel",
-"s": 102.46,
-"e": 102.68,
-"p": 0.998
+"s": 102.86,
+"e": 103.06,
+"p": 0.999
 },
 {
 "w": "bill",
-"s": 102.68,
-"e": 103.0,
-"p": 0.996
+"s": 103.06,
+"e": 103.42,
+"p": 0.998
 },
 {
 "w": "in",
-"s": 103.0,
-"e": 103.22,
+"s": 103.42,
+"e": 103.62,
 "p": 1.0
 },
 {
 "w": "Goa",
-"s": 103.22,
-"e": 103.64,
+"s": 103.62,
+"e": 104.04,
 "p": 0.997
 },
 {
 "w": "or",
-"s": 103.64,
-"e": 103.92,
-"p": 0.934
+"s": 104.04,
+"e": 104.32,
+"p": 0.944
 },
 {
 "w": "a",
-"s": 103.92,
-"e": 104.06,
+"s": 104.32,
+"e": 104.46,
 "p": 0.998
 },
 {
 "w": "shipping",
-"s": 104.06,
-"e": 104.34,
+"s": 104.46,
+"e": 104.74,
 "p": 0.999
 },
 {
 "w": "company's",
-"s": 104.34,
-"e": 104.92,
+"s": 104.74,
+"e": 105.36,
 "p": 0.999
 },
 {
 "w": "freight",
-"s": 104.92,
-"e": 105.18,
+"s": 105.36,
+"e": 105.58,
 "p": 0.999
 },
 {
 "w": "charge?",
-"s": 105.18,
-"e": 105.58,
-"p": 0.991
+"s": 105.58,
+"e": 106.02,
+"p": 0.996
 },
 {
 "w": "Second,",
-"s": 106.3,
-"e": 106.98,
-"p": 0.325
-},
-{
-"w": "how",
-"s": 107.26,
-"e": 107.48,
-"p": 0.964
-},
-{
-"w": "big",
-"s": 107.48,
-"e": 107.78,
-"p": 0.993
-},
-{
-"w": "it",
-"s": 107.78,
-"e": 107.9,
-"p": 0.968
-},
-{
-"w": "has",
-"s": 107.9,
-"e": 108.08,
-"p": 0.991
-},
-{
-"w": "become.",
-"s": 108.08,
-"e": 108.42,
-"p": 0.997
-},
-{
-"w": "The",
-"s": 109.1,
-"e": 109.66,
-"p": 0.978
-},
-{
-"w": "government",
-"s": 109.66,
-"e": 110.0,
-"p": 0.947
-},
-{
-"w": "says",
-"s": 110.0,
-"e": 110.38,
-"p": 0.994
-},
-{
-"w": "India's",
-"s": 110.38,
-"e": 110.98,
-"p": 0.984
-},
-{
-"w": "services",
-"s": 110.98,
-"e": 111.34,
+"s": 106.76,
+"e": 107.4,
 "p": 0.88
 },
 {
-"w": "exports",
-"s": 111.34,
-"e": 112.0,
-"p": 0.99
-},
-{
-"w": "rose",
-"s": 112.0,
-"e": 112.4,
-"p": 0.99
-},
-{
-"w": "from",
-"s": 112.4,
-"e": 112.68,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 112.68,
-"e": 112.94,
-"p": 0.959
-},
-{
-"w": "$388",
-"s": 112.94,
-"e": 114.7,
-"p": 0.921
-},
-{
-"w": "billion",
-"s": 114.7,
-"e": 115.02,
-"p": 0.865
-},
-{
-"w": "in",
-"s": 115.02,
-"e": 115.8,
-"p": 0.944
-},
-{
-"w": "2024",
-"s": 115.8,
-"e": 116.62,
-"p": 0.99
-},
-{
-"w": "-25",
-"s": 116.62,
-"e": 117.34,
-"p": 0.837
-},
-{
-"w": "to",
-"s": 117.34,
-"e": 118.08,
-"p": 0.943
-},
-{
-"w": "about",
-"s": 118.08,
-"e": 118.34,
-"p": 0.974
-},
-{
-"w": "$421",
-"s": 118.34,
-"e": 119.72,
-"p": 0.993
-},
-{
-"w": "billion",
-"s": 119.72,
-"e": 120.28,
-"p": 0.994
-},
-{
-"w": "in",
-"s": 120.28,
-"e": 121.18,
-"p": 0.993
-},
-{
-"w": "2025",
-"s": 121.18,
-"e": 121.92,
-"p": 0.97
-},
-{
-"w": "-26.",
-"s": 121.92,
-"e": 122.88,
-"p": 0.993
-},
-{
-"w": "That",
-"s": 123.38,
-"e": 124.06,
-"p": 0.985
-},
-{
-"w": "was",
-"s": 124.06,
-"e": 124.24,
-"p": 0.994
-},
-{
-"w": "growth",
-"s": 124.24,
-"e": 124.58,
-"p": 0.968
-},
-{
-"w": "of",
-"s": 124.58,
-"e": 124.82,
-"p": 0.998
-},
-{
-"w": "close",
-"s": 124.82,
-"e": 125.08,
-"p": 0.991
-},
-{
-"w": "to",
-"s": 125.08,
-"e": 125.34,
-"p": 0.992
-},
-{
-"w": "9%.",
-"s": 125.34,
-"e": 126.0,
-"p": 0.928
-},
-{
-"w": "Goods",
-"s": 126.0,
-"e": 127.44,
-"p": 0.98
-},
-{
-"w": "exports",
-"s": 127.44,
-"e": 127.96,
-"p": 0.989
-},
-{
-"w": "grew",
-"s": 127.96,
-"e": 128.32,
-"p": 0.989
-},
-{
-"w": "by",
-"s": 128.32,
-"e": 128.54,
-"p": 0.998
-},
-{
-"w": "less",
-"s": 128.54,
-"e": 128.82,
-"p": 0.991
-},
-{
-"w": "than",
-"s": 128.82,
-"e": 129.04,
-"p": 0.997
-},
-{
-"w": "1",
-"s": 129.04,
-"e": 129.32,
-"p": 0.975
-},
-{
-"w": "%",
-"s": 129.32,
-"e": 129.62,
-"p": 0.99
-},
-{
-"w": "in",
-"s": 129.62,
-"e": 130.0,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 130.0,
-"e": 130.14,
-"p": 0.994
-},
-{
-"w": "same",
-"s": 130.14,
-"e": 130.42,
-"p": 0.999
-},
-{
-"w": "year.",
-"s": 130.42,
-"e": 130.78,
-"p": 0.999
-},
-{
-"w": "Services",
-"s": 131.5,
-"e": 132.12,
-"p": 0.972
-},
-{
-"w": "now",
-"s": 132.12,
-"e": 132.42,
-"p": 0.996
-},
-{
-"w": "make",
-"s": 132.42,
-"e": 132.72,
+"w": "how",
+"s": 107.64,
+"e": 107.88,
 "p": 0.995
 },
 {
-"w": "up",
-"s": 132.72,
-"e": 132.88,
-"p": 0.997
+"w": "big",
+"s": 107.88,
+"e": 108.18,
+"p": 1.0
 },
 {
-"w": "close",
-"s": 132.88,
-"e": 133.18,
+"w": "it",
+"s": 108.18,
+"e": 108.32,
 "p": 0.996
 },
 {
-"w": "to",
-"s": 133.18,
-"e": 133.36,
-"p": 0.764
+"w": "has",
+"s": 108.32,
+"e": 108.48,
+"p": 1.0
 },
 {
-"w": "half",
-"s": 133.36,
-"e": 133.78,
-"p": 0.992
-},
-{
-"w": "of",
-"s": 133.78,
-"e": 134.08,
-"p": 0.992
-},
-{
-"w": "everything",
-"s": 134.08,
-"e": 134.62,
-"p": 0.997
-},
-{
-"w": "India",
-"s": 134.62,
-"e": 135.06,
-"p": 0.996
-},
-{
-"w": "sells",
-"s": 135.06,
-"e": 135.44,
-"p": 0.997
-},
-{
-"w": "abroad.",
-"s": 135.44,
-"e": 135.88,
-"p": 0.991
+"w": "become.",
+"s": 108.48,
+"e": 108.84,
+"p": 1.0
 },
 {
 "w": "The",
-"s": 136.2,
-"e": 136.94,
-"p": 0.988
+"s": 109.66,
+"e": 110.04,
+"p": 0.921
 },
 {
-"w": "largest",
-"s": 136.94,
-"e": 137.28,
-"p": 0.997
+"w": "government",
+"s": 110.04,
+"e": 110.4,
+"p": 0.98
 },
 {
-"w": "part",
-"s": 137.28,
-"e": 137.58,
+"w": "says",
+"s": 110.4,
+"e": 110.78,
+"p": 0.998
+},
+{
+"w": "India's",
+"s": 110.78,
+"e": 111.38,
+"p": 0.993
+},
+{
+"w": "services",
+"s": 111.38,
+"e": 111.76,
+"p": 0.965
+},
+{
+"w": "exports",
+"s": 111.76,
+"e": 112.38,
+"p": 0.998
+},
+{
+"w": "rose",
+"s": 112.38,
+"e": 112.8,
+"p": 0.998
+},
+{
+"w": "from",
+"s": 112.8,
+"e": 113.08,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 113.08,
+"e": 113.36,
+"p": 0.983
+},
+{
+"w": "$388",
+"s": 113.36,
+"e": 115.08,
+"p": 0.96
+},
+{
+"w": "billion",
+"s": 115.08,
+"e": 115.44,
+"p": 0.941
+},
+{
+"w": "in",
+"s": 115.44,
+"e": 116.2,
+"p": 0.979
+},
+{
+"w": "2024",
+"s": 116.2,
+"e": 116.92,
 "p": 0.996
 },
 {
-"w": "is",
-"s": 137.58,
-"e": 137.78,
+"w": "-25",
+"s": 116.92,
+"e": 117.74,
+"p": 0.97
+},
+{
+"w": "to",
+"s": 118.1,
+"e": 118.48,
+"p": 0.989
+},
+{
+"w": "about",
+"s": 118.48,
+"e": 118.76,
+"p": 0.995
+},
+{
+"w": "$421",
+"s": 118.76,
+"e": 120.1,
+"p": 0.999
+},
+{
+"w": "billion",
+"s": 120.1,
+"e": 120.68,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 120.68,
+"e": 121.58,
+"p": 0.999
+},
+{
+"w": "2025",
+"s": 121.58,
+"e": 122.32,
+"p": 0.989
+},
+{
+"w": "-26.",
+"s": 122.32,
+"e": 123.28,
+"p": 0.999
+},
+{
+"w": "That",
+"s": 123.7,
+"e": 124.46,
+"p": 0.998
+},
+{
+"w": "was",
+"s": 124.46,
+"e": 124.64,
+"p": 0.999
+},
+{
+"w": "growth",
+"s": 124.64,
+"e": 124.98,
 "p": 0.994
 },
 {
+"w": "of",
+"s": 124.98,
+"e": 125.22,
+"p": 1.0
+},
+{
+"w": "close",
+"s": 125.22,
+"e": 125.5,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 125.5,
+"e": 125.74,
+"p": 1.0
+},
+{
+"w": "9%.",
+"s": 125.74,
+"e": 126.4,
+"p": 0.981
+},
+{
+"w": "Goods",
+"s": 127.4,
+"e": 127.84,
+"p": 0.992
+},
+{
+"w": "exports",
+"s": 127.84,
+"e": 128.36,
+"p": 0.998
+},
+{
+"w": "grew",
+"s": 128.36,
+"e": 128.74,
+"p": 0.999
+},
+{
+"w": "by",
+"s": 128.74,
+"e": 128.94,
+"p": 1.0
+},
+{
+"w": "less",
+"s": 128.94,
+"e": 129.22,
+"p": 0.999
+},
+{
+"w": "than",
+"s": 129.22,
+"e": 129.44,
+"p": 1.0
+},
+{
+"w": "1",
+"s": 129.44,
+"e": 129.72,
+"p": 0.998
+},
+{
+"w": "%",
+"s": 129.72,
+"e": 130.02,
+"p": 1.0
+},
+{
+"w": "in",
+"s": 130.02,
+"e": 130.4,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 130.4,
+"e": 130.54,
+"p": 1.0
+},
+{
+"w": "same",
+"s": 130.54,
+"e": 130.82,
+"p": 1.0
+},
+{
+"w": "year.",
+"s": 130.82,
+"e": 131.18,
+"p": 1.0
+},
+{
+"w": "Services",
+"s": 131.76,
+"e": 132.52,
+"p": 0.995
+},
+{
+"w": "now",
+"s": 132.52,
+"e": 132.84,
+"p": 1.0
+},
+{
+"w": "make",
+"s": 132.84,
+"e": 133.12,
+"p": 1.0
+},
+{
+"w": "up",
+"s": 133.12,
+"e": 133.28,
+"p": 1.0
+},
+{
+"w": "close",
+"s": 133.28,
+"e": 133.58,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 133.58,
+"e": 133.76,
+"p": 1.0
+},
+{
+"w": "half",
+"s": 133.76,
+"e": 134.14,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 134.14,
+"e": 134.48,
+"p": 0.999
+},
+{
+"w": "everything",
+"s": 134.48,
+"e": 135.0,
+"p": 0.999
+},
+{
+"w": "India",
+"s": 135.0,
+"e": 135.46,
+"p": 1.0
+},
+{
+"w": "sells",
+"s": 135.46,
+"e": 135.84,
+"p": 0.998
+},
+{
+"w": "abroad.",
+"s": 135.84,
+"e": 136.26,
+"p": 0.999
+},
+{
+"w": "The",
+"s": 136.96,
+"e": 137.32,
+"p": 0.324
+},
+{
+"w": "largest",
+"s": 137.32,
+"e": 137.66,
+"p": 0.991
+},
+{
+"w": "part",
+"s": 137.66,
+"e": 137.98,
+"p": 0.994
+},
+{
+"w": "is",
+"s": 137.98,
+"e": 138.18,
+"p": 0.992
+},
+{
 "w": "computer,",
-"s": 137.78,
-"e": 138.28,
-"p": 0.755
+"s": 138.18,
+"e": 138.66,
+"p": 0.643
 },
 {
 "w": "telecom",
-"s": 138.54,
-"e": 139.12,
+"s": 138.94,
+"e": 139.52,
 "p": 0.995
 },
 {
 "w": "and",
-"s": 139.12,
-"e": 139.38,
-"p": 0.868
+"s": 139.52,
+"e": 139.76,
+"p": 0.815
 },
 {
 "w": "information",
-"s": 139.38,
-"e": 139.86,
-"p": 0.986
+"s": 139.76,
+"e": 140.24,
+"p": 0.989
 },
 {
 "w": "services,",
-"s": 139.86,
-"e": 140.6,
+"s": 140.24,
+"e": 140.98,
 "p": 0.994
 },
 {
 "w": "about",
-"s": 140.82,
-"e": 141.14,
-"p": 0.992
+"s": 141.28,
+"e": 141.52,
+"p": 0.987
 },
 {
 "w": "$207",
-"s": 141.14,
-"e": 142.44,
-"p": 0.905
+"s": 141.52,
+"e": 142.82,
+"p": 0.903
 },
 {
-"w": "billion",
-"s": 142.44,
-"e": 142.8,
-"p": 0.945
+"w": "billion,",
+"s": 142.82,
+"e": 143.2,
+"p": 0.925
 },
 {
 "w": "or",
-"s": 142.8,
-"e": 143.98,
-"p": 0.463
+"s": 143.88,
+"e": 144.38,
+"p": 0.992
 },
 {
 "w": "roughly",
-"s": 143.98,
-"e": 144.3,
+"s": 144.38,
+"e": 144.7,
 "p": 0.999
 },
 {
 "w": "half",
-"s": 144.3,
-"e": 144.64,
-"p": 0.996
+"s": 144.7,
+"e": 145.06,
+"p": 0.997
 },
 {
 "w": "of",
-"s": 144.64,
-"e": 144.92,
+"s": 145.06,
+"e": 145.32,
 "p": 0.996
 },
 {
 "w": "all",
-"s": 144.92,
-"e": 145.22,
+"s": 145.32,
+"e": 145.62,
 "p": 0.997
 },
 {
 "w": "services",
-"s": 145.22,
-"e": 145.72,
-"p": 0.949
+"s": 145.62,
+"e": 146.1,
+"p": 0.962
 },
 {
 "w": "exports.",
-"s": 145.72,
-"e": 146.34,
-"p": 0.964
+"s": 146.1,
+"e": 146.74,
+"p": 0.968
 },
 {
 "w": "Business",
-"s": 147.06,
-"e": 147.8,
+"s": 147.48,
+"e": 148.2,
 "p": 0.998
 },
 {
-"w": "services",
-"s": 147.8,
-"e": 148.4,
-"p": 0.988
+"w": "services,",
+"s": 148.2,
+"e": 148.8,
+"p": 0.989
 },
 {
 "w": "such",
-"s": 148.4,
-"e": 148.74,
-"p": 0.725
+"s": 148.82,
+"e": 149.16,
+"p": 0.997
 },
 {
 "w": "as",
-"s": 148.74,
-"e": 148.94,
-"p": 0.995
+"s": 149.16,
+"e": 149.34,
+"p": 0.996
 },
 {
 "w": "accounting,",
-"s": 148.94,
-"e": 149.44,
-"p": 0.967
+"s": 149.34,
+"e": 149.84,
+"p": 0.974
 },
 {
 "w": "consulting,",
-"s": 149.8,
-"e": 150.34,
+"s": 150.2,
+"e": 150.74,
 "p": 0.999
 },
 {
 "w": "research",
-"s": 150.62,
-"e": 151.02,
+"s": 151.04,
+"e": 151.42,
 "p": 0.997
 },
 {
 "w": "and",
-"s": 151.02,
-"e": 151.3,
-"p": 0.942
+"s": 151.42,
+"e": 151.7,
+"p": 0.9
 },
 {
-"w": "design",
-"s": 151.3,
-"e": 151.76,
+"w": "design,",
+"s": 151.7,
+"e": 152.14,
 "p": 0.999
 },
 {
 "w": "add",
-"s": 151.76,
-"e": 152.48,
-"p": 0.747
+"s": 152.64,
+"e": 152.88,
+"p": 0.991
 },
 {
 "w": "about",
-"s": 152.48,
-"e": 152.82,
-"p": 0.983
+"s": 152.88,
+"e": 153.2,
+"p": 0.978
 },
 {
 "w": "$124",
-"s": 152.82,
-"e": 154.3,
-"p": 0.995
+"s": 153.2,
+"e": 154.7,
+"p": 0.996
 },
 {
 "w": "billion.",
-"s": 154.3,
-"e": 154.66,
-"p": 0.988
+"s": 154.7,
+"e": 155.08,
+"p": 0.986
 },
 {
 "w": "Big",
-"s": 155.66,
-"e": 156.4,
-"p": 0.995
+"s": 156.08,
+"e": 156.8,
+"p": 0.994
 },
 {
 "w": "foreign",
-"s": 156.4,
-"e": 156.76,
-"p": 0.992
+"s": 156.8,
+"e": 157.16,
+"p": 0.988
 },
 {
 "w": "companies",
-"s": 156.76,
-"e": 157.28,
+"s": 157.16,
+"e": 157.68,
 "p": 0.999
 },
 {
 "w": "have",
-"s": 157.28,
-"e": 157.5,
-"p": 0.997
+"s": 157.68,
+"e": 157.9,
+"p": 0.996
 },
 {
 "w": "also",
-"s": 157.5,
-"e": 157.86,
-"p": 0.945
-},
-{
-"w": "set",
-"s": 157.86,
-"e": 158.16,
-"p": 0.987
-},
-{
-"w": "up",
-"s": 158.16,
-"e": 158.28,
-"p": 0.993
-},
-{
-"w": "their",
-"s": 158.28,
-"e": 158.44,
+"s": 157.9,
+"e": 158.26,
 "p": 0.997
 },
 {
-"w": "own",
-"s": 158.44,
-"e": 158.72,
-"p": 0.951
-},
-{
-"w": "offices",
-"s": 158.72,
-"e": 159.16,
-"p": 0.996
-},
-{
-"w": "in",
-"s": 159.16,
-"e": 159.42,
-"p": 0.996
-},
-{
-"w": "India,",
-"s": 159.42,
-"e": 159.74,
-"p": 0.998
-},
-{
-"w": "called",
-"s": 160.16,
-"e": 160.34,
-"p": 0.991
-},
-{
-"w": "Global",
-"s": 160.34,
-"e": 160.76,
-"p": 0.831
-},
-{
-"w": "Capability",
-"s": 160.76,
-"e": 161.44,
+"w": "set",
+"s": 158.26,
+"e": 158.56,
 "p": 0.993
 },
 {
-"w": "Centers.",
-"s": 161.44,
-"e": 161.88,
-"p": 0.431
+"w": "up",
+"s": 158.56,
+"e": 158.68,
+"p": 0.99
+},
+{
+"w": "their",
+"s": 158.68,
+"e": 158.86,
+"p": 0.999
+},
+{
+"w": "own",
+"s": 158.86,
+"e": 159.12,
+"p": 0.931
+},
+{
+"w": "offices",
+"s": 159.12,
+"e": 159.56,
+"p": 0.998
+},
+{
+"w": "in",
+"s": 159.56,
+"e": 159.82,
+"p": 0.997
+},
+{
+"w": "India,",
+"s": 159.82,
+"e": 160.14,
+"p": 0.999
+},
+{
+"w": "called",
+"s": 160.54,
+"e": 160.72,
+"p": 0.993
+},
+{
+"w": "Global",
+"s": 160.72,
+"e": 161.16,
+"p": 0.797
+},
+{
+"w": "Capability",
+"s": 161.16,
+"e": 161.84,
+"p": 0.995
+},
+{
+"w": "Centres.",
+"s": 161.84,
+"e": 162.42,
+"p": 0.717
 },
 {
 "w": "The",
-"s": 162.4,
-"e": 163.04,
-"p": 0.994
+"s": 162.72,
+"e": 163.44,
+"p": 0.993
 },
 {
 "w": "government",
-"s": 163.04,
-"e": 163.38,
-"p": 0.966
+"s": 163.44,
+"e": 163.76,
+"p": 0.941
 },
 {
 "w": "says",
-"s": 163.38,
-"e": 163.78,
+"s": 163.76,
+"e": 164.18,
 "p": 0.997
 },
 {
 "w": "there",
-"s": 163.78,
-"e": 164.1,
-"p": 0.91
+"s": 164.18,
+"e": 164.5,
+"p": 0.937
 },
 {
 "w": "are",
-"s": 164.1,
-"e": 164.26,
-"p": 0.992
+"s": 164.5,
+"e": 164.66,
+"p": 0.995
 },
 {
 "w": "more",
-"s": 164.26,
-"e": 164.48,
-"p": 0.997
+"s": 164.66,
+"e": 164.88,
+"p": 0.998
 },
 {
 "w": "than",
-"s": 164.48,
-"e": 164.7,
-"p": 0.996
+"s": 164.88,
+"e": 165.1,
+"p": 0.998
 },
 {
 "w": "1",
-"s": 164.7,
-"e": 165.04,
-"p": 0.729
+"s": 165.1,
+"e": 165.44,
+"p": 0.768
 },
 {
 "w": ",700",
-"s": 165.04,
-"e": 165.92,
-"p": 0.988
+"s": 165.44,
+"e": 166.3,
+"p": 0.982
 },
 {
 "w": "of",
-"s": 165.92,
-"e": 166.36,
-"p": 0.989
+"s": 166.3,
+"e": 166.76,
+"p": 0.987
 },
 {
 "w": "them,",
-"s": 166.36,
-"e": 166.6,
+"s": 166.76,
+"e": 166.98,
 "p": 0.998
 },
 {
 "w": "employing",
-"s": 166.84,
-"e": 167.4,
-"p": 0.999
+"s": 167.28,
+"e": 167.8,
+"p": 0.998
 },
 {
 "w": "over",
-"s": 167.4,
-"e": 167.6,
+"s": 167.8,
+"e": 168.0,
 "p": 0.997
 },
 {
 "w": "19",
-"s": 167.6,
-"e": 168.0,
+"s": 168.0,
+"e": 168.4,
 "p": 0.987
 },
 {
 "w": "lakh",
-"s": 168.0,
-"e": 168.32,
-"p": 0.966
+"s": 168.4,
+"e": 168.72,
+"p": 0.977
 },
 {
 "w": "people.",
-"s": 168.32,
-"e": 168.78,
-"p": 0.992
+"s": 168.72,
+"e": 169.18,
+"p": 0.991
 },
 {
 "w": "This",
-"s": 169.22,
-"e": 169.86,
-"p": 0.993
+"s": 169.6,
+"e": 170.24,
+"p": 0.99
 },
 {
 "w": "matters",
-"s": 169.86,
-"e": 170.18,
-"p": 0.996
+"s": 170.24,
+"e": 170.58,
+"p": 0.997
 },
 {
 "w": "a",
-"s": 170.18,
-"e": 170.4,
+"s": 170.58,
+"e": 170.8,
 "p": 0.997
 },
 {
 "w": "lot",
-"s": 170.4,
-"e": 170.6,
+"s": 170.8,
+"e": 171.0,
 "p": 0.999
 },
 {
 "w": "for",
-"s": 170.6,
-"e": 170.82,
-"p": 0.994
+"s": 171.0,
+"e": 171.2,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 170.82,
-"e": 170.94,
-"p": 0.983
+"s": 171.2,
+"e": 171.34,
+"p": 0.982
 },
 {
 "w": "balance",
-"s": 170.94,
-"e": 171.3,
-"p": 0.994
+"s": 171.34,
+"e": 171.68,
+"p": 0.992
 },
 {
 "w": "with",
-"s": 171.3,
-"e": 171.5,
+"s": 171.68,
+"e": 171.9,
 "p": 0.986
 },
 {
 "w": "the",
-"s": 171.5,
-"e": 171.62,
+"s": 171.9,
+"e": 172.02,
 "p": 0.996
 },
 {
 "w": "rest",
-"s": 171.62,
-"e": 171.84,
-"p": 0.998
+"s": 172.02,
+"e": 172.24,
+"p": 0.999
 },
 {
 "w": "of",
-"s": 171.84,
-"e": 172.02,
+"s": 172.24,
+"e": 172.4,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 172.02,
-"e": 172.14,
-"p": 0.998
+"s": 172.4,
+"e": 172.54,
+"p": 0.997
 },
 {
 "w": "world.",
-"s": 172.14,
-"e": 172.48,
+"s": 172.54,
+"e": 172.86,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 172.86,
-"e": 173.5,
-"p": 0.994
+"s": 173.6,
+"e": 173.9,
+"p": 0.993
 },
 {
 "w": "Reserve",
-"s": 173.5,
-"e": 173.8,
-"p": 0.92
+"s": 173.9,
+"e": 174.2,
+"p": 0.93
 },
 {
 "w": "Bank",
-"s": 173.8,
-"e": 174.18,
-"p": 0.954
+"s": 174.2,
+"e": 174.58,
+"p": 0.945
 },
 {
 "w": "says",
-"s": 174.18,
-"e": 174.42,
-"p": 0.996
+"s": 174.58,
+"e": 174.82,
+"p": 0.995
 },
 {
 "w": "that",
-"s": 174.42,
-"e": 174.64,
-"p": 0.988
+"s": 174.82,
+"e": 175.06,
+"p": 0.987
 },
 {
 "w": "in",
-"s": 174.64,
-"e": 174.8,
-"p": 0.986
+"s": 175.06,
+"e": 175.2,
+"p": 0.984
 },
 {
 "w": "2025",
-"s": 174.8,
-"e": 175.42,
-"p": 0.989
+"s": 175.2,
+"e": 175.86,
+"p": 0.994
 },
 {
 "w": "-26,",
-"s": 175.42,
-"e": 176.36,
-"p": 0.858
+"s": 175.86,
+"e": 176.78,
+"p": 0.867
 },
 {
 "w": "India",
-"s": 176.64,
-"e": 177.08,
+"s": 177.04,
+"e": 177.48,
 "p": 0.998
 },
 {
 "w": "bought",
-"s": 177.08,
-"e": 177.42,
+"s": 177.48,
+"e": 177.82,
 "p": 0.998
 },
 {
 "w": "far",
-"s": 177.42,
-"e": 177.8,
-"p": 0.993
+"s": 177.82,
+"e": 178.2,
+"p": 0.995
 },
 {
 "w": "more",
-"s": 177.8,
-"e": 178.06,
+"s": 178.2,
+"e": 178.46,
 "p": 0.999
 },
 {
 "w": "goods",
-"s": 178.06,
-"e": 178.4,
-"p": 0.997
+"s": 178.46,
+"e": 178.8,
+"p": 0.998
 },
 {
 "w": "than",
-"s": 178.4,
-"e": 178.58,
-"p": 0.994
+"s": 178.8,
+"e": 178.98,
+"p": 0.993
 },
 {
 "w": "it",
-"s": 178.58,
-"e": 178.74,
-"p": 0.99
+"s": 178.98,
+"e": 179.14,
+"p": 0.993
 },
 {
 "w": "sold,",
-"s": 178.74,
-"e": 179.1,
-"p": 0.99
-},
-{
-"w": "a",
-"s": 179.34,
-"e": 179.62,
+"s": 179.14,
+"e": 179.48,
 "p": 0.995
 },
 {
-"w": "gap",
-"s": 179.62,
-"e": 179.92,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 179.92,
-"e": 180.1,
+"w": "a",
+"s": 179.68,
+"e": 180.02,
 "p": 0.996
 },
 {
+"w": "gap",
+"s": 180.02,
+"e": 180.3,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 180.3,
+"e": 180.5,
+"p": 0.997
+},
+{
 "w": "about",
-"s": 180.1,
-"e": 180.36,
-"p": 0.983
+"s": 180.5,
+"e": 180.76,
+"p": 0.987
 },
 {
 "w": "337",
-"s": 180.36,
-"e": 181.92,
+"s": 180.76,
+"e": 182.3,
 "p": 0.81
 },
 {
 "w": "billion",
-"s": 181.92,
-"e": 182.26,
-"p": 0.965
+"s": 182.3,
+"e": 182.66,
+"p": 0.964
 },
 {
 "w": "dollars.",
-"s": 182.26,
-"e": 182.66,
-"p": 0.913
+"s": 182.66,
+"e": 183.08,
+"p": 0.956
 },
 {
 "w": "But",
-"s": 183.24,
-"e": 183.88,
-"p": 0.996
-},
-{
-"w": "services",
-"s": 183.88,
-"e": 184.34,
-"p": 0.89
-},
-{
-"w": "earned",
-"s": 184.34,
-"e": 184.74,
-"p": 0.974
-},
-{
-"w": "about",
-"s": 184.74,
-"e": 185.02,
-"p": 0.992
-},
-{
-"w": "217",
-"s": 185.02,
-"e": 186.3,
-"p": 0.953
-},
-{
-"w": "billion",
-"s": 186.3,
-"e": 186.92,
-"p": 0.989
-},
-{
-"w": "dollars",
-"s": 186.92,
-"e": 187.32,
-"p": 0.217
-},
-{
-"w": "more",
-"s": 187.32,
-"e": 187.76,
-"p": 0.995
-},
-{
-"w": "than",
-"s": 187.76,
-"e": 187.96,
-"p": 0.996
-},
-{
-"w": "India",
-"s": 187.96,
-"e": 188.32,
-"p": 0.997
-},
-{
-"w": "spent",
-"s": 188.32,
-"e": 188.7,
-"p": 0.976
-},
-{
-"w": "on",
-"s": 188.7,
-"e": 188.9,
-"p": 0.999
-},
-{
-"w": "services",
-"s": 188.9,
-"e": 189.34,
-"p": 0.99
-},
-{
-"w": "from",
-"s": 189.34,
-"e": 189.64,
-"p": 0.993
-},
-{
-"w": "abroad.",
-"s": 189.64,
-"e": 190.04,
-"p": 0.999
-},
-{
-"w": "The",
-"s": 190.42,
-"e": 191.06,
-"p": 0.991
-},
-{
-"w": "cables",
-"s": 191.06,
-"e": 191.48,
-"p": 0.99
-},
-{
-"w": "under",
-"s": 191.48,
-"e": 191.76,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 191.76,
-"e": 191.9,
-"p": 0.991
-},
-{
-"w": "sea",
-"s": 191.9,
-"e": 192.18,
-"p": 0.997
-},
-{
-"w": "filled",
-"s": 192.18,
-"e": 192.62,
-"p": 0.974
-},
-{
-"w": "much",
-"s": 192.62,
-"e": 192.94,
+"s": 183.64,
+"e": 184.28,
 "p": 0.994
 },
 {
-"w": "of",
-"s": 192.94,
-"e": 193.16,
-"p": 0.997
+"w": "services",
+"s": 184.28,
+"e": 184.74,
+"p": 0.969
 },
 {
-"w": "the",
-"s": 193.16,
-"e": 193.32,
-"p": 0.984
+"w": "earned",
+"s": 184.74,
+"e": 185.14,
+"p": 0.983
 },
 {
-"w": "hole",
-"s": 193.32,
-"e": 193.66,
-"p": 0.949
-},
-{
-"w": "left",
-"s": 193.66,
-"e": 194.08,
-"p": 0.995
-},
-{
-"w": "by",
-"s": 194.08,
-"e": 194.36,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 194.36,
-"e": 194.5,
-"p": 0.979
-},
-{
-"w": "ships.",
-"s": 194.5,
-"e": 194.86,
+"w": "about",
+"s": 185.14,
+"e": 185.42,
 "p": 0.988
 },
 {
-"w": "That",
-"s": 195.58,
-"e": 196.22,
+"w": "217",
+"s": 185.42,
+"e": 186.76,
+"p": 0.966
+},
+{
+"w": "billion",
+"s": 186.76,
+"e": 187.32,
+"p": 0.994
+},
+{
+"w": "dollars",
+"s": 187.32,
+"e": 187.76,
 "p": 0.98
 },
 {
-"w": "is",
-"s": 196.22,
-"e": 196.34,
-"p": 0.939
-},
-{
-"w": "one",
-"s": 196.34,
-"e": 196.56,
-"p": 0.992
-},
-{
-"w": "reason",
-"s": 196.56,
-"e": 196.98,
-"p": 0.998
-},
-{
-"w": "India's",
-"s": 196.98,
-"e": 197.64,
-"p": 0.945
-},
-{
-"w": "overall",
-"s": 197.64,
-"e": 198.08,
-"p": 0.996
-},
-{
-"w": "gap",
-"s": 198.08,
-"e": 198.46,
-"p": 0.998
-},
-{
-"w": "with",
-"s": 198.46,
-"e": 198.72,
+"w": "more",
+"s": 187.76,
+"e": 188.14,
 "p": 0.993
 },
 {
-"w": "the",
-"s": 198.72,
-"e": 198.84,
+"w": "than",
+"s": 188.14,
+"e": 188.34,
 "p": 0.997
 },
 {
-"w": "world,",
-"s": 198.84,
-"e": 199.16,
+"w": "India",
+"s": 188.34,
+"e": 188.72,
+"p": 0.999
+},
+{
+"w": "spent",
+"s": 188.72,
+"e": 189.08,
+"p": 0.987
+},
+{
+"w": "on",
+"s": 189.08,
+"e": 189.3,
+"p": 0.999
+},
+{
+"w": "services",
+"s": 189.3,
+"e": 189.74,
+"p": 0.994
+},
+{
+"w": "from",
+"s": 189.74,
+"e": 190.04,
+"p": 0.994
+},
+{
+"w": "abroad.",
+"s": 190.04,
+"e": 190.46,
+"p": 0.998
+},
+{
+"w": "The",
+"s": 190.82,
+"e": 191.46,
+"p": 0.995
+},
+{
+"w": "cables",
+"s": 191.46,
+"e": 191.86,
+"p": 0.976
+},
+{
+"w": "under",
+"s": 191.86,
+"e": 192.14,
+"p": 0.995
+},
+{
+"w": "the",
+"s": 192.14,
+"e": 192.3,
+"p": 0.997
+},
+{
+"w": "sea",
+"s": 192.3,
+"e": 192.56,
+"p": 0.993
+},
+{
+"w": "filled",
+"s": 192.56,
+"e": 193.02,
+"p": 0.921
+},
+{
+"w": "much",
+"s": 193.02,
+"e": 193.34,
+"p": 0.996
+},
+{
+"w": "of",
+"s": 193.34,
+"e": 193.56,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 193.56,
+"e": 193.72,
+"p": 0.996
+},
+{
+"w": "hole",
+"s": 193.72,
+"e": 194.04,
+"p": 0.927
+},
+{
+"w": "left",
+"s": 194.04,
+"e": 194.48,
+"p": 0.658
+},
+{
+"w": "by",
+"s": 194.48,
+"e": 194.76,
+"p": 0.992
+},
+{
+"w": "the",
+"s": 194.76,
+"e": 194.9,
+"p": 0.964
+},
+{
+"w": "ships.",
+"s": 194.9,
+"e": 195.26,
+"p": 0.971
+},
+{
+"w": "That",
+"s": 195.96,
+"e": 196.6,
+"p": 0.963
+},
+{
+"w": "is",
+"s": 196.6,
+"e": 196.74,
+"p": 0.918
+},
+{
+"w": "one",
+"s": 196.74,
+"e": 196.96,
+"p": 0.989
+},
+{
+"w": "reason",
+"s": 196.96,
+"e": 197.36,
+"p": 0.996
+},
+{
+"w": "India's",
+"s": 197.36,
+"e": 198.04,
+"p": 0.959
+},
+{
+"w": "overall",
+"s": 198.04,
+"e": 198.48,
+"p": 0.993
+},
+{
+"w": "gap",
+"s": 198.48,
+"e": 198.86,
+"p": 0.996
+},
+{
+"w": "with",
+"s": 198.86,
+"e": 199.12,
 "p": 0.982
 },
 {
 "w": "the",
-"s": 199.28,
-"e": 199.58,
-"p": 0.99
+"s": 199.12,
+"e": 199.24,
+"p": 0.994
+},
+{
+"w": "world,",
+"s": 199.24,
+"e": 199.56,
+"p": 0.954
+},
+{
+"w": "the",
+"s": 199.68,
+"e": 199.98,
+"p": 0.985
 },
 {
 "w": "current",
-"s": 199.58,
-"e": 199.86,
-"p": 0.999
+"s": 199.98,
+"e": 200.26,
+"p": 0.998
 },
 {
 "w": "account",
-"s": 199.86,
-"e": 200.2,
-"p": 0.987
+"s": 200.26,
+"e": 200.58,
+"p": 0.984
 },
 {
 "w": "deficit,",
-"s": 200.2,
-"e": 200.72,
-"p": 0.996
+"s": 200.58,
+"e": 201.08,
+"p": 0.995
 },
 {
 "w": "was",
-"s": 201.08,
-"e": 201.3,
-"p": 0.999
+"s": 201.46,
+"e": 201.68,
+"p": 0.998
 },
 {
 "w": "only",
-"s": 201.3,
-"e": 201.66,
-"p": 0.992
+"s": 201.68,
+"e": 202.06,
+"p": 0.991
 },
 {
 "w": "about",
-"s": 201.66,
-"e": 201.98,
-"p": 0.987
+"s": 202.06,
+"e": 202.36,
+"p": 0.974
 },
 {
 "w": "0",
-"s": 201.98,
-"e": 202.38,
+"s": 202.36,
+"e": 202.76,
 "p": 0.995
 },
 {
 "w": ".6",
-"s": 202.38,
-"e": 202.98,
-"p": 0.997
-},
-{
-"w": "%",
-"s": 202.98,
-"e": 203.28,
-"p": 0.93
-},
-{
-"w": "of",
-"s": 203.28,
-"e": 203.54,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 203.54,
-"e": 203.66,
-"p": 0.998
-},
-{
-"w": "economy",
-"s": 203.66,
-"e": 204.12,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 204.12,
-"e": 204.44,
+"s": 202.76,
+"e": 203.38,
 "p": 0.996
 },
 {
-"w": "year.",
-"s": 204.44,
-"e": 204.74,
-"p": 1.0
+"w": "%",
+"s": 203.38,
+"e": 203.68,
+"p": 0.933
 },
 {
-"w": "On",
-"s": 205.18,
-"e": 205.82,
-"p": 0.992
+"w": "of",
+"s": 203.68,
+"e": 203.94,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 205.82,
-"e": 205.92,
+"s": 203.94,
+"e": 204.06,
 "p": 0.997
 },
 {
-"w": "world",
-"s": 205.92,
-"e": 206.18,
-"p": 0.967
-},
-{
-"w": "stage,",
-"s": 206.18,
-"e": 206.56,
+"w": "economy",
+"s": 204.06,
+"e": 204.5,
 "p": 0.998
 },
 {
+"w": "that",
+"s": 204.5,
+"e": 204.82,
+"p": 0.995
+},
+{
+"w": "year.",
+"s": 204.82,
+"e": 205.14,
+"p": 0.999
+},
+{
+"w": "On",
+"s": 205.58,
+"e": 206.22,
+"p": 0.985
+},
+{
 "w": "the",
-"s": 206.86,
-"e": 206.88,
-"p": 0.98
+"s": 206.22,
+"e": 206.32,
+"p": 0.996
+},
+{
+"w": "world",
+"s": 206.32,
+"e": 206.56,
+"p": 0.896
+},
+{
+"w": "stage,",
+"s": 206.56,
+"e": 206.94,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 207.26,
+"e": 207.28,
+"p": 0.981
 },
 {
 "w": "World",
-"s": 206.88,
-"e": 207.14,
-"p": 0.963
+"s": 207.28,
+"e": 207.54,
+"p": 0.976
 },
 {
 "w": "Trade",
-"s": 207.14,
-"e": 207.42,
+"s": 207.54,
+"e": 207.82,
 "p": 0.998
 },
 {
 "w": "Organization",
-"s": 207.42,
-"e": 208.1,
-"p": 0.692
+"s": 207.82,
+"e": 208.5,
+"p": 0.811
 },
 {
 "w": "ranks",
-"s": 208.1,
-"e": 208.68,
-"p": 0.992
+"s": 208.5,
+"e": 209.08,
+"p": 0.99
 },
 {
 "w": "India",
-"s": 208.68,
-"e": 209.18,
+"s": 209.08,
+"e": 209.58,
 "p": 0.997
 },
 {
 "w": "8th",
-"s": 209.18,
-"e": 209.74,
-"p": 0.771
+"s": 209.58,
+"e": 210.14,
+"p": 0.833
 },
 {
 "w": "among",
-"s": 209.74,
-"e": 210.1,
-"p": 0.993
+"s": 210.14,
+"e": 210.52,
+"p": 0.994
 },
 {
 "w": "exporters",
-"s": 210.1,
-"e": 210.82,
-"p": 0.974
+"s": 210.52,
+"e": 211.22,
+"p": 0.957
 },
 {
 "w": "of",
-"s": 210.82,
-"e": 211.02,
-"p": 0.998
-},
-{
-"w": "commercial",
-"s": 211.02,
-"e": 211.34,
-"p": 0.978
-},
-{
-"w": "services",
-"s": 211.34,
-"e": 211.96,
-"p": 0.995
-},
-{
-"w": "in",
-"s": 211.96,
-"e": 212.28,
-"p": 0.979
-},
-{
-"w": "2025,",
-"s": 212.28,
-"e": 212.96,
-"p": 0.984
-},
-{
-"w": "with",
-"s": 212.96,
-"e": 213.76,
-"p": 0.277
-},
-{
-"w": "about",
-"s": 213.76,
-"e": 214.02,
-"p": 0.966
-},
-{
-"w": "4",
-"s": 214.02,
-"e": 214.36,
-"p": 0.922
-},
-{
-"w": "%",
-"s": 214.36,
-"e": 214.66,
-"p": 0.936
-},
-{
-"w": "of",
-"s": 214.66,
-"e": 214.94,
-"p": 0.99
-},
-{
-"w": "the",
-"s": 214.94,
-"e": 215.06,
+"s": 211.22,
+"e": 211.4,
 "p": 0.996
 },
 {
+"w": "commercial",
+"s": 211.4,
+"e": 211.72,
+"p": 0.951
+},
+{
+"w": "services",
+"s": 211.72,
+"e": 212.32,
+"p": 0.994
+},
+{
+"w": "in",
+"s": 212.32,
+"e": 212.66,
+"p": 0.973
+},
+{
+"w": "2025,",
+"s": 212.66,
+"e": 213.34,
+"p": 0.989
+},
+{
+"w": "with",
+"s": 213.88,
+"e": 214.2,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 214.2,
+"e": 214.42,
+"p": 0.987
+},
+{
+"w": "4",
+"s": 214.42,
+"e": 214.76,
+"p": 0.992
+},
+{
+"w": "%",
+"s": 214.76,
+"e": 215.1,
+"p": 0.994
+},
+{
+"w": "of",
+"s": 215.1,
+"e": 215.34,
+"p": 0.996
+},
+{
+"w": "the",
+"s": 215.34,
+"e": 215.46,
+"p": 0.997
+},
+{
 "w": "world",
-"s": 215.06,
-"e": 215.32,
-"p": 0.969
+"s": 215.46,
+"e": 215.72,
+"p": 0.985
 },
 {
 "w": "total.",
-"s": 215.32,
-"e": 215.7,
-"p": 0.977
+"s": 215.72,
+"e": 216.08,
+"p": 0.993
 },
 {
 "w": "The",
-"s": 216.08,
-"e": 216.76,
-"p": 0.981
+"s": 216.66,
+"e": 217.18,
+"p": 0.993
 },
 {
 "w": "economic",
-"s": 216.76,
-"e": 217.16,
-"p": 0.639
+"s": 217.18,
+"e": 217.56,
+"p": 0.712
 },
 {
 "w": "survey",
-"s": 217.16,
-"e": 217.56,
+"s": 217.56,
+"e": 217.96,
 "p": 0.995
 },
 {
 "w": "says",
-"s": 217.56,
-"e": 217.88,
-"p": 0.991
+"s": 217.96,
+"e": 218.28,
+"p": 0.992
 },
 {
 "w": "India's",
-"s": 217.88,
-"e": 218.44,
-"p": 0.987
+"s": 218.28,
+"e": 218.82,
+"p": 0.994
 },
 {
 "w": "share",
-"s": 218.44,
-"e": 218.68,
+"s": 218.82,
+"e": 219.08,
 "p": 0.998
 },
 {
 "w": "of",
-"s": 218.68,
-"e": 218.88,
+"s": 219.08,
+"e": 219.26,
 "p": 0.998
 },
 {
 "w": "world",
-"s": 218.88,
-"e": 219.14,
-"p": 0.869
+"s": 219.26,
+"e": 219.52,
+"p": 0.725
 },
 {
 "w": "services",
-"s": 219.14,
-"e": 219.6,
-"p": 0.943
+"s": 219.52,
+"e": 220.0,
+"p": 0.884
 },
 {
 "w": "trade",
-"s": 219.6,
-"e": 220.0,
-"p": 0.991
-},
-{
-"w": "was",
 "s": 220.0,
-"e": 220.24,
-"p": 0.997
-},
-{
-"w": "about",
-"s": 220.24,
-"e": 220.46,
-"p": 0.993
-},
-{
-"w": "2",
-"s": 220.46,
-"e": 220.76,
-"p": 0.991
-},
-{
-"w": "%",
-"s": 220.76,
-"e": 221.06,
+"e": 220.4,
 "p": 0.988
 },
 {
+"w": "was",
+"s": 220.4,
+"e": 220.62,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 220.62,
+"e": 220.86,
+"p": 0.753
+},
+{
+"w": "2",
+"s": 220.86,
+"e": 221.16,
+"p": 0.921
+},
+{
+"w": "%",
+"s": 221.16,
+"e": 221.46,
+"p": 0.902
+},
+{
 "w": "in",
-"s": 221.06,
-"e": 221.52,
-"p": 0.994
+"s": 221.46,
+"e": 221.92,
+"p": 0.985
 },
 {
 "w": "2005.",
-"s": 221.52,
-"e": 222.36,
+"s": 221.92,
+"e": 222.76,
 "p": 0.997
 },
 {
 "w": "At",
-"s": 223.02,
-"e": 223.7,
-"p": 0.968
+"s": 223.34,
+"e": 224.1,
+"p": 0.951
 },
 {
 "w": "home",
-"s": 223.7,
-"e": 224.02,
-"p": 0.931
+"s": 224.1,
+"e": 224.42,
+"p": 0.883
 },
 {
 "w": "too,",
-"s": 224.02,
-"e": 224.3,
-"p": 0.887
+"s": 224.42,
+"e": 224.7,
+"p": 0.875
 },
 {
 "w": "services",
-"s": 224.68,
-"e": 225.06,
-"p": 0.983
+"s": 225.08,
+"e": 225.46,
+"p": 0.975
 },
 {
 "w": "are",
-"s": 225.06,
-"e": 225.3,
-"p": 0.999
+"s": 225.46,
+"e": 225.7,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 225.3,
-"e": 225.42,
-"p": 0.992
+"s": 225.7,
+"e": 225.82,
+"p": 0.994
 },
 {
 "w": "biggest",
-"s": 225.42,
-"e": 225.74,
-"p": 0.992
+"s": 225.82,
+"e": 226.14,
+"p": 0.994
 },
 {
 "w": "part",
-"s": 225.74,
-"e": 226.12,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 226.12,
-"e": 226.28,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 226.28,
-"e": 226.42,
-"p": 0.998
-},
-{
-"w": "economy,",
-"s": 226.42,
-"e": 226.9,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 227.04,
-"e": 227.4,
-"p": 0.995
-},
-{
-"w": "56",
-"s": 227.4,
-"e": 228.04,
-"p": 0.805
-},
-{
-"w": "rupees",
-"s": 228.04,
-"e": 228.44,
-"p": 0.944
-},
-{
-"w": "of",
-"s": 228.44,
-"e": 228.82,
-"p": 0.988
-},
-{
-"w": "every",
-"s": 228.82,
-"e": 229.22,
+"s": 226.14,
+"e": 226.5,
 "p": 0.996
 },
 {
-"w": "hundred",
-"s": 229.22,
-"e": 229.52,
-"p": 0.192
+"w": "of",
+"s": 226.5,
+"e": 226.66,
+"p": 0.996
+},
+{
+"w": "the",
+"s": 226.66,
+"e": 226.8,
+"p": 0.996
+},
+{
+"w": "economy,",
+"s": 226.8,
+"e": 227.28,
+"p": 0.997
+},
+{
+"w": "about",
+"s": 227.44,
+"e": 227.8,
+"p": 0.993
+},
+{
+"w": "56",
+"s": 227.8,
+"e": 228.44,
+"p": 0.867
 },
 {
 "w": "rupees",
-"s": 229.52,
-"e": 229.98,
+"s": 228.44,
+"e": 228.84,
+"p": 0.933
+},
+{
+"w": "of",
+"s": 228.84,
+"e": 229.22,
+"p": 0.983
+},
+{
+"w": "every",
+"s": 229.22,
+"e": 229.6,
+"p": 0.995
+},
+{
+"w": "100",
+"s": 229.6,
+"e": 229.92,
+"p": 0.795
+},
+{
+"w": "rupees",
+"s": 229.92,
+"e": 230.38,
 "p": 0.997
 },
 {
 "w": "of",
-"s": 229.98,
-"e": 230.2,
-"p": 0.997
+"s": 230.38,
+"e": 230.6,
+"p": 0.995
 },
 {
 "w": "value",
-"s": 230.2,
-"e": 230.58,
+"s": 230.6,
+"e": 230.98,
 "p": 0.999
 },
 {
 "w": "India",
-"s": 230.58,
-"e": 231.24,
-"p": 0.846
+"s": 230.98,
+"e": 231.62,
+"p": 0.787
 },
 {
 "w": "produces,",
-"s": 231.24,
-"e": 231.8,
+"s": 231.62,
+"e": 232.2,
 "p": 0.998
 },
 {
 "w": "according",
-"s": 232.34,
-"e": 232.68,
+"s": 232.74,
+"e": 233.08,
 "p": 0.998
 },
 {
 "w": "to",
-"s": 232.68,
-"e": 232.88,
+"s": 233.08,
+"e": 233.28,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 232.88,
-"e": 233.0,
-"p": 0.993
+"s": 233.28,
+"e": 233.4,
+"p": 0.986
 },
 {
 "w": "economic",
-"s": 233.0,
-"e": 233.4,
-"p": 0.985
+"s": 233.4,
+"e": 233.8,
+"p": 0.825
 },
 {
 "w": "survey.",
-"s": 233.4,
-"e": 233.86,
-"p": 0.999
-},
-{
-"w": "Third,",
-"s": 234.66,
-"e": 235.06,
-"p": 0.98
-},
-{
-"w": "where",
-"s": 235.4,
-"e": 235.64,
-"p": 0.99
-},
-{
-"w": "the",
-"s": 235.64,
-"e": 235.76,
-"p": 0.998
-},
-{
-"w": "limits",
-"s": 235.76,
-"e": 236.1,
+"s": 233.8,
+"e": 234.24,
 "p": 0.997
 },
 {
-"w": "are,",
-"s": 236.1,
+"w": "Third,",
+"s": 234.84,
+"e": 235.48,
+"p": 0.956
+},
+{
+"w": "where",
+"s": 235.76,
+"e": 236.04,
+"p": 0.984
+},
+{
+"w": "the",
+"s": 236.04,
+"e": 236.16,
+"p": 0.996
+},
+{
+"w": "limits",
+"s": 236.16,
 "e": 236.5,
-"p": 0.999
+"p": 0.996
+},
+{
+"w": "are,",
+"s": 236.5,
+"e": 236.9,
+"p": 0.998
 },
 {
 "w": "services",
-"s": 236.68,
-"e": 238.06,
-"p": 0.967
+"s": 237.08,
+"e": 238.5,
+"p": 0.932
 },
 {
 "w": "exports",
-"s": 238.06,
-"e": 238.64,
-"p": 0.943
+"s": 238.5,
+"e": 239.06,
+"p": 0.952
 },
 {
 "w": "are",
-"s": 238.64,
-"e": 238.92,
-"p": 1.0
+"s": 239.06,
+"e": 239.32,
+"p": 0.999
 },
 {
 "w": "concentrated.",
-"s": 238.92,
-"e": 239.64,
+"s": 239.32,
+"e": 240.04,
 "p": 0.998
 },
 {
 "w": "About",
-"s": 240.06,
-"e": 240.74,
-"p": 0.995
+"s": 240.74,
+"e": 241.14,
+"p": 0.997
 },
 {
 "w": "half",
-"s": 240.74,
-"e": 241.0,
-"p": 0.997
+"s": 241.14,
+"e": 241.4,
+"p": 0.995
 },
 {
 "w": "comes",
-"s": 241.0,
-"e": 241.34,
-"p": 0.997
+"s": 241.4,
+"e": 241.74,
+"p": 0.99
 },
 {
 "w": "from",
-"s": 241.34,
-"e": 241.54,
-"p": 0.999
-},
-{
-"w": "one",
-"s": 241.54,
-"e": 241.84,
-"p": 0.991
-},
-{
-"w": "area,",
-"s": 241.84,
-"e": 242.2,
-"p": 0.996
-},
-{
-"w": "computer",
-"s": 242.34,
-"e": 242.74,
-"p": 0.985
-},
-{
-"w": "and",
-"s": 242.74,
-"e": 243.02,
-"p": 0.955
-},
-{
-"w": "information",
-"s": 243.02,
-"e": 243.46,
-"p": 0.855
-},
-{
-"w": "services.",
-"s": 243.46,
-"e": 244.08,
-"p": 0.998
-},
-{
-"w": "If",
-"s": 244.66,
-"e": 245.34,
-"p": 0.993
-},
-{
-"w": "big",
-"s": 245.34,
-"e": 245.62,
-"p": 0.996
-},
-{
-"w": "customers",
-"s": 245.62,
-"e": 246.14,
+"s": 241.74,
+"e": 241.96,
 "p": 0.997
 },
 {
+"w": "one",
+"s": 241.96,
+"e": 242.24,
+"p": 0.965
+},
+{
+"w": "area",
+"s": 242.24,
+"e": 242.6,
+"p": 0.938
+},
+{
+"w": "computer",
+"s": 242.6,
+"e": 243.06,
+"p": 0.428
+},
+{
+"w": "and",
+"s": 243.06,
+"e": 243.42,
+"p": 0.988
+},
+{
+"w": "information",
+"s": 243.42,
+"e": 243.86,
+"p": 0.991
+},
+{
+"w": "services.",
+"s": 243.86,
+"e": 244.48,
+"p": 0.996
+},
+{
+"w": "If",
+"s": 245.0,
+"e": 245.76,
+"p": 0.995
+},
+{
+"w": "big",
+"s": 245.76,
+"e": 246.0,
+"p": 0.531
+},
+{
+"w": "customers",
+"s": 246.0,
+"e": 246.5,
+"p": 0.996
+},
+{
 "w": "in",
-"s": 246.14,
-"e": 246.34,
+"s": 246.5,
+"e": 246.74,
 "p": 0.996
 },
 {
 "w": "America",
-"s": 246.34,
-"e": 246.78,
-"p": 0.994
+"s": 246.74,
+"e": 247.18,
+"p": 0.996
 },
 {
 "w": "or",
-"s": 246.78,
-"e": 246.98,
-"p": 0.987
+"s": 247.18,
+"e": 247.4,
+"p": 0.989
 },
 {
 "w": "Europe",
-"s": 246.98,
-"e": 247.36,
-"p": 0.997
+"s": 247.4,
+"e": 247.74,
+"p": 0.998
 },
 {
 "w": "cut",
-"s": 247.36,
-"e": 247.72,
+"s": 247.74,
+"e": 248.12,
 "p": 0.996
 },
 {
 "w": "their",
-"s": 247.72,
-"e": 247.9,
-"p": 0.996
+"s": 248.12,
+"e": 248.3,
+"p": 0.998
 },
 {
 "w": "spending",
-"s": 247.9,
-"e": 248.32,
-"p": 0.997
+"s": 248.3,
+"e": 248.72,
+"p": 0.998
 },
 {
 "w": "on",
-"s": 248.32,
-"e": 248.54,
+"s": 248.72,
+"e": 248.94,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 248.54,
-"e": 248.74,
-"p": 0.989
+"s": 248.94,
+"e": 249.14,
+"p": 0.99
 },
 {
 "w": "work,",
-"s": 248.74,
-"e": 249.12,
+"s": 249.14,
+"e": 249.52,
 "p": 0.999
 },
 {
 "w": "India",
-"s": 249.3,
-"e": 249.86,
+"s": 249.7,
+"e": 250.26,
 "p": 0.998
 },
 {
 "w": "feels",
-"s": 249.86,
-"e": 250.28,
-"p": 0.985
+"s": 250.26,
+"e": 250.66,
+"p": 0.989
 },
 {
 "w": "it",
-"s": 250.28,
-"e": 250.44,
-"p": 0.998
+"s": 250.66,
+"e": 250.84,
+"p": 0.999
 },
 {
 "w": "quickly.",
-"s": 250.44,
-"e": 250.86,
-"p": 0.997
+"s": 250.84,
+"e": 251.26,
+"p": 0.996
 },
 {
 "w": "New",
-"s": 251.4,
-"e": 251.92,
-"p": 0.988
+"s": 251.68,
+"e": 252.32,
+"p": 0.99
 },
 {
 "w": "technology",
-"s": 251.92,
-"e": 252.5,
-"p": 0.971
+"s": 252.32,
+"e": 252.9,
+"p": 0.973
 },
 {
 "w": "is",
-"s": 252.5,
-"e": 252.82,
+"s": 252.9,
+"e": 253.22,
 "p": 0.995
 },
 {
 "w": "another",
-"s": 252.82,
-"e": 253.16,
+"s": 253.22,
+"e": 253.54,
 "p": 0.999
 },
 {
 "w": "question.",
-"s": 253.16,
-"e": 253.66,
+"s": 253.54,
+"e": 254.06,
 "p": 0.999
 },
 {
 "w": "Artificial",
-"s": 254.54,
-"e": 255.22,
-"p": 0.989
+"s": 255.0,
+"e": 255.64,
+"p": 0.992
 },
 {
 "w": "intelligence",
-"s": 255.22,
-"e": 255.84,
-"p": 0.916
+"s": 255.64,
+"e": 256.24,
+"p": 0.94
 },
 {
 "w": "can",
-"s": 255.84,
-"e": 256.18,
-"p": 0.999
+"s": 256.24,
+"e": 256.58,
+"p": 0.998
 },
 {
 "w": "now",
-"s": 256.18,
-"e": 256.4,
+"s": 256.58,
+"e": 256.8,
 "p": 0.992
 },
 {
 "w": "do",
-"s": 256.4,
-"e": 256.68,
+"s": 256.8,
+"e": 257.08,
 "p": 0.999
 },
 {
 "w": "some",
-"s": 256.68,
-"e": 256.96,
+"s": 257.08,
+"e": 257.36,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 256.96,
-"e": 257.1,
+"s": 257.36,
+"e": 257.5,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 257.1,
-"e": 257.24,
-"p": 0.996
+"s": 257.5,
+"e": 257.64,
+"p": 0.998
 },
 {
 "w": "routine",
-"s": 257.24,
-"e": 257.64,
-"p": 0.997
+"s": 257.64,
+"e": 258.02,
+"p": 0.998
 },
 {
 "w": "tasks",
-"s": 257.64,
-"e": 258.1,
+"s": 258.02,
+"e": 258.5,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 258.1,
-"e": 258.34,
+"s": 258.5,
+"e": 258.74,
 "p": 0.996
 },
 {
 "w": "service",
-"s": 258.34,
-"e": 258.8,
-"p": 0.996
+"s": 258.74,
+"e": 259.2,
+"p": 0.997
 },
 {
 "w": "firms",
-"s": 258.8,
-"e": 259.12,
+"s": 259.2,
+"e": 259.52,
 "p": 0.999
 },
 {
 "w": "were",
-"s": 259.12,
-"e": 259.36,
+"s": 259.52,
+"e": 259.74,
 "p": 0.996
 },
 {
 "w": "paid",
-"s": 259.36,
-"e": 259.62,
+"s": 259.74,
+"e": 260.02,
 "p": 0.999
 },
 {
 "w": "for.",
-"s": 259.62,
-"e": 259.88,
+"s": 260.02,
+"e": 260.28,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 260.28,
-"e": 260.96,
-"p": 0.995
+"s": 260.7,
+"e": 261.34,
+"p": 0.997
 },
 {
 "w": "government",
-"s": 260.96,
-"e": 261.28,
-"p": 0.976
+"s": 261.34,
+"e": 261.68,
+"p": 0.973
 },
 {
 "w": "has",
-"s": 261.28,
-"e": 261.56,
-"p": 0.996
+"s": 261.68,
+"e": 261.96,
+"p": 0.997
 },
 {
 "w": "started",
-"s": 261.56,
-"e": 261.98,
-"p": 0.999
-},
-{
-"w": "talking",
-"s": 261.98,
+"s": 261.96,
 "e": 262.36,
 "p": 0.999
 },
 {
-"w": "with",
+"w": "talking",
 "s": 262.36,
-"e": 262.62,
+"e": 262.76,
+"p": 0.999
+},
+{
+"w": "with",
+"s": 262.76,
+"e": 263.02,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 262.62,
-"e": 262.76,
-"p": 0.986
+"s": 263.02,
+"e": 263.16,
+"p": 0.991
 },
 {
 "w": "industry",
-"s": 262.76,
-"e": 263.22,
+"s": 263.16,
+"e": 263.62,
 "p": 0.999
 },
 {
 "w": "about",
-"s": 263.22,
-"e": 263.56,
+"s": 263.62,
+"e": 263.96,
 "p": 0.998
 },
 {
 "w": "how",
-"s": 263.56,
-"e": 263.84,
+"s": 263.96,
+"e": 264.24,
 "p": 0.999
 },
 {
 "w": "this",
-"s": 263.84,
-"e": 264.12,
+"s": 264.24,
+"e": 264.52,
 "p": 0.997
 },
 {
 "w": "will",
-"s": 264.12,
-"e": 264.3,
-"p": 0.998
+"s": 264.52,
+"e": 264.7,
+"p": 0.999
 },
 {
 "w": "change",
-"s": 264.3,
-"e": 264.6,
+"s": 264.7,
+"e": 265.0,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 264.6,
-"e": 264.78,
+"s": 265.0,
+"e": 265.18,
 "p": 0.998
 },
 {
 "w": "work.",
-"s": 264.78,
-"e": 265.1,
+"s": 265.18,
+"e": 265.5,
 "p": 0.999
 },
 {
 "w": "And",
-"s": 265.6,
-"e": 266.16,
-"p": 0.99
+"s": 265.92,
+"e": 266.56,
+"p": 0.993
 },
 {
 "w": "services",
-"s": 266.16,
-"e": 266.62,
-"p": 0.955
+"s": 266.56,
+"e": 267.0,
+"p": 0.962
 },
 {
 "w": "exports",
-"s": 266.62,
-"e": 267.24,
+"s": 267.0,
+"e": 267.66,
 "p": 0.994
 },
 {
 "w": "create",
-"s": 267.24,
-"e": 267.74,
+"s": 267.66,
+"e": 268.14,
 "p": 0.996
 },
 {
 "w": "good",
-"s": 267.74,
-"e": 268.1,
-"p": 0.996
+"s": 268.14,
+"e": 268.5,
+"p": 0.995
 },
 {
 "w": "jobs,",
-"s": 268.1,
-"e": 268.58,
+"s": 268.5,
+"e": 268.98,
 "p": 0.999
 },
 {
 "w": "but",
-"s": 268.72,
-"e": 269.06,
+"s": 269.12,
+"e": 269.46,
 "p": 0.998
 },
 {
 "w": "mostly",
-"s": 269.06,
-"e": 269.5,
+"s": 269.46,
+"e": 269.88,
 "p": 0.999
 },
 {
 "w": "for",
-"s": 269.5,
-"e": 269.72,
+"s": 269.88,
+"e": 270.12,
 "p": 0.999
 },
 {
 "w": "people",
-"s": 269.72,
-"e": 270.04,
-"p": 0.847
+"s": 270.12,
+"e": 270.42,
+"p": 0.999
 },
 {
 "w": "with",
-"s": 270.04,
-"e": 270.28,
-"p": 0.996
+"s": 270.42,
+"e": 270.68,
+"p": 1.0
 },
 {
 "w": "strong",
-"s": 270.28,
-"e": 270.64,
-"p": 0.987
+"s": 270.68,
+"e": 271.06,
+"p": 0.918
 },
 {
 "w": "education",
-"s": 270.64,
-"e": 271.24,
-"p": 0.991
+"s": 271.06,
+"e": 271.64,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 271.24,
-"e": 271.54,
-"p": 0.993
+"s": 271.64,
+"e": 271.94,
+"p": 0.996
 },
 {
 "w": "skills.",
-"s": 271.54,
-"e": 271.94,
-"p": 0.997
+"s": 271.94,
+"e": 272.34,
+"p": 0.998
 },
 {
 "w": "Millions",
-"s": 272.76,
-"e": 273.42,
-"p": 0.994
+"s": 273.16,
+"e": 273.8,
+"p": 0.998
 },
 {
 "w": "of",
-"s": 273.42,
-"e": 273.52,
-"p": 0.998
+"s": 273.8,
+"e": 273.92,
+"p": 0.999
 },
 {
 "w": "Indians",
-"s": 273.52,
-"e": 273.86,
-"p": 0.955
+"s": 273.92,
+"e": 274.26,
+"p": 0.978
 },
 {
 "w": "still",
-"s": 273.86,
-"e": 274.16,
-"p": 0.993
+"s": 274.26,
+"e": 274.56,
+"p": 0.996
 },
 {
 "w": "work",
-"s": 274.16,
-"e": 274.46,
-"p": 0.997
-},
-{
-"w": "on",
-"s": 274.46,
-"e": 274.6,
-"p": 0.99
-},
-{
-"w": "farms",
-"s": 274.6,
-"e": 275.12,
-"p": 0.995
-},
-{
-"w": "and",
-"s": 275.12,
-"e": 275.54,
-"p": 0.945
-},
-{
-"w": "in",
-"s": 275.54,
-"e": 275.72,
-"p": 0.964
-},
-{
-"w": "small",
-"s": 275.72,
-"e": 276.04,
-"p": 0.997
-},
-{
-"w": "shops",
-"s": 276.04,
-"e": 276.48,
+"s": 274.56,
+"e": 274.86,
 "p": 0.998
 },
 {
+"w": "on",
+"s": 274.86,
+"e": 275.0,
+"p": 0.995
+},
+{
+"w": "farms",
+"s": 275.0,
+"e": 275.52,
+"p": 0.997
+},
+{
 "w": "and",
-"s": 276.48,
-"e": 276.9,
-"p": 0.375
+"s": 275.52,
+"e": 275.92,
+"p": 0.942
+},
+{
+"w": "in",
+"s": 275.92,
+"e": 276.12,
+"p": 0.98
+},
+{
+"w": "small",
+"s": 276.12,
+"e": 276.44,
+"p": 0.998
+},
+{
+"w": "shops,",
+"s": 276.44,
+"e": 276.88,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 277.04,
+"e": 277.3,
+"p": 0.993
 },
 {
 "w": "they",
-"s": 276.9,
-"e": 277.06,
-"p": 0.989
+"s": 277.3,
+"e": 277.46,
+"p": 0.997
 },
 {
 "w": "need",
-"s": 277.06,
-"e": 277.26,
-"p": 0.994
+"s": 277.46,
+"e": 277.68,
+"p": 0.996
 },
 {
 "w": "jobs",
-"s": 277.26,
-"e": 277.7,
+"s": 277.68,
+"e": 278.1,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 277.7,
-"e": 278.0,
-"p": 0.994
+"s": 278.1,
+"e": 278.4,
+"p": 0.993
 },
 {
 "w": "do",
-"s": 278.0,
-"e": 278.18,
-"p": 0.942
+"s": 278.4,
+"e": 278.58,
+"p": 0.965
 },
 {
 "w": "not",
-"s": 278.18,
-"e": 278.34,
-"p": 0.998
+"s": 278.58,
+"e": 278.74,
+"p": 0.999
 },
 {
 "w": "depend",
-"s": 278.34,
-"e": 278.64,
+"s": 278.74,
+"e": 279.04,
 "p": 0.999
 },
 {
 "w": "on",
-"s": 278.64,
-"e": 278.9,
-"p": 0.996
+"s": 279.04,
+"e": 279.3,
+"p": 0.997
 },
 {
 "w": "a",
-"s": 278.9,
-"e": 279.02,
-"p": 0.99
+"s": 279.3,
+"e": 279.42,
+"p": 0.994
 },
 {
 "w": "computer",
-"s": 279.02,
-"e": 279.36,
-"p": 0.872
+"s": 279.42,
+"e": 279.76,
+"p": 0.885
 },
 {
 "w": "science",
-"s": 279.36,
-"e": 279.74,
-"p": 0.995
+"s": 279.76,
+"e": 280.12,
+"p": 0.994
 },
 {
 "w": "degree.",
-"s": 279.74,
-"e": 280.14,
+"s": 280.12,
+"e": 280.54,
 "p": 0.999
 },
 {
 "w": "That",
-"s": 280.68,
-"e": 281.22,
-"p": 0.986
+"s": 281.14,
+"e": 281.62,
+"p": 0.994
 },
 {
 "w": "is",
-"s": 281.22,
-"e": 281.38,
-"p": 0.923
+"s": 281.62,
+"e": 281.78,
+"p": 0.952
 },
 {
 "w": "why",
-"s": 281.38,
-"e": 281.58,
+"s": 281.78,
+"e": 281.98,
 "p": 0.999
 },
 {
 "w": "many",
-"s": 281.58,
-"e": 281.84,
-"p": 0.968
-},
-{
-"w": "economists",
-"s": 281.84,
-"e": 282.38,
+"s": 281.98,
+"e": 282.24,
 "p": 0.986
 },
 {
+"w": "economists",
+"s": 282.24,
+"e": 282.78,
+"p": 0.994
+},
+{
 "w": "say",
-"s": 282.38,
-"e": 282.74,
-"p": 0.996
+"s": 282.78,
+"e": 283.14,
+"p": 0.998
 },
 {
 "w": "India",
-"s": 282.74,
-"e": 283.2,
-"p": 0.924
+"s": 283.14,
+"e": 283.6,
+"p": 0.926
 },
 {
 "w": "needs",
-"s": 283.2,
-"e": 283.52,
-"p": 0.962
+"s": 283.6,
+"e": 283.92,
+"p": 0.972
 },
 {
 "w": "strong",
-"s": 283.52,
-"e": 283.84,
-"p": 0.995
+"s": 283.92,
+"e": 284.24,
+"p": 0.998
 },
 {
 "w": "factories",
-"s": 283.84,
-"e": 284.42,
-"p": 0.996
+"s": 284.24,
+"e": 284.82,
+"p": 0.998
 },
 {
 "w": "as",
-"s": 284.42,
-"e": 284.74,
-"p": 0.962
+"s": 284.82,
+"e": 285.14,
+"p": 0.933
 },
 {
 "w": "well",
-"s": 284.74,
-"e": 284.88,
-"p": 0.999
+"s": 285.14,
+"e": 285.28,
+"p": 1.0
 },
 {
 "w": "as",
-"s": 284.88,
-"e": 285.0,
-"p": 0.998
+"s": 285.28,
+"e": 285.4,
+"p": 0.999
 },
 {
 "w": "strong",
-"s": 285.0,
-"e": 285.22,
-"p": 0.965
+"s": 285.4,
+"e": 285.62,
+"p": 0.979
 },
 {
 "w": "services.",
-"s": 285.22,
-"e": 285.74,
-"p": 0.995
-},
-{
-"w": "Let",
-"s": 286.48,
-"e": 286.98,
-"p": 0.988
-},
-{
-"w": "us",
-"s": 286.98,
-"e": 287.12,
-"p": 0.915
-},
-{
-"w": "put",
-"s": 287.12,
-"e": 287.32,
-"p": 0.998
-},
-{
-"w": "it",
-"s": 287.32,
-"e": 287.46,
-"p": 0.992
-},
-{
-"w": "together.",
-"s": 287.46,
-"e": 287.82,
-"p": 0.998
-},
-{
-"w": "India",
-"s": 288.72,
-"e": 289.38,
-"p": 0.993
-},
-{
-"w": "sold",
-"s": 289.38,
-"e": 289.78,
-"p": 0.992
-},
-{
-"w": "about",
-"s": 289.78,
-"e": 290.08,
-"p": 0.983
-},
-{
-"w": "421",
-"s": 290.08,
-"e": 291.28,
-"p": 0.801
-},
-{
-"w": "billion",
-"s": 291.28,
-"e": 291.7,
-"p": 0.958
-},
-{
-"w": "dollars",
-"s": 291.7,
-"e": 292.08,
-"p": 0.958
-},
-{
-"w": "of",
-"s": 292.08,
-"e": 292.34,
-"p": 0.982
-},
-{
-"w": "services",
-"s": 292.34,
-"e": 292.82,
-"p": 0.99
-},
-{
-"w": "in",
-"s": 292.82,
-"e": 293.18,
-"p": 0.998
-},
-{
-"w": "2025",
-"s": 293.18,
-"e": 293.82,
-"p": 0.983
-},
-{
-"w": "-26,",
-"s": 293.82,
-"e": 294.7,
-"p": 0.937
-},
-{
-"w": "almost",
-"s": 294.7,
-"e": 295.54,
-"p": 0.554
-},
-{
-"w": "as",
-"s": 295.54,
-"e": 295.84,
+"s": 285.62,
+"e": 286.14,
 "p": 0.997
 },
 {
-"w": "much",
-"s": 295.84,
-"e": 296.04,
-"p": 0.996
+"w": "Let",
+"s": 286.82,
+"e": 287.38,
+"p": 0.994
 },
 {
-"w": "as",
-"s": 296.04,
-"e": 296.26,
-"p": 0.993
+"w": "us",
+"s": 287.38,
+"e": 287.52,
+"p": 0.965
 },
 {
-"w": "its",
-"s": 296.26,
-"e": 296.46,
-"p": 0.954
-},
-{
-"w": "goods.",
-"s": 296.46,
-"e": 296.76,
-"p": 0.982
-},
-{
-"w": "Services",
-"s": 297.64,
-"e": 298.24,
-"p": 0.987
-},
-{
-"w": "grew",
-"s": 298.24,
-"e": 298.58,
-"p": 0.996
-},
-{
-"w": "much",
-"s": 298.58,
-"e": 298.86,
-"p": 0.991
-},
-{
-"w": "faster",
-"s": 298.86,
-"e": 299.34,
+"w": "put",
+"s": 287.52,
+"e": 287.72,
 "p": 0.999
 },
 {
-"w": "than",
-"s": 299.34,
-"e": 299.54,
+"w": "it",
+"s": 287.72,
+"e": 287.86,
+"p": 0.997
+},
+{
+"w": "together.",
+"s": 287.86,
+"e": 288.22,
+"p": 0.999
+},
+{
+"w": "India",
+"s": 289.14,
+"e": 289.78,
+"p": 0.998
+},
+{
+"w": "sold",
+"s": 289.78,
+"e": 290.18,
+"p": 0.997
+},
+{
+"w": "about",
+"s": 290.18,
+"e": 290.48,
+"p": 0.996
+},
+{
+"w": "$421",
+"s": 290.48,
+"e": 291.7,
+"p": 0.845
+},
+{
+"w": "billion",
+"s": 291.7,
+"e": 292.1,
+"p": 0.896
+},
+{
+"w": "of",
+"s": 292.1,
+"e": 292.72,
+"p": 0.961
+},
+{
+"w": "services",
+"s": 292.72,
+"e": 293.22,
+"p": 0.995
+},
+{
+"w": "in",
+"s": 293.22,
+"e": 293.58,
+"p": 0.999
+},
+{
+"w": "2025",
+"s": 293.58,
+"e": 294.28,
 "p": 0.993
 },
 {
-"w": "goods",
-"s": 299.54,
-"e": 299.92,
-"p": 0.991
+"w": "-26,",
+"s": 294.28,
+"e": 295.12,
+"p": 0.988
 },
 {
-"w": "and",
-"s": 299.92,
-"e": 300.4,
-"p": 0.663
+"w": "almost",
+"s": 295.4,
+"e": 295.96,
+"p": 0.999
+},
+{
+"w": "as",
+"s": 295.96,
+"e": 296.24,
+"p": 1.0
+},
+{
+"w": "much",
+"s": 296.24,
+"e": 296.44,
+"p": 0.999
+},
+{
+"w": "as",
+"s": 296.44,
+"e": 296.66,
+"p": 0.998
+},
+{
+"w": "its",
+"s": 296.66,
+"e": 296.86,
+"p": 0.992
+},
+{
+"w": "goods.",
+"s": 296.86,
+"e": 297.16,
+"p": 0.998
+},
+{
+"w": "Services",
+"s": 298.06,
+"e": 298.7,
+"p": 0.993
+},
+{
+"w": "grew",
+"s": 298.7,
+"e": 298.98,
+"p": 0.999
+},
+{
+"w": "much",
+"s": 298.98,
+"e": 299.26,
+"p": 0.999
+},
+{
+"w": "faster",
+"s": 299.26,
+"e": 299.72,
+"p": 1.0
+},
+{
+"w": "than",
+"s": 299.72,
+"e": 299.94,
+"p": 0.999
+},
+{
+"w": "goods,",
+"s": 299.94,
+"e": 300.32,
+"p": 0.997
 },
 {
 "w": "their",
-"s": 300.4,
-"e": 300.6,
-"p": 0.976
+"s": 300.68,
+"e": 300.98,
+"p": 0.15
 },
 {
 "w": "surplus",
-"s": 300.6,
-"e": 301.06,
+"s": 300.98,
+"e": 301.48,
 "p": 0.997
 },
 {
 "w": "covered",
-"s": 301.06,
-"e": 301.68,
-"p": 0.995
+"s": 301.48,
+"e": 302.08,
+"p": 0.988
 },
 {
 "w": "much",
-"s": 301.68,
-"e": 301.9,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 301.9,
-"e": 302.08,
+"s": 302.08,
+"e": 302.34,
 "p": 0.997
 },
 {
+"w": "of",
+"s": 302.34,
+"e": 302.48,
+"p": 0.998
+},
+{
 "w": "the",
-"s": 302.08,
-"e": 302.22,
-"p": 0.993
+"s": 302.48,
+"e": 302.62,
+"p": 0.996
 },
 {
 "w": "goods",
-"s": 302.22,
-"e": 302.5,
+"s": 302.62,
+"e": 302.9,
 "p": 0.973
 },
 {
 "w": "gap.",
-"s": 302.5,
-"e": 302.8,
-"p": 0.891
+"s": 302.9,
+"e": 303.2,
+"p": 0.933
 },
 {
 "w": "But",
-"s": 303.16,
-"e": 303.76,
-"p": 0.995
+"s": 303.6,
+"e": 304.16,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 303.76,
-"e": 303.9,
-"p": 0.98
+"s": 304.16,
+"e": 304.3,
+"p": 0.977
 },
 {
 "w": "earnings",
-"s": 303.9,
-"e": 304.28,
+"s": 304.3,
+"e": 304.68,
 "p": 0.991
 },
 {
 "w": "depend",
-"s": 304.28,
-"e": 304.62,
-"p": 0.992
+"s": 304.68,
+"e": 305.0,
+"p": 0.99
 },
 {
 "w": "heavily",
-"s": 304.62,
-"e": 305.04,
-"p": 0.998
+"s": 305.0,
+"e": 305.46,
+"p": 0.997
 },
 {
 "w": "on",
-"s": 305.04,
-"e": 305.3,
+"s": 305.46,
+"e": 305.7,
 "p": 0.999
 },
 {
 "w": "software",
-"s": 305.3,
-"e": 305.82,
-"p": 0.991
+"s": 305.7,
+"e": 306.22,
+"p": 0.982
 },
 {
 "w": "and",
-"s": 305.82,
-"e": 306.42,
-"p": 0.794
+"s": 306.22,
+"e": 306.82,
+"p": 0.571
 },
 {
 "w": "the",
-"s": 306.42,
-"e": 306.58,
-"p": 0.984
+"s": 306.82,
+"e": 306.96,
+"p": 0.99
 },
 {
 "w": "jobs",
-"s": 306.58,
-"e": 306.94,
-"p": 0.992
+"s": 306.96,
+"e": 307.34,
+"p": 0.993
 },
 {
 "w": "need",
-"s": 306.94,
-"e": 307.2,
+"s": 307.34,
+"e": 307.62,
 "p": 0.995
 },
 {
 "w": "high",
-"s": 307.2,
-"e": 307.46,
-"p": 0.996
+"s": 307.62,
+"e": 307.88,
+"p": 0.995
 },
 {
 "w": "skills.",
-"s": 307.46,
-"e": 307.88,
-"p": 0.994
+"s": 307.88,
+"e": 308.28,
+"p": 0.997
 },
 {
 "w": "So",
-"s": 308.52,
-"e": 309.12,
-"p": 0.991
+"s": 308.92,
+"e": 309.52,
+"p": 0.992
 },
 {
 "w": "here",
-"s": 309.12,
-"e": 309.42,
-"p": 0.866
+"s": 309.52,
+"e": 309.82,
+"p": 0.837
 },
 {
 "w": "is",
-"s": 309.42,
-"e": 309.64,
-"p": 0.946
+"s": 309.82,
+"e": 310.04,
+"p": 0.937
 },
 {
 "w": "one",
-"s": 309.64,
-"e": 309.86,
+"s": 310.04,
+"e": 310.26,
 "p": 0.997
 },
 {
 "w": "thing",
-"s": 309.86,
-"e": 310.06,
+"s": 310.26,
+"e": 310.46,
 "p": 0.998
 },
 {
 "w": "to",
-"s": 310.06,
-"e": 310.26,
+"s": 310.46,
+"e": 310.66,
 "p": 0.998
 },
 {
 "w": "take",
-"s": 310.26,
-"e": 310.46,
-"p": 0.999
-},
-{
-"w": "with",
-"s": 310.46,
-"e": 310.62,
+"s": 310.66,
+"e": 310.86,
 "p": 0.998
 },
 {
+"w": "with",
+"s": 310.86,
+"e": 311.02,
+"p": 0.997
+},
+{
 "w": "you.",
-"s": 310.62,
-"e": 310.84,
+"s": 311.02,
+"e": 311.24,
 "p": 0.999
 },
 {
 "w": "A",
-"s": 311.26,
-"e": 311.78,
-"p": 0.99
+"s": 311.6,
+"e": 312.18,
+"p": 0.986
 },
 {
 "w": "country",
-"s": 311.78,
-"e": 312.14,
-"p": 0.994
+"s": 312.18,
+"e": 312.52,
+"p": 0.993
 },
 {
 "w": "can",
-"s": 312.14,
-"e": 312.36,
-"p": 0.999
+"s": 312.52,
+"e": 312.76,
+"p": 0.998
 },
 {
 "w": "export",
-"s": 312.36,
-"e": 312.92,
-"p": 0.998
-},
-{
-"w": "without",
-"s": 312.92,
-"e": 313.2,
-"p": 0.998
-},
-{
-"w": "shipping",
-"s": 313.2,
-"e": 313.66,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 313.66,
-"e": 313.86,
+"s": 312.76,
+"e": 313.32,
 "p": 0.997
 },
 {
+"w": "without",
+"s": 313.32,
+"e": 313.62,
+"p": 0.996
+},
+{
+"w": "shipping",
+"s": 313.62,
+"e": 314.06,
+"p": 0.996
+},
+{
+"w": "a",
+"s": 314.06,
+"e": 314.26,
+"p": 0.996
+},
+{
 "w": "single",
-"s": 313.86,
-"e": 314.12,
+"s": 314.26,
+"e": 314.54,
 "p": 0.999
 },
 {
 "w": "box",
-"s": 314.12,
-"e": 314.58,
-"p": 0.997
+"s": 314.54,
+"e": 314.98,
+"p": 0.996
 },
 {
 "w": "and",
-"s": 314.58,
-"e": 315.02,
-"p": 0.661
+"s": 314.98,
+"e": 315.42,
+"p": 0.534
 },
 {
 "w": "India's",
-"s": 315.02,
-"e": 315.5,
-"p": 0.997
+"s": 315.42,
+"e": 315.9,
+"p": 0.995
 },
 {
 "w": "biggest",
-"s": 315.5,
-"e": 315.76,
+"s": 315.9,
+"e": 316.16,
 "p": 0.998
 },
 {
 "w": "export",
-"s": 315.76,
-"e": 316.34,
+"s": 316.16,
+"e": 316.72,
 "p": 0.998
 },
 {
 "w": "today",
-"s": 316.34,
-"e": 316.62,
-"p": 0.989
+"s": 316.72,
+"e": 317.04,
+"p": 0.991
 },
 {
 "w": "is",
-"s": 316.62,
-"e": 317.12,
+"s": 317.04,
+"e": 317.52,
 "p": 0.971
 },
 {
 "w": "its",
-"s": 317.12,
-"e": 317.28,
-"p": 0.974
+"s": 317.52,
+"e": 317.66,
+"p": 0.968
 },
 {
 "w": "people's",
-"s": 317.28,
-"e": 317.8,
-"p": 0.988
+"s": 317.66,
+"e": 318.24,
+"p": 0.859
 },
 {
 "w": "work.",
-"s": 317.8,
-"e": 318.12,
-"p": 0.995
+"s": 318.24,
+"e": 318.54,
+"p": 0.996
 }
 ]
 }

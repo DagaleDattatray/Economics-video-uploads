@@ -1,108 +1,108 @@
 {
 "model": "large-v3-turbo",
-"duration": 321.7723125,
+"duration": 322.2341875,
 "segments": [
 {
 "s": 0.0,
-"e": 4.6,
+"e": 4.58,
 "text": " In 2025, Indians made about 3 crore 28 lakh trips abroad.",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 5.14,
+"s": 5.12,
 "e": 9.34,
 "text": " In the same year, about 91 lakh foreign tourists came to India.",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 9.86,
+"s": 9.84,
 "e": 14.24,
 "text": " For every foreign tourist who came in, more than three trips went out.",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 14.54,
+"s": 14.46,
 "e": 17.5,
 "text": " So what does this gap mean for India's economy?",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 18.16,
+"s": 18.14,
 "e": 21.78,
 "text": " Picture an open passport with two pages side by side.",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 22.24,
+"s": 22.32,
 "e": 25.82,
 "text": " On the left page are the entry stamps, one for each foreign",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
 "s": 25.82,
-"e": 27.32,
+"e": 27.34,
 "text": " tourist who arrives in India.",
-"lp": -0.158,
+"lp": -0.159,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 27.32,
+"s": 27.34,
 "e": 33.1,
 "text": " On the right page are the exit stamps, one for each trip an Indian takes abroad.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 34.14,
-"e": 37.98,
+"s": 34.16,
+"e": 37.96,
 "text": " For years, the right page has been filling up much faster than the left.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 38.56,
+"s": 38.58,
 "e": 41.54,
 "text": " Every entry stamp brings money into India.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 42.04,
+"s": 42.06,
 "e": 45.0,
 "text": " Every exit stamp usually sends some money out.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 45.6,
-"e": 50.22,
+"s": 45.54,
+"e": 50.24,
 "text": " A trip across a border is a kind of trade, and the passport keeps the score.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 50.82,
+"s": 50.84,
 "e": 52.34,
 "text": " So, three questions.",
-"lp": -0.188,
+"lp": -0.182,
 "nsp": 0.0,
 "cr": 1.59
 },
@@ -110,15 +110,15 @@
 "s": 53.06,
 "e": 57.7,
 "text": " Who comes to India, who goes out, and what does tourism earn the country?",
-"lp": -0.162,
+"lp": -0.155,
 "nsp": 0.0,
 "cr": 1.5
 },
 {
-"s": 58.58,
+"s": 58.6,
 "e": 66.24,
 "text": " First, who comes to India? The Ministry of Tourism says about 91,50,000 foreign tourists",
-"lp": -0.162,
+"lp": -0.155,
 "nsp": 0.0,
 "cr": 1.5
 },
@@ -126,7 +126,7 @@
 "s": 66.24,
 "e": 75.4,
 "text": " arrived in India in 2025. That was about 8% fewer than in 2024, when about 99,50,000 came.",
-"lp": -0.162,
+"lp": -0.155,
 "nsp": 0.0,
 "cr": 1.5
 },
@@ -134,297 +134,289 @@
 "s": 76.2,
 "e": 83.24,
 "text": " It was also below 2019, before the pandemic, when India welcomed about 1 crore 9 lakh foreign",
-"lp": -0.105,
+"lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.47
 },
 {
 "s": 83.24,
 "e": 91.72,
 "text": " tourists. In 2022, only about 64 lakh came as travel was still recovering. The United States",
-"lp": -0.105,
+"lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.47
 },
 {
 "s": 91.72,
-"e": 99.14,
-"text": " sent the most about 1 in 5 of all foreign tourists. Next came the United Kingdom, Australia,",
-"lp": -0.105,
+"e": 99.84,
+"text": " sent the most about 1 in 5 of all foreign tourists. Next came the United Kingdom, Australia, Canada",
+"lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.47
 },
 {
-"s": 99.14,
-"e": 106.7,
-"text": " Canada and Bangladesh. Many of these visitors have Indian roots and come to see family as well as",
-"lp": -0.082,
+"s": 99.84,
+"e": 106.56,
+"text": " and Bangladesh. Many of these visitors have Indian roots and come to see family as well",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.45
+"cr": 1.4
 },
 {
-"s": 106.7,
-"e": 114.88,
-"text": " places. Second, who goes out? The ministry says Indians made about 3 crore 28 lakh trips abroad",
-"lp": -0.082,
+"s": 106.56,
+"e": 114.44,
+"text": " as places. Second, who goes out? The ministry says Indians made about 3 crore 28 lakh trips",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.45
+"cr": 1.4
 },
 {
-"s": 114.88,
-"e": 123.8,
-"text": " in 2025. That was about 6% more than the year before and far above the 2 crore 69 lakh trips of",
-"lp": -0.082,
+"s": 114.44,
+"e": 122.7,
+"text": " abroad in 2025. That was about 6% more than the year before and far above the 2 crore 69",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.45
+"cr": 1.4
 },
 {
-"s": 123.8,
-"e": 131.12,
-"text": " 2019. These are departures, not only holidays. They include people going abroad for work,",
-"lp": -0.072,
+"s": 122.7,
+"e": 130.04,
+"text": " 59 lakh trips of 2019. These are departures, not only holidays. They include people going",
+"lp": -0.125,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 130.04,
+"e": 136.7,
+"text": " abroad for work, study, business and pilgrimage. They are counted one for each trip, so a person",
+"lp": -0.125,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 136.7,
+"e": 143.48,
+"text": " who travels twice in a year is counted twice. The top destination was the United Arab Emirates,",
+"lp": -0.125,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 143.62,
+"e": 149.92,
+"text": " with about one in four trips. Saudi Arabia, Thailand, the United States and Singapore",
+"lp": -0.125,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 149.92,
+"e": 156.04,
+"text": " came next. So the right page of the passport keeps growing, while the left page has not yet",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 156.04,
+"e": 164.18,
+"text": " climbed back to where it was in 2019. In 2025, the right page had about 2 crore 36 lakh more",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 164.18,
+"e": 171.02,
+"text": " stamps than the left. Third, what tourism earns the country? When a foreign tourist pays for a hotel",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 171.02,
+"e": 178.54,
+"text": " in Jaipur or a boat in Kerala, India earns foreign money. This counts as an export, just like selling",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 178.54,
+"e": 184.5,
+"text": " software or rice abroad, even though nothing leaves the country. The tourist pays with",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 184.5,
+"e": 190.74,
+"text": " dollars, pounds or euros, which are changed into rupees. That foreign money adds to what",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 190.74,
+"e": 196.16,
+"text": " India earns from the world. The ministry says foreign exchange earnings from tourism",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 196.16,
+"e": 205.46,
+"text": " were about 2,77,000 crore rupees in 2025. That is about $32 billion and about 6% less",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 205.46,
+"e": 212.12,
+"text": " than the year before in rupee terms. In 2019, the earnings were about 31 billion dollars.",
+"lp": -0.085,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 212.72,
+"e": 219.08,
+"text": " So in dollars, India earned about the same as in 2019, even though fewer foreign tourists came.",
+"lp": -0.085,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 219.64,
+"e": 226.92,
+"text": " On average, each visitor spent more. When Indians travel abroad, the money flows the other way.",
+"lp": -0.085,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 227.46,
+"e": 233.24,
+"text": " Their hotel bills and tickets earn money for other countries. A family holiday in Dubai",
+"lp": -0.085,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 233.24,
+"e": 240.48,
+"text": " means rupees changed into dirhams and spent in another economy. Neither side is good or bad on",
+"lp": -0.102,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 240.48,
+"e": 248.14,
+"text": " its own. They are two sides of the same trade. Tourism inside India is also large. The government",
+"lp": -0.102,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 248.14,
+"e": 256.96,
+"text": " estimates that tourism as a whole was about 5% of India's economy in 2023-24. Most of that comes",
+"lp": -0.102,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 256.96,
+"e": 262.72,
+"text": " from Indians travelling within India, not from foreign visitors. Tourism also gives",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 262.72,
+"e": 267.98,
+"text": " work to many people, from drivers and cooks to guides and hotel staff, often close to",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 267.98,
+"e": 273.78,
+"text": " where they live. So a rising number of trips out is a sign that more Indians can afford",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 273.78,
+"e": 279.52,
+"text": " to travel. And a slow number of visitors in is a chance that India has not fully used",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 279.52,
+"e": 285.82,
+"text": " yet. Both pages of the passport tell you something about the economy. Let us put it together.",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 286.62,
+"e": 292.86,
+"text": " About 91 lakh foreign tourists came to India in 2025, fewer than before the pandemic.",
+"lp": -0.135,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 131.24,
-"e": 137.64,
-"text": " study, business and pilgrimage. They are counted one for each trip, so a person who travels twice",
-"lp": -0.072,
+"s": 293.6,
+"e": 300.72,
+"text": " Indians made about 3 crore 28 lakh trips abroad, more than ever. That is more than three trips",
+"lp": -0.135,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 137.64,
-"e": 145.04,
-"text": " in a year is counted twice. The top destination was the United Arab Emirates, with about one in four",
-"lp": -0.072,
+"s": 300.72,
+"e": 306.84,
+"text": " out for every foreign tourist. Foreign tourists earned India about 32 billion dollars,",
+"lp": -0.135,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 145.04,
-"e": 152.82,
-"text": " trips. Saudi Arabia, Thailand, the United States and Singapore came next. So the right page of the",
-"lp": -0.072,
+"s": 307.16,
+"e": 311.54,
+"text": " and that counts as an export. So here is one thing to take with you.",
+"lp": -0.135,
 "nsp": 0.0,
 "cr": 1.59
 },
 {
-"s": 152.82,
-"e": 158.44,
-"text": " passport keeps growing, while the left page has not yet climbed back to where it was in 2019.",
-"lp": -0.099,
+"s": 312.22,
+"e": 317.52,
+"text": " Every foreign guest who stays in an Indian hotel is an export that never leaves the country.",
+"lp": -0.178,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.31
 },
 {
-"s": 159.2,
-"e": 165.14,
-"text": " In 2025, the right page had about 2 crore 36 lakh more stamps than the left.",
-"lp": -0.099,
+"s": 318.06,
+"e": 321.28,
+"text": " Watch the left page of the passport, not only the right one.",
+"lp": -0.178,
 "nsp": 0.0,
-"cr": 1.58
-},
-{
-"s": 165.76,
-"e": 171.04,
-"text": " Third, what tourism earns the country? When a foreign tourist pays for a hotel",
-"lp": -0.099,
-"nsp": 0.0,
-"cr": 1.58
-},
-{
-"s": 171.04,
-"e": 177.28,
-"text": " in Jaipur or a boat in Kerala, India earns foreign money. This counts as an export,",
-"lp": -0.099,
-"nsp": 0.0,
-"cr": 1.58
-},
-{
-"s": 177.54,
-"e": 182.48,
-"text": " just like selling software or rice abroad, even though nothing leaves the country.",
-"lp": -0.099,
-"nsp": 0.0,
-"cr": 1.58
-},
-{
-"s": 182.82,
-"e": 188.12,
-"text": " The tourist pays with dollars, pounds or euros, which are changed into rupees.",
-"lp": -0.164,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 188.52,
-"e": 192.24,
-"text": " That foreign money adds to what India earns from the world.",
-"lp": -0.164,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 193.14,
-"e": 200.66,
-"text": " The ministry says foreign exchange earnings from tourism were about 2,77,000 crore rupees in 2025.",
-"lp": -0.164,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 201.32,
-"e": 207.34,
-"text": " That is about $32 billion and about 6% less than the year before in rupee terms.",
-"lp": -0.164,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 207.72,
-"e": 211.72,
-"text": " In 2019, the earnings were about $31 billion.",
-"lp": -0.164,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 212.82,
-"e": 218.7,
-"text": " So, in dollars, India earned about the same as in 2019, even though fewer foreign tourists",
-"lp": -0.129,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 218.7,
-"e": 226.26,
-"text": " came. On average, each visitor spent more. When Indians travel abroad, the money flows",
-"lp": -0.129,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 226.26,
-"e": 232.66,
-"text": " the other way. Their hotel bills and tickets earn money for other countries. A family holiday",
-"lp": -0.129,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 232.66,
-"e": 239.0,
-"text": " in Dubai means rupees changed into dirhams and spent in another economy. Neither side",
-"lp": -0.129,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 239.0,
-"e": 246.1,
-"text": " is good or bad on its own. They are two sides of the same trade. Tourism inside India is",
-"lp": -0.1,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 246.1,
-"e": 252.66,
-"text": " also large. The government estimates that tourism as a whole was about 5% of India's",
-"lp": -0.1,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 252.66,
-"e": 259.76,
-"text": " economy in 2023-24. Most of that comes from Indians travelling within India, not from",
-"lp": -0.1,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 259.76,
-"e": 265.54,
-"text": " foreign visitors. Tourism also gives work to many people, from drivers and cooks to",
-"lp": -0.1,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 265.54,
-"e": 271.4,
-"text": " guides and hotel staff, often close to where they live. So a rising number of trips out",
-"lp": -0.071,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 271.4,
-"e": 277.62,
-"text": " is a sign that more Indians can afford to travel. And a slow number of visitors in is a chance",
-"lp": -0.071,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 277.62,
-"e": 284.02,
-"text": " that India has not fully used yet. Both pages of the passport tell you something about the economy.",
-"lp": -0.071,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 284.68,
-"e": 290.7,
-"text": " Let us put it together. About 91 lakh foreign tourists came to India in 2025,",
-"lp": -0.071,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 290.7,
-"e": 298.12,
-"text": " fewer than before the pandemic. Indians made about 3 crore 28 lakh trips abroad more than ever.",
-"lp": -0.119,
-"nsp": 0.0,
-"cr": 1.68
-},
-{
-"s": 298.6,
-"e": 305.36,
-"text": " That is more than 3 trips out for every foreign tourist. Foreign tourists earned India about 32",
-"lp": -0.119,
-"nsp": 0.0,
-"cr": 1.68
-},
-{
-"s": 305.36,
-"e": 312.64,
-"text": " billion dollars and that counts as an export. So here is one thing to take with you. Every foreign",
-"lp": -0.119,
-"nsp": 0.0,
-"cr": 1.68
-},
-{
-"s": 312.64,
-"e": 318.74,
-"text": " guest who stays in an Indian hotel is an export that never leaves the country. Watch the left page",
-"lp": -0.119,
-"nsp": 0.0,
-"cr": 1.68
-},
-{
-"s": 318.74,
-"e": 320.82,
-"text": " of the passport, not only the right one.",
-"lp": -0.459,
-"nsp": 0.0,
-"cr": 0.95
+"cr": 1.31
 }
 ],
 "words": [
@@ -432,19 +424,19 @@
 "w": "In",
 "s": 0.0,
 "e": 0.18,
-"p": 0.965
+"p": 0.959
 },
 {
 "w": "2025,",
 "s": 0.18,
-"e": 0.72,
-"p": 0.986
+"e": 0.74,
+"p": 0.989
 },
 {
 "w": "Indians",
 "s": 1.36,
 "e": 1.72,
-"p": 0.985
+"p": 0.986
 },
 {
 "w": "made",
@@ -456,55 +448,55 @@
 "w": "about",
 "s": 2.04,
 "e": 2.3,
-"p": 0.986
+"p": 0.987
 },
 {
 "w": "3",
 "s": 2.3,
 "e": 2.64,
-"p": 0.792
+"p": 0.784
 },
 {
 "w": "crore",
 "s": 2.64,
 "e": 3.14,
-"p": 0.851
+"p": 0.838
 },
 {
 "w": "28",
 "s": 3.14,
 "e": 3.34,
-"p": 0.939
+"p": 0.925
 },
 {
 "w": "lakh",
 "s": 3.34,
-"e": 3.78,
-"p": 0.981
+"e": 3.8,
+"p": 0.984
 },
 {
 "w": "trips",
-"s": 3.78,
-"e": 4.14,
-"p": 0.953
+"s": 3.8,
+"e": 4.12,
+"p": 0.942
 },
 {
 "w": "abroad.",
-"s": 4.14,
-"e": 4.6,
+"s": 4.12,
+"e": 4.58,
 "p": 0.998
 },
 {
 "w": "In",
-"s": 5.14,
+"s": 5.12,
 "e": 5.76,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "the",
 "s": 5.76,
 "e": 5.86,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "same",
@@ -528,31 +520,31 @@
 "w": "91",
 "s": 6.78,
 "e": 7.28,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "lakh",
 "s": 7.28,
 "e": 7.62,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "foreign",
 "s": 7.62,
 "e": 8.02,
-"p": 0.974
+"p": 0.965
 },
 {
 "w": "tourists",
 "s": 8.02,
 "e": 8.52,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "came",
 "s": 8.52,
 "e": 8.82,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "to",
@@ -568,7 +560,7 @@
 },
 {
 "w": "For",
-"s": 9.86,
+"s": 9.84,
 "e": 10.48,
 "p": 0.995
 },
@@ -582,19 +574,19 @@
 "w": "foreign",
 "s": 10.86,
 "e": 11.22,
-"p": 0.981
+"p": 0.982
 },
 {
 "w": "tourist",
 "s": 11.22,
 "e": 11.68,
-"p": 0.884
+"p": 0.866
 },
 {
 "w": "who",
 "s": 11.68,
 "e": 11.86,
-"p": 0.986
+"p": 0.988
 },
 {
 "w": "came",
@@ -610,9 +602,9 @@
 },
 {
 "w": "more",
-"s": 12.58,
+"s": 12.72,
 "e": 12.86,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "than",
@@ -624,7 +616,7 @@
 "w": "three",
 "s": 13.02,
 "e": 13.32,
-"p": 0.684
+"p": 0.689
 },
 {
 "w": "trips",
@@ -646,7 +638,7 @@
 },
 {
 "w": "So",
-"s": 14.54,
+"s": 14.46,
 "e": 15.1,
 "p": 0.995
 },
@@ -654,7 +646,7 @@
 "w": "what",
 "s": 15.1,
 "e": 15.34,
-"p": 0.841
+"p": 0.851
 },
 {
 "w": "does",
@@ -700,7 +692,7 @@
 },
 {
 "w": "Picture",
-"s": 18.16,
+"s": 18.14,
 "e": 18.78,
 "p": 0.993
 },
@@ -708,13 +700,13 @@
 "w": "an",
 "s": 18.78,
 "e": 19.06,
-"p": 0.98
+"p": 0.977
 },
 {
 "w": "open",
 "s": 19.06,
 "e": 19.36,
-"p": 0.987
+"p": 0.988
 },
 {
 "w": "passport",
@@ -726,13 +718,13 @@
 "w": "with",
 "s": 19.92,
 "e": 20.32,
-"p": 0.893
+"p": 0.918
 },
 {
 "w": "two",
 "s": 20.32,
 "e": 20.54,
-"p": 0.97
+"p": 0.974
 },
 {
 "w": "pages",
@@ -743,14 +735,14 @@
 {
 "w": "side",
 "s": 20.94,
-"e": 21.26,
-"p": 0.905
+"e": 21.28,
+"p": 0.91
 },
 {
 "w": "by",
-"s": 21.26,
+"s": 21.28,
 "e": 21.44,
-"p": 0.716
+"p": 0.757
 },
 {
 "w": "side.",
@@ -760,9 +752,9 @@
 },
 {
 "w": "On",
-"s": 22.24,
+"s": 22.32,
 "e": 22.74,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "the",
@@ -786,7 +778,7 @@
 "w": "are",
 "s": 23.48,
 "e": 23.68,
-"p": 0.952
+"p": 0.937
 },
 {
 "w": "the",
@@ -840,7 +832,7 @@
 "w": "who",
 "s": 26.26,
 "e": 26.48,
-"p": 0.976
+"p": 0.979
 },
 {
 "w": "arrives",
@@ -852,67 +844,67 @@
 "w": "in",
 "s": 26.78,
 "e": 26.96,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "India.",
 "s": 26.96,
-"e": 27.32,
+"e": 27.34,
 "p": 0.999
 },
 {
 "w": "On",
-"s": 27.32,
+"s": 27.34,
 "e": 28.38,
-"p": 0.439
+"p": 0.407
 },
 {
 "w": "the",
 "s": 28.38,
-"e": 28.52,
-"p": 0.998
+"e": 28.5,
+"p": 0.999
 },
 {
 "w": "right",
-"s": 28.52,
+"s": 28.5,
 "e": 28.74,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "page",
 "s": 28.74,
 "e": 29.1,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "are",
 "s": 29.1,
 "e": 29.34,
-"p": 0.988
+"p": 0.994
 },
 {
 "w": "the",
 "s": 29.34,
 "e": 29.48,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "exit",
 "s": 29.48,
 "e": 29.86,
-"p": 0.988
+"p": 0.991
 },
 {
 "w": "stamps,",
 "s": 29.86,
 "e": 30.24,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "one",
-"s": 30.62,
+"s": 30.48,
 "e": 30.76,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "for",
@@ -930,13 +922,13 @@
 "w": "trip",
 "s": 31.24,
 "e": 31.62,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "an",
 "s": 31.62,
 "e": 31.98,
-"p": 0.84
+"p": 0.874
 },
 {
 "w": "Indian",
@@ -947,54 +939,54 @@
 {
 "w": "takes",
 "s": 32.34,
-"e": 32.66,
-"p": 0.998
+"e": 32.64,
+"p": 0.999
 },
 {
 "w": "abroad.",
-"s": 32.66,
+"s": 32.64,
 "e": 33.1,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "For",
-"s": 33.97,
+"s": 33.98,
 "e": 34.32,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "years,",
 "s": 34.32,
-"e": 34.7,
-"p": 0.999
+"e": 34.72,
+"p": 1.0
 },
 {
 "w": "the",
 "s": 34.94,
 "e": 35.02,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "right",
 "s": 35.02,
-"e": 35.2,
-"p": 0.998
+"e": 35.22,
+"p": 0.999
 },
 {
 "w": "page",
-"s": 35.2,
+"s": 35.22,
 "e": 35.6,
 "p": 0.999
 },
 {
 "w": "has",
 "s": 35.6,
-"e": 35.78,
+"e": 35.8,
 "p": 0.999
 },
 {
 "w": "been",
-"s": 35.78,
+"s": 35.8,
 "e": 35.96,
 "p": 1.0
 },
@@ -1007,14 +999,14 @@
 {
 "w": "up",
 "s": 36.32,
-"e": 36.54,
-"p": 0.997
+"e": 36.56,
+"p": 0.998
 },
 {
 "w": "much",
-"s": 36.54,
+"s": 36.56,
 "e": 36.82,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "faster",
@@ -1026,23 +1018,23 @@
 "w": "than",
 "s": 37.36,
 "e": 37.54,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "the",
 "s": 37.54,
 "e": 37.68,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "left.",
 "s": 37.68,
-"e": 37.98,
-"p": 0.999
+"e": 37.96,
+"p": 1.0
 },
 {
 "w": "Every",
-"s": 38.56,
+"s": 38.58,
 "e": 39.26,
 "p": 0.998
 },
@@ -1050,7 +1042,7 @@
 "w": "entry",
 "s": 39.26,
 "e": 39.64,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "stamp",
@@ -1067,14 +1059,14 @@
 {
 "w": "money",
 "s": 40.44,
-"e": 40.78,
+"e": 40.8,
 "p": 1.0
 },
 {
 "w": "into",
-"s": 40.78,
+"s": 40.8,
 "e": 41.12,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "India.",
@@ -1084,25 +1076,25 @@
 },
 {
 "w": "Every",
-"s": 42.04,
-"e": 42.64,
+"s": 42.06,
+"e": 42.66,
 "p": 0.999
 },
 {
 "w": "exit",
-"s": 42.64,
+"s": 42.66,
 "e": 43.0,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "stamp",
 "s": 43.0,
-"e": 43.36,
+"e": 43.38,
 "p": 0.999
 },
 {
 "w": "usually",
-"s": 43.36,
+"s": 43.38,
 "e": 43.78,
 "p": 0.999
 },
@@ -1110,13 +1102,13 @@
 "w": "sends",
 "s": 43.78,
 "e": 44.22,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "some",
 "s": 44.22,
 "e": 44.46,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "money",
@@ -1128,13 +1120,13 @@
 "w": "out.",
 "s": 44.72,
 "e": 45.0,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "A",
-"s": 45.6,
+"s": 45.54,
 "e": 46.0,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "trip",
@@ -1152,7 +1144,7 @@
 "w": "a",
 "s": 46.56,
 "e": 46.74,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "border",
@@ -1164,13 +1156,13 @@
 "w": "is",
 "s": 47.1,
 "e": 47.4,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "a",
 "s": 47.4,
 "e": 47.52,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "kind",
@@ -1188,11 +1180,11 @@
 "w": "trade,",
 "s": 47.86,
 "e": 48.26,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "and",
-"s": 48.38,
+"s": 48.4,
 "e": 48.76,
 "p": 0.999
 },
@@ -1200,43 +1192,43 @@
 "w": "the",
 "s": 48.76,
 "e": 48.88,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "passport",
 "s": 48.88,
-"e": 49.24,
+"e": 49.26,
 "p": 0.999
 },
 {
 "w": "keeps",
-"s": 49.24,
+"s": 49.26,
 "e": 49.74,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "the",
 "s": 49.74,
 "e": 49.94,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "score.",
 "s": 49.94,
-"e": 50.22,
+"e": 50.24,
 "p": 0.999
 },
 {
 "w": "So,",
-"s": 50.82,
+"s": 50.84,
 "e": 51.38,
-"p": 0.986
+"p": 0.991
 },
 {
 "w": "three",
-"s": 51.7,
+"s": 51.68,
 "e": 51.82,
-"p": 0.856
+"p": 0.874
 },
 {
 "w": "questions.",
@@ -1248,13 +1240,13 @@
 "w": "Who",
 "s": 53.06,
 "e": 53.7,
-"p": 0.449
+"p": 0.473
 },
 {
 "w": "comes",
 "s": 53.7,
 "e": 54.02,
-"p": 0.937
+"p": 0.934
 },
 {
 "w": "to",
@@ -1265,44 +1257,44 @@
 {
 "w": "India,",
 "s": 54.18,
-"e": 54.54,
-"p": 0.997
+"e": 54.52,
+"p": 0.996
 },
 {
 "w": "who",
 "s": 54.72,
 "e": 54.92,
-"p": 0.986
+"p": 0.981
 },
 {
 "w": "goes",
 "s": 54.92,
 "e": 55.24,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "out,",
 "s": 55.24,
 "e": 55.6,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "and",
 "s": 55.7,
-"e": 55.94,
-"p": 0.992
+"e": 55.96,
+"p": 0.989
 },
 {
 "w": "what",
-"s": 55.94,
+"s": 55.96,
 "e": 56.16,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "does",
 "s": 56.16,
 "e": 56.34,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "tourism",
@@ -1314,31 +1306,31 @@
 "w": "earn",
 "s": 56.82,
 "e": 57.18,
-"p": 0.985
+"p": 0.976
 },
 {
 "w": "the",
 "s": 57.18,
 "e": 57.34,
-"p": 0.988
+"p": 0.985
 },
 {
 "w": "country?",
 "s": 57.34,
 "e": 57.7,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "First,",
-"s": 58.58,
-"e": 59.22,
-"p": 0.964
+"s": 58.6,
+"e": 59.24,
+"p": 0.962
 },
 {
 "w": "who",
 "s": 59.46,
 "e": 59.54,
-"p": 0.976
+"p": 0.975
 },
 {
 "w": "comes",
@@ -1355,74 +1347,74 @@
 {
 "w": "India?",
 "s": 59.98,
-"e": 60.34,
+"e": 60.32,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 61.12,
-"e": 61.76,
-"p": 0.981
+"s": 61.14,
+"e": 61.78,
+"p": 0.978
 },
 {
 "w": "Ministry",
-"s": 61.76,
+"s": 61.78,
 "e": 62.1,
-"p": 0.938
+"p": 0.933
 },
 {
 "w": "of",
 "s": 62.1,
 "e": 62.28,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "Tourism",
 "s": 62.28,
 "e": 62.78,
-"p": 0.956
+"p": 0.95
 },
 {
 "w": "says",
 "s": 62.78,
 "e": 63.06,
-"p": 0.991
+"p": 0.99
 },
 {
 "w": "about",
 "s": 63.06,
 "e": 63.36,
-"p": 0.966
+"p": 0.965
 },
 {
 "w": "91",
 "s": 63.36,
 "e": 63.92,
-"p": 0.969
+"p": 0.963
 },
 {
 "w": ",50",
 "s": 63.92,
 "e": 64.9,
-"p": 0.838
+"p": 0.804
 },
 {
 "w": ",000",
 "s": 64.9,
 "e": 65.46,
-"p": 0.98
+"p": 0.981
 },
 {
 "w": "foreign",
 "s": 65.46,
 "e": 65.74,
-"p": 0.974
+"p": 0.969
 },
 {
 "w": "tourists",
 "s": 65.74,
 "e": 66.24,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "arrived",
@@ -1434,31 +1426,31 @@
 "w": "in",
 "s": 66.64,
 "e": 66.84,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "India",
 "s": 66.84,
 "e": 67.2,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "in",
 "s": 67.2,
 "e": 67.48,
-"p": 0.991
+"p": 0.983
 },
 {
 "w": "2025.",
 "s": 67.48,
 "e": 68.12,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "That",
 "s": 68.94,
 "e": 69.58,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "was",
@@ -1470,19 +1462,19 @@
 "w": "about",
 "s": 69.76,
 "e": 70.04,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "8",
 "s": 70.04,
 "e": 70.38,
-"p": 0.983
+"p": 0.976
 },
 {
 "w": "%",
 "s": 70.38,
 "e": 70.68,
-"p": 0.974
+"p": 0.961
 },
 {
 "w": "fewer",
@@ -1494,7 +1486,7 @@
 "w": "than",
 "s": 71.16,
 "e": 71.46,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "in",
@@ -1506,49 +1498,49 @@
 "w": "2024,",
 "s": 71.62,
 "e": 72.48,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "when",
 "s": 72.5,
 "e": 73.2,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "about",
 "s": 73.2,
 "e": 73.4,
-"p": 0.977
+"p": 0.966
 },
 {
 "w": "99",
 "s": 73.4,
-"e": 73.88,
+"e": 73.9,
 "p": 0.992
 },
 {
 "w": ",50",
-"s": 73.88,
+"s": 73.9,
 "e": 74.7,
-"p": 0.991
+"p": 0.986
 },
 {
 "w": ",000",
 "s": 74.7,
-"e": 75.14,
-"p": 0.994
+"e": 75.16,
+"p": 0.989
 },
 {
 "w": "came.",
-"s": 75.14,
+"s": 75.16,
 "e": 75.4,
-"p": 0.979
+"p": 0.967
 },
 {
 "w": "It",
-"s": 76.04,
+"s": 76.06,
 "e": 76.44,
-"p": 0.891
+"p": 0.88
 },
 {
 "w": "was",
@@ -1566,31 +1558,31 @@
 "w": "below",
 "s": 77.06,
 "e": 77.42,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "2019,",
 "s": 77.42,
-"e": 78.24,
-"p": 0.988
+"e": 78.22,
+"p": 0.987
 },
 {
 "w": "before",
 "s": 78.24,
 "e": 78.9,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "the",
 "s": 78.9,
 "e": 79.08,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "pandemic,",
 "s": 79.08,
 "e": 79.48,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "when",
@@ -1608,53 +1600,53 @@
 "w": "welcomed",
 "s": 80.6,
 "e": 81.1,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "about",
 "s": 81.1,
-"e": 81.42,
-"p": 0.974
+"e": 81.4,
+"p": 0.969
 },
 {
 "w": "1",
-"s": 81.42,
+"s": 81.4,
 "e": 81.84,
-"p": 0.851
+"p": 0.84
 },
 {
 "w": "crore",
 "s": 81.84,
 "e": 82.34,
-"p": 0.819
+"p": 0.83
 },
 {
 "w": "9",
 "s": 82.34,
 "e": 82.48,
-"p": 0.972
+"p": 0.967
 },
 {
 "w": "lakh",
 "s": 82.48,
 "e": 82.8,
-"p": 0.979
+"p": 0.977
 },
 {
 "w": "foreign",
 "s": 82.8,
 "e": 83.24,
-"p": 0.976
+"p": 0.972
 },
 {
 "w": "tourists.",
 "s": 83.24,
 "e": 83.76,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "In",
-"s": 84.1,
+"s": 84.12,
 "e": 84.88,
 "p": 0.989
 },
@@ -1662,7 +1654,7 @@
 "w": "2022,",
 "s": 84.88,
 "e": 85.52,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "only",
@@ -1674,13 +1666,13 @@
 "w": "about",
 "s": 86.38,
 "e": 86.62,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "64",
 "s": 86.62,
 "e": 87.16,
-"p": 0.99
+"p": 0.992
 },
 {
 "w": "lakh",
@@ -1692,17 +1684,17 @@
 "w": "came",
 "s": 87.58,
 "e": 88.0,
-"p": 0.965
+"p": 0.955
 },
 {
 "w": "as",
 "s": 88.0,
-"e": 88.42,
-"p": 0.699
+"e": 88.44,
+"p": 0.643
 },
 {
 "w": "travel",
-"s": 88.42,
+"s": 88.44,
 "e": 88.82,
 "p": 0.995
 },
@@ -1710,13 +1702,13 @@
 "w": "was",
 "s": 88.82,
 "e": 89.06,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "still",
 "s": 89.06,
 "e": 89.28,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "recovering.",
@@ -1734,73 +1726,73 @@
 "w": "United",
 "s": 90.92,
 "e": 91.22,
-"p": 0.937
+"p": 0.933
 },
 {
 "w": "States",
 "s": 91.22,
 "e": 91.72,
-"p": 0.991
+"p": 0.99
 },
 {
 "w": "sent",
 "s": 91.72,
 "e": 92.04,
-"p": 0.991
+"p": 0.99
 },
 {
 "w": "the",
 "s": 92.04,
-"e": 92.26,
-"p": 0.975
+"e": 92.24,
+"p": 0.976
 },
 {
 "w": "most",
-"s": 92.26,
-"e": 92.66,
+"s": 92.24,
+"e": 92.68,
 "p": 0.998
 },
 {
 "w": "about",
-"s": 92.66,
+"s": 92.68,
 "e": 93.0,
-"p": 0.799
+"p": 0.811
 },
 {
 "w": "1",
 "s": 93.0,
 "e": 93.38,
-"p": 0.697
+"p": 0.747
 },
 {
 "w": "in",
 "s": 93.38,
 "e": 93.64,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "5",
 "s": 93.64,
 "e": 94.08,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "of",
 "s": 94.08,
 "e": 94.4,
-"p": 0.991
+"p": 0.988
 },
 {
 "w": "all",
 "s": 94.4,
-"e": 94.72,
-"p": 0.993
+"e": 94.76,
+"p": 0.994
 },
 {
 "w": "foreign",
-"s": 94.72,
+"s": 94.76,
 "e": 95.16,
-"p": 0.986
+"p": 0.985
 },
 {
 "w": "tourists.",
@@ -1810,13 +1802,13 @@
 },
 {
 "w": "Next",
-"s": 96.3,
-"e": 97.0,
-"p": 0.991
+"s": 96.26,
+"e": 97.02,
+"p": 0.99
 },
 {
 "w": "came",
-"s": 97.0,
+"s": 97.02,
 "e": 97.28,
 "p": 0.958
 },
@@ -1830,13 +1822,13 @@
 "w": "United",
 "s": 97.46,
 "e": 97.82,
-"p": 0.962
+"p": 0.96
 },
 {
 "w": "Kingdom,",
 "s": 97.82,
 "e": 98.3,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "Australia,",
@@ -1846,79 +1838,79 @@
 },
 {
 "w": "Canada",
-"s": 99.14,
-"e": 99.8,
-"p": 0.192
+"s": 99.5,
+"e": 99.84,
+"p": 0.998
 },
 {
 "w": "and",
-"s": 99.8,
-"e": 100.36,
-"p": 0.584
+"s": 99.84,
+"e": 100.34,
+"p": 0.697
 },
 {
 "w": "Bangladesh.",
-"s": 100.36,
-"e": 100.82,
-"p": 0.998
+"s": 100.34,
+"e": 100.84,
+"p": 0.988
 },
 {
 "w": "Many",
-"s": 101.66,
+"s": 101.62,
 "e": 102.26,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "of",
 "s": 102.26,
 "e": 102.4,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "these",
 "s": 102.4,
-"e": 102.62,
-"p": 0.995
+"e": 102.64,
+"p": 0.994
 },
 {
 "w": "visitors",
-"s": 102.62,
+"s": 102.64,
 "e": 103.1,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "have",
 "s": 103.1,
-"e": 103.5,
+"e": 103.52,
 "p": 0.998
 },
 {
 "w": "Indian",
-"s": 103.5,
+"s": 103.52,
 "e": 103.9,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "roots",
 "s": 103.9,
 "e": 104.4,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "and",
 "s": 104.4,
 "e": 104.88,
-"p": 0.946
+"p": 0.929
 },
 {
 "w": "come",
 "s": 104.88,
-"e": 105.1,
+"e": 105.12,
 "p": 0.997
 },
 {
 "w": "to",
-"s": 105.1,
+"s": 105.12,
 "e": 105.3,
 "p": 0.998
 },
@@ -1932,23 +1924,23 @@
 "w": "family",
 "s": 105.48,
 "e": 105.96,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "as",
 "s": 105.96,
 "e": 106.34,
-"p": 0.982
+"p": 0.978
 },
 {
 "w": "well",
 "s": 106.34,
-"e": 106.54,
+"e": 106.56,
 "p": 0.999
 },
 {
 "w": "as",
-"s": 106.54,
+"s": 106.56,
 "e": 106.7,
 "p": 0.999
 },
@@ -1960,31 +1952,31 @@
 },
 {
 "w": "Second,",
-"s": 107.96,
+"s": 107.92,
 "e": 108.56,
-"p": 0.922
+"p": 0.892
 },
 {
 "w": "who",
 "s": 108.8,
 "e": 108.92,
-"p": 0.975
+"p": 0.987
 },
 {
 "w": "goes",
 "s": 108.92,
-"e": 109.14,
+"e": 109.16,
 "p": 0.998
 },
 {
 "w": "out?",
-"s": 109.14,
-"e": 109.46,
+"s": 109.16,
+"e": 109.44,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 110.1,
+"s": 110.14,
 "e": 110.64,
 "p": 0.996
 },
@@ -1992,65 +1984,65 @@
 "w": "ministry",
 "s": 110.64,
 "e": 111.0,
-"p": 0.594
+"p": 0.647
 },
 {
 "w": "says",
 "s": 111.0,
-"e": 111.38,
-"p": 0.998
+"e": 111.4,
+"p": 0.999
 },
 {
 "w": "Indians",
-"s": 111.38,
+"s": 111.4,
 "e": 111.9,
-"p": 0.986
+"p": 0.994
 },
 {
 "w": "made",
 "s": 111.9,
 "e": 112.26,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "about",
 "s": 112.26,
 "e": 112.52,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "3",
 "s": 112.52,
 "e": 112.84,
-"p": 0.841
+"p": 0.87
 },
 {
 "w": "crore",
 "s": 112.84,
 "e": 113.34,
-"p": 0.892
+"p": 0.859
 },
 {
 "w": "28",
 "s": 113.34,
-"e": 113.6,
-"p": 0.965
+"e": 113.62,
+"p": 0.976
 },
 {
 "w": "lakh",
-"s": 113.6,
-"e": 114.04,
+"s": 113.62,
+"e": 114.06,
 "p": 0.987
 },
 {
 "w": "trips",
-"s": 114.04,
-"e": 114.4,
+"s": 114.06,
+"e": 114.44,
 "p": 0.985
 },
 {
 "w": "abroad",
-"s": 114.4,
+"s": 114.44,
 "e": 114.88,
 "p": 1.0
 },
@@ -2063,8 +2055,8 @@
 {
 "w": "2025.",
 "s": 115.26,
-"e": 115.94,
-"p": 0.989
+"e": 115.96,
+"p": 0.992
 },
 {
 "w": "That",
@@ -2082,19 +2074,19 @@
 "w": "about",
 "s": 117.64,
 "e": 117.92,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "6",
 "s": 117.92,
 "e": 118.26,
-"p": 0.987
+"p": 0.992
 },
 {
 "w": "%",
 "s": 118.26,
 "e": 118.42,
-"p": 0.952
+"p": 0.97
 },
 {
 "w": "more",
@@ -2118,19 +2110,19 @@
 "w": "year",
 "s": 119.36,
 "e": 119.56,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "before",
 "s": 119.56,
-"e": 119.98,
+"e": 120.0,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 119.98,
+"s": 120.0,
 "e": 120.6,
-"p": 0.783
+"p": 0.643
 },
 {
 "w": "far",
@@ -2148,55 +2140,61 @@
 "w": "the",
 "s": 121.36,
 "e": 121.6,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "2",
 "s": 121.6,
 "e": 121.82,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "crore",
 "s": 121.82,
 "e": 122.3,
-"p": 0.99
+"p": 0.992
 },
 {
 "w": "69",
 "s": 122.3,
-"e": 122.6,
-"p": 0.999
+"e": 122.7,
+"p": 1.0
+},
+{
+"w": "59",
+"s": 122.7,
+"e": 122.88,
+"p": 0.007
 },
 {
 "w": "lakh",
-"s": 122.6,
-"e": 123.1,
-"p": 0.998
+"s": 122.88,
+"e": 123.12,
+"p": 0.86
 },
 {
 "w": "trips",
-"s": 123.1,
-"e": 123.48,
-"p": 0.997
+"s": 123.12,
+"e": 123.52,
+"p": 0.957
 },
 {
 "w": "of",
-"s": 123.48,
+"s": 123.52,
 "e": 123.8,
-"p": 0.998
+"p": 0.932
 },
 {
 "w": "2019.",
 "s": 123.8,
-"e": 124.44,
-"p": 0.681
+"e": 124.42,
+"p": 0.993
 },
 {
 "w": "These",
-"s": 125.16,
+"s": 125.14,
 "e": 125.82,
-"p": 0.988
+"p": 0.984
 },
 {
 "w": "are",
@@ -2208,31 +2206,31 @@
 "w": "departures,",
 "s": 125.96,
 "e": 126.68,
-"p": 0.982
+"p": 0.983
 },
 {
 "w": "not",
 "s": 126.86,
-"e": 127.14,
-"p": 0.997
+"e": 127.12,
+"p": 0.999
 },
 {
 "w": "only",
-"s": 127.14,
+"s": 127.12,
 "e": 127.42,
 "p": 0.997
 },
 {
 "w": "holidays.",
 "s": 127.42,
-"e": 127.96,
+"e": 127.94,
 "p": 0.99
 },
 {
 "w": "They",
-"s": 128.34,
+"s": 128.36,
 "e": 129.02,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "include",
@@ -2250,7 +2248,7 @@
 "w": "going",
 "s": 129.74,
 "e": 130.04,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "abroad",
@@ -2268,17 +2266,17 @@
 "w": "work,",
 "s": 130.68,
 "e": 131.12,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "study,",
-"s": 131.24,
-"e": 131.6,
+"s": 131.26,
+"e": 131.58,
 "p": 0.997
 },
 {
 "w": "business",
-"s": 131.82,
+"s": 131.8,
 "e": 132.12,
 "p": 0.999
 },
@@ -2286,7 +2284,7 @@
 "w": "and",
 "s": 132.12,
 "e": 132.4,
-"p": 0.89
+"p": 0.881
 },
 {
 "w": "pilgrimage.",
@@ -2298,13 +2296,13 @@
 "w": "They",
 "s": 133.5,
 "e": 134.18,
-"p": 0.987
+"p": 0.985
 },
 {
 "w": "are",
 "s": 134.18,
 "e": 134.3,
-"p": 0.989
+"p": 0.988
 },
 {
 "w": "counted",
@@ -2316,19 +2314,19 @@
 "w": "one",
 "s": 134.66,
 "e": 135.0,
-"p": 0.906
+"p": 0.895
 },
 {
 "w": "for",
 "s": 135.0,
 "e": 135.22,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "each",
 "s": 135.22,
 "e": 135.5,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "trip,",
@@ -2338,19 +2336,19 @@
 },
 {
 "w": "so",
-"s": 136.0,
+"s": 136.02,
 "e": 136.24,
 "p": 0.998
 },
 {
 "w": "a",
 "s": 136.24,
-"e": 136.38,
+"e": 136.4,
 "p": 0.987
 },
 {
 "w": "person",
-"s": 136.38,
+"s": 136.4,
 "e": 136.7,
 "p": 0.999
 },
@@ -2358,13 +2356,13 @@
 "w": "who",
 "s": 136.7,
 "e": 136.88,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "travels",
 "s": 136.88,
 "e": 137.28,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "twice",
@@ -2376,13 +2374,13 @@
 "w": "in",
 "s": 137.64,
 "e": 137.9,
-"p": 0.988
+"p": 0.985
 },
 {
 "w": "a",
 "s": 137.9,
 "e": 138.0,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "year",
@@ -2393,12 +2391,12 @@
 {
 "w": "is",
 "s": 138.32,
-"e": 138.78,
-"p": 0.929
+"e": 138.8,
+"p": 0.925
 },
 {
 "w": "counted",
-"s": 138.78,
+"s": 138.8,
 "e": 139.18,
 "p": 0.999
 },
@@ -2410,21 +2408,21 @@
 },
 {
 "w": "The",
-"s": 140.16,
+"s": 140.0,
 "e": 140.68,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "top",
 "s": 140.68,
-"e": 140.9,
-"p": 0.999
+"e": 140.92,
+"p": 0.998
 },
 {
 "w": "destination",
-"s": 140.9,
+"s": 140.92,
 "e": 141.4,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "was",
@@ -2436,17 +2434,17 @@
 "w": "the",
 "s": 141.9,
 "e": 142.06,
-"p": 0.991
+"p": 0.989
 },
 {
 "w": "United",
 "s": 142.06,
-"e": 142.44,
-"p": 0.989
+"e": 142.42,
+"p": 0.983
 },
 {
 "w": "Arab",
-"s": 142.44,
+"s": 142.42,
 "e": 142.82,
 "p": 0.999
 },
@@ -2454,7 +2452,7 @@
 "w": "Emirates,",
 "s": 142.82,
 "e": 143.48,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "with",
@@ -2472,19 +2470,19 @@
 "w": "one",
 "s": 144.08,
 "e": 144.44,
-"p": 0.733
+"p": 0.674
 },
 {
 "w": "in",
 "s": 144.44,
 "e": 144.7,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "four",
 "s": 144.7,
 "e": 145.04,
-"p": 0.97
+"p": 0.972
 },
 {
 "w": "trips.",
@@ -2496,17 +2494,17 @@
 "w": "Saudi",
 "s": 146.1,
 "e": 146.78,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "Arabia,",
 "s": 146.78,
-"e": 147.3,
-"p": 0.999
+"e": 147.28,
+"p": 0.998
 },
 {
 "w": "Thailand,",
-"s": 147.6,
+"s": 147.58,
 "e": 147.96,
 "p": 0.999
 },
@@ -2514,211 +2512,211 @@
 "w": "the",
 "s": 148.32,
 "e": 148.38,
-"p": 0.98
+"p": 0.977
 },
 {
 "w": "United",
 "s": 148.38,
-"e": 148.72,
-"p": 0.977
+"e": 148.7,
+"p": 0.972
 },
 {
 "w": "States",
-"s": 148.72,
-"e": 149.14,
+"s": 148.7,
+"e": 149.16,
 "p": 0.997
 },
 {
 "w": "and",
-"s": 149.14,
-"e": 149.44,
-"p": 0.952
+"s": 149.16,
+"e": 149.46,
+"p": 0.934
 },
 {
 "w": "Singapore",
-"s": 149.44,
+"s": 149.46,
 "e": 149.92,
 "p": 0.999
 },
 {
 "w": "came",
 "s": 149.92,
-"e": 150.38,
-"p": 0.942
+"e": 150.34,
+"p": 0.118
 },
 {
 "w": "next.",
-"s": 150.38,
+"s": 150.34,
 "e": 150.74,
-"p": 0.998
+"p": 0.988
 },
 {
 "w": "So",
-"s": 151.12,
+"s": 151.28,
 "e": 151.8,
-"p": 0.986
+"p": 0.979
 },
 {
 "w": "the",
 "s": 151.8,
 "e": 151.96,
-"p": 0.77
+"p": 0.821
 },
 {
 "w": "right",
 "s": 151.96,
 "e": 152.22,
-"p": 0.996
+"p": 0.993
 },
 {
 "w": "page",
 "s": 152.22,
 "e": 152.54,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "of",
 "s": 152.54,
 "e": 152.7,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "the",
 "s": 152.7,
 "e": 152.82,
-"p": 0.996
+"p": 0.991
 },
 {
 "w": "passport",
 "s": 152.82,
-"e": 153.28,
-"p": 0.903
+"e": 153.24,
+"p": 0.988
 },
 {
 "w": "keeps",
-"s": 153.28,
-"e": 153.68,
-"p": 0.986
+"s": 153.24,
+"e": 153.66,
+"p": 0.997
 },
 {
 "w": "growing,",
-"s": 153.68,
+"s": 153.66,
 "e": 154.08,
 "p": 0.998
 },
 {
 "w": "while",
-"s": 154.36,
-"e": 154.62,
-"p": 0.998
+"s": 154.38,
+"e": 154.6,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 154.62,
+"s": 154.6,
 "e": 154.76,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "left",
 "s": 154.76,
-"e": 155.02,
-"p": 0.98
+"e": 155.0,
+"p": 0.997
 },
 {
 "w": "page",
-"s": 155.02,
-"e": 155.36,
-"p": 0.983
+"s": 155.0,
+"e": 155.38,
+"p": 0.961
 },
 {
 "w": "has",
-"s": 155.36,
+"s": 155.38,
 "e": 155.58,
-"p": 0.988
+"p": 0.994
 },
 {
 "w": "not",
 "s": 155.58,
 "e": 155.78,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "yet",
 "s": 155.78,
-"e": 156.02,
-"p": 0.998
+"e": 156.04,
+"p": 0.999
 },
 {
 "w": "climbed",
-"s": 156.02,
+"s": 156.04,
 "e": 156.42,
-"p": 0.991
+"p": 0.994
 },
 {
 "w": "back",
 "s": 156.42,
 "e": 156.7,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "to",
 "s": 156.7,
 "e": 156.94,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "where",
 "s": 156.94,
 "e": 157.16,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "it",
 "s": 157.16,
 "e": 157.32,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "was",
 "s": 157.32,
-"e": 157.56,
+"e": 157.54,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 157.56,
+"s": 157.54,
 "e": 157.74,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "2019.",
 "s": 157.74,
 "e": 158.44,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "In",
 "s": 159.2,
 "e": 159.8,
-"p": 0.992
+"p": 0.996
 },
 {
 "w": "2025,",
 "s": 159.8,
-"e": 160.38,
-"p": 0.99
+"e": 160.4,
+"p": 0.995
 },
 {
 "w": "the",
 "s": 161.02,
 "e": 161.22,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "right",
 "s": 161.22,
 "e": 161.44,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "page",
@@ -2730,133 +2728,133 @@
 "w": "had",
 "s": 161.78,
 "e": 162.0,
-"p": 0.991
+"p": 0.995
 },
 {
 "w": "about",
 "s": 162.0,
-"e": 162.26,
-"p": 0.992
+"e": 162.24,
+"p": 0.995
 },
 {
 "w": "2",
-"s": 162.26,
+"s": 162.24,
 "e": 162.54,
-"p": 0.746
+"p": 0.76
 },
 {
 "w": "crore",
 "s": 162.54,
-"e": 163.02,
-"p": 0.788
+"e": 163.0,
+"p": 0.816
 },
 {
 "w": "36",
-"s": 163.02,
-"e": 163.42,
-"p": 0.936
+"s": 163.0,
+"e": 163.44,
+"p": 0.946
 },
 {
 "w": "lakh",
-"s": 163.42,
+"s": 163.44,
 "e": 163.84,
-"p": 0.969
+"p": 0.984
 },
 {
 "w": "more",
 "s": 163.84,
 "e": 164.18,
-"p": 0.981
+"p": 0.988
 },
 {
 "w": "stamps",
 "s": 164.18,
-"e": 164.42,
-"p": 0.994
+"e": 164.44,
+"p": 0.996
 },
 {
 "w": "than",
-"s": 164.42,
+"s": 164.44,
 "e": 164.72,
-"p": 0.992
+"p": 0.997
 },
 {
 "w": "the",
 "s": 164.72,
 "e": 164.88,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "left.",
 "s": 164.88,
 "e": 165.14,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "Third,",
 "s": 165.76,
 "e": 166.36,
-"p": 0.956
+"p": 0.96
 },
 {
 "w": "what",
 "s": 166.58,
-"e": 166.7,
-"p": 0.941
+"e": 166.72,
+"p": 0.957
 },
 {
 "w": "tourism",
-"s": 166.7,
+"s": 166.72,
 "e": 167.16,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "earns",
 "s": 167.16,
-"e": 167.58,
-"p": 0.998
+"e": 167.56,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 167.58,
+"s": 167.56,
 "e": 167.74,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "country?",
 "s": 167.74,
 "e": 168.1,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "When",
-"s": 168.62,
+"s": 168.74,
 "e": 169.22,
 "p": 0.986
 },
 {
 "w": "a",
 "s": 169.22,
-"e": 169.34,
-"p": 0.995
+"e": 169.32,
+"p": 0.998
 },
 {
 "w": "foreign",
-"s": 169.34,
+"s": 169.32,
 "e": 169.64,
-"p": 0.997
+"p": 0.994
 },
 {
 "w": "tourist",
 "s": 169.64,
-"e": 170.06,
-"p": 0.982
+"e": 170.08,
+"p": 0.99
 },
 {
 "w": "pays",
-"s": 170.06,
+"s": 170.08,
 "e": 170.38,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "for",
@@ -2868,17 +2866,17 @@
 "w": "a",
 "s": 170.6,
 "e": 170.74,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "hotel",
 "s": 170.74,
-"e": 171.04,
-"p": 0.998
+"e": 171.02,
+"p": 0.999
 },
 {
 "w": "in",
-"s": 171.04,
+"s": 171.02,
 "e": 171.24,
 "p": 0.998
 },
@@ -2892,37 +2890,37 @@
 "w": "or",
 "s": 171.74,
 "e": 172.02,
-"p": 0.671
+"p": 0.655
 },
 {
 "w": "a",
 "s": 172.02,
-"e": 172.2,
+"e": 172.18,
 "p": 0.997
 },
 {
 "w": "boat",
-"s": 172.2,
-"e": 172.48,
+"s": 172.18,
+"e": 172.46,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 172.48,
-"e": 172.62,
+"s": 172.46,
+"e": 172.64,
 "p": 0.999
 },
 {
 "w": "Kerala,",
-"s": 172.62,
+"s": 172.64,
 "e": 173.16,
 "p": 0.997
 },
 {
 "w": "India",
-"s": 173.44,
+"s": 173.46,
 "e": 173.76,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "earns",
@@ -2944,19 +2942,19 @@
 },
 {
 "w": "This",
-"s": 175.28,
+"s": 175.44,
 "e": 175.88,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "counts",
 "s": 175.88,
-"e": 176.26,
-"p": 0.998
+"e": 176.24,
+"p": 0.997
 },
 {
 "w": "as",
-"s": 176.26,
+"s": 176.24,
 "e": 176.54,
 "p": 1.0
 },
@@ -2964,19 +2962,19 @@
 "w": "an",
 "s": 176.54,
 "e": 176.7,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "export,",
 "s": 176.7,
-"e": 177.28,
+"e": 177.26,
 "p": 0.994
 },
 {
 "w": "just",
 "s": 177.54,
 "e": 177.92,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "like",
@@ -2987,30 +2985,30 @@
 {
 "w": "selling",
 "s": 178.18,
-"e": 178.52,
+"e": 178.54,
 "p": 0.999
 },
 {
 "w": "software",
-"s": 178.52,
-"e": 179.16,
-"p": 0.997
+"s": 178.54,
+"e": 179.18,
+"p": 0.926
 },
 {
 "w": "or",
-"s": 179.16,
-"e": 179.5,
-"p": 0.996
+"s": 179.18,
+"e": 179.52,
+"p": 0.992
 },
 {
 "w": "rice",
-"s": 179.5,
-"e": 179.82,
-"p": 0.996
+"s": 179.52,
+"e": 179.84,
+"p": 0.997
 },
 {
 "w": "abroad,",
-"s": 179.82,
+"s": 179.84,
 "e": 180.3,
 "p": 0.999
 },
@@ -3018,7 +3016,7 @@
 "w": "even",
 "s": 180.56,
 "e": 180.94,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "though",
@@ -3030,157 +3028,157 @@
 "w": "nothing",
 "s": 181.18,
 "e": 181.58,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "leaves",
 "s": 181.58,
-"e": 181.96,
-"p": 0.998
+"e": 181.98,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 181.96,
+"s": 181.98,
 "e": 182.12,
 "p": 0.999
 },
 {
 "w": "country.",
 "s": 182.12,
-"e": 182.48,
+"e": 182.5,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 182.82,
+"s": 182.8,
 "e": 183.56,
-"p": 0.981
+"p": 0.995
 },
 {
 "w": "tourist",
 "s": 183.56,
 "e": 183.94,
-"p": 0.988
+"p": 0.977
 },
 {
 "w": "pays",
 "s": 183.94,
 "e": 184.24,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "with",
 "s": 184.24,
 "e": 184.5,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "dollars,",
 "s": 184.5,
 "e": 184.96,
-"p": 0.988
+"p": 0.972
 },
 {
 "w": "pounds",
 "s": 185.32,
 "e": 185.8,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "or",
 "s": 185.8,
 "e": 186.08,
-"p": 0.924
+"p": 0.887
 },
 {
 "w": "euros,",
 "s": 186.08,
 "e": 186.54,
-"p": 0.981
+"p": 0.938
 },
 {
 "w": "which",
 "s": 186.8,
 "e": 186.9,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "are",
 "s": 186.9,
 "e": 187.04,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "changed",
 "s": 187.04,
 "e": 187.44,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "into",
 "s": 187.44,
 "e": 187.76,
-"p": 1.0
+"p": 0.995
 },
 {
 "w": "rupees.",
 "s": 187.76,
-"e": 188.12,
-"p": 0.999
+"e": 188.1,
+"p": 0.997
 },
 {
 "w": "That",
-"s": 188.52,
+"s": 188.84,
 "e": 189.24,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "foreign",
 "s": 189.24,
-"e": 189.56,
-"p": 1.0
+"e": 189.58,
+"p": 0.999
 },
 {
 "w": "money",
-"s": 189.56,
-"e": 189.86,
-"p": 1.0
+"s": 189.58,
+"e": 189.88,
+"p": 0.999
 },
 {
 "w": "adds",
-"s": 189.86,
+"s": 189.88,
 "e": 190.28,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "to",
 "s": 190.28,
 "e": 190.52,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "what",
 "s": 190.52,
-"e": 190.72,
-"p": 1.0
+"e": 190.74,
+"p": 0.999
 },
 {
 "w": "India",
-"s": 190.72,
+"s": 190.74,
 "e": 191.14,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "earns",
 "s": 191.14,
-"e": 191.58,
-"p": 1.0
+"e": 191.6,
+"p": 0.999
 },
 {
 "w": "from",
-"s": 191.58,
+"s": 191.6,
 "e": 191.8,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
@@ -3192,163 +3190,163 @@
 "w": "world.",
 "s": 191.94,
 "e": 192.24,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "The",
-"s": 192.88,
+"s": 192.5,
 "e": 193.24,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "ministry",
 "s": 193.24,
 "e": 193.62,
-"p": 0.849
+"p": 0.766
 },
 {
 "w": "says",
 "s": 193.62,
 "e": 193.98,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "foreign",
 "s": 193.98,
 "e": 194.36,
-"p": 0.995
+"p": 0.988
 },
 {
 "w": "exchange",
 "s": 194.36,
-"e": 194.78,
-"p": 0.997
+"e": 194.86,
+"p": 0.995
 },
 {
 "w": "earnings",
-"s": 194.78,
-"e": 195.3,
-"p": 1.0
+"s": 194.86,
+"e": 195.32,
+"p": 0.999
 },
 {
 "w": "from",
-"s": 195.3,
+"s": 195.32,
 "e": 195.62,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "tourism",
 "s": 195.62,
-"e": 196.14,
-"p": 1.0
+"e": 196.16,
+"p": 0.998
 },
 {
 "w": "were",
-"s": 196.14,
+"s": 196.16,
 "e": 196.6,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "about",
 "s": 196.6,
 "e": 196.92,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "2",
 "s": 196.92,
 "e": 197.22,
-"p": 0.77
+"p": 0.708
 },
 {
 "w": ",77",
 "s": 197.22,
-"e": 198.12,
-"p": 0.983
+"e": 198.1,
+"p": 0.974
 },
 {
 "w": ",000",
-"s": 198.12,
+"s": 198.1,
 "e": 198.88,
-"p": 0.983
+"p": 0.961
 },
 {
 "w": "crore",
 "s": 198.88,
 "e": 199.3,
-"p": 0.98
+"p": 0.97
 },
 {
 "w": "rupees",
 "s": 199.3,
-"e": 199.6,
-"p": 0.99
+"e": 199.62,
+"p": 0.984
 },
 {
 "w": "in",
-"s": 199.6,
+"s": 199.62,
 "e": 199.94,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "2025.",
 "s": 199.94,
 "e": 200.66,
-"p": 0.993
+"p": 0.98
 },
 {
 "w": "That",
-"s": 201.32,
+"s": 201.28,
 "e": 202.04,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "is",
 "s": 202.04,
 "e": 202.18,
-"p": 0.998
+"p": 0.988
 },
 {
 "w": "about",
 "s": 202.18,
 "e": 202.44,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "$32",
 "s": 202.44,
 "e": 202.96,
-"p": 0.788
+"p": 0.808
 },
 {
 "w": "billion",
 "s": 202.96,
 "e": 203.34,
-"p": 0.974
+"p": 0.95
 },
 {
 "w": "and",
 "s": 203.34,
 "e": 204.08,
-"p": 0.953
+"p": 0.905
 },
 {
 "w": "about",
 "s": 204.08,
 "e": 204.34,
-"p": 0.998
+"p": 0.992
 },
 {
 "w": "6",
 "s": 204.34,
 "e": 204.72,
-"p": 0.999
+"p": 0.993
 },
 {
 "w": "%",
 "s": 204.72,
 "e": 205.02,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "less",
@@ -3360,113 +3358,119 @@
 "w": "than",
 "s": 205.46,
 "e": 205.7,
-"p": 1.0
+"p": 0.919
 },
 {
 "w": "the",
 "s": 205.7,
 "e": 205.86,
-"p": 1.0
+"p": 0.989
 },
 {
 "w": "year",
 "s": 205.86,
-"e": 206.08,
-"p": 1.0
+"e": 206.06,
+"p": 0.998
 },
 {
 "w": "before",
-"s": 206.08,
+"s": 206.06,
 "e": 206.52,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "in",
 "s": 206.52,
 "e": 206.76,
-"p": 1.0
+"p": 0.961
 },
 {
 "w": "rupee",
 "s": 206.76,
 "e": 207.06,
-"p": 0.999
+"p": 0.888
 },
 {
 "w": "terms.",
 "s": 207.06,
-"e": 207.34,
-"p": 1.0
+"e": 207.38,
+"p": 0.998
 },
 {
 "w": "In",
 "s": 207.72,
 "e": 208.44,
-"p": 0.999
+"p": 0.988
 },
 {
 "w": "2019,",
 "s": 208.44,
 "e": 209.08,
-"p": 1.0
+"p": 0.997
 },
 {
 "w": "the",
-"s": 209.12,
+"s": 209.4,
 "e": 209.44,
-"p": 1.0
+"p": 0.994
 },
 {
 "w": "earnings",
 "s": 209.44,
 "e": 209.8,
-"p": 1.0
+"p": 0.995
 },
 {
 "w": "were",
 "s": 209.8,
-"e": 210.04,
-"p": 1.0
+"e": 210.02,
+"p": 0.995
 },
 {
 "w": "about",
-"s": 210.04,
-"e": 210.36,
-"p": 0.999
+"s": 210.02,
+"e": 210.34,
+"p": 0.939
 },
 {
-"w": "$31",
-"s": 210.36,
-"e": 211.12,
-"p": 0.989
+"w": "31",
+"s": 210.34,
+"e": 211.08,
+"p": 0.423
 },
 {
-"w": "billion.",
-"s": 211.12,
-"e": 211.72,
-"p": 0.998
+"w": "billion",
+"s": 211.08,
+"e": 211.7,
+"p": 0.936
 },
 {
-"w": "So,",
-"s": 212.82,
-"e": 213.22,
-"p": 0.942
+"w": "dollars.",
+"s": 211.7,
+"e": 212.12,
+"p": 0.944
+},
+{
+"w": "So",
+"s": 212.72,
+"e": 213.24,
+"p": 0.99
 },
 {
 "w": "in",
-"s": 213.42,
-"e": 213.44,
-"p": 0.991
+"s": 213.24,
+"e": 213.46,
+"p": 0.619
 },
 {
 "w": "dollars,",
-"s": 213.44,
+"s": 213.46,
 "e": 213.86,
-"p": 0.927
+"p": 0.987
 },
 {
 "w": "India",
-"s": 214.08,
+"s": 214.1,
 "e": 214.36,
 "p": 0.998
 },
@@ -3480,7 +3484,7 @@
 "w": "about",
 "s": 214.66,
 "e": 214.88,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "the",
@@ -3491,12 +3495,12 @@
 {
 "w": "same",
 "s": 215.08,
-"e": 215.32,
+"e": 215.3,
 "p": 1.0
 },
 {
 "w": "as",
-"s": 215.32,
+"s": 215.3,
 "e": 215.56,
 "p": 0.995
 },
@@ -3504,17 +3508,17 @@
 "w": "in",
 "s": 215.56,
 "e": 215.72,
-"p": 0.99
+"p": 0.986
 },
 {
 "w": "2019,",
 "s": 215.72,
 "e": 216.42,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "even",
-"s": 216.9,
+"s": 216.8,
 "e": 217.14,
 "p": 0.998
 },
@@ -3528,31 +3532,31 @@
 "w": "fewer",
 "s": 217.34,
 "e": 217.76,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "foreign",
 "s": 217.76,
-"e": 218.22,
-"p": 0.98
+"e": 218.2,
+"p": 0.986
 },
 {
 "w": "tourists",
-"s": 218.22,
+"s": 218.2,
 "e": 218.7,
 "p": 0.995
 },
 {
 "w": "came.",
 "s": 218.7,
-"e": 219.1,
-"p": 0.994
+"e": 219.08,
+"p": 0.995
 },
 {
 "w": "On",
 "s": 219.64,
 "e": 220.36,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "average,",
@@ -3576,43 +3580,43 @@
 "w": "spent",
 "s": 221.74,
 "e": 222.18,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "more.",
 "s": 222.18,
 "e": 222.64,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "When",
 "s": 223.2,
 "e": 223.92,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "Indians",
 "s": 223.92,
 "e": 224.32,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "travel",
 "s": 224.32,
 "e": 224.68,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "abroad,",
 "s": 224.68,
-"e": 225.16,
-"p": 1.0
+"e": 225.14,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 225.54,
+"s": 225.5,
 "e": 225.62,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "money",
@@ -3624,7 +3628,7 @@
 "w": "flows",
 "s": 225.86,
 "e": 226.26,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "the",
@@ -3641,26 +3645,26 @@
 {
 "w": "way.",
 "s": 226.68,
-"e": 226.94,
+"e": 226.92,
 "p": 0.999
 },
 {
 "w": "Their",
-"s": 227.52,
-"e": 227.84,
-"p": 0.987
+"s": 227.46,
+"e": 227.86,
+"p": 0.983
 },
 {
 "w": "hotel",
-"s": 227.84,
+"s": 227.86,
 "e": 228.16,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "bills",
 "s": 228.16,
 "e": 228.56,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "and",
@@ -3678,19 +3682,19 @@
 "w": "earn",
 "s": 229.1,
 "e": 229.46,
-"p": 0.985
+"p": 0.984
 },
 {
 "w": "money",
 "s": 229.46,
 "e": 229.74,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "for",
 "s": 229.74,
 "e": 229.96,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "other",
@@ -3702,131 +3706,131 @@
 "w": "countries.",
 "s": 230.18,
 "e": 230.68,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "A",
-"s": 231.04,
-"e": 231.76,
-"p": 0.99
+"s": 231.06,
+"e": 231.78,
+"p": 0.991
 },
 {
 "w": "family",
-"s": 231.76,
+"s": 231.78,
 "e": 232.2,
-"p": 0.985
+"p": 0.993
 },
 {
 "w": "holiday",
 "s": 232.2,
 "e": 232.66,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "in",
 "s": 232.66,
 "e": 232.88,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "Dubai",
 "s": 232.88,
 "e": 233.24,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "means",
 "s": 233.24,
-"e": 233.92,
-"p": 0.922
+"e": 233.86,
+"p": 0.224
 },
 {
 "w": "rupees",
-"s": 233.92,
-"e": 234.22,
-"p": 0.93
+"s": 233.86,
+"e": 234.2,
+"p": 0.877
 },
 {
 "w": "changed",
-"s": 234.22,
+"s": 234.2,
 "e": 234.74,
-"p": 0.983
+"p": 0.98
 },
 {
 "w": "into",
 "s": 234.74,
 "e": 235.04,
-"p": 0.985
+"p": 0.983
 },
 {
 "w": "dirhams",
 "s": 235.04,
 "e": 235.66,
-"p": 0.805
+"p": 0.804
 },
 {
 "w": "and",
 "s": 235.66,
 "e": 236.1,
-"p": 0.943
+"p": 0.966
 },
 {
 "w": "spent",
 "s": 236.1,
-"e": 236.42,
+"e": 236.4,
 "p": 0.992
 },
 {
 "w": "in",
-"s": 236.42,
+"s": 236.4,
 "e": 236.64,
 "p": 0.997
 },
 {
 "w": "another",
 "s": 236.64,
-"e": 236.96,
-"p": 0.991
+"e": 236.94,
+"p": 0.993
 },
 {
 "w": "economy.",
-"s": 236.96,
+"s": 236.94,
 "e": 237.52,
-"p": 0.997
-},
-{
-"w": "Neither",
-"s": 238.1,
-"e": 238.66,
 "p": 0.995
 },
 {
+"w": "Neither",
+"s": 238.08,
+"e": 238.68,
+"p": 0.996
+},
+{
 "w": "side",
-"s": 238.66,
+"s": 238.68,
 "e": 239.0,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "is",
 "s": 239.0,
 "e": 239.22,
-"p": 0.866
+"p": 0.998
 },
 {
 "w": "good",
 "s": 239.22,
 "e": 239.5,
-"p": 0.99
+"p": 0.987
 },
 {
 "w": "or",
 "s": 239.5,
-"e": 239.86,
-"p": 0.976
+"e": 239.84,
+"p": 0.984
 },
 {
 "w": "bad",
-"s": 239.86,
+"s": 239.84,
 "e": 240.22,
 "p": 0.999
 },
@@ -3839,66 +3843,66 @@
 {
 "w": "its",
 "s": 240.48,
-"e": 240.68,
-"p": 0.984
+"e": 240.66,
+"p": 0.979
 },
 {
 "w": "own.",
-"s": 240.68,
+"s": 240.66,
 "e": 240.98,
 "p": 0.999
 },
 {
 "w": "They",
-"s": 241.4,
+"s": 241.62,
 "e": 242.04,
-"p": 0.83
+"p": 0.884
 },
 {
 "w": "are",
 "s": 242.04,
 "e": 242.16,
-"p": 0.95
+"p": 0.97
 },
 {
 "w": "two",
 "s": 242.16,
 "e": 242.36,
-"p": 0.936
+"p": 0.951
 },
 {
 "w": "sides",
 "s": 242.36,
 "e": 242.78,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "of",
 "s": 242.78,
 "e": 242.92,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "the",
 "s": 242.92,
 "e": 243.04,
-"p": 0.989
+"p": 0.995
 },
 {
 "w": "same",
 "s": 243.04,
 "e": 243.24,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "trade.",
 "s": 243.24,
-"e": 243.64,
-"p": 0.995
+"e": 243.62,
+"p": 0.997
 },
 {
 "w": "Tourism",
-"s": 244.38,
+"s": 244.34,
 "e": 245.02,
 "p": 0.988
 },
@@ -3906,53 +3910,53 @@
 "w": "inside",
 "s": 245.02,
 "e": 245.32,
-"p": 0.958
+"p": 0.964
 },
 {
 "w": "India",
 "s": 245.32,
-"e": 245.8,
+"e": 245.78,
 "p": 0.997
 },
 {
 "w": "is",
-"s": 245.8,
-"e": 246.1,
-"p": 0.993
+"s": 245.78,
+"e": 246.08,
+"p": 0.995
 },
 {
 "w": "also",
-"s": 246.1,
-"e": 246.46,
-"p": 0.994
+"s": 246.08,
+"e": 246.48,
+"p": 0.997
 },
 {
 "w": "large.",
-"s": 246.46,
+"s": 246.48,
 "e": 246.94,
 "p": 0.99
 },
 {
 "w": "The",
-"s": 247.5,
+"s": 247.52,
 "e": 247.84,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "government",
 "s": 247.84,
 "e": 248.14,
-"p": 0.956
+"p": 0.968
 },
 {
 "w": "estimates",
 "s": 248.14,
-"e": 248.74,
-"p": 0.996
+"e": 248.76,
+"p": 0.998
 },
 {
 "w": "that",
-"s": 248.74,
+"s": 248.76,
 "e": 249.08,
 "p": 0.996
 },
@@ -3960,19 +3964,19 @@
 "w": "tourism",
 "s": 249.08,
 "e": 249.62,
-"p": 0.978
+"p": 0.976
 },
 {
 "w": "as",
 "s": 249.62,
 "e": 249.94,
-"p": 0.976
+"p": 0.983
 },
 {
 "w": "a",
 "s": 249.94,
 "e": 250.08,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "whole",
@@ -3984,157 +3988,157 @@
 "w": "was",
 "s": 250.38,
 "e": 250.78,
-"p": 0.982
+"p": 0.983
 },
 {
 "w": "about",
 "s": 250.78,
 "e": 251.02,
-"p": 0.982
+"p": 0.989
 },
 {
 "w": "5",
 "s": 251.02,
-"e": 251.46,
-"p": 0.941
+"e": 251.48,
+"p": 0.937
 },
 {
 "w": "%",
-"s": 251.46,
+"s": 251.48,
 "e": 251.88,
-"p": 0.924
+"p": 0.946
 },
 {
 "w": "of",
 "s": 251.88,
 "e": 252.18,
-"p": 0.991
+"p": 0.996
 },
 {
 "w": "India's",
 "s": 252.18,
 "e": 252.66,
-"p": 0.989
+"p": 0.994
 },
 {
 "w": "economy",
 "s": 252.66,
 "e": 253.1,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "in",
 "s": 253.1,
 "e": 253.5,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "2023",
 "s": 253.5,
 "e": 254.14,
-"p": 0.994
+"p": 0.989
 },
 {
 "w": "-24.",
 "s": 254.14,
-"e": 255.08,
-"p": 0.826
+"e": 255.1,
+"p": 0.816
 },
 {
 "w": "Most",
-"s": 255.66,
+"s": 255.64,
 "e": 256.3,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "of",
 "s": 256.3,
 "e": 256.42,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "that",
 "s": 256.42,
 "e": 256.66,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "comes",
 "s": 256.66,
 "e": 256.96,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "from",
 "s": 256.96,
-"e": 257.16,
-"p": 0.998
+"e": 257.18,
+"p": 0.957
 },
 {
 "w": "Indians",
-"s": 257.16,
-"e": 257.72,
-"p": 0.971
+"s": 257.18,
+"e": 257.64,
+"p": 0.984
 },
 {
 "w": "travelling",
-"s": 257.72,
+"s": 257.64,
 "e": 258.24,
-"p": 0.806
+"p": 0.733
 },
 {
 "w": "within",
 "s": 258.24,
 "e": 258.58,
-"p": 0.987
+"p": 0.984
 },
 {
 "w": "India,",
 "s": 258.58,
 "e": 259.06,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "not",
-"s": 259.26,
+"s": 259.32,
 "e": 259.58,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "from",
 "s": 259.58,
-"e": 259.76,
-"p": 0.986
+"e": 259.78,
+"p": 0.991
 },
 {
 "w": "foreign",
-"s": 259.76,
-"e": 260.08,
-"p": 0.971
+"s": 259.78,
+"e": 260.1,
+"p": 0.973
 },
 {
 "w": "visitors.",
-"s": 260.08,
-"e": 260.58,
+"s": 260.1,
+"e": 260.54,
 "p": 0.998
 },
 {
 "w": "Tourism",
-"s": 261.44,
-"e": 262.08,
-"p": 0.997
+"s": 261.46,
+"e": 262.06,
+"p": 0.994
 },
 {
 "w": "also",
-"s": 262.08,
+"s": 262.06,
 "e": 262.38,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "gives",
 "s": 262.38,
 "e": 262.72,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "work",
@@ -4146,7 +4150,7 @@
 "w": "to",
 "s": 263.06,
 "e": 263.2,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "many",
@@ -4164,59 +4168,59 @@
 "w": "from",
 "s": 263.98,
 "e": 264.24,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "drivers",
 "s": 264.24,
 "e": 264.74,
-"p": 0.985
+"p": 0.984
 },
 {
 "w": "and",
 "s": 264.74,
 "e": 265.0,
-"p": 0.989
+"p": 0.982
 },
 {
 "w": "cooks",
 "s": 265.0,
 "e": 265.32,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "to",
 "s": 265.32,
-"e": 265.54,
-"p": 0.961
+"e": 265.56,
+"p": 0.918
 },
 {
 "w": "guides",
-"s": 265.54,
+"s": 265.56,
 "e": 265.94,
-"p": 0.891
+"p": 0.988
 },
 {
 "w": "and",
 "s": 265.94,
 "e": 266.16,
-"p": 0.971
+"p": 0.992
 },
 {
 "w": "hotel",
 "s": 266.16,
-"e": 266.5,
-"p": 0.984
+"e": 266.48,
+"p": 0.987
 },
 {
 "w": "staff,",
-"s": 266.5,
-"e": 266.92,
+"s": 266.48,
+"e": 266.9,
 "p": 0.999
 },
 {
 "w": "often",
-"s": 267.16,
+"s": 267.14,
 "e": 267.4,
 "p": 0.996
 },
@@ -4224,19 +4228,19 @@
 "w": "close",
 "s": 267.4,
 "e": 267.78,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "to",
 "s": 267.78,
 "e": 267.98,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "where",
 "s": 267.98,
 "e": 268.18,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "they",
@@ -4247,62 +4251,62 @@
 {
 "w": "live.",
 "s": 268.36,
-"e": 268.66,
-"p": 0.995
+"e": 268.64,
+"p": 0.997
 },
 {
 "w": "So",
 "s": 269.14,
 "e": 269.74,
-"p": 0.987
+"p": 0.993
 },
 {
 "w": "a",
 "s": 269.74,
 "e": 269.96,
-"p": 0.662
+"p": 0.733
 },
 {
 "w": "rising",
 "s": 269.96,
 "e": 270.26,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "number",
 "s": 270.26,
 "e": 270.58,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "of",
 "s": 270.58,
-"e": 270.74,
+"e": 270.76,
 "p": 0.999
 },
 {
 "w": "trips",
-"s": 270.74,
-"e": 271.08,
-"p": 0.99
+"s": 270.76,
+"e": 271.06,
+"p": 0.992
 },
 {
 "w": "out",
-"s": 271.08,
+"s": 271.06,
 "e": 271.4,
-"p": 0.99
+"p": 0.994
 },
 {
 "w": "is",
 "s": 271.4,
-"e": 271.86,
-"p": 0.898
+"e": 271.88,
+"p": 0.906
 },
 {
 "w": "a",
-"s": 271.86,
+"s": 271.88,
 "e": 272.04,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "sign",
@@ -4314,7 +4318,7 @@
 "w": "that",
 "s": 272.32,
 "e": 272.54,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "more",
@@ -4325,18 +4329,18 @@
 {
 "w": "Indians",
 "s": 272.8,
-"e": 273.14,
-"p": 0.988
+"e": 273.18,
+"p": 0.994
 },
 {
 "w": "can",
-"s": 273.14,
-"e": 273.46,
+"s": 273.18,
+"e": 273.48,
 "p": 0.999
 },
 {
 "w": "afford",
-"s": 273.46,
+"s": 273.48,
 "e": 273.78,
 "p": 0.997
 },
@@ -4344,41 +4348,41 @@
 "w": "to",
 "s": 273.78,
 "e": 273.98,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "travel.",
 "s": 273.98,
 "e": 274.28,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "And",
 "s": 274.82,
 "e": 275.42,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "a",
 "s": 275.42,
 "e": 275.52,
-"p": 0.992
+"p": 0.996
 },
 {
 "w": "slow",
 "s": 275.52,
 "e": 275.78,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "number",
 "s": 275.78,
-"e": 276.08,
+"e": 276.1,
 "p": 0.996
 },
 {
 "w": "of",
-"s": 276.08,
+"s": 276.1,
 "e": 276.26,
 "p": 0.992
 },
@@ -4386,49 +4390,49 @@
 "w": "visitors",
 "s": 276.26,
 "e": 276.62,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "in",
 "s": 276.62,
 "e": 276.92,
-"p": 0.976
+"p": 0.983
 },
 {
 "w": "is",
 "s": 276.92,
-"e": 277.1,
-"p": 0.974
+"e": 277.12,
+"p": 0.982
 },
 {
 "w": "a",
-"s": 277.1,
+"s": 277.12,
 "e": 277.24,
-"p": 0.989
+"p": 0.993
 },
 {
 "w": "chance",
 "s": 277.24,
-"e": 277.62,
+"e": 277.6,
 "p": 0.994
 },
 {
 "w": "that",
-"s": 277.62,
+"s": 277.6,
 "e": 277.9,
-"p": 0.985
+"p": 0.986
 },
 {
 "w": "India",
 "s": 277.9,
 "e": 278.28,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "has",
 "s": 278.28,
 "e": 278.58,
-"p": 0.975
+"p": 0.978
 },
 {
 "w": "not",
@@ -4440,7 +4444,7 @@
 "w": "fully",
 "s": 278.76,
 "e": 279.18,
-"p": 0.977
+"p": 0.971
 },
 {
 "w": "used",
@@ -4452,59 +4456,59 @@
 "w": "yet.",
 "s": 279.52,
 "e": 279.82,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "Both",
 "s": 280.62,
 "e": 281.22,
-"p": 0.99
+"p": 0.992
 },
 {
 "w": "pages",
 "s": 281.22,
 "e": 281.58,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "of",
 "s": 281.58,
 "e": 281.74,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
 "s": 281.74,
 "e": 281.84,
-"p": 0.943
+"p": 0.938
 },
 {
 "w": "passport",
 "s": 281.84,
-"e": 282.22,
-"p": 0.944
+"e": 282.2,
+"p": 0.899
 },
 {
 "w": "tell",
-"s": 282.22,
+"s": 282.2,
 "e": 282.58,
-"p": 0.952
+"p": 0.972
 },
 {
 "w": "you",
 "s": 282.58,
-"e": 282.74,
+"e": 282.72,
 "p": 0.996
 },
 {
 "w": "something",
-"s": 282.74,
-"e": 283.08,
+"s": 282.72,
+"e": 283.1,
 "p": 0.997
 },
 {
 "w": "about",
-"s": 283.08,
+"s": 283.1,
 "e": 283.4,
 "p": 0.999
 },
@@ -4512,7 +4516,7 @@
 "w": "the",
 "s": 283.4,
 "e": 283.58,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "economy.",
@@ -4522,103 +4526,103 @@
 },
 {
 "w": "Let",
-"s": 284.68,
-"e": 285.06,
-"p": 0.989
+"s": 284.48,
+"e": 285.08,
+"p": 0.997
 },
 {
 "w": "us",
-"s": 285.06,
+"s": 285.08,
 "e": 285.22,
-"p": 0.838
+"p": 0.96
 },
 {
 "w": "put",
 "s": 285.22,
 "e": 285.38,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "it",
 "s": 285.38,
 "e": 285.5,
-"p": 0.984
+"p": 0.994
 },
 {
 "w": "together.",
 "s": 285.5,
-"e": 285.84,
-"p": 0.998
+"e": 285.82,
+"p": 0.999
 },
 {
 "w": "About",
-"s": 286.68,
-"e": 287.28,
-"p": 0.96
+"s": 286.62,
+"e": 287.26,
+"p": 0.314
 },
 {
 "w": "91",
-"s": 287.28,
-"e": 287.76,
-"p": 0.956
+"s": 287.26,
+"e": 287.8,
+"p": 0.954
 },
 {
 "w": "lakh",
-"s": 287.76,
-"e": 288.12,
-"p": 0.962
+"s": 287.8,
+"e": 288.14,
+"p": 0.965
 },
 {
 "w": "foreign",
-"s": 288.12,
-"e": 288.54,
-"p": 0.986
+"s": 288.14,
+"e": 288.52,
+"p": 0.971
 },
 {
 "w": "tourists",
-"s": 288.54,
+"s": 288.52,
 "e": 288.96,
-"p": 0.992
+"p": 0.989
 },
 {
 "w": "came",
 "s": 288.96,
-"e": 289.2,
-"p": 0.996
+"e": 289.18,
+"p": 0.993
 },
 {
 "w": "to",
-"s": 289.2,
+"s": 289.18,
 "e": 289.38,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "India",
 "s": 289.38,
 "e": 289.7,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "in",
 "s": 289.7,
 "e": 289.96,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "2025,",
 "s": 289.96,
 "e": 290.7,
-"p": 0.971
+"p": 0.991
 },
 {
 "w": "fewer",
-"s": 290.7,
-"e": 291.6,
-"p": 0.319
+"s": 291.18,
+"e": 291.64,
+"p": 0.992
 },
 {
 "w": "than",
-"s": 291.6,
+"s": 291.64,
 "e": 291.88,
 "p": 0.997
 },
@@ -4626,469 +4630,469 @@
 "w": "before",
 "s": 291.88,
 "e": 292.2,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "the",
 "s": 292.2,
-"e": 292.38,
+"e": 292.4,
 "p": 0.997
 },
 {
 "w": "pandemic.",
-"s": 292.38,
+"s": 292.4,
 "e": 292.86,
-"p": 0.993
+"p": 0.989
 },
 {
 "w": "Indians",
-"s": 293.58,
+"s": 293.6,
 "e": 294.24,
-"p": 0.99
+"p": 0.989
 },
 {
 "w": "made",
 "s": 294.24,
 "e": 294.54,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "about",
 "s": 294.54,
 "e": 294.76,
-"p": 0.983
+"p": 0.982
 },
 {
 "w": "3",
 "s": 294.76,
 "e": 295.1,
-"p": 0.832
+"p": 0.914
 },
 {
 "w": "crore",
 "s": 295.1,
-"e": 295.58,
-"p": 0.841
+"e": 295.6,
+"p": 0.877
 },
 {
 "w": "28",
-"s": 295.58,
+"s": 295.6,
 "e": 295.82,
-"p": 0.983
+"p": 0.982
 },
 {
 "w": "lakh",
 "s": 295.82,
 "e": 296.26,
-"p": 0.97
+"p": 0.995
 },
 {
 "w": "trips",
 "s": 296.26,
 "e": 296.66,
-"p": 0.968
+"p": 0.934
 },
 {
-"w": "abroad",
+"w": "abroad,",
 "s": 296.66,
-"e": 297.12,
+"e": 297.16,
 "p": 0.997
 },
 {
 "w": "more",
-"s": 297.12,
+"s": 297.32,
 "e": 297.62,
-"p": 0.71
+"p": 0.999
 },
 {
 "w": "than",
 "s": 297.62,
 "e": 297.8,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "ever.",
 "s": 297.8,
-"e": 298.12,
+"e": 298.1,
 "p": 0.998
 },
 {
 "w": "That",
-"s": 298.6,
-"e": 299.12,
-"p": 0.989
+"s": 298.96,
+"e": 299.3,
+"p": 0.988
 },
 {
 "w": "is",
-"s": 299.12,
-"e": 299.26,
-"p": 0.959
+"s": 299.3,
+"e": 299.54,
+"p": 0.914
 },
 {
 "w": "more",
-"s": 299.26,
-"e": 299.48,
-"p": 0.991
+"s": 299.54,
+"e": 299.8,
+"p": 0.992
 },
 {
 "w": "than",
-"s": 299.48,
-"e": 299.64,
+"s": 299.8,
+"e": 300.02,
 "p": 0.997
 },
 {
-"w": "3",
-"s": 299.64,
-"e": 299.92,
-"p": 0.55
+"w": "three",
+"s": 300.02,
+"e": 300.3,
+"p": 0.325
 },
 {
 "w": "trips",
-"s": 299.92,
-"e": 300.3,
-"p": 0.994
-},
-{
-"w": "out",
 "s": 300.3,
-"e": 300.56,
-"p": 0.994
-},
-{
-"w": "for",
-"s": 300.56,
-"e": 300.86,
-"p": 0.99
-},
-{
-"w": "every",
-"s": 300.86,
-"e": 301.26,
+"e": 300.72,
 "p": 0.995
 },
 {
+"w": "out",
+"s": 300.72,
+"e": 301.04,
+"p": 0.992
+},
+{
+"w": "for",
+"s": 301.04,
+"e": 301.34,
+"p": 0.989
+},
+{
+"w": "every",
+"s": 301.34,
+"e": 301.72,
+"p": 0.996
+},
+{
 "w": "foreign",
-"s": 301.26,
-"e": 301.64,
+"s": 301.72,
+"e": 302.12,
 "p": 0.987
 },
 {
 "w": "tourist.",
-"s": 301.64,
-"e": 302.12,
-"p": 0.947
+"s": 302.12,
+"e": 302.58,
+"p": 0.891
 },
 {
 "w": "Foreign",
-"s": 302.64,
-"e": 303.3,
-"p": 0.976
-},
-{
-"w": "tourists",
-"s": 303.3,
+"s": 303.12,
 "e": 303.76,
-"p": 0.969
-},
-{
-"w": "earned",
-"s": 303.76,
-"e": 304.06,
-"p": 0.984
-},
-{
-"w": "India",
-"s": 304.06,
-"e": 304.48,
-"p": 0.981
-},
-{
-"w": "about",
-"s": 304.48,
-"e": 304.86,
-"p": 0.987
-},
-{
-"w": "32",
-"s": 304.86,
-"e": 305.36,
-"p": 0.445
-},
-{
-"w": "billion",
-"s": 305.36,
-"e": 305.96,
 "p": 0.972
 },
 {
-"w": "dollars",
-"s": 305.96,
-"e": 306.4,
+"w": "tourists",
+"s": 303.76,
+"e": 304.22,
 "p": 0.977
 },
 {
+"w": "earned",
+"s": 304.22,
+"e": 304.52,
+"p": 0.98
+},
+{
+"w": "India",
+"s": 304.52,
+"e": 304.94,
+"p": 0.978
+},
+{
+"w": "about",
+"s": 304.94,
+"e": 305.32,
+"p": 0.985
+},
+{
+"w": "32",
+"s": 305.32,
+"e": 305.9,
+"p": 0.454
+},
+{
+"w": "billion",
+"s": 305.9,
+"e": 306.42,
+"p": 0.976
+},
+{
+"w": "dollars,",
+"s": 306.42,
+"e": 306.84,
+"p": 0.97
+},
+{
 "w": "and",
-"s": 306.4,
-"e": 306.94,
-"p": 0.623
+"s": 307.16,
+"e": 307.42,
+"p": 0.994
 },
 {
 "w": "that",
-"s": 306.94,
-"e": 307.18,
-"p": 0.997
+"s": 307.42,
+"e": 307.64,
+"p": 0.996
 },
 {
 "w": "counts",
-"s": 307.18,
-"e": 307.56,
-"p": 0.998
+"s": 307.64,
+"e": 308.0,
+"p": 0.997
 },
 {
 "w": "as",
-"s": 307.56,
-"e": 307.8,
+"s": 308.0,
+"e": 308.26,
 "p": 0.999
 },
 {
 "w": "an",
-"s": 307.8,
-"e": 307.94,
-"p": 0.993
+"s": 308.26,
+"e": 308.4,
+"p": 0.991
 },
 {
 "w": "export.",
-"s": 307.94,
-"e": 308.34,
-"p": 0.991
-},
-{
-"w": "So",
-"s": 308.98,
-"e": 309.44,
-"p": 0.991
-},
-{
-"w": "here",
-"s": 309.44,
-"e": 309.72,
-"p": 0.859
-},
-{
-"w": "is",
-"s": 309.72,
-"e": 309.9,
-"p": 0.944
-},
-{
-"w": "one",
-"s": 309.9,
-"e": 310.1,
+"s": 308.4,
+"e": 308.8,
 "p": 0.994
 },
 {
+"w": "So",
+"s": 309.26,
+"e": 309.9,
+"p": 0.989
+},
+{
+"w": "here",
+"s": 309.9,
+"e": 310.18,
+"p": 0.88
+},
+{
+"w": "is",
+"s": 310.18,
+"e": 310.34,
+"p": 0.913
+},
+{
+"w": "one",
+"s": 310.34,
+"e": 310.54,
+"p": 0.997
+},
+{
 "w": "thing",
-"s": 310.1,
-"e": 310.26,
+"s": 310.54,
+"e": 310.74,
 "p": 0.998
 },
 {
 "w": "to",
-"s": 310.26,
-"e": 310.46,
+"s": 310.74,
+"e": 310.92,
 "p": 0.998
 },
 {
 "w": "take",
-"s": 310.46,
-"e": 310.66,
+"s": 310.92,
+"e": 311.1,
 "p": 0.999
 },
 {
 "w": "with",
-"s": 310.66,
-"e": 310.84,
+"s": 311.1,
+"e": 311.3,
 "p": 0.998
 },
 {
 "w": "you.",
-"s": 310.84,
-"e": 311.08,
+"s": 311.3,
+"e": 311.54,
 "p": 0.999
 },
 {
 "w": "Every",
-"s": 311.66,
-"e": 312.28,
-"p": 0.993
+"s": 312.22,
+"e": 312.74,
+"p": 0.399
 },
 {
 "w": "foreign",
-"s": 312.28,
-"e": 312.64,
-"p": 0.997
-},
-{
-"w": "guest",
-"s": 312.64,
-"e": 313.0,
-"p": 0.995
-},
-{
-"w": "who",
-"s": 313.0,
-"e": 313.22,
-"p": 0.987
-},
-{
-"w": "stays",
-"s": 313.22,
-"e": 313.56,
+"s": 312.74,
+"e": 313.1,
 "p": 0.993
 },
 {
+"w": "guest",
+"s": 313.1,
+"e": 313.48,
+"p": 0.997
+},
+{
+"w": "who",
+"s": 313.48,
+"e": 313.68,
+"p": 0.985
+},
+{
+"w": "stays",
+"s": 313.68,
+"e": 314.02,
+"p": 0.996
+},
+{
 "w": "in",
-"s": 313.56,
-"e": 313.78,
-"p": 0.998
+"s": 314.02,
+"e": 314.24,
+"p": 0.999
 },
 {
 "w": "an",
-"s": 313.78,
-"e": 313.9,
+"s": 314.24,
+"e": 314.36,
 "p": 0.993
 },
 {
 "w": "Indian",
-"s": 313.9,
-"e": 314.18,
-"p": 0.993
+"s": 314.36,
+"e": 314.64,
+"p": 0.997
 },
 {
 "w": "hotel",
-"s": 314.18,
-"e": 314.52,
-"p": 0.973
+"s": 314.64,
+"e": 315.0,
+"p": 0.971
 },
 {
 "w": "is",
-"s": 314.52,
-"e": 315.08,
-"p": 0.929
+"s": 315.0,
+"e": 315.54,
+"p": 0.956
 },
 {
 "w": "an",
-"s": 315.08,
-"e": 315.22,
+"s": 315.54,
+"e": 315.7,
 "p": 0.998
 },
 {
 "w": "export",
-"s": 315.22,
-"e": 315.7,
-"p": 0.994
+"s": 315.7,
+"e": 316.12,
+"p": 0.816
 },
 {
 "w": "that",
-"s": 315.7,
-"e": 315.94,
-"p": 0.997
-},
-{
-"w": "never",
-"s": 315.94,
-"e": 316.24,
+"s": 316.12,
+"e": 316.4,
 "p": 0.998
 },
 {
+"w": "never",
+"s": 316.4,
+"e": 316.7,
+"p": 0.999
+},
+{
 "w": "leaves",
-"s": 316.24,
-"e": 316.6,
-"p": 0.997
+"s": 316.7,
+"e": 317.06,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 316.6,
-"e": 316.72,
+"s": 317.06,
+"e": 317.18,
 "p": 0.998
 },
 {
 "w": "country.",
-"s": 316.72,
-"e": 317.06,
-"p": 0.998
+"s": 317.18,
+"e": 317.52,
+"p": 0.999
 },
 {
 "w": "Watch",
-"s": 317.46,
-"e": 318.12,
-"p": 0.979
+"s": 318.06,
+"e": 318.58,
+"p": 0.982
 },
 {
 "w": "the",
-"s": 318.12,
-"e": 318.3,
+"s": 318.58,
+"e": 318.76,
 "p": 0.997
 },
 {
 "w": "left",
-"s": 318.3,
-"e": 318.5,
-"p": 0.986
+"s": 318.76,
+"e": 318.98,
+"p": 0.984
 },
 {
 "w": "page",
-"s": 318.5,
-"e": 318.74,
-"p": 0.995
+"s": 318.98,
+"e": 319.22,
+"p": 0.998
 },
 {
 "w": "of",
-"s": 318.74,
-"e": 318.9,
-"p": 0.935
+"s": 319.22,
+"e": 319.34,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 318.9,
-"e": 318.98,
-"p": 0.847
+"s": 319.34,
+"e": 319.42,
+"p": 0.916
 },
 {
 "w": "passport,",
-"s": 318.98,
-"e": 319.4,
-"p": 0.888
+"s": 319.42,
+"e": 319.9,
+"p": 0.977
 },
 {
 "w": "not",
-"s": 319.7,
-"e": 319.96,
-"p": 0.988
+"s": 320.12,
+"e": 320.38,
+"p": 0.999
 },
 {
 "w": "only",
-"s": 319.96,
-"e": 320.18,
-"p": 0.989
+"s": 320.38,
+"e": 320.64,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 320.18,
-"e": 320.32,
-"p": 0.983
+"s": 320.64,
+"e": 320.78,
+"p": 0.999
 },
 {
 "w": "right",
-"s": 320.32,
-"e": 320.58,
-"p": 0.986
+"s": 320.78,
+"e": 321.02,
+"p": 1.0
 },
 {
 "w": "one.",
-"s": 320.58,
-"e": 320.82,
-"p": 0.985
+"s": 321.02,
+"e": 321.28,
+"p": 0.998
 }
 ]
 }

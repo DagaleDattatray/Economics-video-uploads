@@ -1,20 +1,20 @@
 {
 "model": "large-v3-turbo",
-"duration": 308.8576875,
+"duration": 309.297375,
 "segments": [
 {
 "s": 0.0,
 "e": 5.88,
 "text": " In 2020-21, India had about 77 lakh gig workers, according to Nitya Ayoub.",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
 {
-"s": 6.98,
+"s": 7.0,
 "e": 11.36,
 "text": " By 2029-30, it expects about 2 crore 35 lakh.",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
@@ -22,7 +22,7 @@
 "s": 11.84,
 "e": 14.88,
 "text": " That is three times as many in under 10 years.",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
@@ -30,39 +30,39 @@
 "s": 15.74,
 "e": 19.64,
 "text": " Delivery riders, cab drivers, home cleaners and freelancers.",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
 {
-"s": 20.16,
+"s": 20.18,
 "e": 24.14,
 "text": " So how is their work different and what protection do they get?",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
 {
-"s": 24.8,
-"e": 26.72,
+"s": 24.82,
+"e": 26.7,
 "text": " Picture a taxi with a meter.",
-"lp": -0.265,
+"lp": -0.269,
 "nsp": 0.0,
 "cr": 1.4
 },
 {
 "s": 27.38,
-"e": 33.88,
-"text": " The meter runs only while a passenger is inside. While the driver waits at the stand or drives",
-"lp": -0.074,
+"e": 34.2,
+"text": " The meter runs only while a passenger is inside. While the driver waits at the stand or drives back",
+"lp": -0.08,
 "nsp": 0.0,
 "cr": 1.69
 },
 {
-"s": 33.88,
+"s": 34.2,
 "e": 40.4,
-"text": " back empty, the meter shows nothing. The meter is fair for each ride, but it says nothing about",
-"lp": -0.074,
+"text": " empty, the meter shows nothing. The meter is fair for each ride, but it says nothing about",
+"lp": -0.08,
 "nsp": 0.0,
 "cr": 1.69
 },
@@ -70,7 +70,7 @@
 "s": 40.4,
 "e": 46.02,
 "text": " the days when no ride comes. And in the boot of the car, there is a spare tire for the day",
-"lp": -0.074,
+"lp": -0.08,
 "nsp": 0.0,
 "cr": 1.69
 },
@@ -78,7 +78,7 @@
 "s": 46.02,
 "e": 53.12,
 "text": " something goes wrong. Gig work is a lot like that meter. For a long time, it came without the spare",
-"lp": -0.074,
+"lp": -0.08,
 "nsp": 0.0,
 "cr": 1.69
 },
@@ -86,7 +86,7 @@
 "s": 53.12,
 "e": 60.56,
 "text": " attire. So, three questions. Who is a gig worker? How is the pay different and what protection is",
-"lp": -0.082,
+"lp": -0.068,
 "nsp": 0.0,
 "cr": 1.65
 },
@@ -94,15 +94,15 @@
 "s": 60.56,
 "e": 70.22,
 "text": " coming? First, who is a gig worker? A gig is one task paid for on its own. One delivery, one ride,",
-"lp": -0.082,
+"lp": -0.068,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
-"s": 70.46,
+"s": 70.44,
 "e": 76.98,
 "text": " one cleaning job, one design. Gig workers who get their tasks through an app are called platform",
-"lp": -0.082,
+"lp": -0.068,
 "nsp": 0.0,
 "cr": 1.65
 },
@@ -110,305 +110,305 @@
 "s": 76.98,
 "e": 82.54,
 "text": " workers. The app company that connects the customer and the worker is called an aggregator.",
-"lp": -0.082,
+"lp": -0.068,
 "nsp": 0.0,
 "cr": 1.65
 },
 {
 "s": 83.12,
-"e": 89.0,
+"e": 89.02,
 "text": " Gig workers who find work in other ways, like a freelance writer with a few regular clients,",
-"lp": -0.126,
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.54
 },
 {
-"s": 89.38,
+"s": 89.4,
 "e": 96.34,
 "text": " are gig workers but not platform workers. Some people do gig work full-time, others do it on the",
-"lp": -0.126,
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.54
 },
 {
 "s": 96.34,
-"e": 104.44,
-"text": " side, after another job or between classes. Neeti Ayog is the government's policy think tank. It",
-"lp": -0.126,
+"e": 103.26,
+"text": " side, after another job or between classes. Neeti Ayog is the government's policy think tank.",
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.54
 },
 {
-"s": 104.44,
-"e": 112.08,
-"text": " counted about 77 lakh gig workers in India in 2020-21. It expects that number to reach about",
-"lp": -0.126,
+"s": 103.76,
+"e": 111.78,
+"text": " It counted about 77 lakh gig workers in India in 2020-21. It expects that number to reach",
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.54
 },
 {
-"s": 112.08,
-"e": 121.28,
-"text": " 2 crore 35 lakh by 2029 30. Second, how the pay is different. In a regular job, a salary comes",
-"lp": -0.118,
+"s": 111.78,
+"e": 120.94,
+"text": " about 2 crore 35 lakh by 2029-30. Second, how the pay is different. In a regular job, a salary",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.42
+"cr": 1.52
 },
 {
-"s": 121.28,
-"e": 128.16,
-"text": " every month, whether the month is busy or slow. In gig work, money comes task by task, like the",
-"lp": -0.118,
+"s": 120.94,
+"e": 127.6,
+"text": " comes every month, whether the month is busy or slow. In gig work, money comes task by task,",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.42
+"cr": 1.52
 },
 {
-"s": 128.16,
-"e": 136.4,
-"text": " taximeter. Time spent waiting for an order or riding back empty usually earns nothing. Picture a rider",
-"lp": -0.118,
+"s": 127.8,
+"e": 134.52,
+"text": " like the taxi meter. Time spent waiting for an order or riding back empty usually earns nothing.",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.42
+"cr": 1.52
 },
 {
-"s": 136.4,
-"e": 143.44,
-"text": " who is paid for 14 deliveries on a busy evening and for four on a slow one. The hours on the road",
-"lp": -0.129,
+"s": 135.22,
+"e": 141.46,
+"text": " Picture a rider who is paid for 14 deliveries on a busy evening and for four on a slow one.",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.65
+"cr": 1.52
 },
 {
-"s": 143.44,
-"e": 150.72,
-"text": " are the same. The money is not. There is real freedom in this. A student can work two hours in",
-"lp": -0.129,
+"s": 141.78,
+"e": 144.18,
+"text": " The hours on the road are the same.",
+"lp": -0.185,
 "nsp": 0.0,
-"cr": 1.65
+"cr": 1.61
 },
 {
-"s": 150.72,
+"s": 144.58,
+"e": 145.76,
+"text": " The money is not.",
+"lp": -0.185,
+"nsp": 0.0,
+"cr": 1.61
+},
+{
+"s": 146.14,
+"e": 147.96,
+"text": " There is real freedom in this.",
+"lp": -0.185,
+"nsp": 0.0,
+"cr": 1.61
+},
+{
+"s": 148.44,
+"e": 154.28,
+"text": " A student can work two hours in the evening, and some people work on two apps at once.",
+"lp": -0.185,
+"nsp": 0.0,
+"cr": 1.61
+},
+{
+"s": 155.38,
 "e": 157.58,
-"text": " the evening and some people work on two apps at once. But income can swing from week to week.",
-"lp": -0.129,
+"text": " But income can swing from week to week.",
+"lp": -0.185,
 "nsp": 0.0,
-"cr": 1.65
+"cr": 1.61
 },
 {
-"s": 158.26,
+"s": 158.84,
 "e": 164.18,
 "text": " Most gig workers do not get paid leave, a provident fund or a pension from the app company.",
-"lp": -0.129,
+"lp": -0.185,
 "nsp": 0.0,
-"cr": 1.65
+"cr": 1.61
 },
 {
-"s": 164.98,
+"s": 165.24,
 "e": 169.32,
 "text": " If a rider falls ill or has an accident, the meter simply stops.",
-"lp": -0.085,
+"lp": -0.185,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.61
 },
 {
-"s": 170.32,
-"e": 172.32,
-"text": " Third, what protection is coming?",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 173.34,
-"e": 178.3,
-"text": " India's new labour codes came into force on the 21st of November, 2025.",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 179.4,
-"e": 183.86,
-"text": " Older labour laws were written for factories and offices with one fixed employer.",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 184.7,
-"e": 190.7,
-"text": " Gig workers did not fit into any box. For the first time, the law defines gig work,",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 190.7,
-"e": 198.22,
-"text": " platform work, and aggregators. The codes say aggregators must contribute 1-2% of their yearly",
+"s": 170.04,
+"e": 175.3,
+"text": " Third, what protection is coming? India's new labour codes came into",
 "lp": -0.099,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.5
 },
 {
-"s": 198.22,
-"e": 204.3,
-"text": " turnover towards social security for these workers. That contribution is capped at 5%",
+"s": 175.3,
+"e": 181.98,
+"text": " force on the 21st of November, 2025. Older labour laws were written for factories and",
 "lp": -0.099,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.5
 },
 {
-"s": 204.3,
-"e": 210.26,
-"text": " of what the company pays its gig and platform workers. A national board with members from the",
+"s": 181.98,
+"e": 187.3,
+"text": " offices with one fixed employer. Gig workers did not fit into any box.",
 "lp": -0.099,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.5
 },
 {
-"s": 210.26,
-"e": 214.92,
-"text": " government, the companies, and the workers is meant to oversee the schemes for them.",
+"s": 187.68,
+"e": 193.14,
+"text": " For the first time, the law defines gig work, platform work and aggregators.",
 "lp": -0.099,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.5
 },
 {
-"s": 214.92,
-"e": 221.62,
-"text": " The money goes into a fund meant for things like accident cover, health and support in old age.",
-"lp": -0.138,
+"s": 193.56,
+"e": 199.18,
+"text": " The codes say aggregators must contribute 1-2% of their yearly turnover towards",
+"lp": -0.099,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.5
 },
 {
-"s": 222.24,
-"e": 227.6,
-"text": " Workers can register on a government portal called eShroom, which gives them one ID that",
-"lp": -0.138,
+"s": 199.18,
+"e": 205.92,
+"text": " social security for these workers. That contribution is capped at 5% of what the company pays its",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.66
 },
 {
-"s": 227.6,
-"e": 234.3,
-"text": " works in every state. The new codes also link a worker's account number to Adhaar. So benefits",
-"lp": -0.138,
+"s": 205.92,
+"e": 211.88,
+"text": " gig and platform workers. A national board with members from the government, the companies and",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.66
 },
 {
-"s": 234.3,
-"e": 241.04,
-"text": " can follow a worker who moves from Bihar to Bengaluru. The government says more than 31 crore",
-"lp": -0.138,
+"s": 211.88,
+"e": 218.08,
+"text": " the workers is meant to oversee the schemes for them. The money goes into a fund meant for things",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.66
 },
 {
-"s": 241.04,
-"e": 245.66,
-"text": " unorganised workers had registered on each room by January 2026.",
-"lp": -0.171,
+"s": 218.08,
+"e": 225.06,
+"text": " like accident cover, health and support in old age. Workers can register on a government portal",
+"lp": -0.067,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.66
 },
 {
-"s": 246.36,
-"e": 251.84,
-"text": " About 11,50,000 of them were platform workers as of August 2026.",
-"lp": -0.171,
+"s": 225.06,
+"e": 231.66,
+"text": " called Eshram, which gives them one ID that works in every state. The new codes also link",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.48
 },
 {
-"s": 252.34,
-"e": 258.6,
-"text": " The budget for 2025-26 also announced health cover under Ayushman Bharat for",
-"lp": -0.171,
+"s": 231.66,
+"e": 236.82,
+"text": " a worker's account number to Aadhaar, so benefits can follow a worker who moves from",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.48
 },
 {
-"s": 258.6,
-"e": 259.66,
-"text": " platform workers.",
-"lp": -0.171,
+"s": 236.82,
+"e": 243.04,
+"text": " Bihar to Bengaluru. The government says more than 31 crore unorganised workers had",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.48
 },
 {
-"s": 260.22,
-"e": 265.1,
-"text": " How much this helps will depend on how the rules are put into practice and on",
-"lp": -0.171,
+"s": 243.04,
+"e": 250.92,
+"text": " registered on Eshram by January 2026. About 11,50,000 of them were platform workers as",
+"lp": -0.115,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.48
 },
 {
-"s": 265.1,
-"e": 266.6,
-"text": " how many workers sign up.",
-"lp": -0.171,
+"s": 250.92,
+"e": 258.82,
+"text": " of August 2026. The budget for 2025-26 also announced health cover under Ayushman Bharat",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.5
 },
 {
-"s": 267.06,
-"e": 270.74,
-"text": " This is the spare tyre being fitted, one rule at a time.",
-"lp": -0.171,
+"s": 258.82,
+"e": 264.8,
+"text": " for platform workers. How much this helps will depend on how the rules are put into practice",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.5
 },
 {
-"s": 271.04,
-"e": 278.28,
-"text": " Let us put it together. Gig work is paid task by task, like a taxi meter that runs only",
-"lp": -0.111,
+"s": 264.8,
+"e": 271.2,
+"text": " and on how many workers sign up. This is the spare tyre being fitted, one rule at a time.",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.5
 },
 {
-"s": 278.28,
-"e": 285.54,
-"text": " with a passenger inside. India had about 77 lakh gig workers, and that number may triple",
-"lp": -0.111,
+"s": 271.68,
+"e": 278.9,
+"text": " Let us put it together. Gig work is paid task by task, like a taxi meter that runs only with",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.5
 },
 {
-"s": 285.54,
-"e": 292.66,
-"text": " by 2030. The freedom is real, but so are the swings in income and the lack of cover. The",
-"lp": -0.111,
+"s": 278.9,
+"e": 286.72,
+"text": " passenger inside. India had about 77 lakh gig workers and that number may triple by 2030.",
+"lp": -0.081,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.58
 },
 {
-"s": 292.66,
-"e": 297.72,
-"text": " new labour codes ask app companies for the first time to put money aside for these workers.",
-"lp": -0.111,
+"s": 287.5,
+"e": 293.98,
+"text": " The freedom is real, but so are the swings in income and the lack of cover. The new labour codes",
+"lp": -0.081,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.58
 },
 {
-"s": 298.3,
-"e": 303.14,
-"text": " So here is one thing to take with you. When work is paid by the task,",
-"lp": -0.162,
+"s": 293.98,
+"e": 299.94,
+"text": " ask app companies for the first time to put money aside for these workers. So here is one",
+"lp": -0.081,
 "nsp": 0.0,
-"cr": 1.26
+"cr": 1.58
 },
 {
-"s": 303.52,
-"e": 307.84,
-"text": " the spare tire does not come with the car. It has to be fitted on purpose.",
-"lp": -0.162,
+"s": 299.94,
+"e": 306.0,
+"text": " thing to take with you. When work is paid by the task, the spare tyre does not come with the car.",
+"lp": -0.081,
 "nsp": 0.0,
-"cr": 1.26
+"cr": 1.58
+},
+{
+"s": 306.0,
+"e": 308.26,
+"text": " It has to be fitted on purpose.",
+"lp": -0.343,
+"nsp": 0.0,
+"cr": 0.79
 }
 ],
 "words": [
@@ -416,67 +416,67 @@
 "w": "In",
 "s": 0.0,
 "e": 0.18,
-"p": 0.912
+"p": 0.915
 },
 {
 "w": "2020",
 "s": 0.18,
-"e": 0.62,
-"p": 0.897
+"e": 0.64,
+"p": 0.924
 },
 {
 "w": "-21,",
-"s": 0.62,
+"s": 0.64,
 "e": 1.3,
-"p": 0.844
+"p": 0.826
 },
 {
 "w": "India",
-"s": 1.6,
+"s": 1.58,
 "e": 1.98,
 "p": 0.994
 },
 {
 "w": "had",
 "s": 1.98,
-"e": 2.22,
-"p": 0.991
+"e": 2.2,
+"p": 0.992
 },
 {
 "w": "about",
-"s": 2.22,
+"s": 2.2,
 "e": 2.44,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "77",
 "s": 2.44,
 "e": 3.08,
-"p": 0.977
+"p": 0.974
 },
 {
 "w": "lakh",
 "s": 3.08,
 "e": 3.6,
-"p": 0.944
+"p": 0.942
 },
 {
 "w": "gig",
 "s": 3.6,
 "e": 3.92,
-"p": 0.932
+"p": 0.949
 },
 {
 "w": "workers,",
 "s": 3.92,
 "e": 4.4,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "according",
 "s": 4.7,
 "e": 4.96,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "to",
@@ -487,72 +487,72 @@
 {
 "w": "Nitya",
 "s": 5.14,
-"e": 5.62,
-"p": 0.564
+"e": 5.6,
+"p": 0.553
 },
 {
 "w": "Ayoub.",
-"s": 5.62,
+"s": 5.6,
 "e": 5.88,
-"p": 0.597
+"p": 0.581
 },
 {
 "w": "By",
-"s": 6.98,
-"e": 7.58,
-"p": 0.953
+"s": 7.0,
+"e": 7.6,
+"p": 0.933
 },
 {
 "w": "2029",
-"s": 7.58,
-"e": 8.18,
-"p": 0.908
+"s": 7.6,
+"e": 8.2,
+"p": 0.843
 },
 {
 "w": "-30,",
-"s": 8.18,
+"s": 8.2,
 "e": 8.66,
-"p": 0.933
+"p": 0.935
 },
 {
 "w": "it",
 "s": 8.94,
 "e": 9.16,
-"p": 0.986
+"p": 0.984
 },
 {
 "w": "expects",
 "s": 9.16,
 "e": 9.62,
-"p": 0.989
+"p": 0.988
 },
 {
 "w": "about",
 "s": 9.62,
 "e": 9.96,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "2",
 "s": 9.96,
-"e": 10.22,
-"p": 0.907
+"e": 10.24,
+"p": 0.902
 },
 {
 "w": "crore",
-"s": 10.22,
+"s": 10.24,
 "e": 10.66,
-"p": 0.797
+"p": 0.779
 },
 {
 "w": "35",
 "s": 10.66,
-"e": 10.94,
-"p": 0.976
+"e": 10.92,
+"p": 0.972
 },
 {
 "w": "lakh.",
-"s": 10.94,
+"s": 10.92,
 "e": 11.36,
 "p": 0.998
 },
@@ -566,23 +566,23 @@
 "w": "is",
 "s": 12.44,
 "e": 12.64,
-"p": 0.956
+"p": 0.96
 },
 {
 "w": "three",
 "s": 12.64,
 "e": 12.94,
-"p": 0.714
+"p": 0.692
 },
 {
 "w": "times",
 "s": 12.94,
-"e": 13.24,
-"p": 0.996
+"e": 13.22,
+"p": 0.997
 },
 {
 "w": "as",
-"s": 13.24,
+"s": 13.22,
 "e": 13.46,
 "p": 0.999
 },
@@ -596,7 +596,7 @@
 "w": "in",
 "s": 13.72,
 "e": 13.98,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "under",
@@ -608,25 +608,25 @@
 "w": "10",
 "s": 14.26,
 "e": 14.5,
-"p": 0.886
+"p": 0.879
 },
 {
 "w": "years.",
 "s": 14.5,
 "e": 14.88,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "Delivery",
 "s": 15.74,
 "e": 16.34,
-"p": 0.94
+"p": 0.944
 },
 {
 "w": "riders,",
 "s": 16.34,
 "e": 16.7,
-"p": 0.92
+"p": 0.921
 },
 {
 "w": "cab",
@@ -638,25 +638,25 @@
 "w": "drivers,",
 "s": 17.24,
 "e": 17.64,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "home",
-"s": 17.92,
-"e": 18.12,
+"s": 17.94,
+"e": 18.1,
 "p": 0.999
 },
 {
 "w": "cleaners",
-"s": 18.12,
+"s": 18.1,
 "e": 18.6,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "and",
 "s": 18.6,
 "e": 18.86,
-"p": 0.726
+"p": 0.71
 },
 {
 "w": "freelancers.",
@@ -666,21 +666,21 @@
 },
 {
 "w": "So",
-"s": 20.16,
+"s": 20.18,
 "e": 20.6,
 "p": 0.994
 },
 {
 "w": "how",
 "s": 20.6,
-"e": 20.92,
-"p": 0.81
+"e": 20.9,
+"p": 0.849
 },
 {
 "w": "is",
-"s": 20.92,
+"s": 20.9,
 "e": 21.12,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "their",
@@ -697,14 +697,14 @@
 {
 "w": "different",
 "s": 21.62,
-"e": 22.06,
-"p": 0.998
+"e": 22.04,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 22.06,
+"s": 22.04,
 "e": 22.58,
-"p": 0.529
+"p": 0.454
 },
 {
 "w": "what",
@@ -722,7 +722,7 @@
 "w": "do",
 "s": 23.4,
 "e": 23.66,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "they",
@@ -738,21 +738,21 @@
 },
 {
 "w": "Picture",
-"s": 24.8,
-"e": 25.4,
-"p": 0.983
+"s": 24.82,
+"e": 25.42,
+"p": 0.984
 },
 {
 "w": "a",
-"s": 25.4,
+"s": 25.42,
 "e": 25.7,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "taxi",
 "s": 25.7,
 "e": 26.04,
-"p": 0.99
+"p": 0.988
 },
 {
 "w": "with",
@@ -764,77 +764,77 @@
 "w": "a",
 "s": 26.3,
 "e": 26.4,
-"p": 0.992
+"p": 0.989
 },
 {
 "w": "meter.",
 "s": 26.4,
-"e": 26.72,
-"p": 0.962
+"e": 26.7,
+"p": 0.964
 },
 {
 "w": "The",
 "s": 27.38,
 "e": 27.94,
-"p": 0.728
+"p": 0.696
 },
 {
 "w": "meter",
 "s": 27.94,
 "e": 28.24,
-"p": 0.934
+"p": 0.916
 },
 {
 "w": "runs",
 "s": 28.24,
 "e": 28.6,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "only",
 "s": 28.6,
 "e": 29.0,
-"p": 0.997
+"p": 0.993
 },
 {
 "w": "while",
 "s": 29.0,
 "e": 29.24,
-"p": 0.995
+"p": 0.991
 },
 {
 "w": "a",
 "s": 29.24,
 "e": 29.38,
-"p": 0.987
+"p": 0.976
 },
 {
 "w": "passenger",
 "s": 29.38,
 "e": 29.84,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "is",
 "s": 29.84,
 "e": 30.08,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "inside.",
 "s": 30.08,
-"e": 30.5,
-"p": 1.0
+"e": 30.48,
+"p": 0.999
 },
 {
 "w": "While",
-"s": 31.1,
-"e": 31.62,
-"p": 0.997
+"s": 31.08,
+"e": 31.64,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 31.62,
+"s": 31.64,
 "e": 31.78,
 "p": 0.999
 },
@@ -842,49 +842,49 @@
 "w": "driver",
 "s": 31.78,
 "e": 32.12,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "waits",
 "s": 32.12,
 "e": 32.44,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "at",
 "s": 32.44,
 "e": 32.62,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
 "s": 32.62,
 "e": 32.74,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "stand",
 "s": 32.74,
 "e": 33.14,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "or",
 "s": 33.14,
-"e": 33.52,
-"p": 0.713
+"e": 33.54,
+"p": 0.654
 },
 {
 "w": "drives",
-"s": 33.52,
+"s": 33.54,
 "e": 33.88,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "back",
 "s": 33.88,
 "e": 34.2,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "empty,",
@@ -894,7 +894,7 @@
 },
 {
 "w": "the",
-"s": 34.92,
+"s": 34.94,
 "e": 35.14,
 "p": 0.999
 },
@@ -902,43 +902,43 @@
 "w": "meter",
 "s": 35.14,
 "e": 35.44,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "shows",
 "s": 35.44,
 "e": 35.76,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "nothing.",
 "s": 35.76,
 "e": 36.16,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "The",
-"s": 36.7,
+"s": 36.68,
 "e": 37.22,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "meter",
 "s": 37.22,
 "e": 37.54,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "is",
 "s": 37.54,
 "e": 37.76,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "fair",
 "s": 37.76,
 "e": 38.08,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "for",
@@ -950,7 +950,7 @@
 "w": "each",
 "s": 38.28,
 "e": 38.58,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "ride,",
@@ -962,29 +962,29 @@
 "w": "but",
 "s": 39.1,
 "e": 39.32,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "it",
 "s": 39.32,
 "e": 39.46,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "says",
 "s": 39.46,
 "e": 39.68,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "nothing",
 "s": 39.68,
-"e": 40.12,
-"p": 1.0
+"e": 40.1,
+"p": 0.999
 },
 {
 "w": "about",
-"s": 40.12,
+"s": 40.1,
 "e": 40.4,
 "p": 1.0
 },
@@ -992,49 +992,49 @@
 "w": "the",
 "s": 40.4,
 "e": 40.6,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "days",
 "s": 40.6,
 "e": 40.86,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "when",
 "s": 40.86,
-"e": 41.06,
+"e": 41.08,
 "p": 0.999
 },
 {
 "w": "no",
-"s": 41.06,
+"s": 41.08,
 "e": 41.3,
-"p": 0.999
+"p": 0.995
 },
 {
 "w": "ride",
 "s": 41.3,
 "e": 41.58,
-"p": 0.996
+"p": 0.99
 },
 {
 "w": "comes.",
 "s": 41.58,
 "e": 41.94,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "And",
 "s": 42.54,
 "e": 43.1,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "in",
 "s": 43.1,
 "e": 43.24,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "the",
@@ -1058,7 +1058,7 @@
 "w": "the",
 "s": 43.76,
 "e": 43.88,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "car,",
@@ -1076,13 +1076,13 @@
 "w": "is",
 "s": 44.32,
 "e": 44.48,
-"p": 0.997
+"p": 0.99
 },
 {
 "w": "a",
 "s": 44.48,
 "e": 44.6,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "spare",
@@ -1093,20 +1093,20 @@
 {
 "w": "tire",
 "s": 44.92,
-"e": 45.28,
-"p": 0.376
+"e": 45.24,
+"p": 0.332
 },
 {
 "w": "for",
-"s": 45.28,
+"s": 45.24,
 "e": 45.62,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "the",
 "s": 45.62,
 "e": 45.78,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "day",
@@ -1118,35 +1118,35 @@
 "w": "something",
 "s": 46.02,
 "e": 46.42,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "goes",
 "s": 46.42,
-"e": 46.72,
+"e": 46.74,
 "p": 1.0
 },
 {
 "w": "wrong.",
-"s": 46.72,
+"s": 46.74,
 "e": 47.02,
 "p": 1.0
 },
 {
 "w": "Gig",
-"s": 47.64,
+"s": 47.6,
 "e": 48.12,
-"p": 0.961
+"p": 0.951
 },
 {
 "w": "work",
 "s": 48.12,
-"e": 48.42,
-"p": 0.978
+"e": 48.44,
+"p": 0.967
 },
 {
 "w": "is",
-"s": 48.42,
+"s": 48.44,
 "e": 48.7,
 "p": 1.0
 },
@@ -1154,7 +1154,7 @@
 "w": "a",
 "s": 48.7,
 "e": 48.86,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "lot",
@@ -1172,19 +1172,19 @@
 "w": "that",
 "s": 49.34,
 "e": 49.54,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "meter.",
 "s": 49.54,
 "e": 49.88,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "For",
 "s": 50.36,
 "e": 50.92,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "a",
@@ -1196,7 +1196,7 @@
 "w": "long",
 "s": 51.08,
 "e": 51.24,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "time,",
@@ -1219,14 +1219,14 @@
 {
 "w": "without",
 "s": 52.3,
-"e": 52.6,
-"p": 1.0
+"e": 52.62,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 52.6,
+"s": 52.62,
 "e": 52.86,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "spare",
@@ -1238,61 +1238,61 @@
 "w": "attire.",
 "s": 53.12,
 "e": 53.5,
-"p": 0.782
+"p": 0.841
 },
 {
 "w": "So,",
 "s": 53.96,
 "e": 54.56,
-"p": 0.978
+"p": 0.99
 },
 {
 "w": "three",
 "s": 54.76,
 "e": 55.16,
-"p": 0.784
+"p": 0.893
 },
 {
 "w": "questions.",
 "s": 55.16,
-"e": 55.62,
+"e": 55.6,
 "p": 1.0
 },
 {
 "w": "Who",
 "s": 56.38,
 "e": 56.98,
-"p": 0.991
+"p": 0.995
 },
 {
 "w": "is",
 "s": 56.98,
 "e": 57.16,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "a",
 "s": 57.16,
 "e": 57.28,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "gig",
 "s": 57.28,
 "e": 57.52,
-"p": 0.895
+"p": 0.949
 },
 {
 "w": "worker?",
 "s": 57.52,
 "e": 57.92,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "How",
 "s": 58.1,
 "e": 58.34,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "is",
@@ -1304,7 +1304,7 @@
 "w": "the",
 "s": 58.52,
 "e": 58.64,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "pay",
@@ -1315,14 +1315,14 @@
 {
 "w": "different",
 "s": 58.86,
-"e": 59.28,
+"e": 59.3,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 59.28,
+"s": 59.3,
 "e": 59.62,
-"p": 0.444
+"p": 0.358
 },
 {
 "w": "what",
@@ -1334,7 +1334,7 @@
 "w": "protection",
 "s": 59.92,
 "e": 60.34,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "is",
@@ -1352,13 +1352,13 @@
 "w": "First,",
 "s": 61.64,
 "e": 62.24,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "who",
 "s": 62.48,
 "e": 62.68,
-"p": 0.991
+"p": 0.996
 },
 {
 "w": "is",
@@ -1376,7 +1376,7 @@
 "w": "gig",
 "s": 62.96,
 "e": 63.2,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "worker?",
@@ -1388,17 +1388,17 @@
 "w": "A",
 "s": 64.3,
 "e": 64.9,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "gig",
 "s": 64.9,
-"e": 65.2,
-"p": 0.747
+"e": 65.22,
+"p": 0.796
 },
 {
 "w": "is",
-"s": 65.2,
+"s": 65.22,
 "e": 65.64,
 "p": 1.0
 },
@@ -1418,7 +1418,7 @@
 "w": "paid",
 "s": 66.46,
 "e": 66.86,
-"p": 0.952
+"p": 0.964
 },
 {
 "w": "for",
@@ -1429,24 +1429,24 @@
 {
 "w": "on",
 "s": 67.14,
-"e": 67.36,
+"e": 67.38,
 "p": 1.0
 },
 {
 "w": "its",
-"s": 67.36,
-"e": 67.52,
-"p": 0.997
+"s": 67.38,
+"e": 67.54,
+"p": 0.998
 },
 {
 "w": "own.",
-"s": 67.52,
-"e": 67.8,
+"s": 67.54,
+"e": 67.78,
 "p": 1.0
 },
 {
 "w": "One",
-"s": 68.14,
+"s": 68.32,
 "e": 68.74,
 "p": 1.0
 },
@@ -1470,7 +1470,7 @@
 },
 {
 "w": "one",
-"s": 70.46,
+"s": 70.44,
 "e": 70.76,
 "p": 1.0
 },
@@ -1488,7 +1488,7 @@
 },
 {
 "w": "one",
-"s": 71.82,
+"s": 71.92,
 "e": 72.08,
 "p": 1.0
 },
@@ -1502,25 +1502,25 @@
 "w": "Gig",
 "s": 72.98,
 "e": 73.58,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "workers",
 "s": 73.58,
 "e": 74.0,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "who",
 "s": 74.0,
 "e": 74.2,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "get",
 "s": 74.2,
 "e": 74.4,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "their",
@@ -1538,7 +1538,7 @@
 "w": "through",
 "s": 75.08,
 "e": 75.36,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "an",
@@ -1550,13 +1550,13 @@
 "w": "app",
 "s": 75.56,
 "e": 75.92,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "are",
 "s": 75.92,
 "e": 76.22,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "called",
@@ -1568,7 +1568,7 @@
 "w": "platform",
 "s": 76.5,
 "e": 76.98,
-"p": 0.969
+"p": 0.985
 },
 {
 "w": "workers.",
@@ -1592,7 +1592,7 @@
 "w": "company",
 "s": 78.74,
 "e": 79.12,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "that",
@@ -1603,12 +1603,12 @@
 {
 "w": "connects",
 "s": 79.34,
-"e": 79.74,
+"e": 79.72,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 79.74,
+"s": 79.72,
 "e": 79.92,
 "p": 1.0
 },
@@ -1628,17 +1628,17 @@
 "w": "the",
 "s": 80.62,
 "e": 80.78,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "worker",
 "s": 80.78,
-"e": 81.1,
+"e": 81.12,
 "p": 1.0
 },
 {
 "w": "is",
-"s": 81.1,
+"s": 81.12,
 "e": 81.4,
 "p": 1.0
 },
@@ -1658,43 +1658,43 @@
 "w": "aggregator.",
 "s": 81.84,
 "e": 82.54,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "Gig",
 "s": 83.12,
 "e": 83.7,
-"p": 0.91
+"p": 0.911
 },
 {
 "w": "workers",
 "s": 83.7,
 "e": 84.16,
-"p": 0.982
+"p": 0.988
 },
 {
 "w": "who",
 "s": 84.16,
 "e": 84.36,
-"p": 0.956
+"p": 0.966
 },
 {
 "w": "find",
 "s": 84.36,
 "e": 84.7,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "work",
 "s": 84.7,
 "e": 85.06,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "in",
 "s": 85.06,
 "e": 85.3,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "other",
@@ -1718,31 +1718,31 @@
 "w": "a",
 "s": 86.4,
 "e": 86.52,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "freelance",
 "s": 86.52,
 "e": 86.94,
-"p": 0.977
+"p": 0.979
 },
 {
 "w": "writer",
 "s": 86.94,
 "e": 87.36,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "with",
 "s": 87.36,
 "e": 87.72,
-"p": 0.963
+"p": 0.964
 },
 {
 "w": "a",
 "s": 87.72,
 "e": 87.86,
-"p": 0.983
+"p": 0.987
 },
 {
 "w": "few",
@@ -1759,54 +1759,54 @@
 {
 "w": "clients,",
 "s": 88.48,
-"e": 89.0,
+"e": 89.02,
 "p": 0.999
 },
 {
 "w": "are",
-"s": 89.38,
+"s": 89.4,
 "e": 89.58,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "gig",
 "s": 89.58,
 "e": 89.86,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "workers",
 "s": 89.86,
 "e": 90.26,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "but",
 "s": 90.26,
 "e": 90.56,
-"p": 0.779
+"p": 0.764
 },
 {
 "w": "not",
 "s": 90.56,
-"e": 90.86,
-"p": 0.996
+"e": 90.84,
+"p": 0.997
 },
 {
 "w": "platform",
-"s": 90.86,
-"e": 91.38,
+"s": 90.84,
+"e": 91.4,
 "p": 0.993
 },
 {
 "w": "workers.",
-"s": 91.38,
+"s": 91.4,
 "e": 91.82,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "Some",
-"s": 92.42,
+"s": 92.44,
 "e": 93.04,
 "p": 0.998
 },
@@ -1814,25 +1814,25 @@
 "w": "people",
 "s": 93.04,
 "e": 93.34,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "do",
 "s": 93.34,
 "e": 93.6,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "gig",
 "s": 93.6,
 "e": 93.92,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "work",
 "s": 93.92,
 "e": 94.26,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "full",
@@ -1844,7 +1844,7 @@
 "w": "-time,",
 "s": 94.54,
 "e": 94.82,
-"p": 0.684
+"p": 0.709
 },
 {
 "w": "others",
@@ -1856,7 +1856,7 @@
 "w": "do",
 "s": 95.72,
 "e": 95.92,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "it",
@@ -1868,13 +1868,13 @@
 "w": "on",
 "s": 96.06,
 "e": 96.24,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "the",
 "s": 96.24,
 "e": 96.34,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "side,",
@@ -1904,67 +1904,67 @@
 "w": "or",
 "s": 98.08,
 "e": 98.52,
-"p": 0.716
+"p": 0.7
 },
 {
 "w": "between",
 "s": 98.52,
-"e": 98.76,
+"e": 98.78,
 "p": 0.997
 },
 {
 "w": "classes.",
-"s": 98.76,
-"e": 99.32,
-"p": 0.998
+"s": 98.78,
+"e": 99.34,
+"p": 0.999
 },
 {
 "w": "Neeti",
-"s": 100.46,
+"s": 100.44,
 "e": 100.78,
-"p": 0.636
+"p": 0.655
 },
 {
 "w": "Ayog",
 "s": 100.78,
 "e": 101.3,
-"p": 0.588
+"p": 0.569
 },
 {
 "w": "is",
 "s": 101.3,
 "e": 101.52,
-"p": 0.787
+"p": 0.749
 },
 {
 "w": "the",
 "s": 101.52,
 "e": 101.68,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "government's",
 "s": 101.68,
 "e": 102.24,
-"p": 0.948
+"p": 0.958
 },
 {
 "w": "policy",
 "s": 102.24,
 "e": 102.68,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "think",
 "s": 102.68,
 "e": 103.0,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "tank.",
 "s": 103.0,
 "e": 103.26,
-"p": 0.702
+"p": 0.704
 },
 {
 "w": "It",
@@ -1976,67 +1976,67 @@
 "w": "counted",
 "s": 104.44,
 "e": 104.82,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "about",
 "s": 104.82,
 "e": 105.1,
-"p": 0.988
+"p": 0.99
 },
 {
 "w": "77",
 "s": 105.1,
-"e": 105.76,
-"p": 0.985
+"e": 105.7,
+"p": 0.984
 },
 {
 "w": "lakh",
-"s": 105.76,
+"s": 105.7,
 "e": 106.18,
-"p": 0.952
+"p": 0.954
 },
 {
 "w": "gig",
 "s": 106.18,
 "e": 106.58,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "workers",
 "s": 106.58,
 "e": 107.06,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "in",
 "s": 107.06,
 "e": 107.34,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "India",
 "s": 107.34,
 "e": 107.72,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "in",
 "s": 107.72,
 "e": 108.0,
-"p": 0.988
+"p": 0.986
 },
 {
 "w": "2020",
 "s": 108.0,
 "e": 108.4,
-"p": 0.782
+"p": 0.773
 },
 {
 "w": "-21.",
 "s": 108.4,
 "e": 109.12,
-"p": 0.861
+"p": 0.873
 },
 {
 "w": "It",
@@ -2048,7 +2048,7 @@
 "w": "expects",
 "s": 110.18,
 "e": 110.62,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "that",
@@ -2077,98 +2077,98 @@
 {
 "w": "about",
 "s": 111.78,
-"e": 112.08,
-"p": 0.984
+"e": 112.1,
+"p": 0.903
 },
 {
 "w": "2",
-"s": 112.08,
+"s": 112.1,
 "e": 112.36,
-"p": 0.632
+"p": 0.814
 },
 {
 "w": "crore",
 "s": 112.36,
-"e": 112.84,
-"p": 0.568
+"e": 112.86,
+"p": 0.709
 },
 {
 "w": "35",
-"s": 112.84,
+"s": 112.86,
 "e": 113.2,
-"p": 0.947
+"p": 0.992
 },
 {
 "w": "lakh",
 "s": 113.2,
 "e": 113.66,
-"p": 0.892
+"p": 0.894
 },
 {
 "w": "by",
 "s": 113.66,
 "e": 114.1,
-"p": 0.718
+"p": 0.901
 },
 {
 "w": "2029",
 "s": 114.1,
 "e": 114.92,
-"p": 0.971
+"p": 0.985
 },
 {
-"w": "30.",
+"w": "-30.",
 "s": 114.92,
-"e": 115.34,
-"p": 0.494
+"e": 115.4,
+"p": 0.636
 },
 {
 "w": "Second,",
-"s": 115.94,
+"s": 115.98,
 "e": 116.62,
-"p": 0.882
+"p": 0.968
 },
 {
 "w": "how",
-"s": 116.94,
+"s": 116.88,
 "e": 117.06,
-"p": 0.976
+"p": 0.997
 },
 {
 "w": "the",
 "s": 117.06,
 "e": 117.26,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "pay",
 "s": 117.26,
 "e": 117.54,
-"p": 0.996
+"p": 1.0
 },
 {
 "w": "is",
 "s": 117.54,
 "e": 117.8,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "different.",
 "s": 117.8,
-"e": 118.2,
-"p": 0.998
+"e": 118.24,
+"p": 1.0
 },
 {
 "w": "In",
-"s": 118.8,
+"s": 118.84,
 "e": 119.48,
-"p": 0.992
+"p": 0.999
 },
 {
 "w": "a",
 "s": 119.48,
 "e": 119.58,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "regular",
@@ -2179,14 +2179,14 @@
 {
 "w": "job,",
 "s": 119.88,
-"e": 120.26,
-"p": 0.999
+"e": 120.24,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 120.38,
+"s": 120.4,
 "e": 120.56,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "salary",
@@ -2198,13 +2198,13 @@
 "w": "comes",
 "s": 120.94,
 "e": 121.28,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "every",
 "s": 121.28,
 "e": 121.6,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "month,",
@@ -2214,87 +2214,87 @@
 },
 {
 "w": "whether",
-"s": 122.14,
+"s": 122.16,
 "e": 122.44,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "the",
 "s": 122.44,
 "e": 122.62,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "month",
 "s": 122.62,
 "e": 122.86,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "is",
 "s": 122.86,
 "e": 123.06,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "busy",
 "s": 123.06,
-"e": 123.42,
-"p": 0.999
+"e": 123.44,
+"p": 1.0
 },
 {
 "w": "or",
-"s": 123.42,
-"e": 123.68,
-"p": 0.992
+"s": 123.44,
+"e": 123.7,
+"p": 1.0
 },
 {
 "w": "slow.",
-"s": 123.68,
-"e": 124.02,
-"p": 0.999
+"s": 123.7,
+"e": 124.04,
+"p": 1.0
 },
 {
 "w": "In",
-"s": 124.58,
+"s": 124.44,
 "e": 125.08,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "gig",
 "s": 125.08,
-"e": 125.36,
-"p": 0.985
+"e": 125.38,
+"p": 0.999
 },
 {
 "w": "work,",
-"s": 125.36,
-"e": 125.72,
-"p": 0.99
+"s": 125.38,
+"e": 125.7,
+"p": 0.998
 },
 {
 "w": "money",
 "s": 126.02,
 "e": 126.28,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "comes",
 "s": 126.28,
 "e": 126.6,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "task",
 "s": 126.6,
-"e": 126.96,
-"p": 0.999
+"e": 126.98,
+"p": 1.0
 },
 {
 "w": "by",
-"s": 126.96,
+"s": 126.98,
 "e": 127.18,
-"p": 0.882
+"p": 0.957
 },
 {
 "w": "task,",
@@ -2306,49 +2306,55 @@
 "w": "like",
 "s": 127.8,
 "e": 128.02,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "the",
 "s": 128.02,
 "e": 128.16,
-"p": 0.996
+"p": 1.0
 },
 {
-"w": "taximeter.",
+"w": "taxi",
 "s": 128.16,
-"e": 128.84,
-"p": 0.737
+"e": 128.48,
+"p": 0.627
+},
+{
+"w": "meter.",
+"s": 128.48,
+"e": 128.82,
+"p": 0.982
 },
 {
 "w": "Time",
-"s": 129.46,
+"s": 129.36,
 "e": 129.98,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "spent",
 "s": 129.98,
-"e": 130.22,
-"p": 0.999
+"e": 130.26,
+"p": 1.0
 },
 {
 "w": "waiting",
-"s": 130.22,
+"s": 130.26,
 "e": 130.7,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "for",
 "s": 130.7,
 "e": 130.94,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "an",
 "s": 130.94,
 "e": 131.12,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "order",
@@ -2360,341 +2366,341 @@
 "w": "or",
 "s": 131.48,
 "e": 131.88,
-"p": 0.776
+"p": 0.844
 },
 {
 "w": "riding",
 "s": 131.88,
 "e": 132.22,
-"p": 0.947
+"p": 0.953
 },
 {
 "w": "back",
 "s": 132.22,
-"e": 132.48,
-"p": 0.998
+"e": 132.5,
+"p": 1.0
 },
 {
 "w": "empty",
-"s": 132.48,
-"e": 132.98,
-"p": 0.999
+"s": 132.5,
+"e": 133.0,
+"p": 1.0
 },
 {
 "w": "usually",
-"s": 132.98,
-"e": 133.66,
-"p": 0.906
+"s": 133.0,
+"e": 133.64,
+"p": 0.974
 },
 {
 "w": "earns",
-"s": 133.66,
+"s": 133.64,
 "e": 134.14,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "nothing.",
 "s": 134.14,
 "e": 134.52,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "Picture",
-"s": 135.16,
+"s": 135.22,
 "e": 135.76,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "a",
 "s": 135.76,
 "e": 136.08,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "rider",
 "s": 136.08,
 "e": 136.4,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "who",
 "s": 136.4,
-"e": 136.62,
-"p": 0.779
+"e": 136.64,
+"p": 1.0
 },
 {
 "w": "is",
-"s": 136.62,
+"s": 136.64,
 "e": 136.78,
-"p": 0.975
+"p": 0.994
 },
 {
 "w": "paid",
 "s": 136.78,
 "e": 137.0,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "for",
 "s": 137.0,
 "e": 137.2,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "14",
 "s": 137.2,
-"e": 137.6,
-"p": 0.963
+"e": 137.62,
+"p": 0.999
 },
 {
 "w": "deliveries",
-"s": 137.6,
-"e": 138.16,
-"p": 0.997
+"s": 137.62,
+"e": 138.14,
+"p": 1.0
 },
 {
 "w": "on",
-"s": 138.16,
+"s": 138.14,
 "e": 138.42,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "a",
 "s": 138.42,
 "e": 138.54,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "busy",
 "s": 138.54,
-"e": 138.8,
-"p": 0.999
+"e": 138.82,
+"p": 1.0
 },
 {
 "w": "evening",
-"s": 138.8,
+"s": 138.82,
 "e": 139.26,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "and",
 "s": 139.26,
-"e": 139.84,
-"p": 0.635
+"e": 139.82,
+"p": 0.598
 },
 {
 "w": "for",
-"s": 139.84,
-"e": 140.04,
-"p": 0.96
+"s": 139.82,
+"e": 140.06,
+"p": 0.998
 },
 {
 "w": "four",
-"s": 140.04,
-"e": 140.38,
-"p": 0.436
+"s": 140.06,
+"e": 140.4,
+"p": 0.558
 },
 {
 "w": "on",
-"s": 140.38,
+"s": 140.4,
 "e": 140.74,
-"p": 0.991
+"p": 1.0
 },
 {
 "w": "a",
 "s": 140.74,
 "e": 140.86,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "slow",
 "s": 140.86,
 "e": 141.16,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "one.",
 "s": 141.16,
 "e": 141.46,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "The",
-"s": 141.94,
-"e": 142.54,
-"p": 0.985
+"s": 141.78,
+"e": 142.52,
+"p": 0.712
 },
 {
 "w": "hours",
-"s": 142.54,
-"e": 142.84,
-"p": 0.998
+"s": 142.52,
+"e": 142.82,
+"p": 0.974
 },
 {
 "w": "on",
-"s": 142.84,
+"s": 142.82,
 "e": 143.04,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "the",
 "s": 143.04,
 "e": 143.14,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "road",
 "s": 143.14,
 "e": 143.44,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "are",
 "s": 143.44,
 "e": 143.7,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "the",
 "s": 143.7,
 "e": 143.8,
-"p": 0.994
+"p": 0.991
 },
 {
 "w": "same.",
 "s": 143.8,
 "e": 144.18,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "The",
-"s": 144.72,
+"s": 144.58,
 "e": 145.14,
-"p": 0.802
+"p": 0.799
 },
 {
 "w": "money",
 "s": 145.14,
 "e": 145.38,
-"p": 0.994
+"p": 0.991
 },
 {
 "w": "is",
 "s": 145.38,
 "e": 145.54,
-"p": 0.995
+"p": 0.988
 },
 {
 "w": "not.",
 "s": 145.54,
 "e": 145.76,
-"p": 0.979
+"p": 0.966
 },
 {
 "w": "There",
-"s": 146.08,
+"s": 146.14,
 "e": 146.68,
-"p": 0.992
+"p": 0.971
 },
 {
 "w": "is",
 "s": 146.68,
 "e": 146.8,
-"p": 0.881
+"p": 0.802
 },
 {
 "w": "real",
 "s": 146.8,
 "e": 147.1,
-"p": 0.994
+"p": 0.982
 },
 {
 "w": "freedom",
 "s": 147.1,
 "e": 147.5,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "in",
 "s": 147.5,
-"e": 147.68,
-"p": 0.998
+"e": 147.7,
+"p": 0.992
 },
 {
 "w": "this.",
-"s": 147.68,
+"s": 147.7,
 "e": 147.96,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "A",
-"s": 148.4,
+"s": 148.44,
 "e": 149.0,
-"p": 0.996
+"p": 0.985
 },
 {
 "w": "student",
 "s": 149.0,
 "e": 149.34,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "can",
 "s": 149.34,
 "e": 149.6,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "work",
 "s": 149.6,
-"e": 149.9,
-"p": 1.0
+"e": 149.88,
+"p": 0.998
 },
 {
 "w": "two",
-"s": 149.9,
+"s": 149.88,
 "e": 150.12,
-"p": 0.952
+"p": 0.813
 },
 {
 "w": "hours",
 "s": 150.12,
 "e": 150.5,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "in",
 "s": 150.5,
 "e": 150.72,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "the",
 "s": 150.72,
 "e": 150.82,
-"p": 1.0
+"p": 0.999
 },
 {
-"w": "evening",
+"w": "evening,",
 "s": 150.82,
-"e": 151.28,
-"p": 0.999
+"e": 151.26,
+"p": 0.998
 },
 {
 "w": "and",
-"s": 151.28,
-"e": 151.78,
-"p": 0.789
+"s": 151.44,
+"e": 151.8,
+"p": 0.995
 },
 {
 "w": "some",
-"s": 151.78,
-"e": 152.02,
-"p": 0.999
+"s": 151.8,
+"e": 152.04,
+"p": 0.998
 },
 {
 "w": "people",
-"s": 152.02,
+"s": 152.04,
 "e": 152.36,
 "p": 0.999
 },
@@ -2702,55 +2708,55 @@
 "w": "work",
 "s": 152.36,
 "e": 152.74,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "on",
 "s": 152.74,
 "e": 152.96,
-"p": 1.0
+"p": 0.997
 },
 {
 "w": "two",
 "s": 152.96,
-"e": 153.2,
-"p": 0.999
+"e": 153.22,
+"p": 0.993
 },
 {
 "w": "apps",
-"s": 153.2,
+"s": 153.22,
 "e": 153.6,
-"p": 0.997
+"p": 0.984
 },
 {
 "w": "at",
 "s": 153.6,
 "e": 153.88,
-"p": 1.0
+"p": 0.997
 },
 {
 "w": "once.",
 "s": 153.88,
-"e": 154.3,
+"e": 154.28,
 "p": 0.999
 },
 {
 "w": "But",
-"s": 154.82,
-"e": 155.42,
-"p": 0.999
+"s": 155.12,
+"e": 155.4,
+"p": 0.997
 },
 {
 "w": "income",
-"s": 155.42,
-"e": 155.86,
-"p": 0.996
+"s": 155.4,
+"e": 155.88,
+"p": 0.981
 },
 {
 "w": "can",
-"s": 155.86,
+"s": 155.88,
 "e": 156.14,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "swing",
@@ -2762,19 +2768,19 @@
 "w": "from",
 "s": 156.52,
 "e": 156.8,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "week",
 "s": 156.8,
-"e": 157.1,
+"e": 157.08,
 "p": 0.999
 },
 {
 "w": "to",
-"s": 157.1,
+"s": 157.08,
 "e": 157.26,
-"p": 0.997
+"p": 0.97
 },
 {
 "w": "week.",
@@ -2784,105 +2790,105 @@
 },
 {
 "w": "Most",
-"s": 158.26,
+"s": 158.58,
 "e": 158.86,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "gig",
 "s": 158.86,
 "e": 159.12,
-"p": 0.834
+"p": 0.511
 },
 {
 "w": "workers",
 "s": 159.12,
-"e": 159.54,
-"p": 0.999
+"e": 159.56,
+"p": 0.994
 },
 {
 "w": "do",
-"s": 159.54,
-"e": 159.78,
-"p": 0.998
+"s": 159.56,
+"e": 159.8,
+"p": 0.992
 },
 {
 "w": "not",
-"s": 159.78,
-"e": 160.0,
-"p": 1.0
+"s": 159.8,
+"e": 159.98,
+"p": 0.999
 },
 {
 "w": "get",
-"s": 160.0,
+"s": 159.98,
 "e": 160.22,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "paid",
 "s": 160.22,
-"e": 160.54,
-"p": 0.999
+"e": 160.52,
+"p": 0.995
 },
 {
 "w": "leave,",
-"s": 160.54,
+"s": 160.52,
 "e": 160.98,
-"p": 0.983
+"p": 0.933
 },
 {
 "w": "a",
-"s": 161.16,
+"s": 161.18,
 "e": 161.42,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "provident",
 "s": 161.42,
 "e": 161.86,
-"p": 0.987
+"p": 0.972
 },
 {
 "w": "fund",
 "s": 161.86,
 "e": 162.3,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "or",
 "s": 162.3,
-"e": 162.62,
-"p": 0.844
+"e": 162.6,
+"p": 0.636
 },
 {
 "w": "a",
-"s": 162.62,
-"e": 162.74,
-"p": 0.989
+"s": 162.6,
+"e": 162.78,
+"p": 0.977
 },
 {
 "w": "pension",
-"s": 162.74,
-"e": 163.14,
-"p": 1.0
+"s": 162.78,
+"e": 163.12,
+"p": 0.999
 },
 {
 "w": "from",
-"s": 163.14,
+"s": 163.12,
 "e": 163.4,
-"p": 0.997
+"p": 0.987
 },
 {
 "w": "the",
 "s": 163.4,
 "e": 163.56,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "app",
 "s": 163.56,
 "e": 163.78,
-"p": 0.999
+"p": 0.992
 },
 {
 "w": "company.",
@@ -2892,135 +2898,135 @@
 },
 {
 "w": "If",
-"s": 164.96,
+"s": 164.98,
 "e": 165.26,
-"p": 0.925
+"p": 0.998
 },
 {
 "w": "a",
 "s": 165.26,
 "e": 165.38,
-"p": 0.995
+"p": 0.999
 },
 {
 "w": "rider",
 "s": 165.38,
 "e": 165.64,
-"p": 0.994
+"p": 0.967
 },
 {
 "w": "falls",
 "s": 165.64,
 "e": 166.02,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "ill",
 "s": 166.02,
-"e": 166.4,
+"e": 166.38,
 "p": 0.999
 },
 {
 "w": "or",
-"s": 166.4,
+"s": 166.38,
 "e": 166.62,
-"p": 0.921
+"p": 0.974
 },
 {
 "w": "has",
 "s": 166.62,
 "e": 166.86,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "an",
 "s": 166.86,
 "e": 167.0,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "accident,",
 "s": 167.0,
-"e": 167.44,
+"e": 167.46,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 167.94,
+"s": 167.92,
 "e": 168.02,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "meter",
 "s": 168.02,
 "e": 168.32,
-"p": 0.83
+"p": 0.987
 },
 {
 "w": "simply",
 "s": 168.32,
 "e": 168.82,
-"p": 0.992
+"p": 0.999
 },
 {
 "w": "stops.",
 "s": 168.82,
 "e": 169.32,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "Third,",
-"s": 170.32,
+"s": 170.04,
 "e": 170.72,
-"p": 0.812
+"p": 0.674
 },
 {
 "w": "what",
-"s": 171.22,
+"s": 171.26,
 "e": 171.38,
-"p": 0.992
+"p": 0.983
 },
 {
 "w": "protection",
 "s": 171.38,
 "e": 171.82,
-"p": 0.997
+"p": 0.991
 },
 {
 "w": "is",
 "s": 171.82,
 "e": 172.06,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "coming?",
 "s": 172.06,
-"e": 172.32,
+"e": 172.34,
 "p": 0.998
 },
 {
 "w": "India's",
-"s": 173.34,
+"s": 173.26,
 "e": 173.94,
-"p": 0.996
+"p": 0.993
 },
 {
 "w": "new",
 "s": 173.94,
 "e": 174.12,
-"p": 0.975
+"p": 0.965
 },
 {
 "w": "labour",
 "s": 174.12,
 "e": 174.38,
-"p": 0.884
+"p": 0.905
 },
 {
 "w": "codes",
 "s": 174.38,
 "e": 174.78,
-"p": 0.994
+"p": 0.99
 },
 {
 "w": "came",
@@ -3031,12 +3037,12 @@
 {
 "w": "into",
 "s": 175.04,
-"e": 175.32,
-"p": 0.995
+"e": 175.3,
+"p": 0.994
 },
 {
 "w": "force",
-"s": 175.32,
+"s": 175.3,
 "e": 175.72,
 "p": 0.997
 },
@@ -3050,35 +3056,35 @@
 "w": "the",
 "s": 175.94,
 "e": 176.06,
-"p": 0.519
+"p": 0.478
 },
 {
 "w": "21st",
 "s": 176.06,
 "e": 176.74,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "of",
 "s": 176.74,
-"e": 176.86,
-"p": 0.93
+"e": 176.88,
+"p": 0.898
 },
 {
 "w": "November,",
-"s": 176.86,
-"e": 177.3,
-"p": 0.99
+"s": 176.88,
+"e": 177.28,
+"p": 0.983
 },
 {
 "w": "2025.",
-"s": 177.7,
-"e": 178.3,
-"p": 0.973
+"s": 177.68,
+"e": 178.28,
+"p": 0.977
 },
 {
 "w": "Older",
-"s": 179.4,
+"s": 179.32,
 "e": 180.0,
 "p": 0.999
 },
@@ -3086,19 +3092,19 @@
 "w": "labour",
 "s": 180.0,
 "e": 180.22,
-"p": 0.98
+"p": 0.961
 },
 {
 "w": "laws",
 "s": 180.22,
 "e": 180.58,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "were",
 "s": 180.58,
 "e": 180.78,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "written",
@@ -3115,62 +3121,62 @@
 {
 "w": "factories",
 "s": 181.24,
-"e": 181.76,
-"p": 0.998
+"e": 181.74,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 181.76,
+"s": 181.74,
 "e": 181.98,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "offices",
 "s": 181.98,
-"e": 182.4,
-"p": 0.971
+"e": 182.42,
+"p": 0.989
 },
 {
 "w": "with",
-"s": 182.4,
+"s": 182.42,
 "e": 182.74,
-"p": 0.966
+"p": 0.963
 },
 {
 "w": "one",
 "s": 182.74,
-"e": 183.0,
-"p": 0.985
+"e": 183.02,
+"p": 0.966
 },
 {
 "w": "fixed",
-"s": 183.0,
+"s": 183.02,
 "e": 183.36,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "employer.",
 "s": 183.36,
 "e": 183.86,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "Gig",
-"s": 184.7,
+"s": 184.28,
 "e": 184.96,
-"p": 0.965
+"p": 0.96
 },
 {
 "w": "workers",
 "s": 184.96,
 "e": 185.42,
-"p": 0.993
+"p": 0.985
 },
 {
 "w": "did",
 "s": 185.42,
 "e": 185.68,
-"p": 0.973
+"p": 0.976
 },
 {
 "w": "not",
@@ -3181,12 +3187,12 @@
 {
 "w": "fit",
 "s": 185.88,
-"e": 186.18,
+"e": 186.16,
 "p": 0.998
 },
 {
 "w": "into",
-"s": 186.18,
+"s": 186.16,
 "e": 186.46,
 "p": 0.993
 },
@@ -3194,17 +3200,17 @@
 "w": "any",
 "s": 186.46,
 "e": 186.8,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "box.",
 "s": 186.8,
-"e": 187.28,
-"p": 0.965
+"e": 187.3,
+"p": 0.958
 },
 {
 "w": "For",
-"s": 187.78,
+"s": 187.68,
 "e": 188.36,
 "p": 0.997
 },
@@ -3218,25 +3224,25 @@
 "w": "first",
 "s": 188.48,
 "e": 188.76,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "time,",
 "s": 188.76,
-"e": 189.06,
-"p": 0.998
+"e": 189.08,
+"p": 0.997
 },
 {
 "w": "the",
 "s": 189.3,
 "e": 189.36,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "law",
 "s": 189.36,
 "e": 189.58,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "defines",
@@ -3247,174 +3253,174 @@
 {
 "w": "gig",
 "s": 190.06,
-"e": 190.34,
+"e": 190.32,
 "p": 0.927
 },
 {
 "w": "work,",
-"s": 190.34,
+"s": 190.32,
 "e": 190.7,
-"p": 0.938
+"p": 0.946
 },
 {
 "w": "platform",
-"s": 190.7,
+"s": 190.9,
 "e": 191.42,
-"p": 0.661
+"p": 0.994
 },
 {
-"w": "work,",
+"w": "work",
 "s": 191.42,
 "e": 191.88,
-"p": 0.992
-},
-{
-"w": "and",
-"s": 192.16,
-"e": 192.28,
 "p": 0.998
 },
 {
+"w": "and",
+"s": 191.88,
+"e": 192.26,
+"p": 0.759
+},
+{
 "w": "aggregators.",
-"s": 192.28,
+"s": 192.26,
 "e": 193.14,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "The",
-"s": 193.62,
-"e": 194.22,
-"p": 0.997
+"s": 193.56,
+"e": 194.24,
+"p": 0.992
 },
 {
 "w": "codes",
-"s": 194.22,
-"e": 194.5,
-"p": 0.873
+"s": 194.24,
+"e": 194.52,
+"p": 0.95
 },
 {
 "w": "say",
-"s": 194.5,
+"s": 194.52,
 "e": 194.76,
-"p": 1.0
+"p": 0.995
 },
 {
 "w": "aggregators",
 "s": 194.76,
 "e": 195.52,
-"p": 0.997
+"p": 0.972
 },
 {
 "w": "must",
 "s": 195.52,
 "e": 195.78,
-"p": 0.998
+"p": 0.99
 },
 {
 "w": "contribute",
 "s": 195.78,
 "e": 196.34,
-"p": 1.0
+"p": 0.996
 },
 {
 "w": "1",
 "s": 196.34,
-"e": 196.64,
-"p": 0.973
+"e": 196.62,
+"p": 0.876
 },
 {
 "w": "-2",
-"s": 196.64,
+"s": 196.62,
 "e": 197.0,
-"p": 0.973
+"p": 0.843
 },
 {
 "w": "%",
 "s": 197.0,
 "e": 197.3,
-"p": 0.995
+"p": 0.928
 },
 {
 "w": "of",
 "s": 197.3,
 "e": 197.68,
-"p": 0.999
+"p": 0.995
 },
 {
 "w": "their",
 "s": 197.68,
-"e": 197.86,
-"p": 0.998
+"e": 197.84,
+"p": 0.987
 },
 {
 "w": "yearly",
-"s": 197.86,
-"e": 198.22,
-"p": 1.0
-},
-{
-"w": "turnover",
-"s": 198.22,
-"e": 198.7,
+"s": 197.84,
+"e": 198.2,
 "p": 0.999
 },
 {
+"w": "turnover",
+"s": 198.2,
+"e": 198.64,
+"p": 0.992
+},
+{
 "w": "towards",
-"s": 198.7,
-"e": 199.14,
-"p": 0.952
+"s": 198.64,
+"e": 199.18,
+"p": 0.969
 },
 {
 "w": "social",
-"s": 199.14,
+"s": 199.18,
 "e": 199.54,
-"p": 0.878
+"p": 0.737
 },
 {
 "w": "security",
 "s": 199.54,
 "e": 200.12,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "for",
 "s": 200.12,
 "e": 200.4,
-"p": 0.999
+"p": 0.957
 },
 {
 "w": "these",
 "s": 200.4,
-"e": 200.62,
-"p": 0.998
+"e": 200.6,
+"p": 0.985
 },
 {
 "w": "workers.",
-"s": 200.62,
-"e": 201.04,
-"p": 1.0
+"s": 200.6,
+"e": 201.02,
+"p": 0.998
 },
 {
 "w": "That",
-"s": 201.72,
+"s": 201.7,
 "e": 202.3,
-"p": 0.998
+"p": 0.982
 },
 {
 "w": "contribution",
 "s": 202.3,
-"e": 202.72,
-"p": 1.0
+"e": 202.8,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 202.72,
-"e": 203.14,
-"p": 1.0
+"s": 202.8,
+"e": 203.12,
+"p": 0.998
 },
 {
 "w": "capped",
-"s": 203.14,
+"s": 203.12,
 "e": 203.52,
 "p": 0.999
 },
@@ -3422,169 +3428,169 @@
 "w": "at",
 "s": 203.52,
 "e": 203.7,
-"p": 1.0
+"p": 0.996
 },
 {
 "w": "5",
 "s": 203.7,
-"e": 204.0,
-"p": 0.999
+"e": 203.98,
+"p": 0.971
 },
 {
 "w": "%",
-"s": 204.0,
-"e": 204.3,
-"p": 1.0
+"s": 203.98,
+"e": 204.28,
+"p": 0.959
 },
 {
 "w": "of",
-"s": 204.3,
+"s": 204.28,
 "e": 204.6,
-"p": 1.0
+"p": 0.995
 },
 {
 "w": "what",
 "s": 204.6,
 "e": 204.8,
-"p": 1.0
+"p": 0.996
 },
 {
 "w": "the",
 "s": 204.8,
 "e": 204.94,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "company",
 "s": 204.94,
-"e": 205.3,
-"p": 0.998
+"e": 205.28,
+"p": 0.991
 },
 {
 "w": "pays",
-"s": 205.3,
+"s": 205.28,
 "e": 205.72,
-"p": 1.0
+"p": 0.997
 },
 {
 "w": "its",
 "s": 205.72,
-"e": 205.94,
-"p": 0.996
+"e": 205.92,
+"p": 0.963
 },
 {
 "w": "gig",
-"s": 205.94,
-"e": 206.18,
-"p": 0.998
+"s": 205.92,
+"e": 206.16,
+"p": 0.963
 },
 {
 "w": "and",
-"s": 206.18,
-"e": 206.42,
-"p": 0.999
+"s": 206.16,
+"e": 206.4,
+"p": 0.984
 },
 {
 "w": "platform",
-"s": 206.42,
-"e": 206.84,
-"p": 1.0
+"s": 206.4,
+"e": 206.82,
+"p": 0.996
 },
 {
 "w": "workers.",
-"s": 206.84,
+"s": 206.82,
 "e": 207.32,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "A",
-"s": 207.84,
-"e": 208.44,
-"p": 0.999
+"s": 207.82,
+"e": 208.42,
+"p": 0.995
 },
 {
 "w": "national",
-"s": 208.44,
-"e": 208.82,
-"p": 0.99
+"s": 208.42,
+"e": 208.8,
+"p": 0.948
 },
 {
 "w": "board",
-"s": 208.82,
+"s": 208.8,
 "e": 209.22,
-"p": 0.999
+"p": 0.994
 },
 {
 "w": "with",
 "s": 209.22,
-"e": 209.52,
-"p": 0.998
+"e": 209.5,
+"p": 0.959
 },
 {
 "w": "members",
-"s": 209.52,
+"s": 209.5,
 "e": 209.9,
-"p": 0.999
+"p": 0.992
 },
 {
 "w": "from",
 "s": 209.9,
 "e": 210.12,
-"p": 1.0
+"p": 0.996
 },
 {
 "w": "the",
 "s": 210.12,
 "e": 210.26,
-"p": 0.998
+"p": 0.991
 },
 {
 "w": "government,",
 "s": 210.26,
-"e": 210.72,
-"p": 0.999
+"e": 210.7,
+"p": 0.978
 },
 {
 "w": "the",
-"s": 210.92,
+"s": 210.9,
 "e": 211.08,
-"p": 0.998
+"p": 0.992
 },
 {
-"w": "companies,",
+"w": "companies",
 "s": 211.08,
 "e": 211.58,
-"p": 0.999
+"p": 0.992
 },
 {
 "w": "and",
-"s": 211.78,
-"e": 211.9,
-"p": 1.0
+"s": 211.58,
+"e": 211.88,
+"p": 0.843
 },
 {
 "w": "the",
-"s": 211.9,
-"e": 212.04,
-"p": 0.996
+"s": 211.88,
+"e": 212.02,
+"p": 0.971
 },
 {
 "w": "workers",
-"s": 212.04,
-"e": 212.46,
-"p": 1.0
+"s": 212.02,
+"e": 212.44,
+"p": 0.997
 },
 {
 "w": "is",
-"s": 212.46,
+"s": 212.44,
 "e": 212.98,
-"p": 0.948
+"p": 0.768
 },
 {
 "w": "meant",
 "s": 212.98,
 "e": 213.18,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "to",
@@ -3596,1477 +3602,1465 @@
 "w": "oversee",
 "s": 213.36,
 "e": 213.82,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "the",
 "s": 213.82,
 "e": 214.06,
-"p": 0.998
+"p": 0.983
 },
 {
 "w": "schemes",
 "s": 214.06,
-"e": 214.46,
-"p": 0.997
+"e": 214.44,
+"p": 0.984
 },
 {
 "w": "for",
-"s": 214.46,
+"s": 214.44,
 "e": 214.72,
-"p": 0.999
+"p": 0.995
 },
 {
 "w": "them.",
 "s": 214.72,
 "e": 214.92,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "The",
-"s": 214.92,
-"e": 215.88,
-"p": 0.802
+"s": 215.52,
+"e": 215.9,
+"p": 0.989
 },
 {
 "w": "money",
-"s": 215.88,
-"e": 216.12,
-"p": 0.996
+"s": 215.9,
+"e": 216.1,
+"p": 0.999
 },
 {
 "w": "goes",
-"s": 216.12,
-"e": 216.4,
+"s": 216.1,
+"e": 216.38,
 "p": 0.999
 },
 {
 "w": "into",
-"s": 216.4,
+"s": 216.38,
 "e": 216.64,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "a",
 "s": 216.64,
-"e": 216.86,
-"p": 0.999
+"e": 216.84,
+"p": 0.996
 },
 {
 "w": "fund",
-"s": 216.86,
+"s": 216.84,
 "e": 217.22,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "meant",
 "s": 217.22,
-"e": 217.62,
-"p": 0.99
+"e": 217.6,
+"p": 0.951
 },
 {
 "w": "for",
-"s": 217.62,
+"s": 217.6,
 "e": 217.82,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "things",
 "s": 217.82,
 "e": 218.08,
-"p": 0.998
+"p": 0.993
 },
 {
 "w": "like",
 "s": 218.08,
 "e": 218.38,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "accident",
 "s": 218.38,
 "e": 218.9,
-"p": 0.992
+"p": 0.964
 },
 {
 "w": "cover,",
 "s": 218.9,
 "e": 219.4,
-"p": 0.998
+"p": 0.987
 },
 {
 "w": "health",
-"s": 219.66,
-"e": 219.96,
-"p": 0.999
+"s": 219.64,
+"e": 219.94,
+"p": 0.998
 },
 {
 "w": "and",
-"s": 219.96,
+"s": 219.94,
 "e": 220.18,
-"p": 0.889
+"p": 0.968
 },
 {
 "w": "support",
 "s": 220.18,
-"e": 220.62,
-"p": 0.999
+"e": 220.64,
+"p": 0.997
 },
 {
 "w": "in",
-"s": 220.62,
+"s": 220.64,
 "e": 220.86,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "old",
 "s": 220.86,
-"e": 221.18,
-"p": 0.985
+"e": 221.16,
+"p": 0.965
 },
 {
 "w": "age.",
-"s": 221.18,
+"s": 221.16,
 "e": 221.62,
-"p": 0.996
+"p": 0.98
 },
 {
 "w": "Workers",
-"s": 222.24,
-"e": 222.92,
-"p": 0.997
+"s": 222.44,
+"e": 223.04,
+"p": 0.986
 },
 {
 "w": "can",
-"s": 222.92,
-"e": 223.1,
-"p": 0.999
+"s": 223.04,
+"e": 223.26,
+"p": 0.998
 },
 {
 "w": "register",
-"s": 223.1,
-"e": 223.56,
-"p": 1.0
-},
-{
-"w": "on",
-"s": 223.56,
-"e": 223.88,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 223.88,
-"e": 224.0,
+"s": 223.26,
+"e": 223.76,
 "p": 0.999
 },
 {
+"w": "on",
+"s": 223.76,
+"e": 224.04,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 224.04,
+"e": 224.16,
+"p": 0.997
+},
+{
 "w": "government",
-"s": 224.0,
-"e": 224.34,
-"p": 0.996
+"s": 224.16,
+"e": 224.54,
+"p": 0.982
 },
 {
 "w": "portal",
-"s": 224.34,
-"e": 224.82,
-"p": 0.999
+"s": 224.54,
+"e": 225.06,
+"p": 0.988
 },
 {
 "w": "called",
-"s": 224.82,
-"e": 225.16,
-"p": 0.997
+"s": 225.06,
+"e": 225.44,
+"p": 0.912
 },
 {
-"w": "eShroom,",
-"s": 225.16,
-"e": 225.82,
-"p": 0.618
+"w": "Eshram,",
+"s": 225.44,
+"e": 226.08,
+"p": 0.698
 },
 {
 "w": "which",
-"s": 225.94,
-"e": 226.16,
-"p": 0.999
+"s": 226.2,
+"e": 226.72,
+"p": 0.993
 },
 {
 "w": "gives",
-"s": 226.16,
-"e": 226.42,
-"p": 0.999
-},
-{
-"w": "them",
-"s": 226.42,
-"e": 226.62,
-"p": 0.999
-},
-{
-"w": "one",
-"s": 226.62,
-"e": 226.9,
-"p": 0.929
-},
-{
-"w": "ID",
-"s": 226.9,
-"e": 227.24,
-"p": 0.989
-},
-{
-"w": "that",
-"s": 227.24,
-"e": 227.6,
-"p": 0.998
-},
-{
-"w": "works",
-"s": 227.6,
-"e": 227.94,
-"p": 1.0
-},
-{
-"w": "in",
-"s": 227.94,
-"e": 228.14,
-"p": 1.0
-},
-{
-"w": "every",
-"s": 228.14,
-"e": 228.52,
-"p": 0.999
-},
-{
-"w": "state.",
-"s": 228.52,
-"e": 228.82,
-"p": 0.997
-},
-{
-"w": "The",
-"s": 229.64,
-"e": 229.96,
-"p": 0.996
-},
-{
-"w": "new",
-"s": 229.96,
-"e": 230.16,
-"p": 0.998
-},
-{
-"w": "codes",
-"s": 230.16,
-"e": 230.54,
-"p": 0.999
-},
-{
-"w": "also",
-"s": 230.54,
-"e": 230.92,
-"p": 0.999
-},
-{
-"w": "link",
-"s": 230.92,
-"e": 231.24,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 231.24,
-"e": 231.38,
-"p": 0.999
-},
-{
-"w": "worker's",
-"s": 231.38,
-"e": 231.8,
-"p": 0.969
-},
-{
-"w": "account",
-"s": 231.8,
-"e": 232.14,
-"p": 0.996
-},
-{
-"w": "number",
-"s": 232.14,
-"e": 232.54,
-"p": 0.999
-},
-{
-"w": "to",
-"s": 232.54,
-"e": 232.74,
-"p": 0.999
-},
-{
-"w": "Adhaar.",
-"s": 232.74,
-"e": 233.34,
-"p": 0.772
-},
-{
-"w": "So",
-"s": 233.46,
-"e": 233.86,
+"s": 226.72,
+"e": 226.98,
 "p": 0.992
 },
 {
-"w": "benefits",
-"s": 233.86,
-"e": 234.3,
-"p": 0.829
+"w": "them",
+"s": 226.98,
+"e": 227.18,
+"p": 0.996
 },
 {
-"w": "can",
-"s": 234.3,
-"e": 234.6,
-"p": 1.0
+"w": "one",
+"s": 227.18,
+"e": 227.42,
+"p": 0.879
 },
 {
-"w": "follow",
-"s": 234.6,
-"e": 234.98,
-"p": 0.999
+"w": "ID",
+"s": 227.42,
+"e": 227.76,
+"p": 0.962
 },
 {
-"w": "a",
-"s": 234.98,
-"e": 235.16,
-"p": 0.999
+"w": "that",
+"s": 227.76,
+"e": 228.08,
+"p": 0.996
 },
 {
-"w": "worker",
-"s": 235.16,
-"e": 235.52,
-"p": 0.999
+"w": "works",
+"s": 228.08,
+"e": 228.48,
+"p": 0.993
 },
 {
-"w": "who",
-"s": 235.52,
-"e": 235.86,
+"w": "in",
+"s": 228.48,
+"e": 228.66,
+"p": 0.998
+},
+{
+"w": "every",
+"s": 228.66,
+"e": 228.98,
+"p": 0.998
+},
+{
+"w": "state.",
+"s": 228.98,
+"e": 229.28,
 "p": 0.986
 },
 {
-"w": "moves",
-"s": 235.86,
-"e": 236.2,
+"w": "The",
+"s": 229.7,
+"e": 230.4,
+"p": 0.984
+},
+{
+"w": "new",
+"s": 230.4,
+"e": 230.58,
+"p": 0.996
+},
+{
+"w": "codes",
+"s": 230.58,
+"e": 230.94,
 "p": 0.998
 },
 {
-"w": "from",
-"s": 236.2,
-"e": 236.4,
-"p": 0.999
+"w": "also",
+"s": 230.94,
+"e": 231.34,
+"p": 0.996
 },
 {
-"w": "Bihar",
-"s": 236.4,
-"e": 236.9,
-"p": 0.996
+"w": "link",
+"s": 231.34,
+"e": 231.66,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 231.66,
+"e": 231.8,
+"p": 0.995
+},
+{
+"w": "worker's",
+"s": 231.8,
+"e": 232.22,
+"p": 0.946
+},
+{
+"w": "account",
+"s": 232.22,
+"e": 232.56,
+"p": 0.984
+},
+{
+"w": "number",
+"s": 232.56,
+"e": 232.94,
+"p": 0.997
 },
 {
 "w": "to",
-"s": 236.9,
-"e": 237.16,
-"p": 0.999
-},
-{
-"w": "Bengaluru.",
-"s": 237.16,
-"e": 237.72,
-"p": 0.985
-},
-{
-"w": "The",
-"s": 238.04,
-"e": 238.72,
-"p": 0.996
-},
-{
-"w": "government",
-"s": 238.72,
-"e": 239.06,
-"p": 0.997
-},
-{
-"w": "says",
-"s": 239.06,
-"e": 239.46,
+"s": 232.94,
+"e": 233.14,
 "p": 0.998
 },
 {
-"w": "more",
-"s": 239.46,
-"e": 239.74,
-"p": 0.994
+"w": "Aadhaar,",
+"s": 233.14,
+"e": 233.76,
+"p": 0.812
 },
 {
-"w": "than",
-"s": 239.74,
-"e": 239.9,
-"p": 1.0
-},
-{
-"w": "31",
-"s": 239.9,
-"e": 240.42,
-"p": 0.968
-},
-{
-"w": "crore",
-"s": 240.42,
-"e": 241.04,
-"p": 0.956
-},
-{
-"w": "unorganised",
-"s": 241.04,
-"e": 241.7,
-"p": 0.878
-},
-{
-"w": "workers",
-"s": 241.7,
-"e": 242.1,
+"w": "so",
+"s": 233.86,
+"e": 234.28,
 "p": 0.997
 },
 {
+"w": "benefits",
+"s": 234.28,
+"e": 234.74,
+"p": 0.991
+},
+{
+"w": "can",
+"s": 234.74,
+"e": 235.0,
+"p": 0.998
+},
+{
+"w": "follow",
+"s": 235.0,
+"e": 235.38,
+"p": 0.995
+},
+{
+"w": "a",
+"s": 235.38,
+"e": 235.56,
+"p": 0.997
+},
+{
+"w": "worker",
+"s": 235.56,
+"e": 235.94,
+"p": 0.997
+},
+{
+"w": "who",
+"s": 235.94,
+"e": 236.26,
+"p": 0.99
+},
+{
+"w": "moves",
+"s": 236.26,
+"e": 236.62,
+"p": 0.991
+},
+{
+"w": "from",
+"s": 236.62,
+"e": 236.82,
+"p": 0.997
+},
+{
+"w": "Bihar",
+"s": 236.82,
+"e": 237.34,
+"p": 0.995
+},
+{
+"w": "to",
+"s": 237.34,
+"e": 237.58,
+"p": 0.998
+},
+{
+"w": "Bengaluru.",
+"s": 237.58,
+"e": 238.14,
+"p": 0.978
+},
+{
+"w": "The",
+"s": 238.46,
+"e": 239.16,
+"p": 0.982
+},
+{
+"w": "government",
+"s": 239.16,
+"e": 239.46,
+"p": 0.967
+},
+{
+"w": "says",
+"s": 239.46,
+"e": 239.9,
+"p": 0.995
+},
+{
+"w": "more",
+"s": 239.9,
+"e": 240.22,
+"p": 0.972
+},
+{
+"w": "than",
+"s": 240.22,
+"e": 240.38,
+"p": 0.998
+},
+{
+"w": "31",
+"s": 240.38,
+"e": 240.92,
+"p": 0.915
+},
+{
+"w": "crore",
+"s": 240.92,
+"e": 241.56,
+"p": 0.971
+},
+{
+"w": "unorganised",
+"s": 241.56,
+"e": 242.34,
+"p": 0.918
+},
+{
+"w": "workers",
+"s": 242.34,
+"e": 242.74,
+"p": 0.998
+},
+{
 "w": "had",
-"s": 242.1,
-"e": 242.42,
-"p": 0.969
+"s": 242.74,
+"e": 243.04,
+"p": 0.993
 },
 {
 "w": "registered",
-"s": 242.42,
-"e": 242.92,
+"s": 243.04,
+"e": 243.56,
 "p": 0.996
 },
 {
 "w": "on",
-"s": 242.92,
-"e": 243.2,
-"p": 0.994
-},
-{
-"w": "each",
-"s": 243.2,
-"e": 243.5,
-"p": 0.237
-},
-{
-"w": "room",
-"s": 243.5,
-"e": 243.72,
-"p": 0.981
-},
-{
-"w": "by",
-"s": 243.72,
-"e": 244.18,
-"p": 0.977
-},
-{
-"w": "January",
-"s": 244.18,
-"e": 244.64,
-"p": 0.986
-},
-{
-"w": "2026.",
-"s": 244.64,
-"e": 245.66,
-"p": 0.917
-},
-{
-"w": "About",
-"s": 246.36,
-"e": 247.0,
-"p": 0.969
-},
-{
-"w": "11",
-"s": 247.0,
-"e": 247.3,
-"p": 0.958
-},
-{
-"w": ",50",
-"s": 247.3,
-"e": 247.86,
-"p": 0.748
-},
-{
-"w": ",000",
-"s": 247.86,
-"e": 248.3,
-"p": 0.962
-},
-{
-"w": "of",
-"s": 248.3,
-"e": 248.48,
-"p": 0.987
-},
-{
-"w": "them",
-"s": 248.48,
-"e": 248.66,
-"p": 0.999
-},
-{
-"w": "were",
-"s": 248.66,
-"e": 248.94,
+"s": 243.56,
+"e": 243.8,
 "p": 0.995
 },
 {
-"w": "platform",
-"s": 248.94,
-"e": 249.34,
-"p": 0.891
+"w": "Eshram",
+"s": 243.8,
+"e": 244.4,
+"p": 0.989
 },
 {
-"w": "workers",
-"s": 249.34,
-"e": 249.92,
-"p": 0.997
+"w": "by",
+"s": 244.4,
+"e": 244.68,
+"p": 0.987
 },
 {
-"w": "as",
-"s": 249.92,
-"e": 250.48,
-"p": 0.582
-},
-{
-"w": "of",
-"s": 250.48,
-"e": 250.62,
-"p": 0.998
-},
-{
-"w": "August",
-"s": 250.62,
-"e": 250.96,
-"p": 0.981
+"w": "January",
+"s": 244.68,
+"e": 245.1,
+"p": 0.878
 },
 {
 "w": "2026.",
-"s": 250.96,
-"e": 251.84,
+"s": 245.1,
+"e": 246.14,
+"p": 0.966
+},
+{
+"w": "About",
+"s": 246.74,
+"e": 247.44,
+"p": 0.963
+},
+{
+"w": "11",
+"s": 247.44,
+"e": 247.74,
 "p": 0.984
 },
 {
-"w": "The",
-"s": 252.34,
-"e": 252.98,
-"p": 0.994
+"w": ",50",
+"s": 247.74,
+"e": 248.32,
+"p": 0.753
 },
 {
-"w": "budget",
-"s": 252.98,
-"e": 253.28,
-"p": 0.898
+"w": ",000",
+"s": 248.32,
+"e": 248.76,
+"p": 0.961
 },
 {
-"w": "for",
-"s": 253.28,
-"e": 253.5,
+"w": "of",
+"s": 248.76,
+"e": 248.92,
+"p": 0.991
+},
+{
+"w": "them",
+"s": 248.92,
+"e": 249.08,
 "p": 0.997
 },
 {
-"w": "2025",
-"s": 253.5,
-"e": 254.02,
+"w": "were",
+"s": 249.08,
+"e": 249.38,
+"p": 0.997
+},
+{
+"w": "platform",
+"s": 249.38,
+"e": 249.8,
+"p": 0.936
+},
+{
+"w": "workers",
+"s": 249.8,
+"e": 250.4,
+"p": 0.994
+},
+{
+"w": "as",
+"s": 250.4,
+"e": 250.92,
+"p": 0.624
+},
+{
+"w": "of",
+"s": 250.92,
+"e": 251.08,
+"p": 0.817
+},
+{
+"w": "August",
+"s": 251.08,
+"e": 251.4,
+"p": 0.982
+},
+{
+"w": "2026.",
+"s": 251.4,
+"e": 252.28,
+"p": 0.889
+},
+{
+"w": "The",
+"s": 252.9,
+"e": 253.44,
 "p": 0.988
 },
 {
+"w": "budget",
+"s": 253.44,
+"e": 253.72,
+"p": 0.795
+},
+{
+"w": "for",
+"s": 253.72,
+"e": 253.94,
+"p": 0.995
+},
+{
+"w": "2025",
+"s": 253.94,
+"e": 254.46,
+"p": 0.985
+},
+{
 "w": "-26",
-"s": 254.02,
-"e": 254.94,
-"p": 0.854
+"s": 254.46,
+"e": 255.4,
+"p": 0.809
 },
 {
 "w": "also",
-"s": 254.94,
-"e": 255.58,
+"s": 255.4,
+"e": 256.02,
 "p": 0.99
 },
 {
 "w": "announced",
-"s": 255.58,
-"e": 256.08,
-"p": 0.999
+"s": 256.02,
+"e": 256.5,
+"p": 0.998
 },
 {
 "w": "health",
-"s": 256.08,
-"e": 256.4,
-"p": 0.881
+"s": 256.5,
+"e": 256.84,
+"p": 0.794
 },
 {
 "w": "cover",
-"s": 256.4,
-"e": 256.78,
-"p": 0.986
+"s": 256.84,
+"e": 257.22,
+"p": 0.988
 },
 {
 "w": "under",
-"s": 256.78,
-"e": 257.26,
-"p": 0.985
+"s": 257.22,
+"e": 257.7,
+"p": 0.969
 },
 {
 "w": "Ayushman",
-"s": 257.26,
-"e": 257.92,
-"p": 0.9
+"s": 257.7,
+"e": 258.36,
+"p": 0.901
 },
 {
 "w": "Bharat",
-"s": 257.92,
-"e": 258.38,
-"p": 0.939
+"s": 258.36,
+"e": 258.82,
+"p": 0.95
 },
 {
 "w": "for",
-"s": 258.38,
-"e": 258.6,
-"p": 0.993
-},
-{
-"w": "platform",
-"s": 258.6,
-"e": 259.1,
-"p": 0.92
-},
-{
-"w": "workers.",
-"s": 259.1,
-"e": 259.66,
-"p": 0.998
-},
-{
-"w": "How",
-"s": 260.22,
-"e": 260.86,
-"p": 0.996
-},
-{
-"w": "much",
-"s": 260.86,
-"e": 261.06,
-"p": 0.999
-},
-{
-"w": "this",
-"s": 261.06,
-"e": 261.32,
-"p": 0.997
-},
-{
-"w": "helps",
-"s": 261.32,
-"e": 261.68,
-"p": 0.997
-},
-{
-"w": "will",
-"s": 261.68,
-"e": 261.96,
-"p": 0.976
-},
-{
-"w": "depend",
-"s": 261.96,
-"e": 262.24,
-"p": 0.997
-},
-{
-"w": "on",
-"s": 262.24,
-"e": 262.5,
-"p": 0.997
-},
-{
-"w": "how",
-"s": 262.5,
-"e": 262.74,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 262.74,
-"e": 262.98,
-"p": 0.994
-},
-{
-"w": "rules",
-"s": 262.98,
-"e": 263.28,
-"p": 0.997
-},
-{
-"w": "are",
-"s": 263.28,
-"e": 263.48,
-"p": 0.999
-},
-{
-"w": "put",
-"s": 263.48,
-"e": 263.66,
-"p": 0.999
-},
-{
-"w": "into",
-"s": 263.66,
-"e": 263.92,
-"p": 0.996
-},
-{
-"w": "practice",
-"s": 263.92,
-"e": 264.36,
-"p": 0.98
-},
-{
-"w": "and",
-"s": 264.36,
-"e": 264.96,
-"p": 0.741
-},
-{
-"w": "on",
-"s": 264.96,
-"e": 265.1,
-"p": 0.983
-},
-{
-"w": "how",
-"s": 265.1,
-"e": 265.34,
-"p": 0.999
-},
-{
-"w": "many",
-"s": 265.34,
-"e": 265.56,
-"p": 0.999
-},
-{
-"w": "workers",
-"s": 265.56,
-"e": 266.02,
-"p": 0.998
-},
-{
-"w": "sign",
-"s": 266.02,
-"e": 266.36,
-"p": 0.996
-},
-{
-"w": "up.",
-"s": 266.36,
-"e": 266.6,
-"p": 0.973
-},
-{
-"w": "This",
-"s": 267.06,
-"e": 267.7,
-"p": 0.994
-},
-{
-"w": "is",
-"s": 267.7,
-"e": 267.84,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 267.84,
-"e": 267.98,
-"p": 0.965
-},
-{
-"w": "spare",
-"s": 267.98,
-"e": 268.32,
+"s": 258.82,
+"e": 259.04,
 "p": 0.989
 },
 {
-"w": "tyre",
-"s": 268.32,
-"e": 268.56,
-"p": 0.905
+"w": "platform",
+"s": 259.04,
+"e": 259.54,
+"p": 0.728
 },
 {
-"w": "being",
-"s": 268.56,
-"e": 268.88,
+"w": "workers.",
+"s": 259.54,
+"e": 260.1,
+"p": 0.996
+},
+{
+"w": "How",
+"s": 260.66,
+"e": 261.3,
+"p": 0.993
+},
+{
+"w": "much",
+"s": 261.3,
+"e": 261.5,
 "p": 0.998
 },
 {
+"w": "this",
+"s": 261.5,
+"e": 261.76,
+"p": 0.994
+},
+{
+"w": "helps",
+"s": 261.76,
+"e": 262.12,
+"p": 0.993
+},
+{
+"w": "will",
+"s": 262.12,
+"e": 262.4,
+"p": 0.945
+},
+{
+"w": "depend",
+"s": 262.4,
+"e": 262.68,
+"p": 0.995
+},
+{
+"w": "on",
+"s": 262.68,
+"e": 262.94,
+"p": 0.993
+},
+{
+"w": "how",
+"s": 262.94,
+"e": 263.2,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 263.2,
+"e": 263.42,
+"p": 0.983
+},
+{
+"w": "rules",
+"s": 263.42,
+"e": 263.7,
+"p": 0.995
+},
+{
+"w": "are",
+"s": 263.7,
+"e": 263.92,
+"p": 0.998
+},
+{
+"w": "put",
+"s": 263.92,
+"e": 264.1,
+"p": 0.998
+},
+{
+"w": "into",
+"s": 264.1,
+"e": 264.36,
+"p": 0.987
+},
+{
+"w": "practice",
+"s": 264.36,
+"e": 264.8,
+"p": 0.983
+},
+{
+"w": "and",
+"s": 264.8,
+"e": 265.4,
+"p": 0.537
+},
+{
+"w": "on",
+"s": 265.4,
+"e": 265.54,
+"p": 0.942
+},
+{
+"w": "how",
+"s": 265.54,
+"e": 265.78,
+"p": 0.998
+},
+{
+"w": "many",
+"s": 265.78,
+"e": 266.0,
+"p": 0.998
+},
+{
+"w": "workers",
+"s": 266.0,
+"e": 266.46,
+"p": 0.994
+},
+{
+"w": "sign",
+"s": 266.46,
+"e": 266.8,
+"p": 0.994
+},
+{
+"w": "up.",
+"s": 266.8,
+"e": 267.04,
+"p": 0.946
+},
+{
+"w": "This",
+"s": 267.5,
+"e": 268.14,
+"p": 0.991
+},
+{
+"w": "is",
+"s": 268.14,
+"e": 268.28,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 268.28,
+"e": 268.42,
+"p": 0.976
+},
+{
+"w": "spare",
+"s": 268.42,
+"e": 268.74,
+"p": 0.982
+},
+{
+"w": "tyre",
+"s": 268.74,
+"e": 269.0,
+"p": 0.859
+},
+{
+"w": "being",
+"s": 269.0,
+"e": 269.32,
+"p": 0.997
+},
+{
 "w": "fitted,",
-"s": 268.88,
-"e": 269.28,
+"s": 269.32,
+"e": 269.72,
 "p": 0.999
 },
 {
 "w": "one",
-"s": 269.56,
-"e": 269.92,
-"p": 0.997
+"s": 270.0,
+"e": 270.36,
+"p": 0.993
 },
 {
 "w": "rule",
-"s": 269.92,
-"e": 270.16,
-"p": 0.995
+"s": 270.36,
+"e": 270.62,
+"p": 0.993
 },
 {
 "w": "at",
-"s": 270.16,
-"e": 270.42,
+"s": 270.62,
+"e": 270.86,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 270.42,
-"e": 270.52,
-"p": 0.996
+"s": 270.86,
+"e": 270.96,
+"p": 0.993
 },
 {
 "w": "time.",
-"s": 270.52,
-"e": 270.74,
-"p": 0.999
+"s": 270.96,
+"e": 271.2,
+"p": 1.0
 },
 {
 "w": "Let",
-"s": 271.04,
-"e": 271.78,
-"p": 0.962
+"s": 271.68,
+"e": 272.22,
+"p": 0.991
 },
 {
 "w": "us",
-"s": 271.78,
-"e": 271.92,
-"p": 0.653
+"s": 272.22,
+"e": 272.36,
+"p": 0.753
 },
 {
 "w": "put",
-"s": 271.92,
-"e": 272.1,
-"p": 0.995
+"s": 272.36,
+"e": 272.54,
+"p": 0.997
 },
 {
 "w": "it",
-"s": 272.1,
-"e": 272.22,
-"p": 0.986
+"s": 272.54,
+"e": 272.66,
+"p": 0.987
 },
 {
 "w": "together.",
-"s": 272.22,
-"e": 272.6,
+"s": 272.66,
+"e": 273.04,
 "p": 0.998
 },
 {
 "w": "Gig",
-"s": 273.42,
-"e": 274.04,
-"p": 0.949
+"s": 273.84,
+"e": 274.48,
+"p": 0.887
 },
 {
 "w": "work",
-"s": 274.04,
-"e": 274.4,
-"p": 0.971
+"s": 274.48,
+"e": 274.82,
+"p": 0.97
 },
 {
 "w": "is",
-"s": 274.4,
-"e": 274.62,
-"p": 0.998
+"s": 274.82,
+"e": 275.06,
+"p": 0.999
 },
 {
 "w": "paid",
-"s": 274.62,
-"e": 274.94,
-"p": 0.996
+"s": 275.06,
+"e": 275.38,
+"p": 0.995
 },
 {
 "w": "task",
-"s": 274.94,
-"e": 275.34,
-"p": 0.989
+"s": 275.38,
+"e": 275.8,
+"p": 0.995
 },
 {
 "w": "by",
-"s": 275.34,
-"e": 275.54,
-"p": 0.744
+"s": 275.8,
+"e": 276.0,
+"p": 0.782
 },
 {
 "w": "task,",
-"s": 275.54,
-"e": 275.98,
+"s": 276.0,
+"e": 276.4,
 "p": 0.999
 },
 {
 "w": "like",
-"s": 276.24,
-"e": 276.4,
-"p": 0.996
-},
-{
-"w": "a",
-"s": 276.4,
-"e": 276.54,
-"p": 0.994
-},
-{
-"w": "taxi",
-"s": 276.54,
-"e": 276.86,
-"p": 0.923
-},
-{
-"w": "meter",
-"s": 276.86,
-"e": 277.22,
-"p": 0.944
-},
-{
-"w": "that",
-"s": 277.22,
-"e": 277.54,
-"p": 0.985
-},
-{
-"w": "runs",
-"s": 277.54,
-"e": 277.88,
-"p": 0.991
-},
-{
-"w": "only",
-"s": 277.88,
-"e": 278.28,
-"p": 0.979
-},
-{
-"w": "with",
-"s": 278.28,
-"e": 278.44,
+"s": 276.62,
+"e": 276.84,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 278.44,
-"e": 278.56,
-"p": 0.949
+"s": 276.84,
+"e": 276.98,
+"p": 0.993
+},
+{
+"w": "taxi",
+"s": 276.98,
+"e": 277.3,
+"p": 0.936
+},
+{
+"w": "meter",
+"s": 277.3,
+"e": 277.66,
+"p": 0.935
+},
+{
+"w": "that",
+"s": 277.66,
+"e": 277.98,
+"p": 0.99
+},
+{
+"w": "runs",
+"s": 277.98,
+"e": 278.3,
+"p": 0.992
+},
+{
+"w": "only",
+"s": 278.3,
+"e": 278.72,
+"p": 0.986
+},
+{
+"w": "with",
+"s": 278.72,
+"e": 278.9,
+"p": 0.998
 },
 {
 "w": "passenger",
-"s": 278.56,
-"e": 279.02,
-"p": 0.996
+"s": 278.9,
+"e": 279.46,
+"p": 0.27
 },
 {
 "w": "inside.",
-"s": 279.02,
-"e": 279.44,
-"p": 0.995
+"s": 279.46,
+"e": 279.9,
+"p": 0.99
 },
 {
 "w": "India",
-"s": 280.44,
-"e": 281.08,
-"p": 0.997
+"s": 280.96,
+"e": 281.52,
+"p": 0.987
 },
 {
 "w": "had",
-"s": 281.08,
-"e": 281.38,
+"s": 281.52,
+"e": 281.82,
 "p": 0.988
 },
 {
 "w": "about",
-"s": 281.38,
-"e": 281.64,
-"p": 0.994
+"s": 281.82,
+"e": 282.08,
+"p": 0.989
 },
 {
 "w": "77",
-"s": 281.64,
-"e": 282.32,
-"p": 0.988
+"s": 282.08,
+"e": 282.74,
+"p": 0.987
 },
 {
 "w": "lakh",
-"s": 282.32,
-"e": 282.9,
-"p": 0.955
+"s": 282.74,
+"e": 283.32,
+"p": 0.941
 },
 {
 "w": "gig",
-"s": 282.9,
-"e": 283.28,
-"p": 0.991
+"s": 283.32,
+"e": 283.72,
+"p": 0.948
 },
 {
-"w": "workers,",
-"s": 283.28,
-"e": 283.76,
-"p": 0.992
+"w": "workers",
+"s": 283.72,
+"e": 284.22,
+"p": 0.994
 },
 {
 "w": "and",
-"s": 284.0,
-"e": 284.32,
-"p": 0.995
+"s": 284.22,
+"e": 284.74,
+"p": 0.512
 },
 {
 "w": "that",
-"s": 284.32,
-"e": 284.54,
-"p": 0.997
+"s": 284.74,
+"e": 284.96,
+"p": 0.993
 },
 {
 "w": "number",
-"s": 284.54,
-"e": 284.9,
+"s": 284.96,
+"e": 285.32,
 "p": 0.997
 },
 {
 "w": "may",
-"s": 284.9,
-"e": 285.14,
-"p": 0.994
+"s": 285.32,
+"e": 285.58,
+"p": 0.996
 },
 {
 "w": "triple",
-"s": 285.14,
-"e": 285.54,
-"p": 0.987
+"s": 285.58,
+"e": 285.98,
+"p": 0.985
 },
 {
 "w": "by",
-"s": 285.54,
-"e": 285.82,
+"s": 285.98,
+"e": 286.26,
 "p": 0.998
 },
 {
 "w": "2030.",
-"s": 285.82,
-"e": 286.36,
-"p": 0.992
+"s": 286.26,
+"e": 286.72,
+"p": 0.986
 },
 {
 "w": "The",
-"s": 286.98,
-"e": 287.62,
-"p": 0.996
+"s": 287.5,
+"e": 288.06,
+"p": 0.993
 },
 {
 "w": "freedom",
-"s": 287.62,
-"e": 287.94,
-"p": 0.995
+"s": 288.06,
+"e": 288.38,
+"p": 0.992
 },
 {
 "w": "is",
-"s": 287.94,
-"e": 288.18,
+"s": 288.38,
+"e": 288.62,
 "p": 0.999
 },
 {
 "w": "real,",
-"s": 288.18,
-"e": 288.56,
+"s": 288.62,
+"e": 288.98,
 "p": 0.999
 },
 {
 "w": "but",
-"s": 288.76,
-"e": 289.02,
-"p": 0.994
+"s": 289.2,
+"e": 289.46,
+"p": 0.988
 },
 {
 "w": "so",
-"s": 289.02,
-"e": 289.26,
+"s": 289.46,
+"e": 289.7,
 "p": 0.998
 },
 {
 "w": "are",
-"s": 289.26,
-"e": 289.42,
+"s": 289.7,
+"e": 289.86,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 289.42,
-"e": 289.54,
-"p": 0.993
+"s": 289.86,
+"e": 289.98,
+"p": 0.991
 },
 {
 "w": "swings",
-"s": 289.54,
-"e": 289.86,
+"s": 289.98,
+"e": 290.28,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 289.86,
-"e": 290.06,
-"p": 0.992
+"s": 290.28,
+"e": 290.5,
+"p": 0.993
 },
 {
 "w": "income",
-"s": 290.06,
-"e": 290.42,
-"p": 0.995
+"s": 290.5,
+"e": 290.84,
+"p": 0.993
 },
 {
 "w": "and",
-"s": 290.42,
-"e": 290.72,
-"p": 0.931
+"s": 290.84,
+"e": 291.16,
+"p": 0.98
 },
 {
 "w": "the",
-"s": 290.72,
-"e": 290.88,
-"p": 0.958
+"s": 291.16,
+"e": 291.32,
+"p": 0.944
 },
 {
 "w": "lack",
-"s": 290.88,
-"e": 291.1,
+"s": 291.32,
+"e": 291.54,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 291.1,
-"e": 291.26,
+"s": 291.54,
+"e": 291.7,
 "p": 0.999
 },
 {
 "w": "cover.",
-"s": 291.26,
-"e": 291.58,
-"p": 0.998
+"s": 291.7,
+"e": 292.02,
+"p": 0.997
 },
 {
 "w": "The",
-"s": 292.08,
-"e": 292.66,
-"p": 0.987
+"s": 292.54,
+"e": 293.1,
+"p": 0.976
 },
 {
 "w": "new",
-"s": 292.66,
-"e": 292.84,
-"p": 0.966
+"s": 293.1,
+"e": 293.28,
+"p": 0.958
 },
 {
 "w": "labour",
-"s": 292.84,
-"e": 293.14,
-"p": 0.812
+"s": 293.28,
+"e": 293.56,
+"p": 0.891
 },
 {
 "w": "codes",
-"s": 293.14,
-"e": 293.54,
-"p": 0.99
+"s": 293.56,
+"e": 293.98,
+"p": 0.988
 },
 {
 "w": "ask",
-"s": 293.54,
-"e": 293.9,
+"s": 293.98,
+"e": 294.36,
 "p": 0.986
 },
 {
 "w": "app",
-"s": 293.9,
-"e": 294.2,
-"p": 0.962
+"s": 294.36,
+"e": 294.64,
+"p": 0.933
 },
 {
 "w": "companies",
-"s": 294.2,
-"e": 294.68,
-"p": 0.997
+"s": 294.64,
+"e": 295.12,
+"p": 0.998
 },
 {
 "w": "for",
-"s": 294.68,
-"e": 294.98,
-"p": 0.876
+"s": 295.12,
+"e": 295.42,
+"p": 0.915
 },
 {
 "w": "the",
-"s": 294.98,
-"e": 295.1,
-"p": 0.998
+"s": 295.42,
+"e": 295.54,
+"p": 0.997
 },
 {
 "w": "first",
-"s": 295.1,
-"e": 295.38,
-"p": 0.998
+"s": 295.54,
+"e": 295.82,
+"p": 0.997
 },
 {
 "w": "time",
-"s": 295.38,
-"e": 295.66,
-"p": 0.998
+"s": 295.82,
+"e": 296.1,
+"p": 0.997
 },
 {
 "w": "to",
-"s": 295.66,
-"e": 295.9,
-"p": 0.969
+"s": 296.1,
+"e": 296.34,
+"p": 0.981
 },
 {
 "w": "put",
-"s": 295.9,
-"e": 296.1,
-"p": 0.999
+"s": 296.34,
+"e": 296.54,
+"p": 0.998
 },
 {
 "w": "money",
-"s": 296.1,
-"e": 296.46,
-"p": 0.991
+"s": 296.54,
+"e": 296.88,
+"p": 0.985
 },
 {
 "w": "aside",
-"s": 296.46,
-"e": 296.88,
+"s": 296.88,
+"e": 297.32,
 "p": 0.999
 },
 {
 "w": "for",
-"s": 296.88,
-"e": 297.12,
-"p": 0.998
+"s": 297.32,
+"e": 297.56,
+"p": 0.997
 },
 {
 "w": "these",
-"s": 297.12,
-"e": 297.32,
-"p": 0.996
+"s": 297.56,
+"e": 297.76,
+"p": 0.993
 },
 {
 "w": "workers.",
-"s": 297.32,
-"e": 297.72,
+"s": 297.76,
+"e": 298.14,
 "p": 0.999
 },
 {
 "w": "So",
-"s": 298.3,
-"e": 298.82,
-"p": 0.77
+"s": 298.72,
+"e": 299.28,
+"p": 0.973
 },
 {
 "w": "here",
-"s": 298.82,
-"e": 299.14,
-"p": 0.387
+"s": 299.28,
+"e": 299.58,
+"p": 0.837
 },
 {
 "w": "is",
-"s": 299.14,
-"e": 299.3,
-"p": 0.918
+"s": 299.58,
+"e": 299.74,
+"p": 0.925
 },
 {
 "w": "one",
-"s": 299.3,
-"e": 299.5,
-"p": 0.977
+"s": 299.74,
+"e": 299.94,
+"p": 0.996
 },
 {
 "w": "thing",
-"s": 299.5,
-"e": 299.68,
-"p": 0.995
+"s": 299.94,
+"e": 300.12,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 299.68,
-"e": 299.86,
-"p": 0.993
+"s": 300.12,
+"e": 300.3,
+"p": 0.998
 },
 {
 "w": "take",
-"s": 299.86,
-"e": 300.06,
-"p": 0.995
+"s": 300.3,
+"e": 300.5,
+"p": 0.999
 },
 {
 "w": "with",
-"s": 300.06,
-"e": 300.24,
-"p": 0.995
+"s": 300.5,
+"e": 300.68,
+"p": 0.998
 },
 {
 "w": "you.",
-"s": 300.24,
-"e": 300.5,
-"p": 0.997
+"s": 300.68,
+"e": 300.92,
+"p": 0.999
 },
 {
 "w": "When",
-"s": 301.08,
-"e": 301.6,
-"p": 0.964
+"s": 301.48,
+"e": 302.04,
+"p": 0.988
 },
 {
 "w": "work",
-"s": 301.6,
-"e": 301.88,
-"p": 0.981
+"s": 302.04,
+"e": 302.32,
+"p": 0.994
 },
 {
 "w": "is",
-"s": 301.88,
-"e": 302.04,
+"s": 302.32,
+"e": 302.48,
 "p": 0.999
 },
 {
 "w": "paid",
-"s": 302.04,
-"e": 302.34,
-"p": 0.996
-},
-{
-"w": "by",
-"s": 302.34,
-"e": 302.54,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 302.54,
-"e": 302.7,
-"p": 0.974
-},
-{
-"w": "task,",
-"s": 302.7,
-"e": 303.14,
-"p": 0.981
-},
-{
-"w": "the",
-"s": 303.52,
-"e": 303.6,
-"p": 0.986
-},
-{
-"w": "spare",
-"s": 303.6,
-"e": 303.92,
+"s": 302.48,
+"e": 302.78,
 "p": 0.998
 },
 {
-"w": "tire",
-"s": 303.92,
-"e": 304.26,
-"p": 0.73
-},
-{
-"w": "does",
-"s": 304.26,
-"e": 304.5,
-"p": 0.947
-},
-{
-"w": "not",
-"s": 304.5,
-"e": 304.7,
-"p": 0.997
-},
-{
-"w": "come",
-"s": 304.7,
-"e": 304.96,
-"p": 0.996
-},
-{
-"w": "with",
-"s": 304.96,
-"e": 305.14,
-"p": 0.995
+"w": "by",
+"s": 302.78,
+"e": 302.98,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 305.14,
-"e": 305.28,
-"p": 0.994
+"s": 302.98,
+"e": 303.14,
+"p": 0.992
 },
 {
-"w": "car.",
-"s": 305.28,
-"e": 305.56,
-"p": 0.997
-},
-{
-"w": "It",
-"s": 305.86,
-"e": 306.38,
+"w": "task,",
+"s": 303.14,
+"e": 303.58,
 "p": 0.988
 },
 {
+"w": "the",
+"s": 303.82,
+"e": 304.04,
+"p": 0.997
+},
+{
+"w": "spare",
+"s": 304.04,
+"e": 304.36,
+"p": 0.999
+},
+{
+"w": "tyre",
+"s": 304.36,
+"e": 304.68,
+"p": 0.654
+},
+{
+"w": "does",
+"s": 304.68,
+"e": 304.94,
+"p": 0.973
+},
+{
+"w": "not",
+"s": 304.94,
+"e": 305.14,
+"p": 0.999
+},
+{
+"w": "come",
+"s": 305.14,
+"e": 305.4,
+"p": 0.998
+},
+{
+"w": "with",
+"s": 305.4,
+"e": 305.58,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 305.58,
+"e": 305.72,
+"p": 0.997
+},
+{
+"w": "car.",
+"s": 305.72,
+"e": 306.0,
+"p": 0.999
+},
+{
+"w": "It",
+"s": 306.0,
+"e": 306.82,
+"p": 0.709
+},
+{
 "w": "has",
-"s": 306.38,
-"e": 306.56,
-"p": 0.996
+"s": 306.82,
+"e": 307.0,
+"p": 0.989
 },
 {
 "w": "to",
-"s": 306.56,
-"e": 306.72,
-"p": 0.999
+"s": 307.0,
+"e": 307.16,
+"p": 0.998
 },
 {
 "w": "be",
-"s": 306.72,
-"e": 306.84,
-"p": 0.999
+"s": 307.16,
+"e": 307.3,
+"p": 0.998
 },
 {
 "w": "fitted",
-"s": 306.84,
-"e": 307.18,
-"p": 0.993
+"s": 307.3,
+"e": 307.62,
+"p": 0.991
 },
 {
 "w": "on",
-"s": 307.18,
-"e": 307.46,
-"p": 0.995
+"s": 307.62,
+"e": 307.9,
+"p": 0.994
 },
 {
 "w": "purpose.",
-"s": 307.46,
-"e": 307.84,
-"p": 0.99
+"s": 307.9,
+"e": 308.26,
+"p": 0.982
 }
 ]
 }
