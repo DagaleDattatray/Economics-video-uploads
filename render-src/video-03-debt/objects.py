@@ -20,7 +20,7 @@ def container(ctx, x, y, w, h, col, a=1.0, label=None):
 
 def ship(ctx, x, y, s, a=1.0, stack=None):
     """x,y = waterline left; s = scale (1 => 700px long)"""
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.save(); ctx.translate(x, y); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*hexc("1E2E4F")[:3], a)
     ctx.move_to(0, -60); ctx.line_to(700, -60); ctx.line_to(660, 30); ctx.line_to(40, 30); ctx.close_path(); ctx.fill()
     ctx.set_source_rgba(*CORAL[:3], 0.85 * a); ctx.move_to(14, -6); ctx.line_to(686, -6); ctx.line_to(672, 22); ctx.line_to(30, 22); ctx.close_path(); ctx.fill()
@@ -64,7 +64,7 @@ def crane(ctx, x, y, h, trolley, drop, a=1.0, col=AMBER):
     return tx, y - h + 24 + drop
 
 def govt(ctx, cx, by, s, a=1.0, col=WHITE):
-    ctx.save(); ctx.translate(cx, by); ctx.scale(s, s); ctx.set_source_rgba(*col[:3], a)
+    s = max(s, 1e-3); ctx.save(); ctx.translate(cx, by); ctx.scale(max(s, 1e-3), max(s, 1e-3)); ctx.set_source_rgba(*col[:3], a)
     ctx.move_to(-110, -150); ctx.line_to(0, -210); ctx.line_to(110, -150); ctx.close_path(); ctx.fill()
     rrect(ctx, -110, -146, 220, 16, 3); ctx.fill()
     for k in range(5): rrect(ctx, -92 + k * 42, -124, 18, 100, 4); ctx.fill()
@@ -72,7 +72,7 @@ def govt(ctx, cx, by, s, a=1.0, col=WHITE):
     ctx.restore()
 
 def parcel(ctx, cx, cy, s, a=1.0, rot=0.0):
-    ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*hexc("C58B4E")[:3], a); ctx.move_to(-80, -30); ctx.line_to(0, -62); ctx.line_to(80, -30); ctx.line_to(0, 2); ctx.close_path(); ctx.fill()
     ctx.set_source_rgba(*hexc("A9733E")[:3], a); ctx.move_to(-80, -30); ctx.line_to(0, 2); ctx.line_to(0, 92); ctx.line_to(-80, 60); ctx.close_path(); ctx.fill()
     ctx.set_source_rgba(*hexc("8E5E31")[:3], a); ctx.move_to(80, -30); ctx.line_to(0, 2); ctx.line_to(0, 92); ctx.line_to(80, 60); ctx.close_path(); ctx.fill()
@@ -81,7 +81,7 @@ def parcel(ctx, cx, cy, s, a=1.0, rot=0.0):
     ctx.restore()
 
 def door(ctx, x, y, s, open_=0.0, a=1.0):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.save(); ctx.translate(x, y); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*hexc("2A3D63")[:3], a); rrect(ctx, -20, -340, 220, 340, 8); ctx.fill()
     ctx.set_source_rgba(*hexc("0B1426")[:3], a); ctx.rectangle(0, -320, 180, 320); ctx.fill()
     wd = 180 * (1 - 0.6 * open_)
@@ -93,7 +93,7 @@ def door(ctx, x, y, s, open_=0.0, a=1.0):
 
 def bicycle(ctx, cx, cy, s, p=1.0, a=1.0, col=WHITE, spin=0.0):
     """line drawing revealed by p"""
-    ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_line_width(9); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
     segs = []
     def seg(path): segs.append(path)
@@ -140,7 +140,7 @@ def person(ctx, x, y, s, col, a=1.0):
 
 def bearer(ctx, x, y, s, bend, ph, col, a=1.0):
     """walking figure carrying a pole on the shoulder. y = feet. bend 0..1 squashes under load"""
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.save(); ctx.translate(x, y); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*col[:3], a); ctx.set_line_width(14); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
     hip = -100 + 14 * bend; sh = -200 + 34 * bend
     sw = math.sin(ph) * 28
@@ -153,7 +153,7 @@ def bearer(ctx, x, y, s, bend, ph, col, a=1.0):
 
 def palanquin(ctx, cx, py, s, a=1.0):
     """py = pole height"""
-    ctx.save(); ctx.translate(cx, py); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, py); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*hexc("8C5A2B")[:3], a); rrect(ctx, -560, -8, 1120, 16, 8); ctx.fill()
     ctx.set_source_rgba(*hexc("7E2F3B")[:3], a); rrect(ctx, -150, -180, 300, 180, 10); ctx.fill()
     ctx.set_source_rgba(*AMBER[:3], a); ctx.move_to(-175, -180); ctx.curve_to(-120, -290, 120, -290, 175, -180); ctx.close_path(); ctx.fill()
@@ -172,7 +172,7 @@ def ibeam(ctx, x, y, w, a=1.0, col=hexc("9AA7BD")):
     ctx.set_source_rgba(1, 1, 1, 0.3 * a); ctx.rectangle(x, y, w, 3); ctx.fill()
 
 def phone(ctx, cx, cy, s, a=1.0, explode=0.0, t=0.0):
-    ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     e = explode
     # back shell
     ctx.set_source_rgba(*hexc("2A3D63")[:3], a); rrect(ctx, -110 - 60 * e, -220 - 20 * e, 220, 440, 34); ctx.fill()
@@ -191,7 +191,7 @@ def phone(ctx, cx, cy, s, a=1.0, explode=0.0, t=0.0):
     ctx.restore()
 
 def packet(ctx, cx, cy, s, a=1.0):
-    ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*hexc("2FA894")[:3], a)
     ctx.move_to(-150, -230); ctx.line_to(150, -230); ctx.line_to(160, 230); ctx.line_to(-160, 230); ctx.close_path(); ctx.fill()
     ctx.set_source_rgba(*hexc("248C7B")[:3], a); ctx.rectangle(-150, -230, 300, 40); ctx.fill()
@@ -212,7 +212,7 @@ def donut(ctx, cx, cy, r, frac, p, a=1.0, col=AMBER, base=SLATE, lw=70):
     ctx.restore()
 
 def boomerang(ctx, cx, cy, s, ang, a=1.0, col=AMBER):
-    ctx.save(); ctx.translate(cx, cy); ctx.rotate(ang); ctx.scale(s, s)
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(ang); ctx.scale(max(s, 1e-3), max(s, 1e-3))
     ctx.set_source_rgba(*col[:3], a)
     ctx.move_to(-60, 30); ctx.curve_to(-30, -10, -10, -40, 0, -46); ctx.curve_to(10, -40, 30, -10, 60, 30)
     ctx.curve_to(50, 40, 40, 38, 32, 28); ctx.curve_to(18, 6, 8, -16, 0, -22); ctx.curve_to(-8, -16, -18, 6, -32, 28); ctx.curve_to(-40, 38, -50, 40, -60, 30); ctx.close_path(); ctx.fill()
