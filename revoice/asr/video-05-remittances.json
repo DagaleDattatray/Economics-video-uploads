@@ -1,28 +1,28 @@
 {
 "model": "large-v3-turbo",
-"duration": 390.832375,
+"duration": 390.8860625,
 "segments": [
 {
 "s": 0.0,
 "e": 4.22,
 "text": " No country in the world receives more money from its people abroad than India.",
-"lp": -0.155,
+"lp": -0.146,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 4.9,
+"s": 4.8,
 "e": 12.62,
 "text": " In 2024-25, Indians working in other countries sent home about $135 billion,",
-"lp": -0.155,
+"lp": -0.146,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
 "s": 13.26,
-"e": 16.96,
+"e": 16.94,
 "text": " according to the Reserve Bank. Where does this money come from,",
-"lp": -0.155,
+"lp": -0.146,
 "nsp": 0.0,
 "cr": 1.63
 },
@@ -30,429 +30,461 @@
 "s": 17.1,
 "e": 23.86,
 "text": " where does it go and why does it matter so much? This money has a name. It is called a remittance.",
-"lp": -0.155,
+"lp": -0.146,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 24.42,
+"s": 24.34,
 "e": 29.26,
 "text": " A remittance is money that a person working in another place sends back to their family.",
-"lp": -0.155,
+"lp": -0.146,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
 "s": 30.0,
-"e": 36.76,
-"text": " Picture a man who drives a taxi in Dubai. At the end of every month, he sends part of his pay to",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 36.76,
-"e": 43.76,
-"text": " his parents in Kerala. That transfer is a remittance. Think of a kite flying far away.",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 44.36,
-"e": 50.18,
-"text": " The kite is in another sky, but the string still ties it to home. Along that string,",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 50.42,
-"e": 57.42,
-"text": " money comes back. Now count all the strings. The Reserve Bank says the number of Indians",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 57.42,
-"e": 64.62,
-"text": " living abroad grew from about 6.6 million in 1990 to about 18.5 million in 2024.",
-"lp": -0.108,
-"nsp": 0.0,
-"cr": 1.49
-},
-{
-"s": 65.2,
-"e": 71.74,
-"text": " That is more than 6 out of every 100 migrants in the world. And the money grew with them.",
-"lp": -0.108,
-"nsp": 0.0,
-"cr": 1.49
-},
-{
-"s": 72.84,
-"e": 82.9,
-"text": " In 2010-11, India received about 56 billion dollars. In 2023-24, it was about 119 billion.",
-"lp": -0.108,
-"nsp": 0.0,
-"cr": 1.49
-},
-{
-"s": 82.9,
-"e": 92.9,
-"text": " A year later, about $135 billion. In 2024, World Bank figures put India far ahead of every other",
-"lp": -0.133,
+"e": 35.0,
+"text": " Picture a man who drives a taxi in Dubai. At the end of every month,",
+"lp": -0.079,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 92.9,
+"s": 35.16,
+"e": 40.5,
+"text": " he sends part of his pay to his parents in Kerala. That transfer is a remittance.",
+"lp": -0.079,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 41.3,
+"e": 48.46,
+"text": " Think of a kite flying far away. The kite is in another sky, but the string still ties it to home.",
+"lp": -0.079,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 48.96,
+"e": 53.88,
+"text": " Along that string, money comes back. Now count all the strings.",
+"lp": -0.079,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 53.88,
+"e": 60.44,
+"text": " The Reserve Bank says the number of Indians living abroad grew from about 6.6 million",
+"lp": -0.159,
+"nsp": 0.0,
+"cr": 1.41
+},
+{
+"s": 60.44,
+"e": 68.68,
+"text": " in 1990 to about 18.5 million in 2024. That is more than 6 out of every 100 migrants",
+"lp": -0.159,
+"nsp": 0.0,
+"cr": 1.41
+},
+{
+"s": 68.68,
+"e": 76.92,
+"text": " in the world. And the money grew with them. In 2010-11, India received about 56 billion",
+"lp": -0.159,
+"nsp": 0.0,
+"cr": 1.41
+},
+{
+"s": 76.92,
+"e": 87.3,
+"text": " dollars. In 2023 to 2024, it was about 119 billion. A year later, about 135 billion.",
+"lp": -0.107,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 87.56,
+"e": 93.38,
+"text": " In 2024, World Bank figures put India far ahead of every other country.",
+"lp": -0.107,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 93.9,
 "e": 101.96,
-"text": " country. India received about $129 billion that calendar year. Mexico came second with about $68",
-"lp": -0.133,
+"text": " India received about 129 billion dollars that calendar year. Mexico came second with about 68",
+"lp": -0.107,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.46
 },
 {
 "s": 101.96,
-"e": 108.32,
-"text": " billion. China received about $48 billion, the Philippines about $40 billion and Pakistan about",
-"lp": -0.133,
+"e": 110.76,
+"text": " billion. China received about 48, the Philippines about 40, and Pakistan about 33. India has been",
+"lp": -0.089,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.49
 },
 {
-"s": 108.32,
-"e": 116.6,
-"text": " 33. India has been at the top of this list every year since 2008. So where does the money come from?",
-"lp": -0.084,
+"s": 110.76,
+"e": 118.12,
+"text": " at the top of this list every year since 2008. So where does the money come from? Imagine an",
+"lp": -0.089,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.49
 },
 {
-"s": 117.28,
-"e": 123.76,
-"text": " Imagine an airport baggage belt, where every bag is one country's share. The Reserve Bank",
-"lp": -0.084,
+"s": 118.12,
+"e": 124.54,
+"text": " airport baggage belt, where every bag is one country's share. The Reserve Bank surveys banks",
+"lp": -0.089,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.49
 },
 {
-"s": 123.76,
-"e": 131.42,
-"text": " surveys banks to find out. In its latest survey for 2023-24, the biggest bag came from the United",
-"lp": -0.084,
+"s": 124.54,
+"e": 131.84,
+"text": " to find out. In its latest survey for 2023-24, the biggest bag came from the United States.",
+"lp": -0.089,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.49
 },
 {
-"s": 131.42,
-"e": 140.14,
-"text": " States at about 28%. The United Arab Emirates sent about 19% and the United Kingdom about 11%.",
-"lp": -0.104,
+"s": 131.96,
+"e": 140.18,
+"text": " at about 28%. The United Arab Emirates sent about 19% and the United Kingdom about 11%.",
+"lp": -0.098,
 "nsp": 0.0,
-"cr": 1.79
+"cr": 1.77
 },
 {
-"s": 140.7,
+"s": 140.18,
 "e": 148.0,
 "text": " Saudi Arabia and Singapore sent about 7% each. Seven years earlier, the biggest bag came from",
-"lp": -0.104,
+"lp": -0.098,
 "nsp": 0.0,
-"cr": 1.79
+"cr": 1.77
 },
 {
 "s": 148.0,
-"e": 154.72,
+"e": 154.7,
 "text": " the United Arab Emirates, not the United States. Today, richer countries like the United States,",
-"lp": -0.104,
+"lp": -0.098,
 "nsp": 0.0,
-"cr": 1.79
+"cr": 1.77
 },
 {
 "s": 154.88,
 "e": 160.06,
 "text": " the United Kingdom, Singapore, Canada and Australia together send more than half.",
-"lp": -0.104,
+"lp": -0.098,
 "nsp": 0.0,
-"cr": 1.79
+"cr": 1.77
 },
 {
 "s": 161.02,
 "e": 167.7,
 "text": " Now, where does the money land? Think of five post boxes, one for each state that receives the most.",
-"lp": -0.163,
+"lp": -0.153,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.45
 },
 {
-"s": 168.24,
+"s": 168.18,
 "e": 176.86,
-"text": " In 2023-24, Maharashtra received about 20.5%. Taylor received about 19.7%.",
-"lp": -0.163,
+"text": " In 2023-24, Maharashtra received about 20.5%. Kerala received about 19.7%.",
+"lp": -0.153,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.45
 },
 {
-"s": 177.9,
-"e": 185.82,
+"s": 177.96,
+"e": 185.9,
 "text": " Tamil Nadu about 10, Telangana about 8 and Karnataka nearly 8. Together, these five states",
-"lp": -0.163,
+"lp": -0.153,
+"nsp": 0.0,
+"cr": 1.45
+},
+{
+"s": 185.9,
+"e": 192.92,
+"text": " received about two-thirds of all the money. Here is a surprise. For India, this money is huge,",
+"lp": -0.061,
 "nsp": 0.0,
 "cr": 1.44
 },
 {
-"s": 185.82,
-"e": 192.86,
-"text": " received about two-thirds of all the money. Here is a surprise. For India, this money is huge,",
-"lp": -0.077,
-"nsp": 0.0,
-"cr": 1.51
-},
-{
-"s": 193.04,
-"e": 201.28,
+"s": 193.1,
+"e": 201.34,
 "text": " but India's economy is even bigger. Imagine one glass jar for each country. The sand inside shows",
-"lp": -0.077,
+"lp": -0.061,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.44
 },
 {
-"s": 201.28,
-"e": 207.62,
-"text": " how much of that country's yearly income comes from people working abroad. World Bank estimates",
-"lp": -0.077,
+"s": 201.34,
+"e": 207.96,
+"text": " how much of that country's yearly income comes from people working abroad. World Bank estimates for",
+"lp": -0.061,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.44
 },
 {
-"s": 207.62,
-"e": 215.7,
-"text": " for 2025 put India's jar at about 4%. Bangladesh is at about 7%, the Philippines about",
-"lp": -0.077,
+"s": 207.96,
+"e": 216.44,
+"text": " 2025 put India's JAR at about 4%. Bangladesh is at about 7%, the Philippines about 8.5%",
+"lp": -0.114,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.42
 },
 {
-"s": 215.7,
-"e": 224.64,
-"text": " 8.5% and Pakistan about 10%. In Tajikistan, it is close to 58%. More than half of that country's",
-"lp": -0.085,
+"s": 216.44,
+"e": 224.7,
+"text": " and Pakistan about 10%. In Tajikistan, it is close to 58%. More than half of that country's",
+"lp": -0.114,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.42
 },
 {
-"s": 224.64,
-"e": 230.96,
-"text": " income comes from its workers in other countries. In China, it is far less than 1%.",
-"lp": -0.085,
+"s": 224.7,
+"e": 232.46,
+"text": " income comes from its workers in other countries. In China, it is far less than 1%. So why does",
+"lp": -0.114,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.42
 },
 {
-"s": 231.7,
-"e": 237.4,
-"text": " So why does this money matter so much for India? Reason 1. It is steady.",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 238.08,
-"e": 242.96,
-"text": " Think of the heavy weight at the bottom of a boat that keeps it upright in rough water.",
-"lp": -0.085,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 242.96,
-"e": 250.38,
-"text": " In 2020-21, when the pandemic shut the world, this money fell by only about 4%, the Reserve",
-"lp": -0.102,
+"s": 232.46,
+"e": 239.88,
+"text": " this money matter so much for India? Reason 1. It is steady. Think of the heavy weight at the",
+"lp": -0.064,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 250.38,
-"e": 257.36,
-"text": " Bank found. Families kept sending money home, even in a bad year. The Reserve Bank also",
-"lp": -0.102,
+"s": 239.88,
+"e": 246.98,
+"text": " bottom of a boat that keeps it upright in rough water. In 2020-21, when the pandemic shut the",
+"lp": -0.064,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 257.36,
-"e": 263.06,
-"text": " notes that since around 2000, this money has usually been larger than the new money foreign",
-"lp": -0.102,
+"s": 246.98,
+"e": 253.48,
+"text": " world, this money fell by only about 4%, the Reserve Bank found. Families kept sending money",
+"lp": -0.064,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 263.06,
-"e": 270.84,
-"text": " companies invest in India each year. Reason 2. It helps fill a gap. India buys more goods",
-"lp": -0.102,
+"s": 253.48,
+"e": 260.68,
+"text": " home, even in a bad year. The Reserve Bank also notes that since around 2000, this money has",
+"lp": -0.064,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 270.84,
-"e": 279.08,
-"text": " from the world than it sells. In 2025-26, the gap in goods was about $337 billion.",
-"lp": -0.075,
+"s": 260.68,
+"e": 266.58,
+"text": " usually been larger than the new money foreign companies invest in India each year. Reason",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.55
 },
 {
-"s": 280.16,
-"e": 286.76,
-"text": " Think of a bridge with a big piece missing. The largest part of that gap is filled by services,",
-"lp": -0.075,
+"s": 266.58,
+"e": 275.26,
+"text": " it helps fill a gap. India buys more goods from the world than it sells. In 2025 to 26,",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.55
 },
 {
-"s": 286.88,
-"e": 292.4,
-"text": " like software, that India sells abroad. Another large part is filled by money",
-"lp": -0.075,
+"s": 275.64,
+"e": 282.9,
+"text": " the gap in goods was about 337 billion dollars. Think of a bridge with a big piece missing.",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.55
 },
 {
-"s": 292.4,
-"e": 298.86,
-"text": " that families receive from abroad. By the end of that year, the gap left over was about $25",
-"lp": -0.075,
+"s": 283.56,
+"e": 289.52,
+"text": " The largest part of that gap is filled by services, like software, that India sells abroad.",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.55
 },
 {
-"s": 298.86,
-"e": 305.78,
-"text": " billion. The Reserve Bank found that on average over the years since 2010, this money covered",
-"lp": -0.124,
+"s": 290.18,
+"e": 294.38,
+"text": " Another large part is filled by money that families receive from abroad.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.55
 },
 {
-"s": 305.78,
-"e": 312.04,
-"text": " about two-fifths of the goods gap. There is one more piece. Sending money is not free.",
-"lp": -0.124,
+"s": 294.9,
+"e": 299.36,
+"text": " By the end of that year, the gap left over was about $25 billion.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.55
 },
 {
-"s": 312.54,
-"e": 319.0,
-"text": " Every transfer has a fee and the exchange rate can take a cut too. Picture a pair of scissors",
-"lp": -0.124,
+"s": 300.4,
+"e": 304.58,
+"text": " The Reserve Bank found that on average over the years since 2010,",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.55
 },
 {
-"s": 319.0,
-"e": 327.26,
-"text": " cutting a strip off each payment. In the middle of 2024, sending $200 across the world cost about",
-"lp": -0.124,
+"s": 304.88,
+"e": 307.7,
+"text": " this money covered about two-fifths of the goods gap.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.55
 },
 {
-"s": 327.26,
-"e": 337.3,
-"text": " 6.7% on average. Sending money to India cost about 5%. Sending it online cost about 4%.",
-"lp": -0.142,
+"s": 308.22,
+"e": 312.08,
+"text": " There is one more piece. Sending money is not free.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.49
+"cr": 1.55
 },
 {
-"s": 338.38,
-"e": 344.98,
-"text": " The world's target, set in the United Nations Development Goals, is 3%. On $200, every",
-"lp": -0.142,
+"s": 312.58,
+"e": 316.88,
+"text": " Every transfer has a fee, and the exchange rate can take a cut too.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.49
+"cr": 1.55
 },
 {
-"s": 344.98,
-"e": 351.04,
-"text": " percent is $2 that never reaches the family. The Reserve Bank's survey found that about",
-"lp": -0.142,
-"nsp": 0.0,
-"cr": 1.49
-},
-{
-"s": 351.04,
-"e": 357.0,
-"text": " three quarters of the money sent through transfer companies was sent digitally. So, when you",
-"lp": -0.142,
-"nsp": 0.0,
-"cr": 1.49
-},
-{
-"s": 357.0,
-"e": 362.52,
-"text": " hear that India receives more money from abroad than any other country, remember what it is.",
+"s": 317.6,
+"e": 320.96,
+"text": " Picture a pair of scissors cutting a strip off each payment.",
 "lp": -0.081,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.46
 },
 {
-"s": 362.98,
-"e": 366.98,
-"text": " It is millions of people sending a little of every month's pay home.",
+"s": 321.52,
+"e": 329.56,
+"text": " In the middle of 2024, sending $200 across the world cost about 6.7% on average.",
 "lp": -0.081,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.46
 },
 {
-"s": 367.5,
+"s": 330.38,
+"e": 336.72,
+"text": " Sending money to India cost about 5%. Sending it online cost about 4%.",
+"lp": -0.081,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 337.74,
+"e": 342.16,
+"text": " The world's target set in the United Nations Development Goals is 3%.",
+"lp": -0.081,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 342.3,
+"e": 349.84,
+"text": " percent. On $200, every percent is $2 that never reaches the family. The Reserve Bank",
+"lp": -0.148,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 349.84,
+"e": 354.1,
+"text": " survey found that about three quarters of the money sent through transfer companies",
+"lp": -0.148,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 354.1,
+"e": 360.08,
+"text": " was sent digitally. So when you hear that India receives more money from abroad than",
+"lp": -0.148,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 360.08,
+"e": 365.78,
+"text": " any other country, remember what it is. It is millions of people sending a little of",
+"lp": -0.148,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 365.78,
 "e": 371.34,
-"text": " For India, it keeps the boat steady and helps fill the trade gap.",
-"lp": -0.081,
+"text": " every month's pay home. For India, it keeps the boat steady and helps fill the trade gap.",
+"lp": -0.148,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.58
 },
 {
-"s": 371.92,
-"e": 377.02,
-"text": " One useful thing to take with you. If your family sends money from abroad,",
-"lp": -0.081,
+"s": 372.3,
+"e": 377.98,
+"text": " One useful thing to take with you, if your family sends money from abroad, compare the",
+"lp": -0.156,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.51
 },
 {
-"s": 377.26,
-"e": 383.36,
-"text": " compare the total cost, the fee and the exchange rate together before choosing how to send it.",
-"lp": -0.081,
+"s": 377.98,
+"e": 383.42,
+"text": " total cost, the fee and the exchange rate together before choosing how to send it.",
+"lp": -0.156,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.51
 },
 {
-"s": 383.36,
-"e": 390.0,
-"text": " A small difference in cost, repeated every month, adds up to real money for the family at home.",
-"lp": -0.16,
+"s": 383.82,
+"e": 389.58,
+"text": " A small difference in cost, repeated every month, adds up to real money for the family",
+"lp": -0.156,
 "nsp": 0.0,
-"cr": 1.13
+"cr": 1.51
+},
+{
+"s": 389.58,
+"e": 390.08,
+"text": " at home.",
+"lp": -0.156,
+"nsp": 0.0,
+"cr": 1.51
 }
 ],
 "words": [
 {
 "w": "No",
 "s": 0.0,
-"e": 0.26,
-"p": 0.812
+"e": 0.24,
+"p": 0.765
 },
 {
 "w": "country",
-"s": 0.26,
+"s": 0.24,
 "e": 0.64,
 "p": 0.998
 },
@@ -460,7 +492,7 @@
 "w": "in",
 "s": 0.64,
 "e": 0.76,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "the",
@@ -477,14 +509,14 @@
 {
 "w": "receives",
 "s": 1.14,
-"e": 1.64,
+"e": 1.62,
 "p": 0.995
 },
 {
 "w": "more",
-"s": 1.64,
+"s": 1.62,
 "e": 1.96,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "money",
@@ -502,7 +534,7 @@
 "w": "its",
 "s": 2.44,
 "e": 2.6,
-"p": 0.985
+"p": 0.983
 },
 {
 "w": "people",
@@ -513,14 +545,14 @@
 {
 "w": "abroad",
 "s": 2.94,
-"e": 3.4,
-"p": 0.997
+"e": 3.38,
+"p": 0.996
 },
 {
 "w": "than",
-"s": 3.4,
+"s": 3.38,
 "e": 3.78,
-"p": 0.927
+"p": 0.93
 },
 {
 "w": "India.",
@@ -530,31 +562,31 @@
 },
 {
 "w": "In",
-"s": 4.9,
+"s": 4.8,
 "e": 5.4,
 "p": 0.992
 },
 {
 "w": "2024",
 "s": 5.4,
-"e": 6.06,
-"p": 0.983
+"e": 6.04,
+"p": 0.981
 },
 {
 "w": "-25,",
-"s": 6.06,
-"e": 7.16,
-"p": 0.718
+"s": 6.04,
+"e": 7.18,
+"p": 0.676
 },
 {
 "w": "Indians",
-"s": 7.68,
-"e": 8.24,
-"p": 0.992
+"s": 7.7,
+"e": 8.22,
+"p": 0.993
 },
 {
 "w": "working",
-"s": 8.24,
+"s": 8.22,
 "e": 8.54,
 "p": 0.997
 },
@@ -568,7 +600,7 @@
 "w": "other",
 "s": 8.78,
 "e": 9.02,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "countries",
@@ -579,32 +611,32 @@
 {
 "w": "sent",
 "s": 9.52,
-"e": 9.84,
-"p": 0.959
+"e": 9.86,
+"p": 0.95
 },
 {
 "w": "home",
-"s": 9.84,
-"e": 10.18,
+"s": 9.86,
+"e": 10.16,
 "p": 0.996
 },
 {
 "w": "about",
-"s": 10.18,
+"s": 10.16,
 "e": 10.52,
-"p": 0.981
+"p": 0.98
 },
 {
 "w": "$135",
 "s": 10.52,
 "e": 12.24,
-"p": 0.907
+"p": 0.899
 },
 {
 "w": "billion,",
 "s": 12.24,
 "e": 12.62,
-"p": 0.705
+"p": 0.738
 },
 {
 "w": "according",
@@ -622,25 +654,25 @@
 "w": "the",
 "s": 13.82,
 "e": 13.92,
-"p": 0.981
+"p": 0.982
 },
 {
 "w": "Reserve",
 "s": 13.92,
 "e": 14.24,
-"p": 0.853
+"p": 0.836
 },
 {
 "w": "Bank.",
 "s": 14.24,
-"e": 14.66,
-"p": 0.957
+"e": 14.64,
+"p": 0.949
 },
 {
 "w": "Where",
 "s": 15.18,
 "e": 15.78,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "does",
@@ -652,7 +684,7 @@
 "w": "this",
 "s": 15.96,
 "e": 16.18,
-"p": 0.987
+"p": 0.989
 },
 {
 "w": "money",
@@ -664,31 +696,31 @@
 "w": "come",
 "s": 16.42,
 "e": 16.66,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "from,",
 "s": 16.66,
-"e": 16.96,
+"e": 16.94,
 "p": 0.998
 },
 {
 "w": "where",
 "s": 17.1,
 "e": 17.44,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "does",
 "s": 17.44,
 "e": 17.6,
-"p": 0.987
+"p": 0.984
 },
 {
 "w": "it",
 "s": 17.6,
 "e": 17.74,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "go",
@@ -700,19 +732,19 @@
 "w": "and",
 "s": 17.98,
 "e": 18.28,
-"p": 0.52
+"p": 0.497
 },
 {
 "w": "why",
 "s": 18.28,
 "e": 18.52,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "does",
 "s": 18.52,
 "e": 18.72,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "it",
@@ -724,17 +756,17 @@
 "w": "matter",
 "s": 18.86,
 "e": 19.14,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "so",
 "s": 19.14,
-"e": 19.38,
+"e": 19.36,
 "p": 0.997
 },
 {
 "w": "much?",
-"s": 19.38,
+"s": 19.36,
 "e": 19.68,
 "p": 1.0
 },
@@ -766,11 +798,11 @@
 "w": "name.",
 "s": 21.56,
 "e": 21.84,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "It",
-"s": 22.32,
+"s": 22.22,
 "e": 22.64,
 "p": 0.994
 },
@@ -778,7 +810,7 @@
 "w": "is",
 "s": 22.64,
 "e": 22.76,
-"p": 0.939
+"p": 0.931
 },
 {
 "w": "called",
@@ -790,17 +822,17 @@
 "w": "a",
 "s": 23.02,
 "e": 23.22,
-"p": 0.977
+"p": 0.978
 },
 {
 "w": "remittance.",
 "s": 23.22,
 "e": 23.86,
-"p": 0.93
+"p": 0.933
 },
 {
 "w": "A",
-"s": 24.42,
+"s": 24.34,
 "e": 24.94,
 "p": 0.993
 },
@@ -820,13 +852,13 @@
 "w": "money",
 "s": 25.62,
 "e": 25.96,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "that",
 "s": 25.96,
 "e": 26.16,
-"p": 0.991
+"p": 0.994
 },
 {
 "w": "a",
@@ -868,19 +900,19 @@
 "w": "sends",
 "s": 27.92,
 "e": 28.28,
-"p": 0.995
+"p": 0.993
 },
 {
 "w": "back",
 "s": 28.28,
-"e": 28.52,
+"e": 28.54,
 "p": 0.998
 },
 {
 "w": "to",
-"s": 28.52,
+"s": 28.54,
 "e": 28.72,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "their",
@@ -898,19 +930,19 @@
 "w": "Picture",
 "s": 30.0,
 "e": 30.42,
-"p": 0.968
+"p": 0.97
 },
 {
 "w": "a",
 "s": 30.42,
-"e": 30.68,
-"p": 0.993
+"e": 30.66,
+"p": 0.994
 },
 {
 "w": "man",
-"s": 30.68,
+"s": 30.66,
 "e": 30.88,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "who",
@@ -933,12 +965,12 @@
 {
 "w": "taxi",
 "s": 31.58,
-"e": 31.96,
-"p": 0.991
+"e": 31.94,
+"p": 0.989
 },
 {
 "w": "in",
-"s": 31.96,
+"s": 31.94,
 "e": 32.26,
 "p": 0.991
 },
@@ -950,9 +982,9 @@
 },
 {
 "w": "At",
-"s": 33.16,
+"s": 33.12,
 "e": 33.76,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "the",
@@ -986,7 +1018,7 @@
 },
 {
 "w": "he",
-"s": 35.2,
+"s": 35.16,
 "e": 35.34,
 "p": 0.998
 },
@@ -1000,7 +1032,7 @@
 "w": "part",
 "s": 35.66,
 "e": 35.94,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "of",
@@ -1030,7 +1062,7 @@
 "w": "his",
 "s": 36.76,
 "e": 36.9,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "parents",
@@ -1042,19 +1074,19 @@
 "w": "in",
 "s": 37.3,
 "e": 37.54,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "Kerala.",
 "s": 37.54,
-"e": 38.1,
+"e": 38.08,
 "p": 0.999
 },
 {
 "w": "That",
-"s": 38.56,
+"s": 38.48,
 "e": 39.04,
-"p": 0.987
+"p": 0.989
 },
 {
 "w": "transfer",
@@ -1066,31 +1098,31 @@
 "w": "is",
 "s": 39.48,
 "e": 39.8,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "a",
 "s": 39.8,
 "e": 39.96,
-"p": 0.973
+"p": 0.979
 },
 {
 "w": "remittance.",
 "s": 39.96,
 "e": 40.5,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "Think",
-"s": 41.34,
+"s": 41.3,
 "e": 41.94,
-"p": 0.981
+"p": 0.977
 },
 {
 "w": "of",
 "s": 41.94,
 "e": 42.12,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "a",
@@ -1102,7 +1134,7 @@
 "w": "kite",
 "s": 42.22,
 "e": 42.54,
-"p": 0.99
+"p": 0.989
 },
 {
 "w": "flying",
@@ -1120,7 +1152,7 @@
 "w": "away.",
 "s": 43.4,
 "e": 43.76,
-"p": 0.987
+"p": 0.99
 },
 {
 "w": "The",
@@ -1150,7 +1182,7 @@
 "w": "another",
 "s": 45.58,
 "e": 45.84,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "sky,",
@@ -1162,7 +1194,7 @@
 "w": "but",
 "s": 46.48,
 "e": 46.72,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
@@ -1174,7 +1206,7 @@
 "w": "string",
 "s": 46.88,
 "e": 47.22,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "still",
@@ -1192,7 +1224,7 @@
 "w": "it",
 "s": 47.84,
 "e": 48.04,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "to",
@@ -1204,13 +1236,13 @@
 "w": "home.",
 "s": 48.2,
 "e": 48.46,
-"p": 0.973
+"p": 0.967
 },
 {
 "w": "Along",
-"s": 48.98,
+"s": 48.96,
 "e": 49.58,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "that",
@@ -1226,7 +1258,7 @@
 },
 {
 "w": "money",
-"s": 50.42,
+"s": 50.5,
 "e": 50.74,
 "p": 0.995
 },
@@ -1246,25 +1278,25 @@
 "w": "Now",
 "s": 52.18,
 "e": 52.78,
-"p": 0.984
+"p": 0.982
 },
 {
 "w": "count",
 "s": 52.78,
 "e": 53.12,
-"p": 0.575
+"p": 0.649
 },
 {
 "w": "all",
 "s": 53.12,
 "e": 53.36,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "the",
 "s": 53.36,
 "e": 53.54,
-"p": 0.981
+"p": 0.986
 },
 {
 "w": "strings.",
@@ -1274,39 +1306,39 @@
 },
 {
 "w": "The",
-"s": 54.64,
-"e": 55.24,
-"p": 0.992
+"s": 53.88,
+"e": 55.22,
+"p": 0.908
 },
 {
 "w": "Reserve",
-"s": 55.24,
+"s": 55.22,
 "e": 55.54,
-"p": 0.712
+"p": 0.927
 },
 {
 "w": "Bank",
 "s": 55.54,
 "e": 55.92,
-"p": 0.831
+"p": 0.942
 },
 {
 "w": "says",
 "s": 55.92,
-"e": 56.2,
-"p": 0.996
+"e": 56.22,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 56.2,
+"s": 56.22,
 "e": 56.6,
-"p": 0.794
+"p": 0.847
 },
 {
 "w": "number",
 "s": 56.6,
 "e": 56.86,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "of",
@@ -1318,29 +1350,29 @@
 "w": "Indians",
 "s": 57.04,
 "e": 57.42,
-"p": 0.976
+"p": 0.98
 },
 {
 "w": "living",
 "s": 57.42,
 "e": 57.74,
-"p": 0.971
+"p": 0.999
 },
 {
 "w": "abroad",
 "s": 57.74,
-"e": 58.26,
-"p": 0.999
+"e": 58.18,
+"p": 0.998
 },
 {
 "w": "grew",
-"s": 58.26,
-"e": 58.68,
-"p": 0.855
+"s": 58.18,
+"e": 58.66,
+"p": 0.979
 },
 {
 "w": "from",
-"s": 58.68,
+"s": 58.66,
 "e": 58.92,
 "p": 0.998
 },
@@ -1348,61 +1380,61 @@
 "w": "about",
 "s": 58.92,
 "e": 59.18,
-"p": 0.953
+"p": 0.96
 },
 {
 "w": "6",
 "s": 59.18,
 "e": 59.5,
-"p": 0.91
+"p": 0.949
 },
 {
 "w": ".6",
 "s": 59.5,
 "e": 60.1,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "million",
 "s": 60.1,
 "e": 60.44,
-"p": 0.966
+"p": 0.947
 },
 {
 "w": "in",
 "s": 60.44,
 "e": 60.76,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "1990",
 "s": 60.76,
-"e": 61.32,
-"p": 0.997
+"e": 61.34,
+"p": 0.995
 },
 {
 "w": "to",
-"s": 61.32,
+"s": 61.34,
 "e": 61.92,
-"p": 0.947
+"p": 0.957
 },
 {
 "w": "about",
 "s": 61.92,
-"e": 62.26,
+"e": 62.24,
 "p": 0.964
 },
 {
 "w": "18",
-"s": 62.26,
+"s": 62.24,
 "e": 62.66,
-"p": 0.968
+"p": 0.977
 },
 {
 "w": ".5",
 "s": 62.66,
 "e": 63.1,
-"p": 0.901
+"p": 0.939
 },
 {
 "w": "million",
@@ -1413,14 +1445,14 @@
 {
 "w": "in",
 "s": 63.6,
-"e": 63.9,
+"e": 63.88,
 "p": 0.998
 },
 {
 "w": "2024.",
-"s": 63.9,
+"s": 63.88,
 "e": 64.62,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "That",
@@ -1432,55 +1464,55 @@
 "w": "is",
 "s": 65.94,
 "e": 66.08,
-"p": 0.969
+"p": 0.945
 },
 {
 "w": "more",
 "s": 66.08,
 "e": 66.32,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "than",
 "s": 66.32,
 "e": 66.5,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "6",
 "s": 66.5,
 "e": 66.88,
-"p": 0.628
+"p": 0.67
 },
 {
 "w": "out",
 "s": 66.88,
-"e": 67.2,
-"p": 0.985
+"e": 67.18,
+"p": 0.987
 },
 {
 "w": "of",
-"s": 67.2,
-"e": 67.38,
-"p": 0.989
+"s": 67.18,
+"e": 67.36,
+"p": 0.992
 },
 {
 "w": "every",
-"s": 67.38,
+"s": 67.36,
 "e": 67.74,
-"p": 0.984
+"p": 0.989
 },
 {
 "w": "100",
 "s": 67.74,
 "e": 68.1,
-"p": 0.89
+"p": 0.924
 },
 {
 "w": "migrants",
 "s": 68.1,
 "e": 68.68,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "in",
@@ -1492,35 +1524,35 @@
 "w": "the",
 "s": 68.88,
 "e": 69.0,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "world.",
 "s": 69.0,
 "e": 69.36,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "And",
 "s": 69.68,
 "e": 70.42,
-"p": 0.983
+"p": 0.989
 },
 {
 "w": "the",
 "s": 70.42,
 "e": 70.56,
-"p": 0.987
+"p": 0.989
 },
 {
 "w": "money",
 "s": 70.56,
-"e": 70.86,
+"e": 70.84,
 "p": 0.997
 },
 {
 "w": "grew",
-"s": 70.86,
+"s": 70.84,
 "e": 71.24,
 "p": 0.996
 },
@@ -1533,30 +1565,30 @@
 {
 "w": "them.",
 "s": 71.48,
-"e": 71.74,
+"e": 71.72,
 "p": 0.998
 },
 {
 "w": "In",
-"s": 72.84,
+"s": 72.5,
 "e": 73.24,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "2010",
 "s": 73.24,
-"e": 73.74,
-"p": 0.993
+"e": 73.72,
+"p": 0.995
 },
 {
 "w": "-11,",
-"s": 73.74,
+"s": 73.72,
 "e": 74.24,
-"p": 0.815
+"p": 0.811
 },
 {
 "w": "India",
-"s": 74.56,
+"s": 74.54,
 "e": 74.94,
 "p": 0.995
 },
@@ -1570,145 +1602,151 @@
 "w": "about",
 "s": 75.42,
 "e": 75.66,
-"p": 0.977
+"p": 0.98
 },
 {
 "w": "56",
 "s": 75.66,
-"e": 76.36,
-"p": 0.595
+"e": 76.38,
+"p": 0.536
 },
 {
 "w": "billion",
-"s": 76.36,
+"s": 76.38,
 "e": 76.92,
-"p": 0.967
+"p": 0.956
 },
 {
 "w": "dollars.",
 "s": 76.92,
-"e": 77.28,
-"p": 0.969
+"e": 77.26,
+"p": 0.159
 },
 {
 "w": "In",
-"s": 77.8,
+"s": 78.08,
 "e": 78.54,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "2023",
 "s": 78.54,
-"e": 79.14,
-"p": 0.99
+"e": 79.18,
+"p": 0.991
 },
 {
-"w": "-24,",
-"s": 79.14,
+"w": "to",
+"s": 79.18,
+"e": 79.62,
+"p": 0.604
+},
+{
+"w": "2024,",
+"s": 79.62,
 "e": 80.18,
-"p": 0.938
+"p": 0.555
 },
 {
 "w": "it",
-"s": 80.8,
-"e": 80.82,
-"p": 0.985
+"s": 80.76,
+"e": 80.84,
+"p": 0.995
 },
 {
 "w": "was",
-"s": 80.82,
+"s": 80.84,
 "e": 81.0,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "about",
 "s": 81.0,
-"e": 81.26,
-"p": 0.978
+"e": 81.28,
+"p": 0.989
 },
 {
 "w": "119",
-"s": 81.26,
+"s": 81.28,
 "e": 82.42,
-"p": 0.99
+"p": 0.932
 },
 {
 "w": "billion.",
 "s": 82.42,
-"e": 82.9,
-"p": 0.984
+"e": 82.92,
+"p": 0.986
 },
 {
 "w": "A",
-"s": 82.9,
+"s": 83.56,
 "e": 84.44,
-"p": 0.658
+"p": 0.984
 },
 {
 "w": "year",
 "s": 84.44,
 "e": 84.66,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "later,",
 "s": 84.66,
 "e": 85.02,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "about",
 "s": 85.26,
 "e": 85.42,
-"p": 0.951
+"p": 0.995
 },
 {
-"w": "$135",
+"w": "135",
 "s": 85.42,
-"e": 86.88,
-"p": 0.817
+"e": 86.42,
+"p": 0.977
 },
 {
 "w": "billion.",
-"s": 86.88,
+"s": 86.42,
 "e": 87.3,
-"p": 0.786
+"p": 0.994
 },
 {
 "w": "In",
-"s": 87.58,
+"s": 87.56,
 "e": 88.18,
-"p": 0.985
+"p": 0.99
 },
 {
 "w": "2024,",
 "s": 88.18,
 "e": 88.88,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "World",
 "s": 89.58,
 "e": 89.7,
-"p": 0.961
+"p": 0.903
 },
 {
 "w": "Bank",
 "s": 89.7,
 "e": 89.94,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "figures",
 "s": 89.94,
 "e": 90.42,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "put",
 "s": 90.42,
 "e": 90.74,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "India",
@@ -1720,439 +1758,433 @@
 "w": "far",
 "s": 91.18,
 "e": 91.62,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "ahead",
 "s": 91.62,
 "e": 91.94,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "of",
 "s": 91.94,
 "e": 92.16,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "every",
 "s": 92.16,
 "e": 92.6,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "other",
 "s": 92.6,
 "e": 92.9,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "country.",
 "s": 92.9,
 "e": 93.38,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "India",
-"s": 93.94,
-"e": 94.8,
-"p": 0.997
+"s": 93.9,
+"e": 94.78,
+"p": 0.998
 },
 {
 "w": "received",
-"s": 94.8,
+"s": 94.78,
 "e": 95.28,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "about",
 "s": 95.28,
-"e": 95.56,
-"p": 0.985
+"e": 95.58,
+"p": 0.996
 },
 {
-"w": "$129",
-"s": 95.56,
-"e": 96.94,
-"p": 0.991
+"w": "129",
+"s": 95.58,
+"e": 96.92,
+"p": 0.965
 },
 {
 "w": "billion",
-"s": 96.94,
-"e": 97.42,
-"p": 0.992
-},
-{
-"w": "that",
-"s": 97.42,
-"e": 98.08,
-"p": 0.9
-},
-{
-"w": "calendar",
-"s": 98.08,
-"e": 98.54,
+"s": 96.92,
+"e": 97.36,
 "p": 0.997
 },
 {
+"w": "dollars",
+"s": 97.36,
+"e": 97.8,
+"p": 0.965
+},
+{
+"w": "that",
+"s": 97.8,
+"e": 98.12,
+"p": 0.988
+},
+{
+"w": "calendar",
+"s": 98.12,
+"e": 98.52,
+"p": 0.998
+},
+{
 "w": "year.",
-"s": 98.54,
+"s": 98.52,
 "e": 98.9,
 "p": 0.999
 },
 {
 "w": "Mexico",
-"s": 99.3,
+"s": 99.38,
 "e": 100.16,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "came",
 "s": 100.16,
-"e": 100.46,
-"p": 0.994
+"e": 100.48,
+"p": 0.997
 },
 {
 "w": "second",
-"s": 100.46,
-"e": 100.86,
-"p": 0.987
+"s": 100.48,
+"e": 100.84,
+"p": 0.994
 },
 {
 "w": "with",
-"s": 100.86,
+"s": 100.84,
 "e": 101.08,
-"p": 0.87
+"p": 0.919
 },
 {
 "w": "about",
 "s": 101.08,
 "e": 101.32,
-"p": 0.993
+"p": 0.996
 },
 {
-"w": "$68",
+"w": "68",
 "s": 101.32,
 "e": 101.96,
-"p": 0.992
+"p": 0.984
 },
 {
 "w": "billion.",
 "s": 101.96,
 "e": 102.48,
-"p": 0.994
+"p": 0.272
 },
 {
 "w": "China",
-"s": 103.08,
-"e": 103.8,
-"p": 0.999
+"s": 103.18,
+"e": 103.82,
+"p": 0.997
 },
 {
 "w": "received",
-"s": 103.8,
-"e": 104.26,
+"s": 103.82,
+"e": 104.24,
 "p": 0.996
 },
 {
 "w": "about",
-"s": 104.26,
+"s": 104.24,
 "e": 104.5,
-"p": 0.998
+"p": 0.988
 },
 {
-"w": "$48",
+"w": "48,",
 "s": 104.5,
-"e": 105.1,
-"p": 0.853
-},
-{
-"w": "billion,",
-"s": 105.1,
-"e": 105.32,
-"p": 0.493
+"e": 105.12,
+"p": 0.934
 },
 {
 "w": "the",
-"s": 105.48,
-"e": 105.58,
-"p": 0.992
+"s": 105.38,
+"e": 105.6,
+"p": 0.997
 },
 {
 "w": "Philippines",
-"s": 105.58,
-"e": 106.1,
-"p": 0.993
+"s": 105.6,
+"e": 106.08,
+"p": 0.987
 },
 {
 "w": "about",
-"s": 106.1,
-"e": 106.4,
-"p": 0.98
+"s": 106.08,
+"e": 106.38,
+"p": 0.991
 },
 {
-"w": "$40",
-"s": 106.4,
-"e": 106.9,
-"p": 0.944
-},
-{
-"w": "billion",
-"s": 106.9,
-"e": 107.02,
-"p": 0.962
+"w": "40,",
+"s": 106.38,
+"e": 106.94,
+"p": 0.998
 },
 {
 "w": "and",
-"s": 107.02,
+"s": 107.1,
 "e": 107.38,
-"p": 0.614
+"p": 0.998
 },
 {
 "w": "Pakistan",
 "s": 107.38,
-"e": 107.88,
-"p": 0.984
+"e": 107.9,
+"p": 0.998
 },
 {
 "w": "about",
-"s": 107.88,
-"e": 108.32,
-"p": 0.964
+"s": 107.9,
+"e": 108.3,
+"p": 0.994
 },
 {
 "w": "33.",
-"s": 108.32,
-"e": 109.02,
-"p": 0.566
+"s": 108.3,
+"e": 109.04,
+"p": 0.997
 },
 {
 "w": "India",
-"s": 109.8,
+"s": 109.78,
 "e": 110.42,
-"p": 0.986
+"p": 0.997
 },
 {
 "w": "has",
 "s": 110.42,
 "e": 110.62,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "been",
 "s": 110.62,
 "e": 110.76,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "at",
 "s": 110.76,
 "e": 110.94,
-"p": 0.987
+"p": 0.995
 },
 {
 "w": "the",
 "s": 110.94,
 "e": 111.04,
-"p": 0.987
+"p": 0.995
 },
 {
 "w": "top",
 "s": 111.04,
 "e": 111.24,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "of",
 "s": 111.24,
 "e": 111.42,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "this",
 "s": 111.42,
-"e": 111.64,
-"p": 0.971
+"e": 111.62,
+"p": 0.985
 },
 {
 "w": "list",
-"s": 111.64,
+"s": 111.62,
 "e": 111.98,
-"p": 0.986
+"p": 0.993
 },
 {
 "w": "every",
 "s": 111.98,
-"e": 112.34,
-"p": 0.989
+"e": 112.36,
+"p": 0.997
 },
 {
 "w": "year",
-"s": 112.34,
+"s": 112.36,
 "e": 112.68,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "since",
 "s": 112.68,
-"e": 112.98,
-"p": 0.988
+"e": 112.96,
+"p": 0.995
 },
 {
 "w": "2008.",
-"s": 112.98,
-"e": 114.0,
-"p": 0.996
+"s": 112.96,
+"e": 113.72,
+"p": 0.998
 },
 {
 "w": "So",
 "s": 114.58,
-"e": 115.2,
-"p": 0.975
+"e": 115.22,
+"p": 0.992
 },
 {
 "w": "where",
-"s": 115.2,
+"s": 115.22,
 "e": 115.48,
-"p": 0.8
+"p": 0.838
 },
 {
 "w": "does",
 "s": 115.48,
 "e": 115.66,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "the",
 "s": 115.66,
 "e": 115.82,
-"p": 0.966
+"p": 0.99
 },
 {
 "w": "money",
 "s": 115.82,
 "e": 116.06,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "come",
 "s": 116.06,
 "e": 116.3,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "from?",
 "s": 116.3,
 "e": 116.6,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "Imagine",
-"s": 117.28,
+"s": 117.26,
 "e": 117.9,
-"p": 0.993
+"p": 0.997
 },
 {
 "w": "an",
 "s": 117.9,
 "e": 118.12,
-"p": 0.995
+"p": 0.999
 },
 {
 "w": "airport",
 "s": 118.12,
-"e": 118.64,
-"p": 0.981
-},
-{
-"w": "baggage",
-"s": 118.64,
-"e": 119.08,
+"e": 118.66,
 "p": 0.993
 },
 {
+"w": "baggage",
+"s": 118.66,
+"e": 119.1,
+"p": 0.997
+},
+{
 "w": "belt,",
-"s": 119.08,
+"s": 119.1,
 "e": 119.52,
-"p": 0.979
+"p": 0.98
 },
 {
 "w": "where",
 "s": 119.64,
 "e": 119.98,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "every",
 "s": 119.98,
 "e": 120.36,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "bag",
 "s": 120.36,
-"e": 120.64,
-"p": 0.995
+"e": 120.62,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 120.64,
+"s": 120.62,
 "e": 120.96,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "one",
 "s": 120.96,
-"e": 121.24,
-"p": 0.967
+"e": 121.22,
+"p": 0.995
 },
 {
 "w": "country's",
-"s": 121.24,
+"s": 121.22,
 "e": 121.8,
-"p": 0.96
+"p": 0.994
 },
 {
 "w": "share.",
 "s": 121.8,
 "e": 122.08,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "The",
-"s": 122.74,
+"s": 122.64,
 "e": 123.02,
-"p": 0.992
+"p": 0.996
 },
 {
 "w": "Reserve",
 "s": 123.02,
 "e": 123.3,
-"p": 0.816
+"p": 0.892
 },
 {
 "w": "Bank",
 "s": 123.3,
 "e": 123.76,
-"p": 0.916
+"p": 0.96
 },
 {
 "w": "surveys",
 "s": 123.76,
-"e": 124.14,
-"p": 0.995
+"e": 124.16,
+"p": 0.997
 },
 {
 "w": "banks",
-"s": 124.14,
+"s": 124.16,
 "e": 124.54,
-"p": 0.981
+"p": 0.993
 },
 {
 "w": "to",
 "s": 124.54,
 "e": 124.72,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "find",
@@ -2164,137 +2196,137 @@
 "w": "out.",
 "s": 125.0,
 "e": 125.34,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "In",
-"s": 125.8,
+"s": 125.78,
 "e": 126.42,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "its",
 "s": 126.42,
 "e": 126.58,
-"p": 0.98
+"p": 0.994
 },
 {
 "w": "latest",
 "s": 126.58,
 "e": 126.84,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "survey",
 "s": 126.84,
 "e": 127.36,
-"p": 0.99
+"p": 0.996
 },
 {
 "w": "for",
 "s": 127.36,
 "e": 127.62,
-"p": 0.519
+"p": 0.587
 },
 {
 "w": "2023",
 "s": 127.62,
-"e": 128.16,
-"p": 0.971
+"e": 128.18,
+"p": 0.966
 },
 {
 "w": "-24,",
-"s": 128.16,
-"e": 129.14,
-"p": 0.772
+"s": 128.18,
+"e": 129.16,
+"p": 0.795
 },
 {
 "w": "the",
-"s": 129.5,
+"s": 129.48,
 "e": 129.74,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "biggest",
 "s": 129.74,
 "e": 130.06,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "bag",
 "s": 130.06,
-"e": 130.44,
-"p": 0.988
+"e": 130.42,
+"p": 0.995
 },
 {
 "w": "came",
-"s": 130.44,
-"e": 130.72,
-"p": 0.988
+"s": 130.42,
+"e": 130.74,
+"p": 0.998
 },
 {
 "w": "from",
-"s": 130.72,
+"s": 130.74,
 "e": 130.96,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "the",
 "s": 130.96,
 "e": 131.1,
-"p": 0.989
+"p": 0.997
 },
 {
 "w": "United",
 "s": 131.1,
-"e": 131.42,
-"p": 0.901
+"e": 131.4,
+"p": 0.972
 },
 {
-"w": "States",
-"s": 131.42,
-"e": 131.82,
-"p": 0.182
+"w": "States.",
+"s": 131.4,
+"e": 131.84,
+"p": 0.998
 },
 {
 "w": "at",
-"s": 131.82,
-"e": 132.32,
-"p": 0.507
+"s": 131.96,
+"e": 132.3,
+"p": 0.519
 },
 {
 "w": "about",
-"s": 132.32,
+"s": 132.3,
 "e": 132.54,
-"p": 0.939
+"p": 0.967
 },
 {
 "w": "28%.",
 "s": 132.54,
 "e": 133.52,
-"p": 0.903
+"p": 0.936
 },
 {
 "w": "The",
 "s": 133.52,
-"e": 134.68,
-"p": 0.979
+"e": 134.66,
+"p": 0.988
 },
 {
 "w": "United",
-"s": 134.68,
+"s": 134.66,
 "e": 134.98,
-"p": 0.948
+"p": 0.969
 },
 {
 "w": "Arab",
 "s": 134.98,
-"e": 135.36,
+"e": 135.38,
 "p": 1.0
 },
 {
 "w": "Emirates",
-"s": 135.36,
+"s": 135.38,
 "e": 135.94,
 "p": 0.999
 },
@@ -2313,150 +2345,150 @@
 {
 "w": "19",
 "s": 136.48,
-"e": 136.92,
-"p": 0.997
+"e": 136.94,
+"p": 0.999
 },
 {
 "w": "%",
-"s": 136.92,
+"s": 136.94,
 "e": 137.26,
-"p": 0.784
+"p": 0.783
 },
 {
 "w": "and",
 "s": 137.26,
 "e": 137.88,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "the",
 "s": 137.88,
 "e": 138.0,
-"p": 0.985
+"p": 0.993
 },
 {
 "w": "United",
 "s": 138.0,
 "e": 138.34,
-"p": 0.943
+"p": 0.951
 },
 {
 "w": "Kingdom",
 "s": 138.34,
-"e": 138.78,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 138.78,
-"e": 139.26,
-"p": 0.936
-},
-{
-"w": "11%.",
-"s": 139.26,
-"e": 140.14,
-"p": 0.946
-},
-{
-"w": "Saudi",
-"s": 140.7,
-"e": 141.12,
-"p": 0.997
-},
-{
-"w": "Arabia",
-"s": 141.12,
-"e": 141.64,
+"e": 138.82,
 "p": 0.999
 },
 {
+"w": "about",
+"s": 138.82,
+"e": 139.28,
+"p": 0.908
+},
+{
+"w": "11%.",
+"s": 139.28,
+"e": 140.18,
+"p": 0.958
+},
+{
+"w": "Saudi",
+"s": 140.18,
+"e": 141.1,
+"p": 0.998
+},
+{
+"w": "Arabia",
+"s": 141.1,
+"e": 141.62,
+"p": 1.0
+},
+{
 "w": "and",
-"s": 141.64,
+"s": 141.62,
 "e": 141.92,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "Singapore",
 "s": 141.92,
-"e": 142.38,
+"e": 142.36,
 "p": 0.999
 },
 {
 "w": "sent",
-"s": 142.38,
+"s": 142.36,
 "e": 142.86,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "about",
 "s": 142.86,
 "e": 143.08,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "7",
 "s": 143.08,
 "e": 143.54,
-"p": 0.974
+"p": 0.989
 },
 {
 "w": "%",
 "s": 143.54,
 "e": 143.86,
-"p": 0.99
+"p": 0.996
 },
 {
 "w": "each.",
 "s": 143.86,
-"e": 144.32,
-"p": 0.997
+"e": 144.34,
+"p": 0.999
 },
 {
 "w": "Seven",
-"s": 145.12,
-"e": 145.7,
-"p": 0.741
+"s": 145.1,
+"e": 145.68,
+"p": 0.704
 },
 {
 "w": "years",
-"s": 145.7,
-"e": 145.94,
-"p": 0.998
+"s": 145.68,
+"e": 145.96,
+"p": 0.999
 },
 {
 "w": "earlier,",
-"s": 145.94,
+"s": 145.96,
 "e": 146.44,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
-"s": 146.76,
+"s": 146.78,
 "e": 146.84,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "biggest",
 "s": 146.84,
 "e": 147.14,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "bag",
 "s": 147.14,
 "e": 147.48,
-"p": 0.975
+"p": 0.987
 },
 {
 "w": "came",
 "s": 147.48,
-"e": 147.78,
-"p": 0.998
+"e": 147.8,
+"p": 0.999
 },
 {
 "w": "from",
-"s": 147.78,
+"s": 147.8,
 "e": 148.0,
 "p": 0.999
 },
@@ -2464,13 +2496,13 @@
 "w": "the",
 "s": 148.0,
 "e": 148.14,
-"p": 0.991
+"p": 0.995
 },
 {
 "w": "United",
 "s": 148.14,
 "e": 148.5,
-"p": 0.991
+"p": 0.996
 },
 {
 "w": "Arab",
@@ -2482,85 +2514,85 @@
 "w": "Emirates,",
 "s": 148.94,
 "e": 149.56,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "not",
-"s": 149.72,
+"s": 149.78,
 "e": 150.04,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "the",
 "s": 150.04,
 "e": 150.2,
-"p": 0.993
+"p": 0.997
 },
 {
 "w": "United",
 "s": 150.2,
 "e": 150.52,
-"p": 0.985
+"p": 0.987
 },
 {
 "w": "States.",
 "s": 150.52,
-"e": 151.04,
-"p": 0.999
+"e": 151.02,
+"p": 1.0
 },
 {
 "w": "Today,",
 "s": 151.74,
 "e": 152.42,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "richer",
 "s": 152.62,
-"e": 152.88,
-"p": 0.996
+"e": 152.86,
+"p": 0.998
 },
 {
 "w": "countries",
-"s": 152.88,
+"s": 152.86,
 "e": 153.38,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "like",
 "s": 153.38,
 "e": 153.68,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "the",
 "s": 153.68,
 "e": 153.84,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "United",
 "s": 153.84,
-"e": 154.14,
-"p": 0.974
+"e": 154.12,
+"p": 0.985
 },
 {
 "w": "States,",
-"s": 154.14,
-"e": 154.72,
+"s": 154.12,
+"e": 154.7,
 "p": 0.999
 },
 {
 "w": "the",
 "s": 154.88,
 "e": 155.04,
-"p": 0.986
+"p": 0.991
 },
 {
 "w": "United",
 "s": 155.04,
 "e": 155.34,
-"p": 0.959
+"p": 0.972
 },
 {
 "w": "Kingdom,",
@@ -2570,8 +2602,8 @@
 },
 {
 "w": "Singapore,",
-"s": 156.06,
-"e": 156.5,
+"s": 156.1,
+"e": 156.48,
 "p": 0.999
 },
 {
@@ -2584,7 +2616,7 @@
 "w": "and",
 "s": 157.18,
 "e": 157.46,
-"p": 0.849
+"p": 0.851
 },
 {
 "w": "Australia",
@@ -2596,19 +2628,19 @@
 "w": "together",
 "s": 158.0,
 "e": 158.82,
-"p": 0.911
+"p": 0.868
 },
 {
 "w": "send",
 "s": 158.82,
-"e": 159.26,
-"p": 0.946
+"e": 159.28,
+"p": 0.941
 },
 {
 "w": "more",
-"s": 159.26,
+"s": 159.28,
 "e": 159.52,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "than",
@@ -2626,79 +2658,79 @@
 "w": "Now,",
 "s": 160.88,
 "e": 161.26,
-"p": 0.732
+"p": 0.774
 },
 {
 "w": "where",
-"s": 161.5,
+"s": 161.52,
 "e": 161.78,
-"p": 0.987
+"p": 0.992
 },
 {
 "w": "does",
 "s": 161.78,
-"e": 161.94,
-"p": 0.989
+"e": 161.96,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 161.94,
+"s": 161.96,
 "e": 162.08,
-"p": 0.983
+"p": 0.989
 },
 {
 "w": "money",
 "s": 162.08,
 "e": 162.32,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "land?",
 "s": 162.32,
-"e": 162.66,
+"e": 162.68,
 "p": 0.998
 },
 {
 "w": "Think",
-"s": 163.18,
+"s": 163.42,
 "e": 163.94,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "of",
 "s": 163.94,
 "e": 164.1,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "five",
 "s": 164.1,
 "e": 164.44,
-"p": 0.611
+"p": 0.632
 },
 {
 "w": "post",
 "s": 164.44,
 "e": 164.8,
-"p": 0.945
+"p": 0.955
 },
 {
 "w": "boxes,",
 "s": 164.8,
 "e": 165.2,
-"p": 0.596
+"p": 0.614
 },
 {
 "w": "one",
-"s": 165.44,
+"s": 165.46,
 "e": 165.78,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "for",
 "s": 165.78,
 "e": 165.98,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "each",
@@ -2709,26 +2741,26 @@
 {
 "w": "state",
 "s": 166.26,
-"e": 166.56,
-"p": 0.978
+"e": 166.58,
+"p": 0.986
 },
 {
 "w": "that",
-"s": 166.56,
+"s": 166.58,
 "e": 166.78,
-"p": 0.985
+"p": 0.987
 },
 {
 "w": "receives",
 "s": 166.78,
 "e": 167.24,
-"p": 0.985
+"p": 0.99
 },
 {
 "w": "the",
 "s": 167.24,
 "e": 167.4,
-"p": 0.984
+"p": 0.989
 },
 {
 "w": "most.",
@@ -2738,3129 +2770,3141 @@
 },
 {
 "w": "In",
-"s": 168.24,
+"s": 168.18,
 "e": 168.76,
-"p": 0.984
+"p": 0.988
 },
 {
 "w": "2023",
 "s": 168.76,
 "e": 169.4,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "-24,",
 "s": 169.4,
-"e": 170.4,
-"p": 0.687
+"e": 170.38,
+"p": 0.722
 },
 {
 "w": "Maharashtra",
-"s": 170.78,
-"e": 171.32,
-"p": 0.991
+"s": 170.76,
+"e": 171.34,
+"p": 0.996
 },
 {
 "w": "received",
-"s": 171.32,
+"s": 171.34,
 "e": 171.84,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "about",
 "s": 171.84,
-"e": 172.08,
-"p": 0.981
+"e": 172.1,
+"p": 0.988
 },
 {
 "w": "20",
-"s": 172.08,
-"e": 172.48,
-"p": 0.993
-},
-{
-"w": ".5%.",
-"s": 172.48,
-"e": 173.88,
-"p": 0.897
-},
-{
-"w": "Taylor",
-"s": 173.88,
-"e": 174.84,
-"p": 0.844
-},
-{
-"w": "received",
-"s": 174.84,
-"e": 175.4,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 175.4,
-"e": 175.68,
-"p": 0.993
-},
-{
-"w": "19",
-"s": 175.68,
-"e": 176.12,
-"p": 0.998
-},
-{
-"w": ".7%.",
-"s": 176.12,
-"e": 176.86,
-"p": 0.986
-},
-{
-"w": "Tamil",
-"s": 177.9,
-"e": 178.66,
-"p": 0.991
-},
-{
-"w": "Nadu",
-"s": 178.66,
-"e": 179.1,
-"p": 0.985
-},
-{
-"w": "about",
-"s": 179.1,
-"e": 179.38,
-"p": 0.79
-},
-{
-"w": "10,",
-"s": 179.38,
-"e": 179.78,
-"p": 0.975
-},
-{
-"w": "Telangana",
-"s": 180.06,
-"e": 180.72,
-"p": 0.983
-},
-{
-"w": "about",
-"s": 180.72,
-"e": 181.04,
+"s": 172.1,
+"e": 172.5,
 "p": 0.997
 },
 {
-"w": "8",
-"s": 181.04,
-"e": 181.48,
-"p": 0.927
+"w": ".5%.",
+"s": 172.5,
+"e": 173.52,
+"p": 0.915
 },
 {
-"w": "and",
-"s": 181.48,
-"e": 181.86,
-"p": 0.562
-},
-{
-"w": "Karnataka",
-"s": 181.86,
-"e": 182.5,
-"p": 0.987
-},
-{
-"w": "nearly",
-"s": 182.5,
-"e": 182.94,
-"p": 0.944
-},
-{
-"w": "8.",
-"s": 182.94,
-"e": 183.34,
-"p": 0.95
-},
-{
-"w": "Together,",
-"s": 183.9,
-"e": 184.66,
-"p": 0.995
-},
-{
-"w": "these",
-"s": 185.04,
-"e": 185.2,
-"p": 0.996
-},
-{
-"w": "five",
-"s": 185.2,
-"e": 185.44,
-"p": 0.937
-},
-{
-"w": "states",
-"s": 185.44,
-"e": 185.82,
-"p": 0.99
+"w": "Kerala",
+"s": 173.52,
+"e": 175.0,
+"p": 0.999
 },
 {
 "w": "received",
-"s": 185.82,
-"e": 186.24,
-"p": 0.872
+"s": 175.0,
+"e": 175.44,
+"p": 0.997
 },
 {
 "w": "about",
-"s": 186.24,
-"e": 186.62,
+"s": 175.44,
+"e": 175.74,
+"p": 0.996
+},
+{
+"w": "19",
+"s": 175.74,
+"e": 176.18,
+"p": 0.999
+},
+{
+"w": ".7%.",
+"s": 176.18,
+"e": 176.86,
+"p": 0.997
+},
+{
+"w": "Tamil",
+"s": 177.96,
+"e": 178.72,
+"p": 0.995
+},
+{
+"w": "Nadu",
+"s": 178.72,
+"e": 179.14,
+"p": 0.987
+},
+{
+"w": "about",
+"s": 179.14,
+"e": 179.44,
+"p": 0.765
+},
+{
+"w": "10,",
+"s": 179.44,
+"e": 179.84,
+"p": 0.986
+},
+{
+"w": "Telangana",
+"s": 180.1,
+"e": 180.76,
+"p": 0.984
+},
+{
+"w": "about",
+"s": 180.76,
+"e": 181.08,
+"p": 0.999
+},
+{
+"w": "8",
+"s": 181.08,
+"e": 181.54,
+"p": 0.959
+},
+{
+"w": "and",
+"s": 181.54,
+"e": 181.92,
+"p": 0.64
+},
+{
+"w": "Karnataka",
+"s": 181.92,
+"e": 182.56,
+"p": 0.985
+},
+{
+"w": "nearly",
+"s": 182.56,
+"e": 183.0,
+"p": 0.959
+},
+{
+"w": "8.",
+"s": 183.0,
+"e": 183.38,
+"p": 0.968
+},
+{
+"w": "Together,",
+"s": 183.94,
+"e": 184.7,
+"p": 0.996
+},
+{
+"w": "these",
+"s": 185.08,
+"e": 185.24,
+"p": 0.998
+},
+{
+"w": "five",
+"s": 185.24,
+"e": 185.5,
+"p": 0.952
+},
+{
+"w": "states",
+"s": 185.5,
+"e": 185.9,
+"p": 0.993
+},
+{
+"w": "received",
+"s": 185.9,
+"e": 186.34,
+"p": 0.966
+},
+{
+"w": "about",
+"s": 186.34,
+"e": 186.66,
 "p": 0.993
 },
 {
 "w": "two",
-"s": 186.62,
-"e": 186.92,
-"p": 0.881
+"s": 186.66,
+"e": 186.98,
+"p": 0.887
 },
 {
 "w": "-thirds",
-"s": 186.92,
-"e": 187.26,
-"p": 0.856
+"s": 186.98,
+"e": 187.32,
+"p": 0.864
 },
 {
 "w": "of",
-"s": 187.26,
-"e": 187.54,
+"s": 187.32,
+"e": 187.6,
 "p": 1.0
 },
 {
 "w": "all",
-"s": 187.54,
-"e": 187.86,
+"s": 187.6,
+"e": 187.92,
 "p": 0.993
 },
 {
 "w": "the",
-"s": 187.86,
-"e": 188.04,
-"p": 0.995
+"s": 187.92,
+"e": 188.08,
+"p": 0.994
 },
 {
 "w": "money.",
-"s": 188.04,
-"e": 188.26,
+"s": 188.08,
+"e": 188.32,
 "p": 0.999
 },
 {
 "w": "Here",
-"s": 188.74,
-"e": 189.46,
-"p": 0.985
+"s": 188.84,
+"e": 189.52,
+"p": 0.979
 },
 {
 "w": "is",
-"s": 189.46,
-"e": 189.62,
-"p": 0.977
+"s": 189.52,
+"e": 189.66,
+"p": 0.976
 },
 {
 "w": "a",
-"s": 189.62,
-"e": 189.74,
-"p": 0.978
+"s": 189.66,
+"e": 189.78,
+"p": 0.984
 },
 {
 "w": "surprise.",
-"s": 189.74,
-"e": 190.14,
+"s": 189.78,
+"e": 190.2,
 "p": 0.997
 },
 {
 "w": "For",
 "s": 190.74,
-"e": 191.24,
+"e": 191.3,
 "p": 0.995
 },
 {
 "w": "India,",
-"s": 191.24,
-"e": 191.6,
+"s": 191.3,
+"e": 191.66,
 "p": 0.999
 },
 {
 "w": "this",
-"s": 191.86,
-"e": 191.96,
+"s": 191.9,
+"e": 192.02,
 "p": 0.997
 },
 {
 "w": "money",
-"s": 191.96,
-"e": 192.2,
-"p": 0.998
+"s": 192.02,
+"e": 192.26,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 192.2,
-"e": 192.42,
+"s": 192.26,
+"e": 192.48,
 "p": 0.999
 },
 {
 "w": "huge,",
-"s": 192.42,
-"e": 192.86,
+"s": 192.48,
+"e": 192.92,
 "p": 0.998
 },
 {
 "w": "but",
-"s": 193.04,
-"e": 193.4,
+"s": 193.1,
+"e": 193.46,
 "p": 0.999
 },
 {
 "w": "India's",
-"s": 193.4,
-"e": 193.88,
-"p": 0.999
+"s": 193.46,
+"e": 193.92,
+"p": 0.998
 },
 {
 "w": "economy",
-"s": 193.88,
-"e": 194.28,
-"p": 0.999
+"s": 193.92,
+"e": 194.36,
+"p": 1.0
 },
 {
 "w": "is",
-"s": 194.28,
-"e": 194.66,
+"s": 194.36,
+"e": 194.72,
 "p": 0.999
 },
 {
 "w": "even",
-"s": 194.66,
-"e": 194.94,
-"p": 0.998
+"s": 194.72,
+"e": 194.98,
+"p": 0.997
 },
 {
 "w": "bigger.",
-"s": 194.94,
-"e": 195.3,
-"p": 1.0
+"s": 194.98,
+"e": 195.34,
+"p": 0.999
 },
 {
 "w": "Imagine",
-"s": 196.26,
-"e": 196.98,
-"p": 0.995
+"s": 196.32,
+"e": 197.04,
+"p": 0.994
 },
 {
 "w": "one",
-"s": 196.98,
-"e": 197.28,
-"p": 0.97
+"s": 197.04,
+"e": 197.34,
+"p": 0.976
 },
 {
 "w": "glass",
-"s": 197.28,
-"e": 197.62,
+"s": 197.34,
+"e": 197.68,
 "p": 0.999
 },
 {
 "w": "jar",
-"s": 197.62,
-"e": 198.0,
+"s": 197.68,
+"e": 198.06,
 "p": 0.996
 },
 {
 "w": "for",
-"s": 198.0,
-"e": 198.24,
+"s": 198.06,
+"e": 198.3,
 "p": 0.998
 },
 {
 "w": "each",
-"s": 198.24,
-"e": 198.48,
+"s": 198.3,
+"e": 198.54,
 "p": 0.999
 },
 {
 "w": "country.",
-"s": 198.48,
-"e": 198.9,
+"s": 198.54,
+"e": 198.94,
 "p": 0.999
 },
 {
 "w": "The",
 "s": 199.54,
-"e": 200.08,
+"e": 200.12,
 "p": 0.998
 },
 {
 "w": "sand",
-"s": 200.08,
-"e": 200.44,
-"p": 0.997
+"s": 200.12,
+"e": 200.5,
+"p": 0.998
 },
 {
 "w": "inside",
-"s": 200.44,
-"e": 200.82,
+"s": 200.5,
+"e": 200.88,
 "p": 0.999
 },
 {
 "w": "shows",
-"s": 200.82,
-"e": 201.28,
-"p": 0.998
+"s": 200.88,
+"e": 201.34,
+"p": 0.999
 },
 {
 "w": "how",
-"s": 201.28,
-"e": 201.56,
+"s": 201.34,
+"e": 201.62,
 "p": 0.999
 },
 {
 "w": "much",
-"s": 201.56,
-"e": 201.82,
+"s": 201.62,
+"e": 201.88,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 201.82,
-"e": 201.98,
+"s": 201.88,
+"e": 202.04,
 "p": 0.999
 },
 {
 "w": "that",
-"s": 201.98,
-"e": 202.2,
+"s": 202.04,
+"e": 202.26,
 "p": 0.997
 },
 {
 "w": "country's",
-"s": 202.2,
-"e": 202.78,
-"p": 0.998
+"s": 202.26,
+"e": 202.82,
+"p": 0.999
 },
 {
 "w": "yearly",
-"s": 202.78,
-"e": 203.1,
+"s": 202.82,
+"e": 203.16,
 "p": 0.999
 },
 {
 "w": "income",
-"s": 203.1,
-"e": 203.58,
+"s": 203.16,
+"e": 203.64,
 "p": 1.0
 },
 {
 "w": "comes",
-"s": 203.58,
-"e": 204.28,
-"p": 0.994
+"s": 203.64,
+"e": 204.34,
+"p": 0.996
 },
 {
 "w": "from",
-"s": 204.28,
-"e": 204.48,
+"s": 204.34,
+"e": 204.54,
 "p": 1.0
 },
 {
 "w": "people",
-"s": 204.48,
-"e": 204.82,
+"s": 204.54,
+"e": 204.88,
 "p": 0.998
 },
 {
 "w": "working",
-"s": 204.82,
-"e": 205.22,
+"s": 204.88,
+"e": 205.26,
 "p": 0.999
 },
 {
 "w": "abroad.",
-"s": 205.22,
-"e": 205.7,
-"p": 0.999
+"s": 205.26,
+"e": 205.76,
+"p": 1.0
 },
 {
 "w": "World",
 "s": 206.3,
-"e": 206.9,
-"p": 0.99
+"e": 206.96,
+"p": 0.992
 },
 {
 "w": "Bank",
-"s": 206.9,
-"e": 207.18,
-"p": 0.978
-},
-{
-"w": "estimates",
-"s": 207.18,
-"e": 207.62,
-"p": 0.982
-},
-{
-"w": "for",
-"s": 207.62,
-"e": 207.9,
-"p": 0.997
-},
-{
-"w": "2025",
-"s": 207.9,
-"e": 208.4,
+"s": 206.96,
+"e": 207.2,
 "p": 0.98
 },
 {
-"w": "put",
-"s": 208.4,
-"e": 209.36,
-"p": 0.931
-},
-{
-"w": "India's",
-"s": 209.36,
-"e": 209.88,
-"p": 0.999
-},
-{
-"w": "jar",
-"s": 209.88,
-"e": 210.2,
+"w": "estimates",
+"s": 207.2,
+"e": 207.68,
 "p": 0.987
-},
-{
-"w": "at",
-"s": 210.2,
-"e": 210.48,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 210.48,
-"e": 210.66,
-"p": 0.993
-},
-{
-"w": "4%.",
-"s": 210.66,
-"e": 211.36,
-"p": 0.91
-},
-{
-"w": "Bangladesh",
-"s": 211.36,
-"e": 212.86,
-"p": 0.991
-},
-{
-"w": "is",
-"s": 212.86,
-"e": 213.18,
-"p": 0.996
-},
-{
-"w": "at",
-"s": 213.18,
-"e": 213.36,
-"p": 0.984
-},
-{
-"w": "about",
-"s": 213.36,
-"e": 213.58,
-"p": 0.997
-},
-{
-"w": "7%,",
-"s": 213.58,
-"e": 214.36,
-"p": 0.892
-},
-{
-"w": "the",
-"s": 214.36,
-"e": 214.92,
-"p": 0.991
-},
-{
-"w": "Philippines",
-"s": 214.92,
-"e": 215.42,
-"p": 0.985
-},
-{
-"w": "about",
-"s": 215.42,
-"e": 215.7,
-"p": 0.956
-},
-{
-"w": "8",
-"s": 215.7,
-"e": 215.98,
-"p": 0.391
-},
-{
-"w": ".5",
-"s": 215.98,
-"e": 216.42,
-"p": 0.933
-},
-{
-"w": "%",
-"s": 216.42,
-"e": 216.5,
-"p": 0.691
-},
-{
-"w": "and",
-"s": 216.5,
-"e": 217.0,
-"p": 0.959
-},
-{
-"w": "Pakistan",
-"s": 217.0,
-"e": 217.52,
-"p": 0.966
-},
-{
-"w": "about",
-"s": 217.52,
-"e": 217.9,
-"p": 0.654
-},
-{
-"w": "10%.",
-"s": 217.9,
-"e": 218.88,
-"p": 0.925
-},
-{
-"w": "In",
-"s": 218.88,
-"e": 219.34,
-"p": 0.989
-},
-{
-"w": "Tajikistan,",
-"s": 219.34,
-"e": 220.06,
-"p": 0.982
-},
-{
-"w": "it",
-"s": 220.32,
-"e": 220.34,
-"p": 0.993
-},
-{
-"w": "is",
-"s": 220.34,
-"e": 220.5,
-"p": 0.945
-},
-{
-"w": "close",
-"s": 220.5,
-"e": 220.76,
-"p": 0.987
-},
-{
-"w": "to",
-"s": 220.76,
-"e": 220.96,
-"p": 0.999
-},
-{
-"w": "58%.",
-"s": 220.96,
-"e": 221.86,
-"p": 0.982
-},
-{
-"w": "More",
-"s": 221.86,
-"e": 223.2,
-"p": 0.992
-},
-{
-"w": "than",
-"s": 223.2,
-"e": 223.34,
-"p": 0.998
-},
-{
-"w": "half",
-"s": 223.34,
-"e": 223.72,
-"p": 0.991
-},
-{
-"w": "of",
-"s": 223.72,
-"e": 223.94,
-"p": 0.992
-},
-{
-"w": "that",
-"s": 223.94,
-"e": 224.14,
-"p": 0.989
-},
-{
-"w": "country's",
-"s": 224.14,
-"e": 224.64,
-"p": 0.991
-},
-{
-"w": "income",
-"s": 224.64,
-"e": 225.08,
-"p": 0.998
-},
-{
-"w": "comes",
-"s": 225.08,
-"e": 225.54,
-"p": 0.984
-},
-{
-"w": "from",
-"s": 225.54,
-"e": 225.74,
-"p": 0.999
-},
-{
-"w": "its",
-"s": 225.74,
-"e": 225.92,
-"p": 0.971
-},
-{
-"w": "workers",
-"s": 225.92,
-"e": 226.28,
-"p": 0.997
-},
-{
-"w": "in",
-"s": 226.28,
-"e": 226.58,
-"p": 0.997
-},
-{
-"w": "other",
-"s": 226.58,
-"e": 226.82,
-"p": 0.998
-},
-{
-"w": "countries.",
-"s": 226.82,
-"e": 227.28,
-"p": 0.998
-},
-{
-"w": "In",
-"s": 227.94,
-"e": 228.42,
-"p": 0.993
-},
-{
-"w": "China,",
-"s": 228.42,
-"e": 228.82,
-"p": 0.997
-},
-{
-"w": "it",
-"s": 229.24,
-"e": 229.34,
-"p": 0.993
-},
-{
-"w": "is",
-"s": 229.34,
-"e": 229.5,
-"p": 0.984
-},
-{
-"w": "far",
-"s": 229.5,
-"e": 229.78,
-"p": 0.998
-},
-{
-"w": "less",
-"s": 229.78,
-"e": 230.08,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 230.08,
-"e": 230.34,
-"p": 0.997
-},
-{
-"w": "1%.",
-"s": 230.34,
-"e": 230.96,
-"p": 0.983
-},
-{
-"w": "So",
-"s": 231.7,
-"e": 232.0,
-"p": 0.983
-},
-{
-"w": "why",
-"s": 232.0,
-"e": 232.22,
-"p": 0.853
-},
-{
-"w": "does",
-"s": 232.22,
-"e": 232.42,
-"p": 0.998
-},
-{
-"w": "this",
-"s": 232.42,
-"e": 232.6,
-"p": 0.991
-},
-{
-"w": "money",
-"s": 232.6,
-"e": 232.88,
-"p": 0.999
-},
-{
-"w": "matter",
-"s": 232.88,
-"e": 233.2,
-"p": 0.984
-},
-{
-"w": "so",
-"s": 233.2,
-"e": 233.46,
-"p": 0.998
-},
-{
-"w": "much",
-"s": 233.46,
-"e": 233.7,
-"p": 1.0
 },
 {
 "w": "for",
-"s": 233.7,
-"e": 233.94,
+"s": 207.68,
+"e": 207.96,
+"p": 0.998
+},
+{
+"w": "2025",
+"s": 207.96,
+"e": 208.52,
+"p": 0.35
+},
+{
+"w": "put",
+"s": 208.52,
+"e": 209.42,
+"p": 0.714
+},
+{
+"w": "India's",
+"s": 209.42,
+"e": 209.94,
+"p": 0.997
+},
+{
+"w": "JAR",
+"s": 209.94,
+"e": 210.3,
+"p": 0.427
+},
+{
+"w": "at",
+"s": 210.3,
+"e": 210.54,
+"p": 0.994
+},
+{
+"w": "about",
+"s": 210.54,
+"e": 210.72,
+"p": 0.972
+},
+{
+"w": "4%.",
+"s": 210.72,
+"e": 211.56,
+"p": 0.945
+},
+{
+"w": "Bangladesh",
+"s": 211.56,
+"e": 212.9,
+"p": 0.997
+},
+{
+"w": "is",
+"s": 212.9,
+"e": 213.24,
+"p": 0.992
+},
+{
+"w": "at",
+"s": 213.24,
+"e": 213.42,
+"p": 0.962
+},
+{
+"w": "about",
+"s": 213.42,
+"e": 213.62,
+"p": 0.995
+},
+{
+"w": "7%,",
+"s": 213.62,
+"e": 214.42,
+"p": 0.969
+},
+{
+"w": "the",
+"s": 214.42,
+"e": 214.98,
+"p": 0.994
+},
+{
+"w": "Philippines",
+"s": 214.98,
+"e": 215.48,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 215.48,
+"e": 215.76,
+"p": 0.991
+},
+{
+"w": "8",
+"s": 215.76,
+"e": 216.08,
+"p": 0.991
+},
+{
+"w": ".5",
+"s": 216.08,
+"e": 216.44,
+"p": 0.969
+},
+{
+"w": "%",
+"s": 216.44,
+"e": 216.44,
+"p": 0.695
+},
+{
+"w": "and",
+"s": 216.44,
+"e": 217.06,
+"p": 0.998
+},
+{
+"w": "Pakistan",
+"s": 217.06,
+"e": 217.56,
+"p": 0.999
+},
+{
+"w": "about",
+"s": 217.56,
+"e": 217.98,
+"p": 0.99
+},
+{
+"w": "10%.",
+"s": 217.98,
+"e": 218.96,
+"p": 0.975
+},
+{
+"w": "In",
+"s": 218.96,
+"e": 219.4,
+"p": 0.997
+},
+{
+"w": "Tajikistan,",
+"s": 219.4,
+"e": 220.12,
+"p": 0.991
+},
+{
+"w": "it",
+"s": 220.38,
+"e": 220.4,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 220.4,
+"e": 220.56,
+"p": 0.986
+},
+{
+"w": "close",
+"s": 220.56,
+"e": 220.82,
+"p": 0.997
+},
+{
+"w": "to",
+"s": 220.82,
+"e": 221.02,
+"p": 1.0
+},
+{
+"w": "58%.",
+"s": 221.02,
+"e": 221.94,
+"p": 0.998
+},
+{
+"w": "More",
+"s": 221.94,
+"e": 223.26,
+"p": 0.997
+},
+{
+"w": "than",
+"s": 223.26,
+"e": 223.4,
+"p": 1.0
+},
+{
+"w": "half",
+"s": 223.4,
+"e": 223.76,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 223.76,
+"e": 224.0,
+"p": 0.998
+},
+{
+"w": "that",
+"s": 224.0,
+"e": 224.2,
+"p": 0.998
+},
+{
+"w": "country's",
+"s": 224.2,
+"e": 224.7,
+"p": 0.998
+},
+{
+"w": "income",
+"s": 224.7,
+"e": 225.14,
+"p": 1.0
+},
+{
+"w": "comes",
+"s": 225.14,
+"e": 225.6,
+"p": 0.996
+},
+{
+"w": "from",
+"s": 225.6,
+"e": 225.8,
+"p": 1.0
+},
+{
+"w": "its",
+"s": 225.8,
+"e": 225.96,
+"p": 0.989
+},
+{
+"w": "workers",
+"s": 225.96,
+"e": 226.36,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 226.36,
+"e": 226.64,
+"p": 0.999
+},
+{
+"w": "other",
+"s": 226.64,
+"e": 226.88,
+"p": 0.999
+},
+{
+"w": "countries.",
+"s": 226.88,
+"e": 227.38,
+"p": 0.999
+},
+{
+"w": "In",
+"s": 227.76,
+"e": 228.48,
+"p": 0.999
+},
+{
+"w": "China,",
+"s": 228.48,
+"e": 228.88,
+"p": 0.999
+},
+{
+"w": "it",
+"s": 229.3,
+"e": 229.4,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 229.4,
+"e": 229.56,
+"p": 0.997
+},
+{
+"w": "far",
+"s": 229.56,
+"e": 229.84,
+"p": 0.999
+},
+{
+"w": "less",
+"s": 229.84,
+"e": 230.16,
+"p": 1.0
+},
+{
+"w": "than",
+"s": 230.16,
+"e": 230.4,
+"p": 1.0
+},
+{
+"w": "1%.",
+"s": 230.4,
+"e": 230.98,
+"p": 0.998
+},
+{
+"w": "So",
+"s": 230.98,
+"e": 232.06,
+"p": 0.995
+},
+{
+"w": "why",
+"s": 232.06,
+"e": 232.28,
+"p": 0.912
+},
+{
+"w": "does",
+"s": 232.28,
+"e": 232.46,
+"p": 1.0
+},
+{
+"w": "this",
+"s": 232.46,
+"e": 232.64,
+"p": 0.422
+},
+{
+"w": "money",
+"s": 232.64,
+"e": 232.92,
+"p": 0.998
+},
+{
+"w": "matter",
+"s": 232.92,
+"e": 233.26,
+"p": 0.437
+},
+{
+"w": "so",
+"s": 233.26,
+"e": 233.5,
+"p": 0.996
+},
+{
+"w": "much",
+"s": 233.5,
+"e": 233.76,
+"p": 0.999
+},
+{
+"w": "for",
+"s": 233.76,
+"e": 234.0,
 "p": 0.996
 },
 {
 "w": "India?",
-"s": 233.94,
-"e": 234.36,
-"p": 0.999
+"s": 234.0,
+"e": 234.42,
+"p": 0.996
 },
 {
 "w": "Reason",
-"s": 235.44,
-"e": 235.72,
-"p": 0.831
+"s": 235.5,
+"e": 235.76,
+"p": 0.888
 },
 {
 "w": "1.",
-"s": 235.72,
-"e": 236.04,
-"p": 0.889
+"s": 235.76,
+"e": 236.08,
+"p": 0.768
 },
 {
 "w": "It",
-"s": 236.28,
-"e": 236.84,
-"p": 0.894
+"s": 236.44,
+"e": 236.88,
+"p": 0.869
 },
 {
 "w": "is",
-"s": 236.84,
-"e": 236.98,
-"p": 0.981
+"s": 236.88,
+"e": 237.04,
+"p": 0.975
 },
 {
 "w": "steady.",
-"s": 236.98,
-"e": 237.4,
-"p": 0.974
+"s": 237.04,
+"e": 237.46,
+"p": 0.99
 },
 {
 "w": "Think",
-"s": 238.08,
-"e": 238.64,
-"p": 0.995
+"s": 238.1,
+"e": 238.7,
+"p": 0.997
 },
 {
 "w": "of",
-"s": 238.64,
-"e": 238.82,
+"s": 238.7,
+"e": 238.88,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 238.82,
-"e": 238.94,
-"p": 0.999
+"s": 238.88,
+"e": 239.0,
+"p": 0.998
 },
 {
 "w": "heavy",
-"s": 238.94,
-"e": 239.24,
+"s": 239.0,
+"e": 239.3,
 "p": 0.999
 },
 {
 "w": "weight",
-"s": 239.24,
-"e": 239.52,
-"p": 0.936
+"s": 239.3,
+"e": 239.58,
+"p": 0.95
 },
 {
 "w": "at",
-"s": 239.52,
-"e": 239.7,
-"p": 0.999
+"s": 239.58,
+"e": 239.76,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 239.7,
-"e": 239.84,
+"s": 239.76,
+"e": 239.88,
 "p": 0.999
 },
 {
 "w": "bottom",
-"s": 239.84,
-"e": 240.12,
+"s": 239.88,
+"e": 240.16,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 240.12,
-"e": 240.32,
-"p": 1.0
+"s": 240.16,
+"e": 240.38,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 240.32,
-"e": 240.42,
-"p": 0.997
+"s": 240.38,
+"e": 240.48,
+"p": 0.996
 },
 {
 "w": "boat",
-"s": 240.42,
-"e": 240.78,
+"s": 240.48,
+"e": 240.84,
 "p": 0.999
 },
 {
 "w": "that",
-"s": 240.78,
-"e": 241.12,
-"p": 0.988
+"s": 240.84,
+"e": 241.18,
+"p": 0.971
 },
 {
 "w": "keeps",
-"s": 241.12,
-"e": 241.4,
+"s": 241.18,
+"e": 241.46,
 "p": 0.998
 },
 {
 "w": "it",
-"s": 241.4,
-"e": 241.56,
+"s": 241.46,
+"e": 241.62,
 "p": 0.999
 },
 {
 "w": "upright",
-"s": 241.56,
-"e": 242.0,
-"p": 0.995
+"s": 241.62,
+"e": 242.04,
+"p": 0.997
 },
 {
 "w": "in",
-"s": 242.0,
-"e": 242.32,
-"p": 1.0
+"s": 242.04,
+"e": 242.38,
+"p": 0.999
 },
 {
 "w": "rough",
-"s": 242.32,
-"e": 242.56,
+"s": 242.38,
+"e": 242.64,
 "p": 0.997
 },
 {
 "w": "water.",
-"s": 242.56,
-"e": 242.96,
+"s": 242.64,
+"e": 243.02,
 "p": 0.998
 },
 {
 "w": "In",
-"s": 242.96,
-"e": 243.96,
-"p": 0.933
+"s": 243.44,
+"e": 244.04,
+"p": 0.999
 },
 {
 "w": "2020",
-"s": 243.96,
-"e": 244.56,
-"p": 0.993
+"s": 244.04,
+"e": 244.58,
+"p": 0.972
 },
 {
 "w": "-21,",
-"s": 244.56,
-"e": 245.42,
-"p": 0.887
+"s": 244.58,
+"e": 245.48,
+"p": 0.831
 },
 {
 "w": "when",
-"s": 245.68,
-"e": 245.9,
+"s": 245.72,
+"e": 245.96,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 245.9,
-"e": 246.02,
-"p": 1.0
+"s": 245.96,
+"e": 246.08,
+"p": 0.999
 },
 {
 "w": "pandemic",
-"s": 246.02,
-"e": 246.44,
+"s": 246.08,
+"e": 246.5,
 "p": 0.999
 },
 {
 "w": "shut",
-"s": 246.44,
-"e": 246.76,
+"s": 246.5,
+"e": 246.8,
 "p": 0.994
 },
 {
 "w": "the",
-"s": 246.76,
-"e": 246.92,
-"p": 1.0
+"s": 246.8,
+"e": 246.98,
+"p": 0.999
 },
 {
 "w": "world,",
-"s": 246.92,
-"e": 247.22,
+"s": 246.98,
+"e": 247.28,
 "p": 1.0
 },
 {
 "w": "this",
-"s": 247.56,
-"e": 247.68,
-"p": 0.997
+"s": 247.5,
+"e": 247.74,
+"p": 0.996
 },
 {
 "w": "money",
-"s": 247.68,
-"e": 247.92,
-"p": 1.0
+"s": 247.74,
+"e": 247.96,
+"p": 0.999
 },
 {
 "w": "fell",
-"s": 247.92,
-"e": 248.24,
-"p": 1.0
-},
-{
-"w": "by",
-"s": 248.24,
-"e": 248.42,
-"p": 0.999
-},
-{
-"w": "only",
-"s": 248.42,
-"e": 248.72,
+"s": 247.96,
+"e": 248.28,
 "p": 0.998
 },
 {
+"w": "by",
+"s": 248.28,
+"e": 248.48,
+"p": 0.997
+},
+{
+"w": "only",
+"s": 248.48,
+"e": 248.78,
+"p": 0.997
+},
+{
 "w": "about",
-"s": 248.72,
-"e": 249.0,
-"p": 0.999
+"s": 248.78,
+"e": 249.06,
+"p": 0.997
 },
 {
 "w": "4%,",
-"s": 249.0,
-"e": 249.7,
-"p": 0.862
+"s": 249.06,
+"e": 249.74,
+"p": 0.775
 },
 {
 "w": "the",
-"s": 249.7,
-"e": 250.1,
+"s": 249.74,
+"e": 250.16,
 "p": 0.998
 },
 {
 "w": "Reserve",
-"s": 250.1,
-"e": 250.38,
-"p": 0.957
+"s": 250.16,
+"e": 250.44,
+"p": 0.888
 },
 {
 "w": "Bank",
-"s": 250.38,
-"e": 250.72,
-"p": 0.987
+"s": 250.44,
+"e": 250.76,
+"p": 0.975
 },
 {
 "w": "found.",
-"s": 250.72,
-"e": 251.06,
-"p": 0.999
+"s": 250.76,
+"e": 251.08,
+"p": 0.998
 },
 {
 "w": "Families",
-"s": 251.76,
-"e": 252.4,
+"s": 251.9,
+"e": 252.5,
 "p": 0.998
 },
 {
 "w": "kept",
-"s": 252.4,
-"e": 252.7,
-"p": 1.0
+"s": 252.5,
+"e": 252.74,
+"p": 0.997
 },
 {
 "w": "sending",
-"s": 252.7,
-"e": 253.12,
-"p": 1.0
+"s": 252.74,
+"e": 253.18,
+"p": 0.999
 },
 {
 "w": "money",
-"s": 253.12,
-"e": 253.46,
-"p": 0.998
+"s": 253.18,
+"e": 253.48,
+"p": 0.996
 },
 {
 "w": "home,",
-"s": 253.46,
-"e": 253.82,
-"p": 1.0
+"s": 253.48,
+"e": 253.88,
+"p": 0.998
 },
 {
 "w": "even",
 "s": 254.02,
-"e": 254.38,
-"p": 1.0
+"e": 254.44,
+"p": 0.999
 },
 {
 "w": "in",
-"s": 254.38,
-"e": 254.54,
-"p": 1.0
+"s": 254.44,
+"e": 254.6,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 254.54,
-"e": 254.64,
-"p": 1.0
+"s": 254.6,
+"e": 254.7,
+"p": 0.999
 },
 {
 "w": "bad",
-"s": 254.64,
-"e": 254.92,
-"p": 1.0
+"s": 254.7,
+"e": 254.94,
+"p": 0.999
 },
 {
 "w": "year.",
-"s": 254.92,
-"e": 255.2,
+"s": 254.94,
+"e": 255.26,
 "p": 1.0
 },
 {
 "w": "The",
-"s": 255.96,
-"e": 256.32,
-"p": 0.999
+"s": 256.02,
+"e": 256.38,
+"p": 0.998
 },
 {
 "w": "Reserve",
-"s": 256.32,
-"e": 256.62,
-"p": 0.999
+"s": 256.38,
+"e": 256.66,
+"p": 0.994
 },
 {
 "w": "Bank",
-"s": 256.62,
-"e": 257.0,
-"p": 0.999
+"s": 256.66,
+"e": 257.06,
+"p": 0.988
 },
 {
 "w": "also",
-"s": 257.0,
-"e": 257.36,
-"p": 1.0
+"s": 257.06,
+"e": 257.4,
+"p": 0.998
 },
 {
 "w": "notes",
-"s": 257.36,
-"e": 257.74,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 257.74,
-"e": 257.98,
-"p": 1.0
-},
-{
-"w": "since",
-"s": 257.98,
-"e": 258.22,
+"s": 257.4,
+"e": 257.8,
 "p": 0.996
 },
 {
+"w": "that",
+"s": 257.8,
+"e": 258.02,
+"p": 0.999
+},
+{
+"w": "since",
+"s": 258.02,
+"e": 258.28,
+"p": 0.968
+},
+{
 "w": "around",
-"s": 258.22,
-"e": 258.58,
-"p": 1.0
+"s": 258.28,
+"e": 258.64,
+"p": 0.998
 },
 {
 "w": "2000,",
-"s": 258.58,
-"e": 259.18,
-"p": 0.997
+"s": 258.64,
+"e": 259.22,
+"p": 0.983
 },
 {
 "w": "this",
-"s": 259.62,
-"e": 260.1,
-"p": 0.999
+"s": 259.66,
+"e": 260.18,
+"p": 0.998
 },
 {
 "w": "money",
-"s": 260.1,
-"e": 260.38,
-"p": 1.0
+"s": 260.18,
+"e": 260.46,
+"p": 0.998
 },
 {
 "w": "has",
-"s": 260.38,
-"e": 260.64,
-"p": 1.0
+"s": 260.46,
+"e": 260.68,
+"p": 0.999
 },
 {
 "w": "usually",
-"s": 260.64,
-"e": 261.04,
-"p": 0.999
+"s": 260.68,
+"e": 261.1,
+"p": 0.623
 },
 {
 "w": "been",
-"s": 261.04,
-"e": 261.32,
-"p": 1.0
+"s": 261.1,
+"e": 261.38,
+"p": 0.968
 },
 {
 "w": "larger",
-"s": 261.32,
-"e": 261.76,
-"p": 1.0
+"s": 261.38,
+"e": 261.82,
+"p": 0.997
 },
 {
 "w": "than",
-"s": 261.76,
-"e": 262.06,
-"p": 1.0
+"s": 261.82,
+"e": 262.12,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 262.06,
-"e": 262.22,
-"p": 0.998
+"s": 262.12,
+"e": 262.28,
+"p": 0.99
 },
 {
 "w": "new",
-"s": 262.22,
-"e": 262.46,
-"p": 0.999
+"s": 262.28,
+"e": 262.5,
+"p": 0.994
 },
 {
 "w": "money",
-"s": 262.46,
-"e": 262.74,
-"p": 0.997
-},
-{
-"w": "foreign",
-"s": 262.74,
-"e": 263.06,
-"p": 0.999
-},
-{
-"w": "companies",
-"s": 263.06,
-"e": 263.62,
-"p": 1.0
-},
-{
-"w": "invest",
-"s": 263.62,
-"e": 264.1,
-"p": 1.0
-},
-{
-"w": "in",
-"s": 264.1,
-"e": 264.38,
-"p": 1.0
-},
-{
-"w": "India",
-"s": 264.38,
-"e": 264.76,
-"p": 1.0
-},
-{
-"w": "each",
-"s": 264.76,
-"e": 265.08,
-"p": 0.999
-},
-{
-"w": "year.",
-"s": 265.08,
-"e": 265.36,
-"p": 1.0
-},
-{
-"w": "Reason",
-"s": 265.98,
-"e": 266.5,
-"p": 0.871
-},
-{
-"w": "2.",
-"s": 266.5,
-"e": 266.78,
-"p": 0.765
-},
-{
-"w": "It",
-"s": 267.14,
-"e": 267.46,
-"p": 0.995
-},
-{
-"w": "helps",
-"s": 267.46,
-"e": 267.78,
-"p": 0.992
-},
-{
-"w": "fill",
-"s": 267.78,
-"e": 268.0,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 268.0,
-"e": 268.12,
-"p": 0.998
-},
-{
-"w": "gap.",
-"s": 268.12,
-"e": 268.44,
-"p": 1.0
-},
-{
-"w": "India",
-"s": 269.18,
-"e": 269.82,
-"p": 0.998
-},
-{
-"w": "buys",
-"s": 269.82,
-"e": 270.18,
-"p": 1.0
-},
-{
-"w": "more",
-"s": 270.18,
-"e": 270.5,
-"p": 1.0
-},
-{
-"w": "goods",
-"s": 270.5,
-"e": 270.84,
-"p": 1.0
-},
-{
-"w": "from",
-"s": 270.84,
-"e": 271.08,
-"p": 0.937
-},
-{
-"w": "the",
-"s": 271.08,
-"e": 271.22,
-"p": 0.998
-},
-{
-"w": "world",
-"s": 271.22,
-"e": 271.56,
-"p": 0.995
-},
-{
-"w": "than",
-"s": 271.56,
-"e": 271.88,
-"p": 0.899
-},
-{
-"w": "it",
-"s": 271.88,
-"e": 272.06,
-"p": 0.455
-},
-{
-"w": "sells.",
-"s": 272.06,
-"e": 272.42,
-"p": 0.997
-},
-{
-"w": "In",
-"s": 272.96,
-"e": 273.56,
-"p": 0.991
-},
-{
-"w": "2025",
-"s": 273.56,
-"e": 274.16,
+"s": 262.5,
+"e": 262.78,
 "p": 0.985
 },
 {
-"w": "-26,",
-"s": 274.16,
-"e": 275.24,
-"p": 0.836
+"w": "foreign",
+"s": 262.78,
+"e": 263.12,
+"p": 0.99
+},
+{
+"w": "companies",
+"s": 263.12,
+"e": 263.66,
+"p": 0.998
+},
+{
+"w": "invest",
+"s": 263.66,
+"e": 264.18,
+"p": 0.996
+},
+{
+"w": "in",
+"s": 264.18,
+"e": 264.44,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 264.44,
+"e": 264.8,
+"p": 0.994
+},
+{
+"w": "each",
+"s": 264.8,
+"e": 265.14,
+"p": 0.984
+},
+{
+"w": "year.",
+"s": 265.14,
+"e": 265.4,
+"p": 0.999
+},
+{
+"w": "Reason",
+"s": 266.3,
+"e": 266.58,
+"p": 0.806
+},
+{
+"w": "it",
+"s": 266.58,
+"e": 266.76,
+"p": 0.01
+},
+{
+"w": "helps",
+"s": 266.76,
+"e": 267.8,
+"p": 0.964
+},
+{
+"w": "fill",
+"s": 267.8,
+"e": 268.06,
+"p": 0.956
+},
+{
+"w": "a",
+"s": 268.06,
+"e": 268.18,
+"p": 0.957
+},
+{
+"w": "gap.",
+"s": 268.18,
+"e": 268.48,
+"p": 0.994
+},
+{
+"w": "India",
+"s": 269.26,
+"e": 269.9,
+"p": 0.994
+},
+{
+"w": "buys",
+"s": 269.9,
+"e": 270.24,
+"p": 0.996
+},
+{
+"w": "more",
+"s": 270.24,
+"e": 270.54,
+"p": 0.997
+},
+{
+"w": "goods",
+"s": 270.54,
+"e": 270.92,
+"p": 0.998
+},
+{
+"w": "from",
+"s": 270.92,
+"e": 271.14,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 275.62,
-"e": 275.76,
+"s": 271.14,
+"e": 271.28,
+"p": 0.999
+},
+{
+"w": "world",
+"s": 271.28,
+"e": 271.62,
+"p": 0.998
+},
+{
+"w": "than",
+"s": 271.62,
+"e": 271.92,
+"p": 0.927
+},
+{
+"w": "it",
+"s": 271.92,
+"e": 272.12,
+"p": 0.97
+},
+{
+"w": "sells.",
+"s": 272.12,
+"e": 272.46,
+"p": 0.995
+},
+{
+"w": "In",
+"s": 272.98,
+"e": 273.62,
+"p": 0.992
+},
+{
+"w": "2025",
+"s": 273.62,
+"e": 274.22,
+"p": 0.951
+},
+{
+"w": "to",
+"s": 274.22,
+"e": 274.76,
+"p": 0.743
+},
+{
+"w": "26,",
+"s": 274.76,
+"e": 275.26,
+"p": 0.791
+},
+{
+"w": "the",
+"s": 275.64,
+"e": 275.82,
 "p": 0.997
 },
 {
 "w": "gap",
-"s": 275.76,
-"e": 276.06,
-"p": 0.995
+"s": 275.82,
+"e": 276.12,
+"p": 0.998
 },
 {
 "w": "in",
-"s": 276.06,
-"e": 276.26,
-"p": 0.994
+"s": 276.12,
+"e": 276.3,
+"p": 0.999
 },
 {
 "w": "goods",
-"s": 276.26,
-"e": 276.58,
-"p": 0.988
+"s": 276.3,
+"e": 276.64,
+"p": 0.996
 },
 {
 "w": "was",
-"s": 276.58,
-"e": 276.84,
-"p": 0.997
+"s": 276.64,
+"e": 276.9,
+"p": 0.998
 },
 {
 "w": "about",
-"s": 276.84,
-"e": 277.12,
-"p": 0.979
+"s": 276.9,
+"e": 277.18,
+"p": 0.993
 },
 {
-"w": "$337",
-"s": 277.12,
-"e": 278.7,
-"p": 0.821
+"w": "337",
+"s": 277.18,
+"e": 278.76,
+"p": 0.707
 },
 {
-"w": "billion.",
-"s": 278.7,
-"e": 279.08,
-"p": 0.802
+"w": "billion",
+"s": 278.76,
+"e": 279.14,
+"p": 0.967
+},
+{
+"w": "dollars.",
+"s": 279.14,
+"e": 279.6,
+"p": 0.958
 },
 {
 "w": "Think",
-"s": 280.16,
-"e": 280.76,
+"s": 280.18,
+"e": 280.82,
 "p": 0.99
 },
 {
 "w": "of",
-"s": 280.76,
-"e": 280.92,
+"s": 280.82,
+"e": 280.98,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 280.92,
-"e": 281.08,
-"p": 0.995
+"s": 280.98,
+"e": 281.1,
+"p": 0.996
 },
 {
 "w": "bridge",
-"s": 281.08,
-"e": 281.36,
+"s": 281.1,
+"e": 281.4,
 "p": 0.996
 },
 {
 "w": "with",
-"s": 281.36,
-"e": 281.6,
-"p": 0.996
+"s": 281.4,
+"e": 281.64,
+"p": 0.997
 },
 {
 "w": "a",
-"s": 281.6,
-"e": 281.74,
+"s": 281.64,
+"e": 281.78,
 "p": 0.987
 },
 {
 "w": "big",
-"s": 281.74,
-"e": 282.0,
-"p": 0.995
+"s": 281.78,
+"e": 282.04,
+"p": 0.997
 },
 {
 "w": "piece",
-"s": 282.0,
-"e": 282.48,
-"p": 0.989
+"s": 282.04,
+"e": 282.5,
+"p": 0.973
 },
 {
 "w": "missing.",
-"s": 282.48,
-"e": 282.82,
-"p": 0.999
+"s": 282.5,
+"e": 282.9,
+"p": 0.997
 },
 {
 "w": "The",
 "s": 283.56,
-"e": 284.16,
-"p": 0.994
+"e": 284.2,
+"p": 0.992
 },
 {
 "w": "largest",
-"s": 284.16,
-"e": 284.48,
-"p": 0.998
+"s": 284.2,
+"e": 284.52,
+"p": 0.999
 },
 {
 "w": "part",
-"s": 284.48,
-"e": 284.8,
-"p": 0.996
+"s": 284.52,
+"e": 284.84,
+"p": 0.998
 },
 {
 "w": "of",
-"s": 284.8,
-"e": 284.92,
-"p": 0.996
+"s": 284.84,
+"e": 284.98,
+"p": 1.0
 },
 {
 "w": "that",
-"s": 284.92,
-"e": 285.14,
-"p": 0.979
+"s": 284.98,
+"e": 285.18,
+"p": 0.992
 },
 {
 "w": "gap",
-"s": 285.14,
-"e": 285.42,
+"s": 285.18,
+"e": 285.46,
 "p": 0.998
 },
 {
 "w": "is",
-"s": 285.42,
-"e": 285.68,
-"p": 0.996
+"s": 285.46,
+"e": 285.72,
+"p": 0.998
 },
 {
 "w": "filled",
-"s": 285.68,
-"e": 286.0,
-"p": 0.997
+"s": 285.72,
+"e": 286.04,
+"p": 0.996
 },
 {
 "w": "by",
-"s": 286.0,
-"e": 286.2,
-"p": 0.996
+"s": 286.04,
+"e": 286.24,
+"p": 0.999
 },
 {
 "w": "services,",
-"s": 286.2,
-"e": 286.76,
-"p": 0.996
+"s": 286.24,
+"e": 286.82,
+"p": 0.992
 },
 {
 "w": "like",
-"s": 286.88,
-"e": 287.2,
+"s": 286.84,
+"e": 287.26,
 "p": 0.998
 },
 {
 "w": "software,",
-"s": 287.2,
-"e": 287.72,
-"p": 0.991
+"s": 287.26,
+"e": 287.78,
+"p": 0.99
 },
 {
 "w": "that",
-"s": 288.08,
-"e": 288.3,
-"p": 0.997
-},
-{
-"w": "India",
-"s": 288.3,
-"e": 288.6,
-"p": 0.999
-},
-{
-"w": "sells",
-"s": 288.6,
-"e": 289.02,
-"p": 0.999
-},
-{
-"w": "abroad.",
-"s": 289.02,
-"e": 289.48,
-"p": 0.996
-},
-{
-"w": "Another",
-"s": 290.16,
-"e": 290.76,
+"s": 288.14,
+"e": 288.36,
 "p": 0.998
 },
 {
+"w": "India",
+"s": 288.36,
+"e": 288.66,
+"p": 0.998
+},
+{
+"w": "sells",
+"s": 288.66,
+"e": 289.08,
+"p": 0.997
+},
+{
+"w": "abroad.",
+"s": 289.08,
+"e": 289.52,
+"p": 0.994
+},
+{
+"w": "Another",
+"s": 290.18,
+"e": 290.78,
+"p": 0.496
+},
+{
 "w": "large",
-"s": 290.76,
-"e": 291.02,
-"p": 0.992
+"s": 290.78,
+"e": 291.1,
+"p": 0.997
 },
 {
 "w": "part",
-"s": 291.02,
-"e": 291.36,
+"s": 291.1,
+"e": 291.4,
 "p": 0.999
 },
 {
 "w": "is",
-"s": 291.36,
-"e": 291.54,
-"p": 0.997
+"s": 291.4,
+"e": 291.6,
+"p": 0.995
 },
 {
 "w": "filled",
-"s": 291.54,
-"e": 291.84,
-"p": 0.993
+"s": 291.6,
+"e": 291.9,
+"p": 0.986
 },
 {
 "w": "by",
-"s": 291.84,
-"e": 292.06,
-"p": 0.996
+"s": 291.9,
+"e": 292.1,
+"p": 0.986
 },
 {
 "w": "money",
-"s": 292.06,
-"e": 292.4,
-"p": 0.993
+"s": 292.1,
+"e": 292.44,
+"p": 0.972
 },
 {
 "w": "that",
-"s": 292.4,
-"e": 292.8,
-"p": 0.821
+"s": 292.44,
+"e": 292.84,
+"p": 0.95
 },
 {
 "w": "families",
-"s": 292.8,
-"e": 293.26,
-"p": 0.99
-},
-{
-"w": "receive",
-"s": 293.26,
-"e": 293.7,
+"s": 292.84,
+"e": 293.3,
 "p": 0.992
 },
 {
+"w": "receive",
+"s": 293.3,
+"e": 293.74,
+"p": 0.988
+},
+{
 "w": "from",
-"s": 293.7,
-"e": 293.9,
-"p": 0.991
+"s": 293.74,
+"e": 293.94,
+"p": 0.988
 },
 {
 "w": "abroad.",
-"s": 293.9,
-"e": 294.32,
-"p": 0.999
+"s": 293.94,
+"e": 294.38,
+"p": 0.997
 },
 {
 "w": "By",
-"s": 294.84,
-"e": 295.44,
-"p": 0.994
+"s": 294.9,
+"e": 295.48,
+"p": 0.987
 },
 {
 "w": "the",
-"s": 295.44,
-"e": 295.58,
+"s": 295.48,
+"e": 295.64,
 "p": 0.998
 },
 {
 "w": "end",
-"s": 295.58,
-"e": 295.8,
+"s": 295.64,
+"e": 295.86,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 295.8,
-"e": 295.94,
+"s": 295.86,
+"e": 296.0,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 295.94,
-"e": 296.16,
-"p": 0.979
+"s": 296.0,
+"e": 296.2,
+"p": 0.954
 },
 {
 "w": "year,",
-"s": 296.16,
-"e": 296.46,
-"p": 0.998
+"s": 296.2,
+"e": 296.5,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 296.72,
-"e": 296.8,
-"p": 0.997
+"s": 296.78,
+"e": 296.84,
+"p": 0.996
 },
 {
 "w": "gap",
-"s": 296.8,
-"e": 297.1,
-"p": 0.997
+"s": 296.84,
+"e": 297.16,
+"p": 0.996
 },
 {
 "w": "left",
-"s": 297.1,
-"e": 297.4,
-"p": 0.906
+"s": 297.16,
+"e": 297.46,
+"p": 0.871
 },
 {
 "w": "over",
-"s": 297.4,
-"e": 297.8,
-"p": 0.995
+"s": 297.46,
+"e": 297.84,
+"p": 0.992
 },
 {
 "w": "was",
-"s": 297.8,
-"e": 298.08,
-"p": 0.998
+"s": 297.84,
+"e": 298.12,
+"p": 0.996
 },
 {
 "w": "about",
-"s": 298.08,
-"e": 298.32,
-"p": 0.981
+"s": 298.12,
+"e": 298.36,
+"p": 0.956
 },
 {
 "w": "$25",
-"s": 298.32,
-"e": 298.86,
-"p": 0.984
+"s": 298.36,
+"e": 299.0,
+"p": 0.756
 },
 {
 "w": "billion.",
-"s": 298.86,
-"e": 299.34,
-"p": 0.311
+"s": 299.0,
+"e": 299.36,
+"p": 0.59
 },
 {
 "w": "The",
-"s": 300.36,
-"e": 300.96,
-"p": 0.988
+"s": 300.4,
+"e": 301.0,
+"p": 0.994
 },
 {
 "w": "Reserve",
-"s": 300.96,
-"e": 301.22,
-"p": 0.919
+"s": 301.0,
+"e": 301.28,
+"p": 0.885
 },
 {
 "w": "Bank",
-"s": 301.22,
-"e": 301.6,
-"p": 0.919
+"s": 301.28,
+"e": 301.66,
+"p": 0.927
 },
 {
 "w": "found",
-"s": 301.6,
-"e": 301.94,
-"p": 0.995
+"s": 301.66,
+"e": 301.98,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 301.94,
-"e": 302.2,
+"s": 301.98,
+"e": 302.24,
 "p": 0.993
 },
 {
 "w": "on",
-"s": 302.2,
-"e": 302.46,
-"p": 0.891
+"s": 302.24,
+"e": 302.5,
+"p": 0.896
 },
 {
 "w": "average",
-"s": 302.46,
-"e": 302.86,
-"p": 0.99
-},
-{
-"w": "over",
-"s": 302.86,
-"e": 303.18,
-"p": 0.875
-},
-{
-"w": "the",
-"s": 303.18,
-"e": 303.34,
+"s": 302.5,
+"e": 302.92,
 "p": 0.993
 },
 {
+"w": "over",
+"s": 302.92,
+"e": 303.22,
+"p": 0.881
+},
+{
+"w": "the",
+"s": 303.22,
+"e": 303.4,
+"p": 0.995
+},
+{
 "w": "years",
-"s": 303.34,
-"e": 303.66,
-"p": 0.829
+"s": 303.4,
+"e": 303.72,
+"p": 0.613
 },
 {
 "w": "since",
-"s": 303.66,
-"e": 303.94,
-"p": 0.994
+"s": 303.72,
+"e": 304.0,
+"p": 0.993
 },
 {
 "w": "2010,",
-"s": 303.94,
-"e": 304.52,
+"s": 304.0,
+"e": 304.58,
 "p": 0.996
 },
 {
 "w": "this",
-"s": 304.92,
-"e": 305.1,
-"p": 0.994
+"s": 304.88,
+"e": 305.16,
+"p": 0.993
 },
 {
 "w": "money",
-"s": 305.1,
-"e": 305.36,
+"s": 305.16,
+"e": 305.42,
 "p": 0.996
 },
 {
 "w": "covered",
-"s": 305.36,
-"e": 305.78,
-"p": 0.996
-},
-{
-"w": "about",
-"s": 305.78,
-"e": 306.04,
-"p": 0.979
-},
-{
-"w": "two",
-"s": 306.04,
-"e": 306.32,
-"p": 0.756
-},
-{
-"w": "-fifths",
-"s": 306.32,
-"e": 306.78,
-"p": 0.926
-},
-{
-"w": "of",
-"s": 306.78,
-"e": 306.96,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 306.96,
-"e": 307.1,
-"p": 0.995
-},
-{
-"w": "goods",
-"s": 307.1,
-"e": 307.34,
-"p": 0.969
-},
-{
-"w": "gap.",
-"s": 307.34,
-"e": 307.66,
-"p": 0.963
-},
-{
-"w": "There",
-"s": 308.1,
-"e": 308.64,
-"p": 0.806
-},
-{
-"w": "is",
-"s": 308.64,
-"e": 308.78,
-"p": 0.788
-},
-{
-"w": "one",
-"s": 308.78,
-"e": 309.02,
-"p": 0.993
-},
-{
-"w": "more",
-"s": 309.02,
-"e": 309.26,
-"p": 0.996
-},
-{
-"w": "piece.",
-"s": 309.26,
-"e": 309.66,
-"p": 0.993
-},
-{
-"w": "Sending",
-"s": 310.3,
-"e": 310.9,
-"p": 0.996
-},
-{
-"w": "money",
-"s": 310.9,
-"e": 311.18,
-"p": 0.965
-},
-{
-"w": "is",
-"s": 311.18,
-"e": 311.42,
-"p": 0.995
-},
-{
-"w": "not",
-"s": 311.42,
-"e": 311.64,
-"p": 0.991
-},
-{
-"w": "free.",
-"s": 311.64,
-"e": 312.04,
-"p": 0.994
-},
-{
-"w": "Every",
-"s": 312.54,
-"e": 313.14,
-"p": 0.997
-},
-{
-"w": "transfer",
-"s": 313.14,
-"e": 313.58,
-"p": 0.996
-},
-{
-"w": "has",
-"s": 313.58,
-"e": 313.92,
-"p": 0.993
-},
-{
-"w": "a",
-"s": 313.92,
-"e": 314.06,
+"s": 305.42,
+"e": 305.84,
 "p": 0.998
 },
 {
-"w": "fee",
-"s": 314.06,
-"e": 314.34,
-"p": 0.997
+"w": "about",
+"s": 305.84,
+"e": 306.08,
+"p": 0.984
 },
 {
-"w": "and",
-"s": 314.34,
-"e": 314.88,
-"p": 0.477
+"w": "two",
+"s": 306.08,
+"e": 306.38,
+"p": 0.66
 },
 {
-"w": "the",
-"s": 314.88,
-"e": 315.02,
-"p": 0.989
+"w": "-fifths",
+"s": 306.38,
+"e": 306.82,
+"p": 0.906
 },
 {
-"w": "exchange",
-"s": 315.02,
-"e": 315.46,
-"p": 0.997
-},
-{
-"w": "rate",
-"s": 315.46,
-"e": 315.82,
-"p": 0.994
-},
-{
-"w": "can",
-"s": 315.82,
-"e": 316.04,
-"p": 0.996
-},
-{
-"w": "take",
-"s": 316.04,
-"e": 316.22,
-"p": 0.997
-},
-{
-"w": "a",
-"s": 316.22,
-"e": 316.38,
+"w": "of",
+"s": 306.82,
+"e": 307.02,
 "p": 0.995
 },
 {
+"w": "the",
+"s": 307.02,
+"e": 307.16,
+"p": 0.994
+},
+{
+"w": "goods",
+"s": 307.16,
+"e": 307.4,
+"p": 0.964
+},
+{
+"w": "gap.",
+"s": 307.4,
+"e": 307.7,
+"p": 0.974
+},
+{
+"w": "There",
+"s": 308.22,
+"e": 308.68,
+"p": 0.868
+},
+{
+"w": "is",
+"s": 308.68,
+"e": 308.82,
+"p": 0.82
+},
+{
+"w": "one",
+"s": 308.82,
+"e": 309.08,
+"p": 0.992
+},
+{
+"w": "more",
+"s": 309.08,
+"e": 309.32,
+"p": 0.997
+},
+{
+"w": "piece.",
+"s": 309.32,
+"e": 309.72,
+"p": 0.994
+},
+{
+"w": "Sending",
+"s": 310.34,
+"e": 310.94,
+"p": 0.994
+},
+{
+"w": "money",
+"s": 310.94,
+"e": 311.24,
+"p": 0.989
+},
+{
+"w": "is",
+"s": 311.24,
+"e": 311.48,
+"p": 0.993
+},
+{
+"w": "not",
+"s": 311.48,
+"e": 311.68,
+"p": 0.994
+},
+{
+"w": "free.",
+"s": 311.68,
+"e": 312.08,
+"p": 0.993
+},
+{
+"w": "Every",
+"s": 312.58,
+"e": 313.18,
+"p": 0.996
+},
+{
+"w": "transfer",
+"s": 313.18,
+"e": 313.64,
+"p": 0.995
+},
+{
+"w": "has",
+"s": 313.64,
+"e": 313.96,
+"p": 0.994
+},
+{
+"w": "a",
+"s": 313.96,
+"e": 314.12,
+"p": 0.999
+},
+{
+"w": "fee,",
+"s": 314.12,
+"e": 314.38,
+"p": 0.994
+},
+{
+"w": "and",
+"s": 314.62,
+"e": 314.94,
+"p": 0.995
+},
+{
+"w": "the",
+"s": 314.94,
+"e": 315.08,
+"p": 0.99
+},
+{
+"w": "exchange",
+"s": 315.08,
+"e": 315.52,
+"p": 0.998
+},
+{
+"w": "rate",
+"s": 315.52,
+"e": 315.84,
+"p": 0.997
+},
+{
+"w": "can",
+"s": 315.84,
+"e": 316.1,
+"p": 0.997
+},
+{
+"w": "take",
+"s": 316.1,
+"e": 316.28,
+"p": 0.996
+},
+{
+"w": "a",
+"s": 316.28,
+"e": 316.42,
+"p": 0.997
+},
+{
 "w": "cut",
-"s": 316.38,
-"e": 316.6,
+"s": 316.42,
+"e": 316.64,
 "p": 0.999
 },
 {
 "w": "too.",
-"s": 316.6,
-"e": 316.84,
-"p": 0.932
+"s": 316.64,
+"e": 316.88,
+"p": 0.951
 },
 {
 "w": "Picture",
-"s": 317.4,
+"s": 317.6,
 "e": 318.0,
-"p": 0.995
+"p": 0.74
 },
 {
 "w": "a",
 "s": 318.0,
-"e": 318.3,
-"p": 0.994
+"e": 318.36,
+"p": 0.986
 },
 {
 "w": "pair",
-"s": 318.3,
-"e": 318.46,
+"s": 318.36,
+"e": 318.5,
 "p": 0.998
 },
 {
 "w": "of",
-"s": 318.46,
-"e": 318.62,
+"s": 318.5,
+"e": 318.68,
 "p": 0.999
 },
 {
 "w": "scissors",
-"s": 318.62,
-"e": 319.0,
-"p": 0.987
+"s": 318.68,
+"e": 319.08,
+"p": 0.988
 },
 {
 "w": "cutting",
-"s": 319.0,
-"e": 319.42,
-"p": 0.985
+"s": 319.08,
+"e": 319.46,
+"p": 0.973
 },
 {
 "w": "a",
-"s": 319.42,
-"e": 319.64,
-"p": 0.992
+"s": 319.46,
+"e": 319.68,
+"p": 0.991
 },
 {
 "w": "strip",
-"s": 319.64,
-"e": 319.9,
+"s": 319.68,
+"e": 319.96,
 "p": 0.998
 },
 {
 "w": "off",
-"s": 319.9,
-"e": 320.22,
-"p": 0.908
+"s": 319.96,
+"e": 320.28,
+"p": 0.81
 },
 {
 "w": "each",
-"s": 320.22,
-"e": 320.52,
-"p": 0.985
+"s": 320.28,
+"e": 320.56,
+"p": 0.977
 },
 {
 "w": "payment.",
-"s": 320.52,
-"e": 320.9,
-"p": 0.997
+"s": 320.56,
+"e": 320.96,
+"p": 0.995
 },
 {
 "w": "In",
-"s": 321.62,
-"e": 322.04,
-"p": 0.993
+"s": 321.52,
+"e": 322.1,
+"p": 0.962
 },
 {
 "w": "the",
-"s": 322.04,
-"e": 322.16,
+"s": 322.1,
+"e": 322.2,
 "p": 0.998
 },
 {
 "w": "middle",
-"s": 322.16,
-"e": 322.38,
+"s": 322.2,
+"e": 322.42,
 "p": 0.997
 },
 {
 "w": "of",
-"s": 322.38,
-"e": 322.58,
-"p": 0.999
+"s": 322.42,
+"e": 322.64,
+"p": 0.997
 },
 {
 "w": "2024,",
-"s": 322.58,
-"e": 323.46,
-"p": 0.989
+"s": 322.64,
+"e": 323.48,
+"p": 0.993
 },
 {
 "w": "sending",
-"s": 324.0,
-"e": 324.28,
-"p": 0.958
+"s": 324.06,
+"e": 324.34,
+"p": 0.982
 },
 {
 "w": "$200",
-"s": 324.28,
-"e": 324.88,
-"p": 0.911
+"s": 324.34,
+"e": 324.94,
+"p": 0.945
 },
 {
 "w": "across",
-"s": 324.88,
-"e": 325.6,
-"p": 0.978
+"s": 324.94,
+"e": 325.64,
+"p": 0.982
 },
 {
 "w": "the",
-"s": 325.6,
-"e": 325.9,
+"s": 325.64,
+"e": 325.96,
 "p": 0.999
 },
 {
 "w": "world",
-"s": 325.9,
-"e": 326.28,
+"s": 325.96,
+"e": 326.36,
 "p": 0.996
 },
 {
 "w": "cost",
-"s": 326.28,
-"e": 326.98,
-"p": 0.853
+"s": 326.36,
+"e": 327.02,
+"p": 0.605
 },
 {
 "w": "about",
-"s": 326.98,
-"e": 327.26,
-"p": 0.983
+"s": 327.02,
+"e": 327.28,
+"p": 0.978
 },
 {
 "w": "6",
-"s": 327.26,
-"e": 327.58,
-"p": 0.427
-},
-{
-"w": ".7",
-"s": 327.58,
-"e": 328.38,
-"p": 0.994
-},
-{
-"w": "%",
-"s": 328.38,
-"e": 328.68,
-"p": 0.897
-},
-{
-"w": "on",
-"s": 328.68,
-"e": 329.12,
-"p": 0.98
-},
-{
-"w": "average.",
-"s": 329.12,
-"e": 329.5,
+"s": 327.28,
+"e": 327.66,
 "p": 0.996
 },
 {
-"w": "Sending",
-"s": 330.36,
-"e": 331.04,
-"p": 0.988
-},
-{
-"w": "money",
-"s": 331.04,
-"e": 331.26,
-"p": 0.979
-},
-{
-"w": "to",
-"s": 331.26,
-"e": 331.48,
-"p": 0.994
-},
-{
-"w": "India",
-"s": 331.48,
-"e": 331.82,
+"w": ".7",
+"s": 327.66,
+"e": 328.44,
 "p": 0.997
 },
 {
-"w": "cost",
-"s": 331.82,
-"e": 332.2,
-"p": 0.677
+"w": "%",
+"s": 328.44,
+"e": 328.72,
+"p": 0.928
 },
 {
-"w": "about",
-"s": 332.2,
-"e": 332.44,
-"p": 0.976
+"w": "on",
+"s": 328.72,
+"e": 329.18,
+"p": 0.993
 },
 {
-"w": "5%.",
-"s": 332.44,
-"e": 333.32,
-"p": 0.94
+"w": "average.",
+"s": 329.18,
+"e": 329.56,
+"p": 0.998
 },
 {
 "w": "Sending",
-"s": 333.32,
-"e": 335.12,
+"s": 330.38,
+"e": 331.1,
+"p": 0.997
+},
+{
+"w": "money",
+"s": 331.1,
+"e": 331.34,
+"p": 0.997
+},
+{
+"w": "to",
+"s": 331.34,
+"e": 331.52,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 331.52,
+"e": 331.88,
+"p": 0.998
+},
+{
+"w": "cost",
+"s": 331.88,
+"e": 332.26,
+"p": 0.918
+},
+{
+"w": "about",
+"s": 332.26,
+"e": 332.5,
+"p": 0.994
+},
+{
+"w": "5%.",
+"s": 332.5,
+"e": 333.42,
+"p": 0.967
+},
+{
+"w": "Sending",
+"s": 333.42,
+"e": 335.18,
 "p": 0.998
 },
 {
 "w": "it",
-"s": 335.12,
-"e": 335.26,
-"p": 0.987
+"s": 335.18,
+"e": 335.32,
+"p": 0.994
 },
 {
 "w": "online",
-"s": 335.26,
-"e": 335.58,
-"p": 0.993
+"s": 335.32,
+"e": 335.66,
+"p": 0.997
 },
 {
 "w": "cost",
-"s": 335.58,
-"e": 336.06,
-"p": 0.957
+"s": 335.66,
+"e": 336.12,
+"p": 0.968
 },
 {
 "w": "about",
-"s": 336.06,
-"e": 336.36,
-"p": 0.992
+"s": 336.12,
+"e": 336.44,
+"p": 0.995
 },
 {
 "w": "4%.",
-"s": 336.36,
-"e": 337.3,
-"p": 0.991
+"s": 336.44,
+"e": 336.82,
+"p": 0.993
 },
 {
 "w": "The",
-"s": 338.1,
-"e": 338.44,
-"p": 0.992
+"s": 337.74,
+"e": 338.5,
+"p": 0.996
 },
 {
 "w": "world's",
-"s": 338.44,
-"e": 338.86,
-"p": 0.953
+"s": 338.5,
+"e": 338.88,
+"p": 0.974
 },
 {
-"w": "target,",
-"s": 338.86,
-"e": 339.2,
-"p": 0.992
+"w": "target",
+"s": 338.88,
+"e": 339.26,
+"p": 0.995
 },
 {
 "w": "set",
-"s": 339.34,
+"s": 339.26,
 "e": 339.62,
-"p": 0.999
+"p": 0.366
 },
 {
 "w": "in",
 "s": 339.62,
-"e": 339.74,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 339.74,
-"e": 339.84,
-"p": 0.986
-},
-{
-"w": "United",
-"s": 339.84,
-"e": 340.14,
-"p": 0.929
-},
-{
-"w": "Nations",
-"s": 340.14,
-"e": 340.58,
-"p": 0.969
-},
-{
-"w": "Development",
-"s": 340.58,
-"e": 340.96,
-"p": 0.728
-},
-{
-"w": "Goals,",
-"s": 340.96,
-"e": 341.58,
-"p": 0.981
-},
-{
-"w": "is",
-"s": 341.76,
-"e": 341.86,
-"p": 0.996
-},
-{
-"w": "3%.",
-"s": 341.86,
-"e": 342.62,
-"p": 0.991
-},
-{
-"w": "On",
-"s": 342.62,
-"e": 343.72,
-"p": 0.992
-},
-{
-"w": "$200,",
-"s": 343.72,
-"e": 344.26,
-"p": 0.955
-},
-{
-"w": "every",
-"s": 344.7,
-"e": 344.98,
-"p": 0.995
-},
-{
-"w": "percent",
-"s": 344.98,
-"e": 345.32,
-"p": 0.937
-},
-{
-"w": "is",
-"s": 345.32,
-"e": 345.7,
-"p": 0.988
-},
-{
-"w": "$2",
-"s": 345.7,
-"e": 346.08,
-"p": 0.978
-},
-{
-"w": "that",
-"s": 346.08,
-"e": 346.62,
-"p": 0.965
-},
-{
-"w": "never",
-"s": 346.62,
-"e": 346.98,
+"e": 339.8,
 "p": 0.997
 },
 {
+"w": "the",
+"s": 339.8,
+"e": 339.88,
+"p": 0.988
+},
+{
+"w": "United",
+"s": 339.88,
+"e": 340.2,
+"p": 0.965
+},
+{
+"w": "Nations",
+"s": 340.2,
+"e": 340.62,
+"p": 0.966
+},
+{
+"w": "Development",
+"s": 340.62,
+"e": 341.08,
+"p": 0.816
+},
+{
+"w": "Goals",
+"s": 341.08,
+"e": 341.62,
+"p": 0.982
+},
+{
+"w": "is",
+"s": 341.62,
+"e": 341.92,
+"p": 0.99
+},
+{
+"w": "3%.",
+"s": 341.92,
+"e": 342.3,
+"p": 0.991
+},
+{
+"w": "percent.",
+"s": 342.3,
+"e": 342.62,
+"p": 0.125
+},
+{
+"w": "On",
+"s": 343.24,
+"e": 343.78,
+"p": 0.981
+},
+{
+"w": "$200,",
+"s": 343.78,
+"e": 344.3,
+"p": 0.926
+},
+{
+"w": "every",
+"s": 344.76,
+"e": 345.02,
+"p": 0.991
+},
+{
+"w": "percent",
+"s": 345.02,
+"e": 345.4,
+"p": 0.977
+},
+{
+"w": "is",
+"s": 345.4,
+"e": 345.76,
+"p": 0.985
+},
+{
+"w": "$2",
+"s": 345.76,
+"e": 346.24,
+"p": 0.951
+},
+{
+"w": "that",
+"s": 346.24,
+"e": 346.66,
+"p": 0.934
+},
+{
+"w": "never",
+"s": 346.66,
+"e": 347.04,
+"p": 0.992
+},
+{
 "w": "reaches",
-"s": 346.98,
-"e": 347.38,
-"p": 0.994
+"s": 347.04,
+"e": 347.44,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 347.38,
-"e": 347.58,
-"p": 0.996
+"s": 347.44,
+"e": 347.64,
+"p": 0.994
 },
 {
 "w": "family.",
-"s": 347.58,
-"e": 347.92,
+"s": 347.64,
+"e": 347.98,
 "p": 0.996
 },
 {
 "w": "The",
-"s": 348.4,
-"e": 349.08,
-"p": 0.987
+"s": 348.5,
+"e": 349.14,
+"p": 0.988
 },
 {
 "w": "Reserve",
-"s": 349.08,
-"e": 349.38,
-"p": 0.976
+"s": 349.14,
+"e": 349.44,
+"p": 0.937
 },
 {
-"w": "Bank's",
-"s": 349.38,
-"e": 349.92,
-"p": 0.656
+"w": "Bank",
+"s": 349.44,
+"e": 349.84,
+"p": 0.873
 },
 {
 "w": "survey",
-"s": 349.92,
-"e": 350.22,
-"p": 0.987
+"s": 349.84,
+"e": 350.18,
+"p": 0.552
 },
 {
 "w": "found",
-"s": 350.22,
-"e": 350.6,
-"p": 0.996
+"s": 350.18,
+"e": 350.64,
+"p": 0.995
 },
 {
 "w": "that",
-"s": 350.6,
-"e": 350.76,
-"p": 0.99
+"s": 350.64,
+"e": 350.82,
+"p": 0.991
 },
 {
 "w": "about",
-"s": 350.76,
-"e": 351.04,
-"p": 0.989
+"s": 350.82,
+"e": 351.1,
+"p": 0.988
 },
 {
 "w": "three",
-"s": 351.04,
-"e": 351.32,
-"p": 0.59
+"s": 351.1,
+"e": 351.38,
+"p": 0.742
 },
 {
 "w": "quarters",
-"s": 351.32,
-"e": 351.78,
-"p": 0.625
+"s": 351.38,
+"e": 351.82,
+"p": 0.65
 },
 {
 "w": "of",
-"s": 351.78,
-"e": 352.02,
+"s": 351.82,
+"e": 352.08,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 352.02,
-"e": 352.14,
-"p": 0.987
+"s": 352.08,
+"e": 352.2,
+"p": 0.979
 },
 {
 "w": "money",
-"s": 352.14,
-"e": 352.44,
+"s": 352.2,
+"e": 352.48,
 "p": 0.998
 },
 {
 "w": "sent",
-"s": 352.44,
-"e": 352.8,
-"p": 0.989
+"s": 352.48,
+"e": 352.86,
+"p": 0.99
 },
 {
 "w": "through",
-"s": 352.8,
-"e": 353.06,
+"s": 352.86,
+"e": 353.12,
 "p": 0.996
 },
 {
 "w": "transfer",
-"s": 353.06,
-"e": 353.52,
-"p": 0.958
+"s": 353.12,
+"e": 353.58,
+"p": 0.984
 },
 {
 "w": "companies",
-"s": 353.52,
-"e": 354.04,
-"p": 0.996
+"s": 353.58,
+"e": 354.1,
+"p": 0.997
 },
 {
 "w": "was",
-"s": 354.04,
-"e": 354.32,
-"p": 0.767
+"s": 354.1,
+"e": 354.38,
+"p": 0.726
 },
 {
 "w": "sent",
-"s": 354.32,
-"e": 354.56,
-"p": 0.995
-},
-{
-"w": "digitally.",
-"s": 354.56,
-"e": 355.08,
-"p": 0.995
-},
-{
-"w": "So,",
-"s": 355.7,
-"e": 356.38,
-"p": 0.979
-},
-{
-"w": "when",
-"s": 356.56,
-"e": 356.86,
-"p": 0.995
-},
-{
-"w": "you",
-"s": 356.86,
-"e": 357.0,
-"p": 0.998
-},
-{
-"w": "hear",
-"s": 357.0,
-"e": 357.26,
-"p": 0.174
-},
-{
-"w": "that",
-"s": 357.26,
-"e": 357.48,
-"p": 0.991
-},
-{
-"w": "India",
-"s": 357.48,
-"e": 357.82,
-"p": 0.992
-},
-{
-"w": "receives",
-"s": 357.82,
-"e": 358.4,
+"s": 354.38,
+"e": 354.6,
 "p": 0.993
 },
 {
-"w": "more",
-"s": 358.4,
-"e": 358.78,
+"w": "digitally.",
+"s": 354.6,
+"e": 355.14,
+"p": 0.992
+},
+{
+"w": "So",
+"s": 355.78,
+"e": 356.42,
+"p": 0.991
+},
+{
+"w": "when",
+"s": 356.42,
+"e": 356.92,
+"p": 0.544
+},
+{
+"w": "you",
+"s": 356.92,
+"e": 357.06,
+"p": 0.999
+},
+{
+"w": "hear",
+"s": 357.06,
+"e": 357.34,
+"p": 0.998
+},
+{
+"w": "that",
+"s": 357.34,
+"e": 357.54,
+"p": 0.995
+},
+{
+"w": "India",
+"s": 357.54,
+"e": 357.88,
 "p": 0.994
 },
 {
+"w": "receives",
+"s": 357.88,
+"e": 358.44,
+"p": 0.995
+},
+{
+"w": "more",
+"s": 358.44,
+"e": 358.84,
+"p": 0.996
+},
+{
 "w": "money",
-"s": 358.78,
-"e": 359.1,
+"s": 358.84,
+"e": 359.14,
 "p": 0.997
 },
 {
 "w": "from",
-"s": 359.1,
-"e": 359.32,
-"p": 0.994
-},
-{
-"w": "abroad",
-"s": 359.32,
-"e": 359.76,
-"p": 0.996
-},
-{
-"w": "than",
-"s": 359.76,
-"e": 360.02,
-"p": 0.975
-},
-{
-"w": "any",
-"s": 360.02,
-"e": 360.4,
-"p": 0.988
-},
-{
-"w": "other",
-"s": 360.4,
-"e": 360.66,
-"p": 0.994
-},
-{
-"w": "country,",
-"s": 360.66,
-"e": 361.14,
-"p": 0.997
-},
-{
-"w": "remember",
-"s": 361.38,
-"e": 361.88,
+"s": 359.14,
+"e": 359.38,
 "p": 0.995
 },
 {
-"w": "what",
-"s": 361.88,
-"e": 362.08,
+"w": "abroad",
+"s": 359.38,
+"e": 359.84,
+"p": 0.999
+},
+{
+"w": "than",
+"s": 359.84,
+"e": 360.08,
+"p": 0.981
+},
+{
+"w": "any",
+"s": 360.08,
+"e": 360.46,
+"p": 0.991
+},
+{
+"w": "other",
+"s": 360.46,
+"e": 360.7,
+"p": 0.993
+},
+{
+"w": "country,",
+"s": 360.7,
+"e": 361.2,
+"p": 0.998
+},
+{
+"w": "remember",
+"s": 361.42,
+"e": 361.86,
 "p": 0.996
 },
 {
+"w": "what",
+"s": 361.86,
+"e": 362.14,
+"p": 0.997
+},
+{
 "w": "it",
-"s": 362.08,
-"e": 362.24,
-"p": 0.992
+"s": 362.14,
+"e": 362.3,
+"p": 0.993
 },
 {
 "w": "is.",
-"s": 362.24,
-"e": 362.52,
-"p": 0.998
+"s": 362.3,
+"e": 362.56,
+"p": 0.999
 },
 {
 "w": "It",
-"s": 362.98,
-"e": 363.54,
-"p": 0.988
+"s": 363.06,
+"e": 363.6,
+"p": 0.991
 },
 {
 "w": "is",
-"s": 363.54,
-"e": 363.7,
-"p": 0.964
+"s": 363.6,
+"e": 363.74,
+"p": 0.935
 },
 {
 "w": "millions",
-"s": 363.7,
-"e": 364.14,
-"p": 0.983
+"s": 363.74,
+"e": 364.18,
+"p": 0.989
 },
 {
 "w": "of",
-"s": 364.14,
-"e": 364.36,
-"p": 0.998
+"s": 364.18,
+"e": 364.42,
+"p": 0.999
 },
 {
 "w": "people",
-"s": 364.36,
-"e": 364.74,
+"s": 364.42,
+"e": 364.78,
 "p": 0.999
 },
 {
 "w": "sending",
-"s": 364.74,
-"e": 365.14,
-"p": 0.881
+"s": 364.78,
+"e": 365.2,
+"p": 0.758
 },
 {
 "w": "a",
-"s": 365.14,
-"e": 365.34,
-"p": 0.99
+"s": 365.2,
+"e": 365.4,
+"p": 0.989
 },
 {
 "w": "little",
-"s": 365.34,
-"e": 365.54,
+"s": 365.4,
+"e": 365.58,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 365.54,
-"e": 365.74,
-"p": 0.988
+"s": 365.58,
+"e": 365.78,
+"p": 0.992
 },
 {
 "w": "every",
-"s": 365.74,
-"e": 366.1,
+"s": 365.78,
+"e": 366.16,
 "p": 0.997
 },
 {
 "w": "month's",
-"s": 366.1,
-"e": 366.5,
-"p": 0.973
+"s": 366.16,
+"e": 366.56,
+"p": 0.979
 },
 {
 "w": "pay",
-"s": 366.5,
-"e": 366.7,
+"s": 366.56,
+"e": 366.74,
 "p": 0.996
 },
 {
 "w": "home.",
-"s": 366.7,
-"e": 366.98,
-"p": 0.993
+"s": 366.74,
+"e": 367.04,
+"p": 0.99
 },
 {
 "w": "For",
-"s": 367.5,
-"e": 368.06,
-"p": 0.994
+"s": 367.66,
+"e": 368.1,
+"p": 0.995
 },
 {
 "w": "India,",
-"s": 368.06,
-"e": 368.34,
+"s": 368.1,
+"e": 368.42,
 "p": 0.999
 },
 {
 "w": "it",
-"s": 368.52,
-"e": 368.58,
-"p": 0.996
+"s": 368.58,
+"e": 368.64,
+"p": 0.997
 },
 {
 "w": "keeps",
-"s": 368.58,
-"e": 368.9,
+"s": 368.64,
+"e": 368.96,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 368.9,
-"e": 369.08,
-"p": 0.998
+"s": 368.96,
+"e": 369.14,
+"p": 0.999
 },
 {
 "w": "boat",
-"s": 369.08,
-"e": 369.32,
-"p": 0.944
+"s": 369.14,
+"e": 369.36,
+"p": 0.915
 },
 {
 "w": "steady",
-"s": 369.32,
-"e": 369.68,
+"s": 369.36,
+"e": 369.74,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 369.68,
-"e": 369.96,
-"p": 0.987
-},
-{
-"w": "helps",
-"s": 369.96,
-"e": 370.28,
-"p": 0.996
-},
-{
-"w": "fill",
-"s": 370.28,
-"e": 370.58,
+"s": 369.74,
+"e": 370.02,
 "p": 0.993
 },
 {
+"w": "helps",
+"s": 370.02,
+"e": 370.32,
+"p": 0.995
+},
+{
+"w": "fill",
+"s": 370.32,
+"e": 370.62,
+"p": 0.994
+},
+{
 "w": "the",
-"s": 370.58,
-"e": 370.74,
-"p": 0.997
+"s": 370.62,
+"e": 370.8,
+"p": 0.998
 },
 {
 "w": "trade",
-"s": 370.74,
-"e": 371.02,
-"p": 0.996
+"s": 370.8,
+"e": 371.06,
+"p": 0.997
 },
 {
 "w": "gap.",
-"s": 371.02,
+"s": 371.06,
 "e": 371.34,
 "p": 0.989
 },
 {
 "w": "One",
-"s": 371.92,
-"e": 372.48,
-"p": 0.985
+"s": 372.3,
+"e": 372.52,
+"p": 0.919
 },
 {
 "w": "useful",
-"s": 372.48,
-"e": 372.78,
-"p": 0.997
+"s": 372.52,
+"e": 372.84,
+"p": 0.995
 },
 {
 "w": "thing",
-"s": 372.78,
-"e": 373.02,
-"p": 0.999
+"s": 372.84,
+"e": 373.08,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 373.02,
-"e": 373.18,
+"s": 373.08,
+"e": 373.22,
 "p": 0.998
 },
 {
 "w": "take",
-"s": 373.18,
-"e": 373.34,
+"s": 373.22,
+"e": 373.4,
 "p": 0.999
 },
 {
 "w": "with",
-"s": 373.34,
-"e": 373.5,
+"s": 373.4,
+"e": 373.56,
+"p": 0.998
+},
+{
+"w": "you,",
+"s": 373.56,
+"e": 373.78,
 "p": 0.999
 },
 {
-"w": "you.",
-"s": 373.5,
-"e": 373.7,
-"p": 0.999
-},
-{
-"w": "If",
-"s": 374.42,
-"e": 374.98,
-"p": 0.991
+"w": "if",
+"s": 373.9,
+"e": 375.04,
+"p": 0.924
 },
 {
 "w": "your",
-"s": 374.98,
-"e": 375.14,
-"p": 0.992
+"s": 375.04,
+"e": 375.2,
+"p": 0.991
 },
 {
 "w": "family",
-"s": 375.14,
-"e": 375.54,
+"s": 375.2,
+"e": 375.6,
 "p": 0.999
 },
 {
 "w": "sends",
-"s": 375.54,
-"e": 375.92,
+"s": 375.6,
+"e": 375.98,
 "p": 0.995
 },
 {
 "w": "money",
-"s": 375.92,
-"e": 376.2,
-"p": 0.997
+"s": 375.98,
+"e": 376.28,
+"p": 0.998
 },
 {
 "w": "from",
-"s": 376.2,
-"e": 376.5,
+"s": 376.28,
+"e": 376.54,
 "p": 0.997
 },
 {
 "w": "abroad,",
-"s": 376.5,
-"e": 377.02,
-"p": 0.996
+"s": 376.54,
+"e": 377.1,
+"p": 0.974
 },
 {
 "w": "compare",
-"s": 377.26,
-"e": 377.78,
-"p": 0.994
+"s": 377.34,
+"e": 377.84,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 377.78,
-"e": 377.94,
+"s": 377.84,
+"e": 377.98,
 "p": 0.998
 },
 {
 "w": "total",
-"s": 377.94,
-"e": 378.22,
-"p": 0.998
+"s": 377.98,
+"e": 378.28,
+"p": 0.997
 },
 {
 "w": "cost,",
-"s": 378.22,
-"e": 378.7,
-"p": 0.996
+"s": 378.28,
+"e": 378.78,
+"p": 0.992
 },
 {
 "w": "the",
-"s": 379.04,
-"e": 379.14,
+"s": 378.96,
+"e": 379.2,
 "p": 0.995
 },
 {
 "w": "fee",
-"s": 379.14,
-"e": 379.52,
-"p": 0.997
+"s": 379.2,
+"e": 379.58,
+"p": 0.994
 },
 {
 "w": "and",
-"s": 379.52,
-"e": 380.02,
-"p": 0.652
+"s": 379.58,
+"e": 380.08,
+"p": 0.687
 },
 {
 "w": "the",
-"s": 380.02,
-"e": 380.16,
-"p": 0.979
+"s": 380.08,
+"e": 380.22,
+"p": 0.99
 },
 {
 "w": "exchange",
-"s": 380.16,
-"e": 380.58,
-"p": 0.998
+"s": 380.22,
+"e": 380.64,
+"p": 0.997
 },
 {
 "w": "rate",
-"s": 380.58,
-"e": 380.88,
+"s": 380.64,
+"e": 380.94,
 "p": 0.995
 },
 {
 "w": "together",
-"s": 380.88,
-"e": 381.32,
-"p": 0.989
+"s": 380.94,
+"e": 381.38,
+"p": 0.986
 },
 {
 "w": "before",
-"s": 381.32,
-"e": 382.0,
-"p": 0.703
+"s": 381.38,
+"e": 382.06,
+"p": 0.809
 },
 {
 "w": "choosing",
-"s": 382.0,
-"e": 382.48,
-"p": 0.998
+"s": 382.06,
+"e": 382.54,
+"p": 0.999
 },
 {
 "w": "how",
-"s": 382.48,
-"e": 382.74,
-"p": 0.998
+"s": 382.54,
+"e": 382.8,
+"p": 0.996
 },
 {
 "w": "to",
-"s": 382.74,
-"e": 382.92,
+"s": 382.8,
+"e": 382.96,
 "p": 0.999
 },
 {
 "w": "send",
-"s": 382.92,
-"e": 383.14,
-"p": 0.998
+"s": 382.96,
+"e": 383.2,
+"p": 0.999
 },
 {
 "w": "it.",
-"s": 383.14,
-"e": 383.36,
-"p": 0.995
-},
-{
-"w": "A",
-"s": 383.36,
-"e": 384.3,
-"p": 0.76
-},
-{
-"w": "small",
-"s": 384.3,
-"e": 384.66,
+"s": 383.2,
+"e": 383.42,
 "p": 0.996
 },
 {
+"w": "A",
+"s": 383.82,
+"e": 384.36,
+"p": 0.995
+},
+{
+"w": "small",
+"s": 384.36,
+"e": 384.7,
+"p": 0.999
+},
+{
 "w": "difference",
-"s": 384.66,
-"e": 385.02,
+"s": 384.7,
+"e": 385.06,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 385.02,
-"e": 385.32,
+"s": 385.06,
+"e": 385.36,
 "p": 0.999
 },
 {
 "w": "cost,",
-"s": 385.32,
-"e": 385.76,
-"p": 0.976
+"s": 385.36,
+"e": 385.82,
+"p": 0.97
 },
 {
 "w": "repeated",
-"s": 385.9,
-"e": 386.52,
+"s": 385.96,
+"e": 386.58,
 "p": 0.997
 },
 {
 "w": "every",
-"s": 386.52,
-"e": 386.9,
-"p": 0.997
+"s": 386.58,
+"e": 386.96,
+"p": 0.998
 },
 {
 "w": "month,",
-"s": 386.9,
-"e": 387.28,
+"s": 386.96,
+"e": 387.34,
 "p": 0.999
 },
 {
 "w": "adds",
-"s": 387.48,
-"e": 387.82,
+"s": 387.5,
+"e": 387.88,
 "p": 0.998
 },
 {
 "w": "up",
-"s": 387.82,
-"e": 388.06,
-"p": 0.998
+"s": 387.88,
+"e": 388.1,
+"p": 0.999
 },
 {
 "w": "to",
-"s": 388.06,
-"e": 388.22,
-"p": 0.997
+"s": 388.1,
+"e": 388.26,
+"p": 0.995
 },
 {
 "w": "real",
-"s": 388.22,
-"e": 388.56,
-"p": 0.986
+"s": 388.26,
+"e": 388.64,
+"p": 0.987
 },
 {
 "w": "money",
-"s": 388.56,
-"e": 388.86,
+"s": 388.64,
+"e": 388.9,
 "p": 0.999
 },
 {
 "w": "for",
-"s": 388.86,
-"e": 389.06,
+"s": 388.9,
+"e": 389.12,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 389.06,
-"e": 389.18,
-"p": 0.997
+"s": 389.12,
+"e": 389.22,
+"p": 0.996
 },
 {
 "w": "family",
-"s": 389.18,
-"e": 389.54,
+"s": 389.22,
+"e": 389.58,
 "p": 0.998
 },
 {
 "w": "at",
-"s": 389.54,
-"e": 389.74,
-"p": 0.994
+"s": 389.58,
+"e": 389.78,
+"p": 0.995
 },
 {
 "w": "home.",
-"s": 389.74,
-"e": 390.0,
-"p": 0.999
+"s": 389.78,
+"e": 390.08,
+"p": 0.998
 }
 ]
 }

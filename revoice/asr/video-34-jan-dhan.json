@@ -1,464 +1,440 @@
 {
 "model": "large-v3-turbo",
-"duration": 311.444125,
+"duration": 311.98275,
 "segments": [
 {
 "s": 0.0,
-"e": 5.78,
+"e": 5.8,
 "text": " In one week in August 2014, Indian banks opened about 1 crore 81 lakh new bank",
-"lp": -0.138,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.5
+"cr": 1.48
 },
 {
-"s": 5.78,
-"e": 12.86,
-"text": " accounts. That was a world record. 12 years later, the same scheme has about 59",
-"lp": -0.138,
+"s": 5.8,
+"e": 11.98,
+"text": " accounts. That was a world record. 12 years later, the same scheme has",
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.5
+"cr": 1.48
 },
 {
-"s": 12.86,
-"e": 18.66,
-"text": " crore accounts. So what is Jundun? Why did it matter so much? And what is still",
-"lp": -0.138,
+"s": 11.98,
+"e": 18.02,
+"text": " about 59 crore accounts. So what is Jundun? Why did it matter so much? And",
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.5
+"cr": 1.48
 },
 {
-"s": 18.66,
-"e": 24.7,
-"text": " missing? Picture a house with no front door. Money cannot be delivered to it.",
-"lp": -0.138,
+"s": 18.02,
+"e": 23.84,
+"text": " what is still missing? Picture a house with no front door. Money cannot be",
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.5
+"cr": 1.48
 },
 {
-"s": 25.2,
-"e": 29.74,
-"text": " Letters from the government cannot reach it safely. Any help sent to the",
-"lp": -0.138,
+"s": 23.84,
+"e": 28.92,
+"text": " delivered to it. Letters from the government cannot reach it safely. Any",
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.5
+"cr": 1.48
 },
 {
-"s": 29.74,
-"e": 34.0,
-"text": " family must pass through many hands, and some of it gets lost on the way.",
-"lp": -0.172,
-"nsp": 0.0,
-"cr": 1.58
-},
-{
-"s": 34.58,
-"e": 37.24,
-"text": " Now fix a door with the family's name on it.",
-"lp": -0.172,
+"s": 28.92,
+"e": 35.0,
+"text": " help sent to the family must pass through many hands, and some of it gets lost on the way. Now",
+"lp": -0.085,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 37.92,
+"s": 35.0,
 "e": 40.68,
-"text": " Money can be delivered straight to the people inside.",
-"lp": -0.172,
+"text": " fix a door with the family's name on it. Money can be delivered straight to the people inside.",
+"lp": -0.085,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
 "s": 41.32,
-"e": 44.68,
-"text": " A bank account works like that front door to the money system.",
-"lp": -0.172,
+"e": 49.06,
+"text": " A bank account works like that front door to the money system. So, three questions. Why did so many",
+"lp": -0.085,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 45.5,
-"e": 47.02,
-"text": " So three questions.",
-"lp": -0.172,
+"s": 49.06,
+"e": 55.58,
+"text": " people have no account? What did Joondoon change and what is still missing? First, why so many had",
+"lp": -0.085,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 47.9,
-"e": 50.26,
-"text": " Why did so many people have no account?",
-"lp": -0.172,
+"s": 55.58,
+"e": 63.28,
+"text": " no account. In 2014, the World Bank found that only about 53% of adults in India had",
+"lp": -0.068,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.56
 },
 {
-"s": 50.52,
-"e": 53.16,
-"text": " What did Joondoon change and what is still missing?",
-"lp": -0.172,
+"s": 63.28,
+"e": 69.32,
+"text": " an account at a bank or similar place. So almost half of all adults had no front door.",
+"lp": -0.068,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.56
 },
 {
-"s": 53.94,
-"e": 56.22,
-"text": " First, why so many had no account?",
-"lp": -0.172,
+"s": 70.06,
+"e": 75.6,
+"text": " Women were even further behind. The World Bank says the gap between men and women was",
+"lp": -0.068,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.56
 },
 {
-"s": 56.96,
-"e": 64.46,
-"text": " In 2014, the World Bank found that only about 53% of adults in India had an account at a bank",
-"lp": -0.081,
+"s": 75.6,
+"e": 82.16,
+"text": " about 20 percentage points in 2014. Opening an account often meant a long trip to a branch,",
+"lp": -0.068,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.56
 },
 {
-"s": 64.46,
-"e": 71.74,
-"text": " or similar place. So almost half of all adults had no front door. Women were even further behind.",
-"lp": -0.081,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 72.44,
-"e": 78.12,
-"text": " The World Bank says the gap between men and women was about 20 percentage points in 2014.",
-"lp": -0.081,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 78.78,
-"e": 84.92,
-"text": " Opening an account often meant a long trip to a branch, many papers and a minimum balance that",
-"lp": -0.081,
-"nsp": 0.0,
-"cr": 1.57
-},
-{
-"s": 84.92,
-"e": 90.74,
-"text": " poor families could not keep. For a daily wage worker, a trip to a distant branch could",
+"s": 82.16,
+"e": 86.46,
+"text": " many papers, and a minimum balance that poor families could not keep.",
 "lp": -0.199,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
-"s": 90.74,
-"e": 96.86,
-"text": " cost a full day's earnings, so many never went. Without an account, people saved cash",
+"s": 86.86,
+"e": 92.34,
+"text": " For a daily wage worker, a trip to a distant branch could cost a full day's earnings,",
 "lp": -0.199,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
-"s": 96.86,
-"e": 102.3,
-"text": " at home, borrowed from moneylenders at high interest, and received government help through",
+"s": 92.56,
+"e": 97.48,
+"text": " so many never went. Without an account, people saved cash at home,",
 "lp": -0.199,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
-"s": 102.3,
-"e": 109.18,
-"text": " middlemen. Second, what Joondun changed. The Pradhaanmantri Joondun Yojana began on",
+"s": 97.84,
+"e": 102.82,
+"text": " borrowed from moneylenders at high interest, and received government help through middlemen.",
 "lp": -0.199,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
-"s": 109.18,
-"e": 116.94,
-"text": " the 28th of August 2014, its idea was simple. One bank account for every household that did not",
-"lp": -0.113,
+"s": 103.54,
+"e": 110.92,
+"text": " Second, what Joondoon changed? The Pranamantri Joondoon Yojana began on 28th August 2014,",
+"lp": -0.199,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 111.74,
+"e": 117.5,
+"text": " its idea was simple. One bank account for every household that did not have one.",
+"lp": -0.154,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 116.94,
-"e": 123.72,
-"text": " have one. The account could be opened with no minimum balance. It came with a rupee debit card,",
-"lp": -0.113,
+"s": 118.06,
+"e": 123.7,
+"text": " The account could be opened with no minimum balance. It came with a rupee debit card,",
+"lp": -0.154,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
 "s": 123.92,
-"e": 130.58,
+"e": 130.54,
 "text": " accident insurance, now up to 2 lakh rupees, and the option of a small overdraft. Bank agents,",
-"lp": -0.113,
+"lp": -0.154,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
 "s": 130.6,
-"e": 137.16,
-"text": " called business correspondents, opened accounts in villages far from any branch. The numbers grew",
-"lp": -0.113,
+"e": 135.24,
+"text": " called business correspondents, opened accounts in villages, far from any branch.",
+"lp": -0.154,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 137.16,
-"e": 144.86,
-"text": " fast. By the 19th of August 2026, the government says there were about 59 crore Jondun accounts.",
-"lp": -0.118,
+"s": 136.12,
+"e": 144.4,
+"text": " The numbers grew fast. By 19 August 2026, the government says there were about 59 crore Jondun",
+"lp": -0.121,
 "nsp": 0.0,
-"cr": 1.49
+"cr": 1.47
 },
 {
-"s": 145.18,
-"e": 152.52,
-"text": " They held about 3,16,000 crore rupees in deposits, about 20 times the amount in March 2015,",
-"lp": -0.118,
+"s": 144.4,
+"e": 152.5,
+"text": " accounts. They held about 3,16,000 crore rupees in deposits, about 20 times the amount in March 2015",
+"lp": -0.121,
 "nsp": 0.0,
-"cr": 1.49
+"cr": 1.47
 },
 {
-"s": 152.96,
-"e": 162.2,
+"s": 152.5,
+"e": 162.16,
 "text": " or about 5,356 rupees in each account on average. About 56% of these accounts belong to women.",
-"lp": -0.118,
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 163.12,
+"e": 169.58,
+"text": " By 2017, the World Bank found the gap between men and women had shrunk to about 6 percentage points.",
+"lp": -0.067,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 170.16,
+"e": 178.02,
+"text": " About 41 crore rupee cards have been issued. The World Bank now finds that about 89% of adults in",
+"lp": -0.067,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 178.02,
+"e": 184.54,
+"text": " India have an account, according to a government summary of its 2025 survey. The biggest change",
+"lp": -0.067,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 184.54,
+"e": 190.28,
+"text": " came when the door was connected to government payments. This is called direct benefit transfer.",
+"lp": -0.067,
+"nsp": 0.0,
+"cr": 1.54
+},
+{
+"s": 190.28,
+"e": 196.7,
+"text": " money for pensions, scholarships, cooking, gas subsidy, farmer support and more go straight",
+"lp": -0.161,
 "nsp": 0.0,
 "cr": 1.49
 },
 {
-"s": 163.16,
-"e": 169.66,
-"text": " By 2017, the World Bank found the gap between men and women had shrunk to about 6 percentage points.",
-"lp": -0.087,
+"s": 196.7,
+"e": 205.24,
+"text": " into the account. In 2024-25 alone, the government says about 6 lakh, 90,000 crore rupees were sent",
+"lp": -0.161,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.49
 },
 {
-"s": 170.2,
-"e": 177.26,
-"text": " The 41 crore rupee cards have been issued. The World Bank now finds that about 89% of adults",
-"lp": -0.087,
+"s": 205.24,
+"e": 211.6,
+"text": " through direct benefit transfer schemes. Fewer hands in between means less money lost on the way.",
+"lp": -0.161,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.49
 },
 {
-"s": 177.26,
-"e": 182.26,
-"text": " in India have an account, according to a government summary of its 2025 survey.",
-"lp": -0.087,
+"s": 212.02,
+"e": 217.2,
+"text": " The money arrives at the family's own door in the name of the person it was meant for.",
+"lp": -0.161,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.49
 },
 {
-"s": 182.66,
-"e": 186.84,
-"text": " The biggest change came when the door was connected to government payments.",
-"lp": -0.087,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 186.84,
-"e": 193.98,
-"text": " This is called direct benefit transfer. Money for pensions, scholarships, cooking gas subsidy,",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 194.24,
-"e": 201.2,
-"text": " farmer support and more goes straight into the account. In 2024-25 alone, the government says",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 201.2,
-"e": 208.58,
-"text": " about 6,90,000 crore rupees were sent through direct benefit transfer schemes. Fewer hands in",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 208.58,
-"e": 214.84,
-"text": " between means less money lost on the way. The money arrives at the family's own door in the",
-"lp": -0.112,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 214.84,
-"e": 222.26,
-"text": " name of the person it was meant for. Third, what is still missing? A door that is never used does",
-"lp": -0.061,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 222.26,
-"e": 229.02,
-"text": " not help much. In August 2026, the government told parliament that about 15 crore Joondun",
-"lp": -0.061,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 229.02,
-"e": 236.6,
-"text": " accounts were inactive. That is roughly one in four. The World Bank also finds that about 16%",
-"lp": -0.061,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 236.6,
-"e": 243.0,
-"text": " of Indians who own an account do not have an active account, compared with about 4% in other",
-"lp": -0.061,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 243.0,
-"e": 249.1,
-"text": " low- and middle-income countries. Some people have an account but still prefer cash, trust",
-"lp": -0.099,
+"s": 217.2,
+"e": 226.06,
+"text": " Third, what is still missing? A door that is never used does not help much. In August 2026,",
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 249.1,
-"e": 255.24,
-"text": " a local lender more or live far from a working bank agent. Others receive government money",
-"lp": -0.099,
+"s": 226.4,
+"e": 232.0,
+"text": " the government told parliament that about 15 crore Joondun accounts were inactive. That is",
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 255.24,
-"e": 261.94,
-"text": " and withdraw all of it at once, so the account never becomes a place to save. Small savings",
-"lp": -0.099,
+"s": 232.0,
+"e": 238.98,
+"text": " roughly one in four. The World Bank also finds that about 16% of Indians who own an account",
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 261.94,
-"e": 267.32,
-"text": " plans, low-cost insurance and pension schemes can all be offered through the same door.",
-"lp": -0.099,
+"s": 238.98,
+"e": 245.28,
+"text": " do not have an active account, compared with about 4% in other low and middle income countries.",
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 268.12,
-"e": 273.1,
-"text": " The next step is not only opening doors but making people want to use them for saving,",
-"lp": -0.111,
+"s": 246.08,
+"e": 250.88,
+"text": " Some people have an account but still prefer cash, trust a local lender more,",
+"lp": -0.082,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 251.06,
+"e": 257.24,
+"text": " or live far from a working bank agent. Others receive government money and withdraw all of it",
+"lp": -0.082,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 257.24,
+"e": 264.4,
+"text": " at once, so the account never becomes a place to save. Small savings plans, low-cost insurance",
+"lp": -0.082,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 264.4,
+"e": 270.98,
+"text": " and pension schemes can all be offered through the same door. The next step is not only opening doors",
+"lp": -0.082,
+"nsp": 0.0,
+"cr": 1.55
+},
+{
+"s": 270.98,
+"e": 276.0,
+"text": " but making people want to use them for saving, insurance, small loans and pensions.",
+"lp": -0.104,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 273.36,
-"e": 281.42,
-"text": " insurance, small loans and pensions. Let us put it together. In 2014, about half of Indian adults",
-"lp": -0.111,
+"s": 276.42,
+"e": 283.38,
+"text": " Let us put it together. In 2014, about half of Indian adults had no bank account.",
+"lp": -0.104,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 281.42,
-"e": 287.82,
-"text": " had no bank account. John Doon opened about 59 crore accounts with no minimum balance,",
-"lp": -0.111,
+"s": 284.38,
+"e": 290.22,
+"text": " John Doon opened about 59 crore accounts with no minimum balance, more than half of them for women.",
+"lp": -0.104,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 288.02,
-"e": 293.62,
-"text": " more than half of them for women. Together, they now hold more than 3 lakh crore rupees.",
-"lp": -0.111,
+"s": 291.0,
+"e": 297.0,
+"text": " Together, they now hold more than 3 lakh crore rupees. Government money now flows straight",
+"lp": -0.104,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 294.44,
-"e": 300.58,
-"text": " Government money now flows straight into these accounts. But about 1 in 4 Joondoon accounts",
-"lp": -0.162,
+"s": 297.0,
+"e": 303.74,
+"text": " into these accounts. But about 1 in 4 Joondoon accounts is inactive. So here is one thing",
+"lp": -0.191,
 "nsp": 0.0,
-"cr": 1.38
+"cr": 1.34
 },
 {
-"s": 300.58,
-"e": 306.66,
-"text": " is inactive. So here is one thing to take with you. Opening a door is the first step.",
-"lp": -0.162,
+"s": 303.74,
+"e": 310.38,
+"text": " to take with you. Opening a door is the first step. Real change comes when people walk through",
+"lp": -0.191,
 "nsp": 0.0,
-"cr": 1.38
+"cr": 1.34
 },
 {
-"s": 307.32,
-"e": 310.56,
-"text": " Real change comes when people walk through it every day.",
-"lp": -0.162,
+"s": 310.38,
+"e": 310.9,
+"text": " it everyday.",
+"lp": -0.191,
 "nsp": 0.0,
-"cr": 1.38
+"cr": 1.34
 }
 ],
 "words": [
 {
 "w": "In",
 "s": 0.0,
-"e": 0.18,
-"p": 0.91
+"e": 0.16,
+"p": 0.891
 },
 {
 "w": "one",
-"s": 0.18,
+"s": 0.16,
 "e": 0.38,
-"p": 0.946
+"p": 0.955
 },
 {
 "w": "week",
 "s": 0.38,
 "e": 0.64,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "in",
 "s": 0.64,
 "e": 0.8,
-"p": 0.944
+"p": 0.952
 },
 {
 "w": "August",
 "s": 0.8,
-"e": 1.14,
-"p": 0.946
+"e": 1.12,
+"p": 0.947
 },
 {
 "w": "2014,",
-"s": 1.14,
-"e": 1.72,
-"p": 0.9
+"s": 1.12,
+"e": 1.74,
+"p": 0.906
 },
 {
 "w": "Indian",
 "s": 2.18,
 "e": 2.5,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "banks",
 "s": 2.5,
 "e": 2.92,
-"p": 0.946
+"p": 0.957
 },
 {
 "w": "opened",
@@ -470,55 +446,55 @@
 "w": "about",
 "s": 3.34,
 "e": 3.64,
-"p": 0.972
+"p": 0.974
 },
 {
 "w": "1",
 "s": 3.64,
-"e": 4.0,
-"p": 0.817
+"e": 3.98,
+"p": 0.792
 },
 {
 "w": "crore",
-"s": 4.0,
+"s": 3.98,
 "e": 4.38,
-"p": 0.845
+"p": 0.812
 },
 {
 "w": "81",
 "s": 4.38,
-"e": 4.6,
-"p": 0.977
+"e": 4.58,
+"p": 0.979
 },
 {
 "w": "lakh",
-"s": 4.6,
+"s": 4.58,
 "e": 5.1,
-"p": 0.916
+"p": 0.921
 },
 {
 "w": "new",
 "s": 5.1,
 "e": 5.48,
-"p": 0.949
+"p": 0.954
 },
 {
 "w": "bank",
 "s": 5.48,
-"e": 5.78,
+"e": 5.8,
 "p": 0.994
 },
 {
 "w": "accounts.",
-"s": 5.78,
+"s": 5.8,
 "e": 6.26,
 "p": 0.994
 },
 {
 "w": "That",
-"s": 6.84,
+"s": 6.82,
 "e": 7.44,
-"p": 0.988
+"p": 0.984
 },
 {
 "w": "was",
@@ -530,41 +506,41 @@
 "w": "a",
 "s": 7.66,
 "e": 7.8,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "world",
 "s": 7.8,
 "e": 8.08,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "record.",
 "s": 8.08,
-"e": 8.58,
+"e": 8.6,
 "p": 0.996
 },
 {
 "w": "12",
 "s": 9.34,
 "e": 9.94,
-"p": 0.687
+"p": 0.705
 },
 {
 "w": "years",
 "s": 9.94,
-"e": 10.2,
-"p": 0.976
+"e": 10.22,
+"p": 0.982
 },
 {
 "w": "later,",
-"s": 10.2,
+"s": 10.22,
 "e": 10.62,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 10.88,
+"s": 10.92,
 "e": 11.04,
 "p": 0.991
 },
@@ -572,29 +548,29 @@
 "w": "same",
 "s": 11.04,
 "e": 11.32,
-"p": 0.995
+"p": 0.993
 },
 {
 "w": "scheme",
 "s": 11.32,
 "e": 11.68,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "has",
 "s": 11.68,
 "e": 11.98,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "about",
 "s": 11.98,
-"e": 12.24,
+"e": 12.22,
 "p": 0.995
 },
 {
 "w": "59",
-"s": 12.24,
+"s": 12.22,
 "e": 12.86,
 "p": 0.996
 },
@@ -602,49 +578,49 @@
 "w": "crore",
 "s": 12.86,
 "e": 13.36,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "accounts.",
 "s": 13.36,
 "e": 13.76,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "So",
-"s": 14.28,
+"s": 14.56,
 "e": 14.88,
-"p": 0.991
+"p": 0.99
 },
 {
 "w": "what",
 "s": 14.88,
 "e": 15.16,
-"p": 0.794
+"p": 0.792
 },
 {
 "w": "is",
 "s": 15.16,
 "e": 15.36,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "Jundun?",
 "s": 15.36,
 "e": 15.82,
-"p": 0.816
+"p": 0.809
 },
 {
 "w": "Why",
-"s": 16.0,
+"s": 16.02,
 "e": 16.4,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "did",
 "s": 16.4,
 "e": 16.6,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "it",
@@ -668,19 +644,19 @@
 "w": "much?",
 "s": 17.34,
 "e": 17.68,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "And",
 "s": 17.94,
 "e": 18.02,
-"p": 0.958
+"p": 0.954
 },
 {
 "w": "what",
 "s": 18.02,
 "e": 18.2,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "is",
@@ -702,15 +678,15 @@
 },
 {
 "w": "Picture",
-"s": 19.82,
+"s": 19.84,
 "e": 20.3,
-"p": 0.983
+"p": 0.988
 },
 {
 "w": "a",
 "s": 20.3,
 "e": 20.54,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "house",
@@ -728,7 +704,7 @@
 "w": "no",
 "s": 21.08,
 "e": 21.34,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "front",
@@ -740,19 +716,19 @@
 "w": "door.",
 "s": 21.66,
 "e": 21.98,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "Money",
-"s": 22.74,
+"s": 22.7,
 "e": 23.34,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "cannot",
 "s": 23.34,
 "e": 23.58,
-"p": 0.953
+"p": 0.965
 },
 {
 "w": "be",
@@ -770,19 +746,19 @@
 "w": "to",
 "s": 24.24,
 "e": 24.46,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "it.",
 "s": 24.46,
 "e": 24.7,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "Letters",
-"s": 25.2,
+"s": 25.16,
 "e": 25.8,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "from",
@@ -794,91 +770,91 @@
 "w": "the",
 "s": 25.96,
 "e": 26.1,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "government",
 "s": 26.1,
 "e": 26.46,
-"p": 0.976
+"p": 0.977
 },
 {
 "w": "cannot",
 "s": 26.46,
 "e": 26.86,
-"p": 0.97
+"p": 0.974
 },
 {
 "w": "reach",
 "s": 26.86,
 "e": 27.22,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "it",
 "s": 27.22,
 "e": 27.4,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "safely.",
 "s": 27.4,
 "e": 27.82,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "Any",
 "s": 28.36,
 "e": 28.92,
-"p": 0.991
+"p": 0.989
 },
 {
 "w": "help",
 "s": 28.92,
-"e": 29.24,
-"p": 0.995
+"e": 29.2,
+"p": 0.295
 },
 {
 "w": "sent",
-"s": 29.24,
+"s": 29.2,
 "e": 29.48,
-"p": 0.984
+"p": 0.98
 },
 {
 "w": "to",
 "s": 29.48,
 "e": 29.64,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "the",
 "s": 29.64,
 "e": 29.74,
-"p": 0.997
+"p": 0.953
 },
 {
 "w": "family",
 "s": 29.74,
-"e": 30.08,
-"p": 0.776
+"e": 30.1,
+"p": 0.997
 },
 {
 "w": "must",
-"s": 30.08,
+"s": 30.1,
 "e": 30.4,
-"p": 0.994
+"p": 0.99
 },
 {
 "w": "pass",
 "s": 30.4,
-"e": 30.72,
-"p": 0.995
+"e": 30.74,
+"p": 0.994
 },
 {
 "w": "through",
-"s": 30.72,
+"s": 30.74,
 "e": 30.98,
-"p": 0.986
+"p": 0.989
 },
 {
 "w": "many",
@@ -889,14 +865,14 @@
 {
 "w": "hands,",
 "s": 31.32,
-"e": 31.76,
+"e": 31.78,
 "p": 0.997
 },
 {
 "w": "and",
 "s": 31.96,
 "e": 32.3,
-"p": 0.981
+"p": 0.985
 },
 {
 "w": "some",
@@ -914,13 +890,13 @@
 "w": "it",
 "s": 32.66,
 "e": 32.8,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "gets",
 "s": 32.8,
 "e": 33.06,
-"p": 0.975
+"p": 0.979
 },
 {
 "w": "lost",
@@ -931,48 +907,48 @@
 {
 "w": "on",
 "s": 33.42,
-"e": 33.66,
-"p": 0.991
+"e": 33.68,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 33.66,
-"e": 33.8,
+"s": 33.68,
+"e": 33.82,
 "p": 0.995
 },
 {
 "w": "way.",
-"s": 33.8,
-"e": 34.0,
-"p": 1.0
+"s": 33.82,
+"e": 34.02,
+"p": 0.999
 },
 {
 "w": "Now",
-"s": 34.58,
+"s": 34.48,
 "e": 35.0,
-"p": 0.974
+"p": 0.968
 },
 {
 "w": "fix",
 "s": 35.0,
 "e": 35.3,
-"p": 0.84
+"p": 0.863
 },
 {
 "w": "a",
 "s": 35.3,
-"e": 35.5,
-"p": 0.983
+"e": 35.52,
+"p": 0.988
 },
 {
 "w": "door",
-"s": 35.5,
-"e": 35.68,
+"s": 35.52,
+"e": 35.7,
 "p": 0.997
 },
 {
 "w": "with",
-"s": 35.68,
+"s": 35.7,
 "e": 35.94,
 "p": 0.994
 },
@@ -980,13 +956,13 @@
 "w": "the",
 "s": 35.94,
 "e": 36.06,
-"p": 0.957
+"p": 0.967
 },
 {
 "w": "family's",
 "s": 36.06,
 "e": 36.62,
-"p": 0.979
+"p": 0.989
 },
 {
 "w": "name",
@@ -998,7 +974,7 @@
 "w": "on",
 "s": 36.86,
 "e": 37.06,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "it.",
@@ -1010,7 +986,7 @@
 "w": "Money",
 "s": 37.92,
 "e": 38.44,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "can",
@@ -1034,7 +1010,7 @@
 "w": "straight",
 "s": 39.2,
 "e": 39.56,
-"p": 0.994
+"p": 0.996
 },
 {
 "w": "to",
@@ -1046,13 +1022,13 @@
 "w": "the",
 "s": 39.82,
 "e": 39.94,
-"p": 0.974
+"p": 0.985
 },
 {
 "w": "people",
 "s": 39.94,
 "e": 40.24,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "inside.",
@@ -1070,7 +1046,7 @@
 "w": "bank",
 "s": 41.84,
 "e": 42.08,
-"p": 0.988
+"p": 0.991
 },
 {
 "w": "account",
@@ -1081,32 +1057,32 @@
 {
 "w": "works",
 "s": 42.34,
-"e": 42.7,
+"e": 42.72,
 "p": 0.997
 },
 {
 "w": "like",
-"s": 42.7,
-"e": 42.94,
+"s": 42.72,
+"e": 42.96,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 42.94,
+"s": 42.96,
 "e": 43.14,
-"p": 0.966
+"p": 0.977
 },
 {
 "w": "front",
 "s": 43.14,
-"e": 43.44,
-"p": 0.992
+"e": 43.46,
+"p": 0.991
 },
 {
 "w": "door",
-"s": 43.44,
+"s": 43.46,
 "e": 43.72,
-"p": 0.984
+"p": 0.988
 },
 {
 "w": "to",
@@ -1118,3925 +1094,3895 @@
 "w": "the",
 "s": 43.88,
 "e": 44.0,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "money",
 "s": 44.0,
-"e": 44.24,
-"p": 0.989
+"e": 44.26,
+"p": 0.986
 },
 {
 "w": "system.",
-"s": 44.24,
+"s": 44.26,
 "e": 44.68,
 "p": 0.997
 },
 {
-"w": "So",
+"w": "So,",
 "s": 45.5,
 "e": 46.02,
-"p": 0.933
+"p": 0.951
 },
 {
 "w": "three",
-"s": 46.02,
-"e": 46.54,
-"p": 0.216
+"s": 46.28,
+"e": 46.56,
+"p": 0.686
 },
 {
 "w": "questions.",
-"s": 46.54,
-"e": 47.02,
-"p": 0.991
+"s": 46.56,
+"e": 47.04,
+"p": 0.997
 },
 {
 "w": "Why",
-"s": 47.9,
-"e": 48.42,
-"p": 0.952
+"s": 47.88,
+"e": 48.4,
+"p": 0.951
 },
 {
 "w": "did",
-"s": 48.42,
-"e": 48.62,
-"p": 0.994
+"s": 48.4,
+"e": 48.6,
+"p": 0.996
 },
 {
 "w": "so",
-"s": 48.62,
-"e": 48.86,
-"p": 0.994
+"s": 48.6,
+"e": 48.82,
+"p": 0.996
 },
 {
 "w": "many",
-"s": 48.86,
-"e": 49.1,
+"s": 48.82,
+"e": 49.06,
 "p": 0.999
 },
 {
 "w": "people",
-"s": 49.1,
-"e": 49.44,
-"p": 0.987
+"s": 49.06,
+"e": 49.42,
+"p": 0.99
 },
 {
 "w": "have",
-"s": 49.44,
-"e": 49.7,
-"p": 0.996
+"s": 49.42,
+"e": 49.66,
+"p": 0.997
 },
 {
 "w": "no",
-"s": 49.7,
-"e": 49.94,
-"p": 0.997
+"s": 49.66,
+"e": 49.9,
+"p": 0.998
 },
 {
 "w": "account?",
-"s": 49.94,
+"s": 49.9,
 "e": 50.26,
-"p": 0.985
+"p": 0.991
 },
 {
 "w": "What",
-"s": 50.52,
-"e": 50.78,
-"p": 0.988
+"s": 50.48,
+"e": 50.74,
+"p": 0.995
 },
 {
 "w": "did",
-"s": 50.78,
-"e": 50.98,
-"p": 0.997
+"s": 50.74,
+"e": 50.94,
+"p": 0.999
 },
 {
 "w": "Joondoon",
-"s": 50.98,
-"e": 51.46,
-"p": 0.672
+"s": 50.94,
+"e": 51.44,
+"p": 0.736
 },
 {
 "w": "change",
-"s": 51.46,
-"e": 51.76,
-"p": 0.994
+"s": 51.44,
+"e": 51.74,
+"p": 0.996
 },
 {
 "w": "and",
-"s": 51.76,
-"e": 52.1,
-"p": 0.726
+"s": 51.74,
+"e": 52.06,
+"p": 0.693
 },
 {
 "w": "what",
-"s": 52.1,
-"e": 52.3,
+"s": 52.06,
+"e": 52.28,
 "p": 0.998
 },
 {
 "w": "is",
-"s": 52.3,
-"e": 52.5,
-"p": 0.993
+"s": 52.28,
+"e": 52.46,
+"p": 0.997
 },
 {
 "w": "still",
-"s": 52.5,
-"e": 52.76,
+"s": 52.46,
+"e": 52.74,
 "p": 0.997
 },
 {
 "w": "missing?",
-"s": 52.76,
-"e": 53.16,
-"p": 0.998
+"s": 52.74,
+"e": 53.12,
+"p": 0.999
 },
 {
 "w": "First,",
 "s": 53.94,
 "e": 54.46,
-"p": 0.866
+"p": 0.97
 },
 {
 "w": "why",
-"s": 54.7,
-"e": 54.9,
-"p": 0.952
+"s": 54.68,
+"e": 54.86,
+"p": 0.965
 },
 {
 "w": "so",
-"s": 54.9,
-"e": 55.12,
-"p": 0.983
+"s": 54.86,
+"e": 55.08,
+"p": 0.991
 },
 {
 "w": "many",
-"s": 55.12,
-"e": 55.36,
+"s": 55.08,
+"e": 55.34,
 "p": 0.999
 },
 {
 "w": "had",
-"s": 55.36,
-"e": 55.62,
-"p": 0.978
+"s": 55.34,
+"e": 55.58,
+"p": 0.983
 },
 {
 "w": "no",
-"s": 55.62,
-"e": 55.82,
-"p": 0.998
+"s": 55.58,
+"e": 55.8,
+"p": 0.77
 },
 {
-"w": "account?",
-"s": 55.82,
-"e": 56.22,
-"p": 0.993
+"w": "account.",
+"s": 55.8,
+"e": 56.14,
+"p": 0.982
 },
 {
 "w": "In",
 "s": 56.96,
-"e": 57.6,
-"p": 0.856
+"e": 57.58,
+"p": 0.978
 },
 {
 "w": "2014,",
-"s": 57.6,
-"e": 58.24,
-"p": 0.997
+"s": 57.58,
+"e": 58.22,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 58.68,
-"e": 58.72,
-"p": 0.938
+"s": 58.66,
+"e": 58.7,
+"p": 0.931
 },
 {
 "w": "World",
-"s": 58.72,
-"e": 58.98,
-"p": 0.895
+"s": 58.7,
+"e": 58.96,
+"p": 0.938
 },
 {
 "w": "Bank",
-"s": 58.98,
-"e": 59.26,
-"p": 0.995
+"s": 58.96,
+"e": 59.22,
+"p": 0.997
 },
 {
 "w": "found",
-"s": 59.26,
-"e": 59.64,
-"p": 0.995
-},
-{
-"w": "that",
-"s": 59.64,
-"e": 59.86,
-"p": 0.992
-},
-{
-"w": "only",
-"s": 59.86,
-"e": 60.24,
-"p": 0.995
-},
-{
-"w": "about",
-"s": 60.24,
-"e": 60.54,
-"p": 0.974
-},
-{
-"w": "53",
-"s": 60.54,
-"e": 61.18,
+"s": 59.22,
+"e": 59.6,
 "p": 0.996
 },
 {
-"w": "%",
-"s": 61.18,
-"e": 61.6,
-"p": 0.933
+"w": "that",
+"s": 59.6,
+"e": 59.84,
+"p": 0.993
 },
 {
-"w": "of",
-"s": 61.6,
-"e": 61.88,
+"w": "only",
+"s": 59.84,
+"e": 60.22,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 60.22,
+"e": 60.52,
+"p": 0.976
+},
+{
+"w": "53",
+"s": 60.52,
+"e": 61.16,
 "p": 0.995
 },
 {
+"w": "%",
+"s": 61.16,
+"e": 61.56,
+"p": 0.939
+},
+{
+"w": "of",
+"s": 61.56,
+"e": 61.84,
+"p": 0.996
+},
+{
 "w": "adults",
-"s": 61.88,
-"e": 62.3,
+"s": 61.84,
+"e": 62.28,
 "p": 0.988
 },
 {
 "w": "in",
-"s": 62.3,
-"e": 62.5,
+"s": 62.28,
+"e": 62.46,
 "p": 0.998
 },
 {
 "w": "India",
-"s": 62.5,
+"s": 62.46,
 "e": 62.92,
 "p": 0.997
 },
 {
 "w": "had",
 "s": 62.92,
-"e": 63.3,
-"p": 0.994
+"e": 63.28,
+"p": 0.995
 },
 {
 "w": "an",
-"s": 63.3,
-"e": 63.44,
+"s": 63.28,
+"e": 63.4,
 "p": 0.996
 },
 {
 "w": "account",
-"s": 63.44,
-"e": 63.72,
-"p": 0.999
+"s": 63.4,
+"e": 63.7,
+"p": 0.998
 },
 {
 "w": "at",
-"s": 63.72,
-"e": 63.98,
+"s": 63.7,
+"e": 63.96,
 "p": 0.997
 },
 {
 "w": "a",
-"s": 63.98,
-"e": 64.1,
+"s": 63.96,
+"e": 64.06,
 "p": 0.993
 },
 {
 "w": "bank",
-"s": 64.1,
-"e": 64.46,
-"p": 0.995
+"s": 64.06,
+"e": 64.44,
+"p": 0.994
 },
 {
 "w": "or",
-"s": 64.46,
-"e": 64.7,
-"p": 0.985
+"s": 64.44,
+"e": 64.68,
+"p": 0.987
 },
 {
 "w": "similar",
-"s": 64.7,
-"e": 65.08,
-"p": 0.976
+"s": 64.68,
+"e": 65.02,
+"p": 0.97
 },
 {
 "w": "place.",
-"s": 65.08,
-"e": 65.54,
-"p": 0.998
+"s": 65.02,
+"e": 65.5,
+"p": 0.997
 },
 {
 "w": "So",
-"s": 65.92,
-"e": 66.56,
+"s": 65.9,
+"e": 66.52,
 "p": 0.993
 },
 {
 "w": "almost",
-"s": 66.56,
-"e": 66.94,
-"p": 0.729
+"s": 66.52,
+"e": 66.9,
+"p": 0.704
 },
 {
 "w": "half",
-"s": 66.94,
-"e": 67.3,
+"s": 66.9,
+"e": 67.28,
 "p": 0.995
 },
 {
 "w": "of",
-"s": 67.3,
-"e": 67.56,
-"p": 0.995
+"s": 67.28,
+"e": 67.52,
+"p": 0.994
 },
 {
 "w": "all",
-"s": 67.56,
-"e": 67.8,
-"p": 0.979
+"s": 67.52,
+"e": 67.78,
+"p": 0.991
 },
 {
 "w": "adults",
-"s": 67.8,
+"s": 67.78,
 "e": 68.22,
 "p": 0.994
 },
 {
 "w": "had",
 "s": 68.22,
-"e": 68.52,
+"e": 68.48,
 "p": 0.995
 },
 {
 "w": "no",
-"s": 68.52,
-"e": 68.8,
+"s": 68.48,
+"e": 68.76,
 "p": 0.997
 },
 {
 "w": "front",
-"s": 68.8,
-"e": 69.08,
+"s": 68.76,
+"e": 69.04,
 "p": 0.996
 },
 {
 "w": "door.",
-"s": 69.08,
-"e": 69.36,
-"p": 0.988
+"s": 69.04,
+"e": 69.32,
+"p": 0.982
 },
 {
 "w": "Women",
-"s": 69.9,
-"e": 70.54,
-"p": 0.986
+"s": 70.06,
+"e": 70.52,
+"p": 0.987
 },
 {
 "w": "were",
-"s": 70.54,
-"e": 70.74,
-"p": 0.997
+"s": 70.52,
+"e": 70.72,
+"p": 0.998
 },
 {
 "w": "even",
-"s": 70.74,
-"e": 70.98,
-"p": 0.994
+"s": 70.72,
+"e": 70.96,
+"p": 0.992
 },
 {
 "w": "further",
-"s": 70.98,
-"e": 71.3,
-"p": 0.99
+"s": 70.96,
+"e": 71.28,
+"p": 0.987
 },
 {
 "w": "behind.",
-"s": 71.3,
-"e": 71.74,
+"s": 71.28,
+"e": 71.76,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 72.44,
-"e": 72.82,
+"s": 72.16,
+"e": 72.78,
 "p": 0.991
 },
 {
 "w": "World",
-"s": 72.82,
-"e": 73.04,
-"p": 0.955
+"s": 72.78,
+"e": 73.02,
+"p": 0.964
 },
 {
 "w": "Bank",
-"s": 73.04,
+"s": 73.02,
 "e": 73.36,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "says",
 "s": 73.36,
-"e": 73.68,
-"p": 0.992
+"e": 73.66,
+"p": 0.989
 },
 {
 "w": "the",
-"s": 73.68,
-"e": 73.98,
-"p": 0.903
+"s": 73.66,
+"e": 73.94,
+"p": 0.88
 },
 {
 "w": "gap",
-"s": 73.98,
-"e": 74.24,
-"p": 0.997
+"s": 73.94,
+"e": 74.22,
+"p": 0.998
 },
 {
 "w": "between",
-"s": 74.24,
-"e": 74.52,
+"s": 74.22,
+"e": 74.5,
 "p": 0.998
 },
 {
 "w": "men",
-"s": 74.52,
-"e": 74.84,
-"p": 0.993
+"s": 74.5,
+"e": 74.8,
+"p": 0.994
 },
 {
 "w": "and",
-"s": 74.84,
-"e": 74.98,
-"p": 0.99
+"s": 74.8,
+"e": 74.94,
+"p": 0.991
 },
 {
 "w": "women",
-"s": 74.98,
-"e": 75.3,
+"s": 74.94,
+"e": 75.28,
 "p": 0.998
 },
 {
 "w": "was",
-"s": 75.3,
-"e": 75.62,
-"p": 0.996
+"s": 75.28,
+"e": 75.6,
+"p": 0.995
 },
 {
 "w": "about",
-"s": 75.62,
-"e": 75.84,
-"p": 0.989
+"s": 75.6,
+"e": 75.82,
+"p": 0.984
 },
 {
 "w": "20",
-"s": 75.84,
-"e": 76.28,
-"p": 0.992
+"s": 75.82,
+"e": 76.26,
+"p": 0.99
 },
 {
 "w": "percentage",
-"s": 76.28,
-"e": 76.74,
-"p": 0.785
+"s": 76.26,
+"e": 76.7,
+"p": 0.798
 },
 {
 "w": "points",
-"s": 76.74,
-"e": 77.2,
-"p": 0.997
+"s": 76.7,
+"e": 77.18,
+"p": 0.995
 },
 {
 "w": "in",
-"s": 77.2,
-"e": 77.44,
-"p": 0.992
+"s": 77.18,
+"e": 77.42,
+"p": 0.994
 },
 {
 "w": "2014.",
-"s": 77.44,
-"e": 78.12,
+"s": 77.42,
+"e": 78.1,
 "p": 0.998
 },
 {
 "w": "Opening",
-"s": 78.78,
-"e": 79.42,
-"p": 0.985
+"s": 78.76,
+"e": 79.38,
+"p": 0.989
 },
 {
 "w": "an",
-"s": 79.42,
-"e": 79.6,
-"p": 0.999
+"s": 79.38,
+"e": 79.58,
+"p": 0.998
 },
 {
 "w": "account",
-"s": 79.6,
-"e": 79.96,
+"s": 79.58,
+"e": 79.9,
 "p": 0.998
 },
 {
 "w": "often",
-"s": 79.96,
-"e": 80.4,
+"s": 79.9,
+"e": 80.36,
 "p": 0.997
 },
 {
 "w": "meant",
-"s": 80.4,
-"e": 80.68,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 80.68,
-"e": 80.9,
+"s": 80.36,
+"e": 80.64,
 "p": 0.997
 },
 {
+"w": "a",
+"s": 80.64,
+"e": 80.86,
+"p": 0.998
+},
+{
 "w": "long",
-"s": 80.9,
-"e": 81.16,
+"s": 80.86,
+"e": 81.14,
 "p": 0.996
 },
 {
 "w": "trip",
-"s": 81.16,
-"e": 81.5,
+"s": 81.14,
+"e": 81.46,
 "p": 0.999
 },
 {
 "w": "to",
-"s": 81.5,
-"e": 81.68,
+"s": 81.46,
+"e": 81.66,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 81.68,
-"e": 81.82,
+"s": 81.66,
+"e": 81.78,
 "p": 0.995
 },
 {
 "w": "branch,",
-"s": 81.82,
-"e": 82.22,
-"p": 0.996
+"s": 81.78,
+"e": 82.16,
+"p": 0.994
 },
 {
 "w": "many",
-"s": 82.46,
-"e": 82.82,
-"p": 0.996
+"s": 82.16,
+"e": 82.74,
+"p": 0.637
 },
 {
-"w": "papers",
-"s": 82.82,
+"w": "papers,",
+"s": 82.74,
 "e": 83.28,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 83.28,
+"s": 83.54,
 "e": 83.64,
-"p": 0.779
+"p": 0.997
 },
 {
 "w": "a",
 "s": 83.64,
-"e": 83.78,
-"p": 0.99
+"e": 83.76,
+"p": 0.996
 },
 {
 "w": "minimum",
-"s": 83.78,
-"e": 84.12,
-"p": 0.992
-},
-{
-"w": "balance",
-"s": 84.12,
-"e": 84.62,
-"p": 0.997
-},
-{
-"w": "that",
-"s": 84.62,
-"e": 84.92,
-"p": 0.997
-},
-{
-"w": "poor",
-"s": 84.92,
-"e": 85.22,
-"p": 0.958
-},
-{
-"w": "families",
-"s": 85.22,
-"e": 85.7,
-"p": 0.995
-},
-{
-"w": "could",
-"s": 85.7,
-"e": 85.94,
-"p": 0.93
-},
-{
-"w": "not",
-"s": 85.94,
-"e": 86.14,
-"p": 0.994
-},
-{
-"w": "keep.",
-"s": 86.14,
-"e": 86.48,
+"s": 83.76,
+"e": 84.08,
 "p": 0.998
 },
 {
+"w": "balance",
+"s": 84.08,
+"e": 84.58,
+"p": 1.0
+},
+{
+"w": "that",
+"s": 84.58,
+"e": 84.88,
+"p": 0.998
+},
+{
+"w": "poor",
+"s": 84.88,
+"e": 85.18,
+"p": 1.0
+},
+{
+"w": "families",
+"s": 85.18,
+"e": 85.66,
+"p": 0.999
+},
+{
+"w": "could",
+"s": 85.66,
+"e": 85.92,
+"p": 0.989
+},
+{
+"w": "not",
+"s": 85.92,
+"e": 86.12,
+"p": 0.999
+},
+{
+"w": "keep.",
+"s": 86.12,
+"e": 86.46,
+"p": 1.0
+},
+{
 "w": "For",
-"s": 87.1,
-"e": 87.58,
-"p": 0.994
+"s": 86.86,
+"e": 87.54,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 87.58,
-"e": 87.7,
-"p": 0.996
+"s": 87.54,
+"e": 87.68,
+"p": 0.999
 },
 {
 "w": "daily",
-"s": 87.7,
-"e": 88.02,
-"p": 0.997
+"s": 87.68,
+"e": 88.0,
+"p": 0.999
 },
 {
 "w": "wage",
-"s": 88.02,
-"e": 88.4,
-"p": 0.977
+"s": 88.0,
+"e": 88.34,
+"p": 0.985
 },
 {
 "w": "worker,",
-"s": 88.4,
-"e": 88.82,
-"p": 0.996
+"s": 88.34,
+"e": 88.76,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 89.12,
-"e": 89.2,
-"p": 0.997
+"s": 89.0,
+"e": 89.18,
+"p": 1.0
 },
 {
 "w": "trip",
-"s": 89.2,
-"e": 89.42,
+"s": 89.18,
+"e": 89.38,
 "p": 1.0
 },
 {
 "w": "to",
-"s": 89.42,
-"e": 89.6,
-"p": 0.999
+"s": 89.38,
+"e": 89.58,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 89.6,
-"e": 89.76,
-"p": 0.991
+"s": 89.58,
+"e": 89.7,
+"p": 0.999
 },
 {
 "w": "distant",
-"s": 89.76,
-"e": 90.06,
-"p": 0.996
+"s": 89.7,
+"e": 90.02,
+"p": 0.999
 },
 {
 "w": "branch",
-"s": 90.06,
-"e": 90.46,
-"p": 0.998
+"s": 90.02,
+"e": 90.4,
+"p": 0.999
 },
 {
 "w": "could",
-"s": 90.46,
-"e": 90.74,
-"p": 0.986
-},
-{
-"w": "cost",
-"s": 90.74,
-"e": 91.1,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 91.1,
-"e": 91.28,
-"p": 0.997
-},
-{
-"w": "full",
-"s": 91.28,
-"e": 91.56,
-"p": 0.999
-},
-{
-"w": "day's",
-"s": 91.56,
-"e": 91.96,
-"p": 0.98
-},
-{
-"w": "earnings,",
-"s": 91.96,
-"e": 92.38,
-"p": 0.994
-},
-{
-"w": "so",
-"s": 92.62,
-"e": 92.88,
-"p": 0.997
-},
-{
-"w": "many",
-"s": 92.88,
-"e": 93.2,
+"s": 90.4,
+"e": 90.72,
 "p": 0.995
 },
 {
-"w": "never",
-"s": 93.2,
-"e": 93.52,
-"p": 0.997
-},
-{
-"w": "went.",
-"s": 93.52,
-"e": 93.82,
-"p": 0.996
-},
-{
-"w": "Without",
-"s": 94.26,
-"e": 94.84,
-"p": 0.992
-},
-{
-"w": "an",
-"s": 94.84,
-"e": 95.1,
-"p": 0.998
-},
-{
-"w": "account,",
-"s": 95.1,
-"e": 95.46,
+"w": "cost",
+"s": 90.72,
+"e": 91.06,
 "p": 0.999
 },
 {
+"w": "a",
+"s": 91.06,
+"e": 91.24,
+"p": 0.999
+},
+{
+"w": "full",
+"s": 91.24,
+"e": 91.54,
+"p": 1.0
+},
+{
+"w": "day's",
+"s": 91.54,
+"e": 91.94,
+"p": 0.994
+},
+{
+"w": "earnings,",
+"s": 91.94,
+"e": 92.34,
+"p": 0.999
+},
+{
+"w": "so",
+"s": 92.56,
+"e": 92.84,
+"p": 0.999
+},
+{
+"w": "many",
+"s": 92.84,
+"e": 93.18,
+"p": 0.999
+},
+{
+"w": "never",
+"s": 93.18,
+"e": 93.5,
+"p": 0.999
+},
+{
+"w": "went.",
+"s": 93.5,
+"e": 93.78,
+"p": 0.998
+},
+{
+"w": "Without",
+"s": 94.18,
+"e": 94.82,
+"p": 0.999
+},
+{
+"w": "an",
+"s": 94.82,
+"e": 95.08,
+"p": 1.0
+},
+{
+"w": "account,",
+"s": 95.08,
+"e": 95.44,
+"p": 1.0
+},
+{
 "w": "people",
-"s": 95.74,
-"e": 96.14,
+"s": 95.72,
+"e": 96.1,
 "p": 0.999
 },
 {
 "w": "saved",
-"s": 96.14,
-"e": 96.52,
-"p": 0.995
+"s": 96.1,
+"e": 96.48,
+"p": 0.999
 },
 {
 "w": "cash",
-"s": 96.52,
+"s": 96.48,
 "e": 96.86,
-"p": 0.995
+"p": 0.999
 },
 {
 "w": "at",
 "s": 96.86,
-"e": 97.12,
-"p": 0.999
+"e": 97.08,
+"p": 1.0
 },
 {
 "w": "home,",
-"s": 97.12,
-"e": 97.52,
-"p": 0.999
+"s": 97.08,
+"e": 97.48,
+"p": 1.0
 },
 {
 "w": "borrowed",
 "s": 97.84,
-"e": 98.18,
-"p": 0.997
+"e": 98.12,
+"p": 0.999
 },
 {
 "w": "from",
-"s": 98.18,
-"e": 98.44,
-"p": 0.995
+"s": 98.12,
+"e": 98.4,
+"p": 0.999
 },
 {
 "w": "moneylenders",
-"s": 98.44,
-"e": 99.12,
-"p": 0.845
+"s": 98.4,
+"e": 99.1,
+"p": 0.899
 },
 {
 "w": "at",
-"s": 99.12,
-"e": 99.36,
-"p": 0.996
+"s": 99.1,
+"e": 99.32,
+"p": 0.999
 },
 {
 "w": "high",
-"s": 99.36,
-"e": 99.64,
-"p": 0.994
+"s": 99.32,
+"e": 99.62,
+"p": 0.998
 },
 {
 "w": "interest,",
-"s": 99.64,
-"e": 100.12,
-"p": 0.983
+"s": 99.62,
+"e": 100.08,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 100.36,
-"e": 100.72,
-"p": 0.996
+"s": 100.46,
+"e": 100.68,
+"p": 1.0
 },
 {
 "w": "received",
-"s": 100.72,
-"e": 101.14,
-"p": 0.992
+"s": 100.68,
+"e": 101.12,
+"p": 0.998
 },
 {
 "w": "government",
-"s": 101.14,
-"e": 101.58,
-"p": 0.993
+"s": 101.12,
+"e": 101.56,
+"p": 0.997
 },
 {
 "w": "help",
-"s": 101.58,
-"e": 102.0,
-"p": 0.997
+"s": 101.56,
+"e": 101.96,
+"p": 0.999
 },
 {
 "w": "through",
-"s": 102.0,
+"s": 101.96,
 "e": 102.3,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "middlemen.",
 "s": 102.3,
-"e": 102.86,
-"p": 0.973
+"e": 102.82,
+"p": 0.995
 },
 {
 "w": "Second,",
 "s": 103.54,
-"e": 104.08,
-"p": 0.916
+"e": 104.04,
+"p": 0.939
 },
 {
 "w": "what",
-"s": 104.48,
-"e": 104.66,
-"p": 0.855
+"s": 104.44,
+"e": 104.62,
+"p": 0.943
 },
 {
-"w": "Joondun",
-"s": 104.66,
-"e": 105.3,
+"w": "Joondoon",
+"s": 104.62,
+"e": 105.28,
 "p": 0.644
 },
 {
-"w": "changed.",
-"s": 105.3,
-"e": 105.82,
-"p": 0.981
+"w": "changed?",
+"s": 105.28,
+"e": 105.78,
+"p": 0.986
 },
 {
 "w": "The",
-"s": 106.36,
-"e": 107.04,
-"p": 0.98
+"s": 106.32,
+"e": 107.0,
+"p": 0.995
 },
 {
-"w": "Pradhaanmantri",
-"s": 107.04,
-"e": 107.76,
-"p": 0.61
+"w": "Pranamantri",
+"s": 107.0,
+"e": 107.74,
+"p": 0.688
 },
 {
-"w": "Joondun",
-"s": 107.76,
-"e": 108.18,
-"p": 0.979
+"w": "Joondoon",
+"s": 107.74,
+"e": 108.14,
+"p": 0.991
 },
 {
 "w": "Yojana",
-"s": 108.18,
-"e": 108.58,
-"p": 0.891
+"s": 108.14,
+"e": 108.54,
+"p": 0.912
 },
 {
 "w": "began",
-"s": 108.58,
-"e": 108.98,
-"p": 0.994
+"s": 108.54,
+"e": 108.94,
+"p": 0.999
 },
 {
 "w": "on",
-"s": 108.98,
-"e": 109.18,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 109.18,
-"e": 109.3,
-"p": 0.374
+"s": 108.94,
+"e": 109.14,
+"p": 1.0
 },
 {
 "w": "28th",
-"s": 109.3,
-"e": 109.86,
-"p": 0.978
-},
-{
-"w": "of",
-"s": 109.86,
-"e": 109.98,
-"p": 0.966
+"s": 109.14,
+"e": 109.82,
+"p": 0.473
 },
 {
 "w": "August",
-"s": 109.98,
-"e": 110.3,
-"p": 0.909
+"s": 109.82,
+"e": 110.2,
+"p": 0.803
 },
 {
 "w": "2014,",
-"s": 110.3,
-"e": 110.94,
-"p": 0.916
+"s": 110.2,
+"e": 110.92,
+"p": 0.989
 },
 {
 "w": "its",
-"s": 111.32,
-"e": 112.42,
-"p": 0.896
+"s": 111.74,
+"e": 112.38,
+"p": 0.422
 },
 {
 "w": "idea",
-"s": 112.42,
+"s": 112.38,
 "e": 112.72,
-"p": 0.994
+"p": 0.989
 },
 {
 "w": "was",
 "s": 112.72,
-"e": 113.04,
-"p": 0.999
+"e": 113.02,
+"p": 1.0
 },
 {
 "w": "simple.",
-"s": 113.04,
-"e": 113.48,
-"p": 0.997
+"s": 113.02,
+"e": 113.44,
+"p": 0.999
 },
 {
 "w": "One",
-"s": 113.92,
-"e": 114.56,
-"p": 0.978
+"s": 113.88,
+"e": 114.52,
+"p": 0.998
 },
 {
 "w": "bank",
-"s": 114.56,
-"e": 114.86,
-"p": 0.99
+"s": 114.52,
+"e": 114.84,
+"p": 0.999
 },
 {
 "w": "account",
-"s": 114.86,
-"e": 115.2,
-"p": 0.997
+"s": 114.84,
+"e": 115.16,
+"p": 1.0
 },
 {
 "w": "for",
-"s": 115.2,
-"e": 115.42,
-"p": 0.996
+"s": 115.16,
+"e": 115.4,
+"p": 1.0
 },
 {
 "w": "every",
-"s": 115.42,
-"e": 115.76,
-"p": 0.997
+"s": 115.4,
+"e": 115.72,
+"p": 1.0
 },
 {
 "w": "household",
-"s": 115.76,
-"e": 116.3,
-"p": 0.995
+"s": 115.72,
+"e": 116.26,
+"p": 0.999
 },
 {
 "w": "that",
-"s": 116.3,
-"e": 116.54,
-"p": 0.995
+"s": 116.26,
+"e": 116.52,
+"p": 1.0
 },
 {
 "w": "did",
-"s": 116.54,
-"e": 116.72,
-"p": 0.988
+"s": 116.52,
+"e": 116.7,
+"p": 0.999
 },
 {
 "w": "not",
-"s": 116.72,
-"e": 116.94,
-"p": 0.999
+"s": 116.7,
+"e": 116.92,
+"p": 1.0
 },
 {
 "w": "have",
-"s": 116.94,
-"e": 117.26,
-"p": 0.998
+"s": 116.92,
+"e": 117.24,
+"p": 1.0
 },
 {
 "w": "one.",
-"s": 117.26,
-"e": 117.54,
-"p": 0.992
+"s": 117.24,
+"e": 117.5,
+"p": 0.999
 },
 {
 "w": "The",
-"s": 117.96,
-"e": 118.56,
-"p": 0.99
+"s": 118.06,
+"e": 118.54,
+"p": 0.998
 },
 {
 "w": "account",
-"s": 118.56,
-"e": 118.88,
-"p": 0.997
+"s": 118.54,
+"e": 118.86,
+"p": 0.999
 },
 {
 "w": "could",
-"s": 118.88,
-"e": 119.1,
-"p": 0.997
+"s": 118.86,
+"e": 119.08,
+"p": 1.0
 },
 {
 "w": "be",
-"s": 119.1,
-"e": 119.26,
-"p": 0.998
+"s": 119.08,
+"e": 119.22,
+"p": 1.0
 },
 {
 "w": "opened",
-"s": 119.26,
-"e": 119.6,
-"p": 0.995
+"s": 119.22,
+"e": 119.54,
+"p": 0.999
 },
 {
 "w": "with",
-"s": 119.6,
-"e": 119.78,
-"p": 0.998
+"s": 119.54,
+"e": 119.74,
+"p": 1.0
 },
 {
 "w": "no",
-"s": 119.78,
-"e": 120.06,
-"p": 0.998
+"s": 119.74,
+"e": 120.02,
+"p": 1.0
 },
 {
 "w": "minimum",
-"s": 120.06,
-"e": 120.42,
-"p": 0.992
+"s": 120.02,
+"e": 120.4,
+"p": 0.999
 },
 {
 "w": "balance.",
-"s": 120.42,
-"e": 120.84,
-"p": 0.998
+"s": 120.4,
+"e": 120.8,
+"p": 1.0
 },
 {
 "w": "It",
-"s": 121.62,
-"e": 122.04,
-"p": 0.996
+"s": 121.36,
+"e": 122.0,
+"p": 0.999
 },
 {
 "w": "came",
-"s": 122.04,
-"e": 122.24,
-"p": 0.999
+"s": 122.0,
+"e": 122.22,
+"p": 1.0
 },
 {
 "w": "with",
-"s": 122.24,
-"e": 122.44,
-"p": 0.999
+"s": 122.22,
+"e": 122.42,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 122.44,
-"e": 122.56,
-"p": 0.99
+"s": 122.42,
+"e": 122.54,
+"p": 0.999
 },
 {
 "w": "rupee",
-"s": 122.56,
-"e": 122.94,
-"p": 0.759
+"s": 122.54,
+"e": 122.9,
+"p": 0.836
 },
 {
 "w": "debit",
-"s": 122.94,
-"e": 123.26,
-"p": 0.992
+"s": 122.9,
+"e": 123.2,
+"p": 0.997
 },
 {
 "w": "card,",
-"s": 123.26,
-"e": 123.72,
-"p": 0.997
+"s": 123.2,
+"e": 123.7,
+"p": 1.0
 },
 {
 "w": "accident",
 "s": 123.92,
-"e": 124.34,
-"p": 0.986
+"e": 124.3,
+"p": 0.995
 },
 {
 "w": "insurance,",
-"s": 124.34,
-"e": 125.0,
-"p": 0.998
+"s": 124.3,
+"e": 124.96,
+"p": 1.0
 },
 {
 "w": "now",
-"s": 125.02,
-"e": 125.34,
-"p": 0.994
-},
-{
-"w": "up",
-"s": 125.34,
-"e": 125.56,
-"p": 0.997
-},
-{
-"w": "to",
-"s": 125.56,
-"e": 125.7,
-"p": 0.973
-},
-{
-"w": "2",
-"s": 125.7,
-"e": 125.92,
-"p": 0.585
-},
-{
-"w": "lakh",
-"s": 125.92,
-"e": 126.1,
-"p": 0.975
-},
-{
-"w": "rupees,",
-"s": 126.1,
-"e": 126.48,
-"p": 0.982
-},
-{
-"w": "and",
-"s": 126.8,
-"e": 127.1,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 127.1,
-"e": 127.18,
-"p": 0.996
-},
-{
-"w": "option",
-"s": 127.18,
-"e": 127.48,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 127.48,
-"e": 127.66,
+"s": 124.98,
+"e": 125.3,
 "p": 0.998
 },
 {
+"w": "up",
+"s": 125.3,
+"e": 125.54,
+"p": 1.0
+},
+{
+"w": "to",
+"s": 125.54,
+"e": 125.68,
+"p": 0.999
+},
+{
+"w": "2",
+"s": 125.68,
+"e": 125.9,
+"p": 0.695
+},
+{
+"w": "lakh",
+"s": 125.9,
+"e": 126.08,
+"p": 0.985
+},
+{
+"w": "rupees,",
+"s": 126.08,
+"e": 126.46,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 126.76,
+"e": 127.04,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 127.04,
+"e": 127.16,
+"p": 1.0
+},
+{
+"w": "option",
+"s": 127.16,
+"e": 127.44,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 127.44,
+"e": 127.62,
+"p": 1.0
+},
+{
 "w": "a",
-"s": 127.66,
-"e": 127.78,
-"p": 0.997
+"s": 127.62,
+"e": 127.76,
+"p": 1.0
 },
 {
 "w": "small",
-"s": 127.78,
+"s": 127.76,
 "e": 128.12,
-"p": 0.997
+"p": 1.0
 },
 {
 "w": "overdraft.",
 "s": 128.12,
-"e": 128.86,
+"e": 128.82,
 "p": 0.994
 },
 {
 "w": "Bank",
-"s": 129.48,
-"e": 130.08,
-"p": 0.997
+"s": 129.4,
+"e": 130.04,
+"p": 0.999
 },
 {
 "w": "agents,",
-"s": 130.08,
-"e": 130.58,
-"p": 0.995
+"s": 130.04,
+"e": 130.54,
+"p": 0.999
 },
 {
 "w": "called",
 "s": 130.6,
-"e": 130.94,
-"p": 0.997
+"e": 130.92,
+"p": 0.999
 },
 {
 "w": "business",
-"s": 130.94,
-"e": 131.36,
-"p": 0.917
+"s": 130.92,
+"e": 131.32,
+"p": 0.92
 },
 {
 "w": "correspondents,",
-"s": 131.36,
-"e": 132.22,
-"p": 0.845
+"s": 131.32,
+"e": 132.18,
+"p": 0.89
 },
 {
 "w": "opened",
-"s": 132.32,
-"e": 132.66,
-"p": 0.999
+"s": 132.3,
+"e": 132.64,
+"p": 1.0
 },
 {
 "w": "accounts",
-"s": 132.66,
-"e": 133.08,
-"p": 0.992
-},
-{
-"w": "in",
-"s": 133.08,
-"e": 133.3,
+"s": 132.64,
+"e": 133.04,
 "p": 0.999
 },
 {
-"w": "villages",
-"s": 133.3,
-"e": 133.74,
-"p": 0.988
+"w": "in",
+"s": 133.04,
+"e": 133.26,
+"p": 1.0
+},
+{
+"w": "villages,",
+"s": 133.26,
+"e": 133.72,
+"p": 0.996
 },
 {
 "w": "far",
-"s": 133.74,
+"s": 134.14,
 "e": 134.3,
-"p": 0.43
+"p": 1.0
 },
 {
 "w": "from",
 "s": 134.3,
-"e": 134.58,
-"p": 0.999
+"e": 134.54,
+"p": 1.0
 },
 {
 "w": "any",
-"s": 134.58,
-"e": 134.82,
-"p": 0.999
+"s": 134.54,
+"e": 134.8,
+"p": 1.0
 },
 {
 "w": "branch.",
-"s": 134.82,
-"e": 135.28,
-"p": 0.99
+"s": 134.8,
+"e": 135.24,
+"p": 0.999
 },
 {
 "w": "The",
-"s": 135.8,
-"e": 136.44,
-"p": 0.997
+"s": 136.02,
+"e": 136.4,
+"p": 0.837
 },
 {
 "w": "numbers",
-"s": 136.44,
-"e": 136.86,
-"p": 0.998
+"s": 136.4,
+"e": 136.84,
+"p": 0.993
 },
 {
 "w": "grew",
-"s": 136.86,
-"e": 137.16,
-"p": 0.99
+"s": 136.84,
+"e": 137.12,
+"p": 0.978
 },
 {
 "w": "fast.",
-"s": 137.16,
+"s": 137.12,
 "e": 137.64,
-"p": 0.598
+"p": 0.988
 },
 {
 "w": "By",
-"s": 138.34,
-"e": 138.92,
-"p": 0.991
+"s": 138.12,
+"e": 138.88,
+"p": 0.995
 },
 {
-"w": "the",
-"s": 138.92,
-"e": 139.04,
-"p": 0.45
-},
-{
-"w": "19th",
-"s": 139.04,
-"e": 139.58,
-"p": 0.981
-},
-{
-"w": "of",
-"s": 139.58,
-"e": 139.72,
-"p": 0.851
+"w": "19",
+"s": 138.88,
+"e": 139.36,
+"p": 0.496
 },
 {
 "w": "August",
-"s": 139.72,
-"e": 140.08,
-"p": 0.974
+"s": 139.36,
+"e": 139.98,
+"p": 0.75
 },
 {
 "w": "2026,",
-"s": 140.08,
+"s": 139.98,
 "e": 140.96,
-"p": 0.827
+"p": 0.947
 },
 {
 "w": "the",
-"s": 141.38,
-"e": 141.46,
-"p": 0.991
+"s": 141.36,
+"e": 141.42,
+"p": 0.977
 },
 {
 "w": "government",
-"s": 141.46,
-"e": 141.78,
-"p": 0.966
+"s": 141.42,
+"e": 141.76,
+"p": 0.94
 },
 {
 "w": "says",
-"s": 141.78,
-"e": 142.16,
-"p": 0.992
+"s": 141.76,
+"e": 142.14,
+"p": 0.973
 },
 {
 "w": "there",
-"s": 142.16,
-"e": 142.42,
+"s": 142.14,
+"e": 142.4,
 "p": 0.979
 },
 {
 "w": "were",
-"s": 142.42,
-"e": 142.6,
-"p": 0.994
+"s": 142.4,
+"e": 142.56,
+"p": 0.988
 },
 {
 "w": "about",
-"s": 142.6,
-"e": 142.88,
-"p": 0.983
+"s": 142.56,
+"e": 142.84,
+"p": 0.954
 },
 {
 "w": "59",
-"s": 142.88,
-"e": 143.42,
-"p": 0.977
-},
-{
-"w": "crore",
-"s": 143.42,
-"e": 144.04,
-"p": 0.955
-},
-{
-"w": "Jondun",
-"s": 144.04,
-"e": 144.42,
-"p": 0.616
-},
-{
-"w": "accounts.",
-"s": 144.42,
-"e": 144.86,
+"s": 142.84,
+"e": 143.44,
 "p": 0.985
 },
 {
+"w": "crore",
+"s": 143.44,
+"e": 144.0,
+"p": 0.954
+},
+{
+"w": "Jondun",
+"s": 144.0,
+"e": 144.4,
+"p": 0.641
+},
+{
+"w": "accounts.",
+"s": 144.4,
+"e": 144.84,
+"p": 0.986
+},
+{
 "w": "They",
-"s": 145.18,
-"e": 145.9,
-"p": 0.993
+"s": 145.22,
+"e": 145.86,
+"p": 0.99
 },
 {
 "w": "held",
-"s": 145.9,
-"e": 146.14,
+"s": 145.86,
+"e": 146.1,
 "p": 0.999
 },
 {
 "w": "about",
-"s": 146.14,
-"e": 146.4,
-"p": 0.984
+"s": 146.1,
+"e": 146.34,
+"p": 0.974
 },
 {
 "w": "3",
-"s": 146.4,
-"e": 146.68,
-"p": 0.784
+"s": 146.34,
+"e": 146.66,
+"p": 0.806
 },
 {
 "w": ",16",
-"s": 146.68,
-"e": 147.46,
-"p": 0.892
+"s": 146.66,
+"e": 147.34,
+"p": 0.88
 },
 {
 "w": ",000",
-"s": 147.46,
-"e": 148.12,
-"p": 0.872
+"s": 147.34,
+"e": 148.08,
+"p": 0.918
 },
 {
 "w": "crore",
-"s": 148.12,
-"e": 148.48,
-"p": 0.991
-},
-{
-"w": "rupees",
-"s": 148.48,
-"e": 148.7,
-"p": 0.67
-},
-{
-"w": "in",
-"s": 148.7,
-"e": 148.96,
-"p": 0.994
-},
-{
-"w": "deposits,",
-"s": 148.96,
-"e": 149.46,
-"p": 0.994
-},
-{
-"w": "about",
-"s": 149.82,
-"e": 150.0,
+"s": 148.08,
+"e": 148.46,
 "p": 0.992
 },
 {
-"w": "20",
-"s": 150.0,
-"e": 150.38,
-"p": 0.949
-},
-{
-"w": "times",
-"s": 150.38,
-"e": 150.66,
-"p": 0.99
-},
-{
-"w": "the",
-"s": 150.66,
-"e": 150.9,
-"p": 0.994
-},
-{
-"w": "amount",
-"s": 150.9,
-"e": 151.26,
-"p": 0.998
+"w": "rupees",
+"s": 148.46,
+"e": 148.66,
+"p": 0.42
 },
 {
 "w": "in",
-"s": 151.26,
-"e": 151.54,
-"p": 0.985
+"s": 148.66,
+"e": 148.92,
+"p": 0.993
 },
 {
-"w": "March",
-"s": 151.54,
-"e": 151.84,
-"p": 0.985
-},
-{
-"w": "2015,",
-"s": 151.84,
-"e": 152.52,
-"p": 0.954
-},
-{
-"w": "or",
-"s": 152.96,
-"e": 153.24,
-"p": 0.99
+"w": "deposits,",
+"s": 148.92,
+"e": 149.44,
+"p": 0.993
 },
 {
 "w": "about",
-"s": 153.24,
-"e": 153.52,
+"s": 149.8,
+"e": 149.96,
 "p": 0.985
 },
 {
-"w": "5",
-"s": 153.52,
-"e": 153.88,
-"p": 0.957
+"w": "20",
+"s": 149.96,
+"e": 150.34,
+"p": 0.959
 },
 {
-"w": ",356",
-"s": 153.88,
-"e": 155.68,
-"p": 0.979
+"w": "times",
+"s": 150.34,
+"e": 150.62,
+"p": 0.981
 },
 {
-"w": "rupees",
-"s": 155.68,
-"e": 156.0,
-"p": 0.982
+"w": "the",
+"s": 150.62,
+"e": 150.86,
+"p": 0.991
+},
+{
+"w": "amount",
+"s": 150.86,
+"e": 151.24,
+"p": 0.999
 },
 {
 "w": "in",
-"s": 156.0,
-"e": 156.4,
-"p": 0.995
+"s": 151.24,
+"e": 151.5,
+"p": 0.984
+},
+{
+"w": "March",
+"s": 151.5,
+"e": 151.8,
+"p": 0.987
+},
+{
+"w": "2015",
+"s": 151.8,
+"e": 152.5,
+"p": 0.965
+},
+{
+"w": "or",
+"s": 152.5,
+"e": 153.2,
+"p": 0.553
+},
+{
+"w": "about",
+"s": 153.2,
+"e": 153.48,
+"p": 0.954
+},
+{
+"w": "5",
+"s": 153.48,
+"e": 153.84,
+"p": 0.962
+},
+{
+"w": ",356",
+"s": 153.84,
+"e": 155.66,
+"p": 0.968
+},
+{
+"w": "rupees",
+"s": 155.66,
+"e": 155.98,
+"p": 0.983
+},
+{
+"w": "in",
+"s": 155.98,
+"e": 156.38,
+"p": 0.994
 },
 {
 "w": "each",
-"s": 156.4,
-"e": 156.68,
+"s": 156.38,
+"e": 156.64,
 "p": 0.997
 },
 {
 "w": "account",
-"s": 156.68,
-"e": 157.08,
+"s": 156.64,
+"e": 157.04,
 "p": 0.996
 },
 {
 "w": "on",
-"s": 157.08,
-"e": 157.38,
-"p": 0.922
+"s": 157.04,
+"e": 157.36,
+"p": 0.925
 },
 {
 "w": "average.",
-"s": 157.38,
-"e": 157.8,
+"s": 157.36,
+"e": 157.78,
 "p": 0.998
 },
 {
 "w": "About",
-"s": 158.52,
-"e": 159.24,
-"p": 0.983
+"s": 158.56,
+"e": 159.2,
+"p": 0.971
 },
 {
 "w": "56",
-"s": 159.24,
-"e": 159.78,
-"p": 0.995
+"s": 159.2,
+"e": 159.74,
+"p": 0.997
 },
 {
 "w": "%",
-"s": 159.78,
-"e": 160.16,
-"p": 0.885
+"s": 159.74,
+"e": 160.12,
+"p": 0.887
 },
 {
 "w": "of",
-"s": 160.16,
-"e": 160.48,
+"s": 160.12,
+"e": 160.44,
 "p": 0.996
 },
 {
 "w": "these",
-"s": 160.48,
-"e": 160.68,
-"p": 0.993
+"s": 160.44,
+"e": 160.64,
+"p": 0.989
 },
 {
 "w": "accounts",
-"s": 160.68,
+"s": 160.64,
 "e": 161.06,
 "p": 0.994
 },
 {
 "w": "belong",
 "s": 161.06,
-"e": 161.54,
-"p": 0.779
+"e": 161.52,
+"p": 0.659
 },
 {
 "w": "to",
-"s": 161.54,
-"e": 161.88,
+"s": 161.52,
+"e": 161.84,
 "p": 0.999
 },
 {
 "w": "women.",
-"s": 161.88,
-"e": 162.2,
-"p": 0.992
+"s": 161.84,
+"e": 162.16,
+"p": 0.994
 },
 {
 "w": "By",
-"s": 163.14,
-"e": 163.46,
-"p": 0.705
+"s": 163.1,
+"e": 163.44,
+"p": 0.841
 },
 {
 "w": "2017,",
-"s": 163.46,
-"e": 164.12,
-"p": 0.997
+"s": 163.44,
+"e": 164.08,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 164.62,
-"e": 164.68,
-"p": 0.969
+"s": 164.6,
+"e": 164.66,
+"p": 0.979
 },
 {
 "w": "World",
-"s": 164.68,
-"e": 164.9,
-"p": 0.945
+"s": 164.66,
+"e": 164.88,
+"p": 0.951
 },
 {
 "w": "Bank",
-"s": 164.9,
-"e": 165.18,
+"s": 164.88,
+"e": 165.14,
 "p": 0.996
 },
 {
 "w": "found",
-"s": 165.18,
-"e": 165.52,
-"p": 0.996
+"s": 165.14,
+"e": 165.5,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 165.52,
-"e": 165.72,
+"s": 165.5,
+"e": 165.7,
 "p": 0.935
 },
 {
 "w": "gap",
-"s": 165.72,
-"e": 166.04,
-"p": 0.994
+"s": 165.7,
+"e": 165.98,
+"p": 0.997
 },
 {
 "w": "between",
-"s": 166.04,
-"e": 166.4,
+"s": 165.98,
+"e": 166.36,
 "p": 0.998
 },
 {
 "w": "men",
-"s": 166.4,
-"e": 166.72,
-"p": 0.993
+"s": 166.36,
+"e": 166.68,
+"p": 0.994
 },
 {
 "w": "and",
-"s": 166.72,
-"e": 166.86,
+"s": 166.68,
+"e": 166.84,
 "p": 0.996
 },
 {
 "w": "women",
-"s": 166.86,
-"e": 167.18,
-"p": 0.998
+"s": 166.84,
+"e": 167.16,
+"p": 0.999
 },
 {
 "w": "had",
-"s": 167.18,
-"e": 167.46,
-"p": 0.967
+"s": 167.16,
+"e": 167.44,
+"p": 0.963
 },
 {
 "w": "shrunk",
-"s": 167.46,
-"e": 167.88,
+"s": 167.44,
+"e": 167.84,
 "p": 0.997
 },
 {
 "w": "to",
-"s": 167.88,
-"e": 168.04,
+"s": 167.84,
+"e": 168.02,
 "p": 0.998
 },
 {
 "w": "about",
-"s": 168.04,
-"e": 168.28,
-"p": 0.972
+"s": 168.02,
+"e": 168.26,
+"p": 0.971
 },
 {
 "w": "6",
-"s": 168.28,
-"e": 168.64,
-"p": 0.794
+"s": 168.26,
+"e": 168.6,
+"p": 0.753
 },
 {
 "w": "percentage",
-"s": 168.64,
-"e": 169.1,
-"p": 0.897
+"s": 168.6,
+"e": 169.08,
+"p": 0.932
 },
 {
 "w": "points.",
-"s": 169.1,
-"e": 169.66,
-"p": 0.997
+"s": 169.08,
+"e": 169.58,
+"p": 0.996
 },
 {
-"w": "The",
-"s": 170.2,
-"e": 170.84,
-"p": 0.616
+"w": "About",
+"s": 170.16,
+"e": 170.8,
+"p": 0.96
 },
 {
 "w": "41",
-"s": 170.84,
-"e": 171.36,
-"p": 0.846
+"s": 170.8,
+"e": 171.34,
+"p": 0.865
 },
 {
 "w": "crore",
-"s": 171.36,
-"e": 171.8,
-"p": 0.818
+"s": 171.34,
+"e": 171.84,
+"p": 0.919
 },
 {
 "w": "rupee",
-"s": 171.8,
-"e": 172.1,
-"p": 0.869
+"s": 171.84,
+"e": 172.12,
+"p": 0.887
 },
 {
 "w": "cards",
-"s": 172.1,
-"e": 172.44,
-"p": 0.979
-},
-{
-"w": "have",
-"s": 172.44,
-"e": 172.62,
-"p": 0.988
-},
-{
-"w": "been",
-"s": 172.62,
-"e": 172.78,
-"p": 0.998
-},
-{
-"w": "issued.",
-"s": 172.78,
-"e": 173.1,
-"p": 0.999
-},
-{
-"w": "The",
-"s": 173.42,
-"e": 174.06,
-"p": 0.987
-},
-{
-"w": "World",
-"s": 174.06,
-"e": 174.3,
-"p": 0.957
-},
-{
-"w": "Bank",
-"s": 174.3,
-"e": 174.58,
-"p": 0.991
-},
-{
-"w": "now",
-"s": 174.58,
-"e": 174.8,
-"p": 0.996
-},
-{
-"w": "finds",
-"s": 174.8,
-"e": 175.18,
-"p": 0.996
-},
-{
-"w": "that",
-"s": 175.18,
-"e": 175.38,
+"s": 172.12,
+"e": 172.5,
 "p": 0.992
 },
 {
-"w": "about",
-"s": 175.38,
-"e": 175.6,
+"w": "have",
+"s": 172.5,
+"e": 172.7,
 "p": 0.986
 },
 {
-"w": "89",
-"s": 175.6,
+"w": "been",
+"s": 172.7,
+"e": 172.88,
+"p": 0.999
+},
+{
+"w": "issued.",
+"s": 172.88,
+"e": 173.26,
+"p": 1.0
+},
+{
+"w": "The",
+"s": 174.0,
+"e": 174.6,
+"p": 0.993
+},
+{
+"w": "World",
+"s": 174.6,
+"e": 174.82,
+"p": 0.967
+},
+{
+"w": "Bank",
+"s": 174.82,
+"e": 175.1,
+"p": 0.992
+},
+{
+"w": "now",
+"s": 175.1,
+"e": 175.34,
+"p": 0.995
+},
+{
+"w": "finds",
+"s": 175.34,
+"e": 175.72,
+"p": 0.997
+},
+{
+"w": "that",
+"s": 175.72,
+"e": 175.92,
+"p": 0.993
+},
+{
+"w": "about",
+"s": 175.92,
 "e": 176.16,
-"p": 0.996
+"p": 0.988
+},
+{
+"w": "89",
+"s": 176.16,
+"e": 176.68,
+"p": 0.997
 },
 {
 "w": "%",
-"s": 176.16,
-"e": 176.54,
-"p": 0.942
+"s": 176.68,
+"e": 177.08,
+"p": 0.932
 },
 {
 "w": "of",
-"s": 176.54,
-"e": 176.88,
-"p": 0.996
+"s": 177.08,
+"e": 177.42,
+"p": 0.993
 },
 {
 "w": "adults",
-"s": 176.88,
-"e": 177.26,
-"p": 0.994
+"s": 177.42,
+"e": 177.8,
+"p": 0.996
 },
 {
 "w": "in",
-"s": 177.26,
-"e": 177.5,
-"p": 0.997
+"s": 177.8,
+"e": 178.02,
+"p": 0.996
 },
 {
 "w": "India",
-"s": 177.5,
-"e": 177.82,
-"p": 0.997
+"s": 178.02,
+"e": 178.38,
+"p": 0.998
 },
 {
 "w": "have",
-"s": 177.82,
-"e": 178.22,
-"p": 0.994
+"s": 178.38,
+"e": 178.76,
+"p": 0.992
 },
 {
 "w": "an",
-"s": 178.22,
-"e": 178.34,
+"s": 178.76,
+"e": 178.88,
 "p": 0.998
 },
 {
 "w": "account,",
-"s": 178.34,
-"e": 178.72,
+"s": 178.88,
+"e": 179.26,
 "p": 0.999
 },
 {
 "w": "according",
-"s": 178.9,
-"e": 179.32,
+"s": 179.46,
+"e": 179.86,
 "p": 0.999
 },
 {
 "w": "to",
-"s": 179.32,
-"e": 179.52,
+"s": 179.86,
+"e": 180.06,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 179.52,
-"e": 179.64,
-"p": 0.994
+"s": 180.06,
+"e": 180.18,
+"p": 0.993
 },
 {
 "w": "government",
-"s": 179.64,
-"e": 179.98,
-"p": 0.972
+"s": 180.18,
+"e": 180.52,
+"p": 0.962
 },
 {
 "w": "summary",
-"s": 179.98,
-"e": 180.46,
+"s": 180.52,
+"e": 181.0,
 "p": 0.998
 },
 {
 "w": "of",
-"s": 180.46,
-"e": 180.78,
+"s": 181.0,
+"e": 181.32,
 "p": 0.998
 },
 {
 "w": "its",
-"s": 180.78,
-"e": 180.96,
+"s": 181.32,
+"e": 181.5,
 "p": 0.995
 },
 {
 "w": "2025",
-"s": 180.96,
-"e": 181.52,
-"p": 0.989
+"s": 181.5,
+"e": 182.06,
+"p": 0.985
 },
 {
 "w": "survey.",
-"s": 181.52,
-"e": 182.26,
-"p": 0.992
+"s": 182.06,
+"e": 182.8,
+"p": 0.993
 },
 {
 "w": "The",
-"s": 182.66,
-"e": 183.3,
-"p": 0.991
+"s": 183.2,
+"e": 183.84,
+"p": 0.992
 },
 {
 "w": "biggest",
-"s": 183.3,
-"e": 183.56,
+"s": 183.84,
+"e": 184.1,
 "p": 0.999
 },
 {
 "w": "change",
-"s": 183.56,
-"e": 184.0,
+"s": 184.1,
+"e": 184.54,
 "p": 0.999
 },
 {
 "w": "came",
-"s": 184.0,
-"e": 184.28,
+"s": 184.54,
+"e": 184.82,
 "p": 0.997
 },
 {
 "w": "when",
-"s": 184.28,
-"e": 184.52,
+"s": 184.82,
+"e": 185.06,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 184.52,
-"e": 184.68,
-"p": 0.996
+"s": 185.06,
+"e": 185.22,
+"p": 0.995
 },
 {
 "w": "door",
-"s": 184.68,
-"e": 184.92,
-"p": 0.982
+"s": 185.22,
+"e": 185.46,
+"p": 0.986
 },
 {
 "w": "was",
-"s": 184.92,
-"e": 185.16,
+"s": 185.46,
+"e": 185.72,
 "p": 0.999
 },
 {
 "w": "connected",
-"s": 185.16,
-"e": 185.58,
+"s": 185.72,
+"e": 186.14,
 "p": 0.998
 },
 {
 "w": "to",
-"s": 185.58,
-"e": 185.86,
+"s": 186.14,
+"e": 186.4,
 "p": 0.999
 },
 {
 "w": "government",
-"s": 185.86,
-"e": 186.22,
-"p": 0.989
+"s": 186.4,
+"e": 186.76,
+"p": 0.99
 },
 {
 "w": "payments.",
-"s": 186.22,
-"e": 186.84,
-"p": 0.996
+"s": 186.76,
+"e": 187.36,
+"p": 0.997
 },
 {
 "w": "This",
-"s": 186.84,
-"e": 187.96,
-"p": 0.965
+"s": 187.82,
+"e": 188.5,
+"p": 0.992
 },
 {
 "w": "is",
-"s": 187.96,
-"e": 188.1,
-"p": 1.0
+"s": 188.5,
+"e": 188.64,
+"p": 0.998
 },
 {
 "w": "called",
-"s": 188.1,
-"e": 188.44,
-"p": 1.0
+"s": 188.64,
+"e": 188.96,
+"p": 0.999
 },
 {
 "w": "direct",
-"s": 188.44,
-"e": 188.82,
-"p": 0.872
+"s": 188.96,
+"e": 189.34,
+"p": 0.846
 },
 {
 "w": "benefit",
-"s": 188.82,
-"e": 189.24,
-"p": 0.995
+"s": 189.34,
+"e": 189.78,
+"p": 0.985
 },
 {
 "w": "transfer.",
-"s": 189.24,
-"e": 189.72,
-"p": 0.999
+"s": 189.78,
+"e": 190.28,
+"p": 0.99
 },
 {
-"w": "Money",
-"s": 190.1,
-"e": 190.78,
-"p": 0.996
+"w": "money",
+"s": 190.28,
+"e": 191.3,
+"p": 0.161
 },
 {
 "w": "for",
-"s": 190.78,
-"e": 190.98,
-"p": 1.0
+"s": 191.3,
+"e": 191.52,
+"p": 0.98
 },
 {
 "w": "pensions,",
-"s": 190.98,
-"e": 191.6,
-"p": 0.999
+"s": 191.52,
+"e": 192.14,
+"p": 0.988
 },
 {
 "w": "scholarships,",
-"s": 191.8,
-"e": 192.36,
-"p": 1.0
+"s": 192.34,
+"e": 192.86,
+"p": 0.998
 },
 {
-"w": "cooking",
-"s": 192.9,
-"e": 193.12,
-"p": 0.999
+"w": "cooking,",
+"s": 193.44,
+"e": 193.66,
+"p": 0.997
 },
 {
 "w": "gas",
-"s": 193.12,
-"e": 193.46,
-"p": 0.75
+"s": 193.84,
+"e": 194.02,
+"p": 0.998
 },
 {
 "w": "subsidy,",
-"s": 193.46,
-"e": 193.98,
-"p": 0.996
+"s": 194.02,
+"e": 194.5,
+"p": 0.828
 },
 {
 "w": "farmer",
-"s": 194.24,
-"e": 194.48,
-"p": 0.986
+"s": 194.8,
+"e": 195.04,
+"p": 0.976
 },
 {
 "w": "support",
-"s": 194.48,
-"e": 194.94,
-"p": 0.996
+"s": 195.04,
+"e": 195.48,
+"p": 0.986
 },
 {
 "w": "and",
-"s": 194.94,
-"e": 195.3,
-"p": 0.767
+"s": 195.48,
+"e": 195.82,
+"p": 0.611
 },
 {
 "w": "more",
-"s": 195.3,
-"e": 195.64,
-"p": 1.0
+"s": 195.82,
+"e": 196.18,
+"p": 0.998
 },
 {
-"w": "goes",
-"s": 195.64,
-"e": 195.96,
-"p": 0.81
+"w": "go",
+"s": 196.18,
+"e": 196.42,
+"p": 0.512
 },
 {
 "w": "straight",
-"s": 195.96,
-"e": 196.18,
+"s": 196.42,
+"e": 196.7,
 "p": 0.999
 },
 {
 "w": "into",
-"s": 196.18,
-"e": 196.44,
-"p": 1.0
+"s": 196.7,
+"e": 196.98,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 196.44,
-"e": 196.6,
-"p": 0.998
+"s": 196.98,
+"e": 197.14,
+"p": 0.992
 },
 {
 "w": "account.",
-"s": 196.6,
-"e": 196.92,
-"p": 1.0
+"s": 197.14,
+"e": 197.46,
+"p": 0.997
 },
 {
 "w": "In",
-"s": 197.3,
-"e": 198.02,
-"p": 0.999
+"s": 197.92,
+"e": 198.56,
+"p": 0.992
 },
 {
 "w": "2024",
-"s": 198.02,
-"e": 198.66,
-"p": 0.997
+"s": 198.56,
+"e": 199.18,
+"p": 0.991
 },
 {
 "w": "-25",
-"s": 198.66,
-"e": 199.38,
-"p": 0.922
+"s": 199.18,
+"e": 199.92,
+"p": 0.833
 },
 {
 "w": "alone,",
-"s": 199.38,
-"e": 199.88,
-"p": 0.999
+"s": 199.92,
+"e": 200.4,
+"p": 0.992
 },
 {
 "w": "the",
-"s": 200.28,
-"e": 200.52,
-"p": 1.0
+"s": 200.76,
+"e": 201.06,
+"p": 0.998
 },
 {
 "w": "government",
-"s": 200.52,
-"e": 200.82,
-"p": 0.999
+"s": 201.06,
+"e": 201.34,
+"p": 0.986
 },
 {
 "w": "says",
-"s": 200.82,
-"e": 201.2,
-"p": 0.999
+"s": 201.34,
+"e": 201.74,
+"p": 0.998
 },
 {
 "w": "about",
-"s": 201.2,
-"e": 201.5,
-"p": 0.999
+"s": 201.74,
+"e": 202.04,
+"p": 0.991
 },
 {
 "w": "6",
-"s": 201.5,
-"e": 201.84,
-"p": 0.949
+"s": 202.04,
+"e": 202.38,
+"p": 0.912
 },
 {
-"w": ",90",
-"s": 201.84,
-"e": 202.74,
-"p": 0.637
+"w": "lakh,",
+"s": 202.38,
+"e": 202.7,
+"p": 0.505
+},
+{
+"w": "90",
+"s": 203.02,
+"e": 203.42,
+"p": 0.993
 },
 {
 "w": ",000",
-"s": 202.74,
-"e": 203.34,
-"p": 0.893
+"s": 203.42,
+"e": 203.88,
+"p": 0.828
 },
 {
 "w": "crore",
-"s": 203.34,
-"e": 203.7,
-"p": 0.955
+"s": 203.88,
+"e": 204.22,
+"p": 0.966
 },
 {
 "w": "rupees",
-"s": 203.7,
-"e": 204.0,
-"p": 0.959
+"s": 204.22,
+"e": 204.52,
+"p": 0.986
 },
 {
 "w": "were",
-"s": 204.0,
-"e": 204.4,
-"p": 0.981
+"s": 204.52,
+"e": 204.94,
+"p": 0.96
 },
 {
 "w": "sent",
-"s": 204.4,
-"e": 204.7,
-"p": 1.0
+"s": 204.94,
+"e": 205.24,
+"p": 0.999
 },
 {
 "w": "through",
-"s": 204.7,
-"e": 204.98,
-"p": 1.0
+"s": 205.24,
+"e": 205.5,
+"p": 0.999
 },
 {
 "w": "direct",
-"s": 204.98,
-"e": 205.42,
-"p": 0.998
+"s": 205.5,
+"e": 205.96,
+"p": 0.963
 },
 {
 "w": "benefit",
-"s": 205.42,
-"e": 205.86,
-"p": 0.999
+"s": 205.96,
+"e": 206.4,
+"p": 0.994
 },
 {
 "w": "transfer",
-"s": 205.86,
-"e": 206.32,
-"p": 0.999
-},
-{
-"w": "schemes.",
-"s": 206.32,
-"e": 206.78,
-"p": 0.999
-},
-{
-"w": "Fewer",
-"s": 207.52,
-"e": 208.14,
-"p": 0.999
-},
-{
-"w": "hands",
-"s": 208.14,
-"e": 208.42,
-"p": 0.999
-},
-{
-"w": "in",
-"s": 208.42,
-"e": 208.58,
-"p": 0.998
-},
-{
-"w": "between",
-"s": 208.58,
-"e": 208.9,
-"p": 0.983
-},
-{
-"w": "means",
-"s": 208.9,
-"e": 209.52,
+"s": 206.4,
+"e": 206.86,
 "p": 0.997
 },
 {
+"w": "schemes.",
+"s": 206.86,
+"e": 207.34,
+"p": 0.998
+},
+{
+"w": "Fewer",
+"s": 208.02,
+"e": 208.66,
+"p": 0.998
+},
+{
+"w": "hands",
+"s": 208.66,
+"e": 208.94,
+"p": 0.993
+},
+{
+"w": "in",
+"s": 208.94,
+"e": 209.12,
+"p": 0.997
+},
+{
+"w": "between",
+"s": 209.12,
+"e": 209.44,
+"p": 0.975
+},
+{
+"w": "means",
+"s": 209.44,
+"e": 210.06,
+"p": 0.971
+},
+{
 "w": "less",
-"s": 209.52,
-"e": 209.84,
-"p": 1.0
+"s": 210.06,
+"e": 210.36,
+"p": 0.999
 },
 {
 "w": "money",
-"s": 209.84,
-"e": 210.2,
+"s": 210.36,
+"e": 210.74,
 "p": 1.0
 },
 {
 "w": "lost",
-"s": 210.2,
-"e": 210.56,
-"p": 1.0
+"s": 210.74,
+"e": 211.08,
+"p": 0.999
 },
 {
 "w": "on",
-"s": 210.56,
-"e": 210.76,
-"p": 1.0
+"s": 211.08,
+"e": 211.3,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 210.76,
-"e": 210.88,
+"s": 211.3,
+"e": 211.42,
 "p": 1.0
 },
 {
 "w": "way.",
-"s": 210.88,
-"e": 211.06,
+"s": 211.42,
+"e": 211.6,
 "p": 1.0
 },
 {
 "w": "The",
-"s": 211.4,
-"e": 212.12,
+"s": 212.02,
+"e": 212.66,
 "p": 0.999
 },
 {
 "w": "money",
-"s": 212.12,
-"e": 212.38,
-"p": 1.0
-},
-{
-"w": "arrives",
-"s": 212.38,
-"e": 212.8,
-"p": 1.0
-},
-{
-"w": "at",
-"s": 212.8,
-"e": 213.02,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 213.02,
-"e": 213.14,
-"p": 1.0
-},
-{
-"w": "family's",
-"s": 213.14,
-"e": 213.62,
-"p": 0.998
-},
-{
-"w": "own",
-"s": 213.62,
-"e": 213.88,
+"s": 212.66,
+"e": 212.92,
 "p": 0.999
 },
 {
-"w": "door",
-"s": 213.88,
-"e": 214.28,
+"w": "arrives",
+"s": 212.92,
+"e": 213.32,
+"p": 0.999
+},
+{
+"w": "at",
+"s": 213.32,
+"e": 213.54,
 "p": 1.0
 },
 {
+"w": "the",
+"s": 213.54,
+"e": 213.68,
+"p": 0.999
+},
+{
+"w": "family's",
+"s": 213.68,
+"e": 214.16,
+"p": 0.993
+},
+{
+"w": "own",
+"s": 214.16,
+"e": 214.4,
+"p": 0.996
+},
+{
+"w": "door",
+"s": 214.4,
+"e": 214.82,
+"p": 0.999
+},
+{
 "w": "in",
-"s": 214.28,
-"e": 214.72,
-"p": 0.962
+"s": 214.82,
+"e": 215.24,
+"p": 0.937
 },
 {
 "w": "the",
-"s": 214.72,
-"e": 214.84,
+"s": 215.24,
+"e": 215.38,
 "p": 1.0
 },
 {
 "w": "name",
-"s": 214.84,
-"e": 215.08,
-"p": 0.831
+"s": 215.38,
+"e": 215.6,
+"p": 1.0
 },
 {
 "w": "of",
-"s": 215.08,
-"e": 215.22,
-"p": 0.998
+"s": 215.6,
+"e": 215.76,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 215.22,
-"e": 215.36,
-"p": 0.997
+"s": 215.76,
+"e": 215.88,
+"p": 0.999
 },
 {
 "w": "person",
-"s": 215.36,
-"e": 215.68,
-"p": 0.999
+"s": 215.88,
+"e": 216.22,
+"p": 1.0
 },
 {
 "w": "it",
-"s": 215.68,
-"e": 215.94,
-"p": 0.997
+"s": 216.22,
+"e": 216.48,
+"p": 0.998
 },
 {
 "w": "was",
-"s": 215.94,
-"e": 216.12,
-"p": 0.999
-},
-{
-"w": "meant",
-"s": 216.12,
-"e": 216.36,
-"p": 0.999
-},
-{
-"w": "for.",
-"s": 216.36,
+"s": 216.48,
 "e": 216.66,
 "p": 1.0
 },
 {
+"w": "meant",
+"s": 216.66,
+"e": 216.9,
+"p": 0.999
+},
+{
+"w": "for.",
+"s": 216.9,
+"e": 217.2,
+"p": 1.0
+},
+{
 "w": "Third,",
-"s": 217.34,
-"e": 217.86,
-"p": 0.93
+"s": 217.2,
+"e": 218.38,
+"p": 0.878
 },
 {
 "w": "what",
-"s": 218.14,
-"e": 218.32,
-"p": 0.988
+"s": 218.66,
+"e": 218.86,
+"p": 0.987
 },
 {
 "w": "is",
-"s": 218.32,
-"e": 218.46,
-"p": 0.999
+"s": 218.86,
+"e": 219.0,
+"p": 1.0
 },
 {
 "w": "still",
-"s": 218.46,
-"e": 218.66,
-"p": 0.999
+"s": 219.0,
+"e": 219.22,
+"p": 1.0
 },
 {
 "w": "missing?",
-"s": 218.66,
-"e": 219.04,
+"s": 219.22,
+"e": 219.58,
 "p": 1.0
 },
 {
 "w": "A",
-"s": 219.72,
-"e": 220.36,
-"p": 0.993
-},
-{
-"w": "door",
-"s": 220.36,
-"e": 220.64,
-"p": 0.988
-},
-{
-"w": "that",
-"s": 220.64,
-"e": 220.86,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 220.86,
-"e": 221.06,
+"s": 220.22,
+"e": 220.9,
 "p": 0.997
 },
 {
-"w": "never",
-"s": 221.06,
+"w": "door",
+"s": 220.9,
+"e": 221.18,
+"p": 0.987
+},
+{
+"w": "that",
+"s": 221.18,
 "e": 221.4,
-"p": 0.999
+"p": 1.0
+},
+{
+"w": "is",
+"s": 221.4,
+"e": 221.6,
+"p": 1.0
+},
+{
+"w": "never",
+"s": 221.6,
+"e": 221.94,
+"p": 1.0
 },
 {
 "w": "used",
-"s": 221.4,
-"e": 221.86,
-"p": 0.999
+"s": 221.94,
+"e": 222.42,
+"p": 1.0
 },
 {
 "w": "does",
-"s": 221.86,
-"e": 222.26,
-"p": 0.87
+"s": 222.42,
+"e": 222.82,
+"p": 0.97
 },
 {
 "w": "not",
-"s": 222.26,
-"e": 222.52,
-"p": 0.999
+"s": 222.82,
+"e": 223.08,
+"p": 1.0
 },
 {
 "w": "help",
-"s": 222.52,
-"e": 222.82,
-"p": 0.999
+"s": 223.08,
+"e": 223.38,
+"p": 1.0
 },
 {
 "w": "much.",
-"s": 222.82,
-"e": 223.24,
-"p": 0.999
+"s": 223.38,
+"e": 223.76,
+"p": 1.0
 },
 {
 "w": "In",
-"s": 223.7,
-"e": 224.34,
-"p": 0.994
+"s": 224.34,
+"e": 224.86,
+"p": 0.996
 },
 {
 "w": "August",
-"s": 224.34,
-"e": 224.64,
-"p": 0.967
+"s": 224.86,
+"e": 225.18,
+"p": 0.992
 },
 {
 "w": "2026,",
-"s": 224.64,
-"e": 225.52,
-"p": 0.978
+"s": 225.18,
+"e": 226.06,
+"p": 0.99
 },
 {
 "w": "the",
-"s": 225.84,
-"e": 225.94,
+"s": 226.4,
+"e": 226.48,
 "p": 0.999
 },
 {
 "w": "government",
-"s": 225.94,
-"e": 226.26,
-"p": 0.952
+"s": 226.48,
+"e": 226.8,
+"p": 0.989
 },
 {
 "w": "told",
-"s": 226.26,
-"e": 226.62,
-"p": 0.999
+"s": 226.8,
+"e": 227.16,
+"p": 1.0
 },
 {
 "w": "parliament",
-"s": 226.62,
-"e": 227.04,
-"p": 0.651
+"s": 227.16,
+"e": 227.58,
+"p": 0.68
 },
 {
 "w": "that",
-"s": 227.04,
-"e": 227.34,
-"p": 0.997
+"s": 227.58,
+"e": 227.9,
+"p": 0.999
 },
 {
 "w": "about",
-"s": 227.34,
-"e": 227.64,
-"p": 0.993
-},
-{
-"w": "15",
-"s": 227.64,
-"e": 228.12,
-"p": 0.985
-},
-{
-"w": "crore",
-"s": 228.12,
-"e": 228.66,
-"p": 0.961
-},
-{
-"w": "Joondun",
-"s": 228.66,
-"e": 229.02,
-"p": 0.753
-},
-{
-"w": "accounts",
-"s": 229.02,
-"e": 229.38,
-"p": 0.979
-},
-{
-"w": "were",
-"s": 229.38,
-"e": 229.6,
-"p": 0.998
-},
-{
-"w": "inactive.",
-"s": 229.6,
-"e": 230.2,
+"s": 227.9,
+"e": 228.18,
 "p": 0.996
 },
 {
-"w": "That",
-"s": 230.78,
-"e": 231.32,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 231.32,
-"e": 231.46,
-"p": 0.993
-},
-{
-"w": "roughly",
-"s": 231.46,
-"e": 231.84,
+"w": "15",
+"s": 228.18,
+"e": 228.66,
 "p": 0.994
 },
 {
+"w": "crore",
+"s": 228.66,
+"e": 229.2,
+"p": 0.973
+},
+{
+"w": "Joondun",
+"s": 229.2,
+"e": 229.54,
+"p": 0.786
+},
+{
+"w": "accounts",
+"s": 229.54,
+"e": 229.9,
+"p": 0.989
+},
+{
+"w": "were",
+"s": 229.9,
+"e": 230.14,
+"p": 0.999
+},
+{
+"w": "inactive.",
+"s": 230.14,
+"e": 230.72,
+"p": 0.999
+},
+{
+"w": "That",
+"s": 231.32,
+"e": 231.86,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 231.86,
+"e": 232.0,
+"p": 0.997
+},
+{
+"w": "roughly",
+"s": 232.0,
+"e": 232.38,
+"p": 0.999
+},
+{
 "w": "one",
-"s": 231.84,
-"e": 232.14,
-"p": 0.777
+"s": 232.38,
+"e": 232.7,
+"p": 0.701
 },
 {
 "w": "in",
-"s": 232.14,
-"e": 232.38,
+"s": 232.7,
+"e": 232.92,
 "p": 1.0
 },
 {
 "w": "four.",
-"s": 232.38,
-"e": 232.72,
-"p": 0.991
+"s": 232.92,
+"e": 233.26,
+"p": 0.998
 },
 {
 "w": "The",
-"s": 233.24,
-"e": 233.84,
-"p": 0.998
+"s": 233.82,
+"e": 234.38,
+"p": 0.999
 },
 {
 "w": "World",
-"s": 233.84,
-"e": 234.06,
-"p": 0.97
+"s": 234.38,
+"e": 234.62,
+"p": 0.98
 },
 {
 "w": "Bank",
-"s": 234.06,
-"e": 234.36,
-"p": 0.998
+"s": 234.62,
+"e": 234.9,
+"p": 1.0
 },
 {
 "w": "also",
-"s": 234.36,
-"e": 234.72,
-"p": 0.999
+"s": 234.9,
+"e": 235.26,
+"p": 1.0
 },
 {
 "w": "finds",
-"s": 234.72,
-"e": 235.16,
-"p": 0.998
+"s": 235.26,
+"e": 235.7,
+"p": 0.999
 },
 {
 "w": "that",
-"s": 235.16,
-"e": 235.38,
-"p": 0.999
+"s": 235.7,
+"e": 235.92,
+"p": 1.0
 },
 {
 "w": "about",
-"s": 235.38,
-"e": 235.64,
-"p": 0.99
-},
-{
-"w": "16",
-"s": 235.64,
-"e": 236.18,
-"p": 0.992
-},
-{
-"w": "%",
-"s": 236.18,
-"e": 236.6,
-"p": 0.927
-},
-{
-"w": "of",
-"s": 236.6,
-"e": 236.92,
-"p": 0.999
-},
-{
-"w": "Indians",
-"s": 236.92,
-"e": 237.34,
+"s": 235.92,
+"e": 236.2,
 "p": 0.997
 },
 {
-"w": "who",
-"s": 237.34,
-"e": 237.62,
+"w": "16",
+"s": 236.2,
+"e": 236.76,
 "p": 0.998
+},
+{
+"w": "%",
+"s": 236.76,
+"e": 237.14,
+"p": 0.968
+},
+{
+"w": "of",
+"s": 237.14,
+"e": 237.46,
+"p": 1.0
+},
+{
+"w": "Indians",
+"s": 237.46,
+"e": 237.86,
+"p": 0.998
+},
+{
+"w": "who",
+"s": 237.86,
+"e": 238.16,
+"p": 1.0
 },
 {
 "w": "own",
-"s": 237.62,
-"e": 237.9,
-"p": 0.998
-},
-{
-"w": "an",
-"s": 237.9,
-"e": 238.04,
-"p": 0.999
-},
-{
-"w": "account",
-"s": 238.04,
+"s": 238.16,
 "e": 238.44,
 "p": 0.999
 },
 {
-"w": "do",
+"w": "an",
 "s": 238.44,
-"e": 239.0,
-"p": 0.879
+"e": 238.58,
+"p": 1.0
+},
+{
+"w": "account",
+"s": 238.58,
+"e": 238.98,
+"p": 1.0
+},
+{
+"w": "do",
+"s": 238.98,
+"e": 239.54,
+"p": 0.962
 },
 {
 "w": "not",
-"s": 239.0,
-"e": 239.22,
+"s": 239.54,
+"e": 239.78,
 "p": 1.0
 },
 {
 "w": "have",
-"s": 239.22,
-"e": 239.48,
+"s": 239.78,
+"e": 240.02,
 "p": 1.0
 },
 {
 "w": "an",
-"s": 239.48,
-"e": 239.6,
-"p": 0.999
+"s": 240.02,
+"e": 240.14,
+"p": 1.0
 },
 {
 "w": "active",
-"s": 239.6,
-"e": 239.96,
-"p": 0.997
-},
-{
-"w": "account,",
-"s": 239.96,
-"e": 240.4,
+"s": 240.14,
+"e": 240.5,
 "p": 0.999
 },
 {
+"w": "account,",
+"s": 240.5,
+"e": 240.96,
+"p": 1.0
+},
+{
 "w": "compared",
-"s": 240.56,
-"e": 241.12,
+"s": 241.16,
+"e": 241.66,
 "p": 1.0
 },
 {
 "w": "with",
-"s": 241.12,
-"e": 241.34,
-"p": 0.999
+"s": 241.66,
+"e": 241.88,
+"p": 1.0
 },
 {
 "w": "about",
-"s": 241.34,
-"e": 241.58,
+"s": 241.88,
+"e": 242.12,
 "p": 0.999
 },
 {
 "w": "4",
-"s": 241.58,
-"e": 241.98,
-"p": 0.976
-},
-{
-"w": "%",
-"s": 241.98,
-"e": 242.32,
+"s": 242.12,
+"e": 242.52,
 "p": 0.995
 },
 {
-"w": "in",
-"s": 242.32,
-"e": 242.66,
-"p": 0.998
-},
-{
-"w": "other",
-"s": 242.66,
-"e": 243.0,
+"w": "%",
+"s": 242.52,
+"e": 242.86,
 "p": 0.999
 },
 {
-"w": "low",
-"s": 243.0,
-"e": 243.34,
-"p": 0.871
+"w": "in",
+"s": 242.86,
+"e": 243.22,
+"p": 1.0
 },
 {
-"w": "-",
-"s": 243.34,
+"w": "other",
+"s": 243.22,
 "e": 243.54,
-"p": 0.359
+"p": 1.0
+},
+{
+"w": "low",
+"s": 243.54,
+"e": 243.9,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 243.54,
-"e": 243.62,
-"p": 0.974
+"s": 243.9,
+"e": 244.14,
+"p": 0.556
 },
 {
 "w": "middle",
-"s": 243.62,
-"e": 243.92,
-"p": 0.994
+"s": 244.14,
+"e": 244.44,
+"p": 0.999
 },
 {
-"w": "-income",
-"s": 243.92,
-"e": 244.26,
-"p": 0.983
+"w": "income",
+"s": 244.44,
+"e": 244.78,
+"p": 0.863
 },
 {
 "w": "countries.",
-"s": 244.26,
-"e": 244.78,
-"p": 0.998
+"s": 244.78,
+"e": 245.28,
+"p": 1.0
 },
 {
 "w": "Some",
-"s": 245.22,
-"e": 245.9,
-"p": 0.994
+"s": 246.08,
+"e": 246.42,
+"p": 0.919
 },
 {
 "w": "people",
-"s": 245.9,
-"e": 246.18,
+"s": 246.42,
+"e": 246.72,
 "p": 0.996
 },
 {
 "w": "have",
-"s": 246.18,
-"e": 246.4,
+"s": 246.72,
+"e": 246.94,
 "p": 0.997
 },
 {
 "w": "an",
-"s": 246.4,
-"e": 246.52,
+"s": 246.94,
+"e": 247.06,
 "p": 0.999
 },
 {
 "w": "account",
-"s": 246.52,
-"e": 246.9,
+"s": 247.06,
+"e": 247.44,
 "p": 0.998
 },
 {
 "w": "but",
-"s": 246.9,
-"e": 247.26,
-"p": 0.712
+"s": 247.44,
+"e": 247.82,
+"p": 0.718
 },
 {
 "w": "still",
-"s": 247.26,
-"e": 247.52,
-"p": 0.995
+"s": 247.82,
+"e": 248.06,
+"p": 0.996
 },
 {
 "w": "prefer",
-"s": 247.52,
-"e": 247.86,
+"s": 248.06,
+"e": 248.42,
 "p": 0.999
 },
 {
 "w": "cash,",
-"s": 247.86,
-"e": 248.44,
+"s": 248.42,
+"e": 248.98,
 "p": 0.998
 },
 {
 "w": "trust",
-"s": 248.68,
-"e": 249.1,
+"s": 249.2,
+"e": 249.64,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 249.1,
-"e": 249.32,
+"s": 249.64,
+"e": 249.88,
 "p": 0.992
 },
 {
 "w": "local",
-"s": 249.32,
-"e": 249.6,
-"p": 0.996
-},
-{
-"w": "lender",
-"s": 249.6,
-"e": 249.94,
+"s": 249.88,
+"e": 250.14,
 "p": 0.999
 },
 {
-"w": "more",
-"s": 249.94,
-"e": 250.34,
+"w": "lender",
+"s": 250.14,
+"e": 250.48,
+"p": 0.999
+},
+{
+"w": "more,",
+"s": 250.48,
+"e": 250.88,
 "p": 0.996
 },
 {
 "w": "or",
-"s": 250.34,
-"e": 250.74,
-"p": 0.415
+"s": 251.06,
+"e": 251.3,
+"p": 0.995
 },
 {
 "w": "live",
-"s": 250.74,
-"e": 251.08,
-"p": 0.994
+"s": 251.3,
+"e": 251.6,
+"p": 0.996
 },
 {
 "w": "far",
-"s": 251.08,
-"e": 251.38,
-"p": 0.997
+"s": 251.6,
+"e": 251.92,
+"p": 0.998
 },
 {
 "w": "from",
-"s": 251.38,
-"e": 251.64,
+"s": 251.92,
+"e": 252.16,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 251.64,
-"e": 251.76,
+"s": 252.16,
+"e": 252.3,
 "p": 0.989
 },
 {
 "w": "working",
-"s": 251.76,
-"e": 252.08,
+"s": 252.3,
+"e": 252.62,
 "p": 0.995
 },
 {
 "w": "bank",
-"s": 252.08,
-"e": 252.4,
-"p": 0.995
+"s": 252.62,
+"e": 252.94,
+"p": 0.997
 },
 {
 "w": "agent.",
-"s": 252.4,
-"e": 252.86,
-"p": 0.985
+"s": 252.94,
+"e": 253.38,
+"p": 0.987
 },
 {
 "w": "Others",
-"s": 253.3,
-"e": 253.98,
-"p": 0.995
+"s": 253.88,
+"e": 254.52,
+"p": 0.994
 },
 {
 "w": "receive",
-"s": 253.98,
-"e": 254.4,
+"s": 254.52,
+"e": 254.94,
 "p": 0.996
 },
 {
 "w": "government",
-"s": 254.4,
-"e": 254.78,
-"p": 0.99
+"s": 254.94,
+"e": 255.32,
+"p": 0.991
 },
 {
 "w": "money",
-"s": 254.78,
-"e": 255.24,
+"s": 255.32,
+"e": 255.76,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 255.24,
-"e": 255.64,
-"p": 0.986
+"s": 255.76,
+"e": 256.18,
+"p": 0.984
 },
 {
 "w": "withdraw",
-"s": 255.64,
-"e": 256.04,
-"p": 0.997
+"s": 256.18,
+"e": 256.56,
+"p": 0.998
 },
 {
 "w": "all",
-"s": 256.04,
-"e": 256.4,
-"p": 0.982
+"s": 256.56,
+"e": 256.92,
+"p": 0.984
 },
 {
 "w": "of",
-"s": 256.4,
-"e": 256.56,
-"p": 0.991
+"s": 256.92,
+"e": 257.1,
+"p": 0.995
 },
 {
 "w": "it",
-"s": 256.56,
-"e": 256.7,
+"s": 257.1,
+"e": 257.24,
 "p": 0.998
 },
 {
 "w": "at",
-"s": 256.7,
-"e": 256.9,
-"p": 0.995
+"s": 257.24,
+"e": 257.44,
+"p": 0.996
 },
 {
 "w": "once,",
-"s": 256.9,
-"e": 257.36,
+"s": 257.44,
+"e": 257.9,
 "p": 0.999
 },
 {
 "w": "so",
-"s": 257.38,
-"e": 257.8,
+"s": 257.92,
+"e": 258.34,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 257.8,
-"e": 257.98,
-"p": 0.993
+"s": 258.34,
+"e": 258.5,
+"p": 0.992
 },
 {
 "w": "account",
-"s": 257.98,
-"e": 258.34,
-"p": 0.997
+"s": 258.5,
+"e": 258.88,
+"p": 0.998
 },
 {
 "w": "never",
-"s": 258.34,
-"e": 258.76,
+"s": 258.88,
+"e": 259.28,
 "p": 0.998
 },
 {
 "w": "becomes",
-"s": 258.76,
-"e": 259.2,
-"p": 0.996
+"s": 259.28,
+"e": 259.74,
+"p": 0.995
 },
 {
 "w": "a",
-"s": 259.2,
-"e": 259.36,
+"s": 259.74,
+"e": 259.9,
 "p": 0.996
 },
 {
 "w": "place",
-"s": 259.36,
-"e": 259.62,
+"s": 259.9,
+"e": 260.14,
 "p": 0.999
 },
 {
 "w": "to",
-"s": 259.62,
-"e": 259.8,
-"p": 0.999
+"s": 260.14,
+"e": 260.34,
+"p": 1.0
 },
 {
 "w": "save.",
-"s": 259.8,
-"e": 260.16,
+"s": 260.34,
+"e": 260.68,
 "p": 0.999
 },
 {
 "w": "Small",
-"s": 260.88,
-"e": 261.5,
-"p": 0.991
+"s": 261.4,
+"e": 262.02,
+"p": 0.98
 },
 {
 "w": "savings",
-"s": 261.5,
-"e": 261.94,
-"p": 0.972
+"s": 262.02,
+"e": 262.48,
+"p": 0.97
 },
 {
 "w": "plans,",
-"s": 261.94,
-"e": 262.38,
+"s": 262.48,
+"e": 262.92,
 "p": 0.995
 },
 {
 "w": "low",
-"s": 262.74,
-"e": 263.0,
+"s": 263.28,
+"e": 263.56,
 "p": 0.998
 },
 {
 "w": "-cost",
-"s": 263.0,
-"e": 263.34,
-"p": 0.966
+"s": 263.56,
+"e": 263.88,
+"p": 0.899
 },
 {
 "w": "insurance",
-"s": 263.34,
-"e": 263.86,
-"p": 0.993
+"s": 263.88,
+"e": 264.4,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 263.86,
-"e": 264.24,
-"p": 0.925
+"s": 264.4,
+"e": 264.78,
+"p": 0.661
 },
 {
 "w": "pension",
-"s": 264.24,
-"e": 264.66,
-"p": 0.992
+"s": 264.78,
+"e": 265.2,
+"p": 0.993
 },
 {
 "w": "schemes",
-"s": 264.66,
-"e": 265.16,
+"s": 265.2,
+"e": 265.66,
 "p": 0.998
 },
 {
 "w": "can",
-"s": 265.16,
-"e": 265.42,
-"p": 0.992
+"s": 265.66,
+"e": 265.96,
+"p": 0.991
 },
 {
 "w": "all",
-"s": 265.42,
-"e": 265.7,
-"p": 0.986
+"s": 265.96,
+"e": 266.24,
+"p": 0.987
 },
 {
 "w": "be",
-"s": 265.7,
-"e": 265.92,
+"s": 266.24,
+"e": 266.46,
 "p": 0.999
 },
 {
 "w": "offered",
-"s": 265.92,
-"e": 266.3,
+"s": 266.46,
+"e": 266.84,
 "p": 0.999
 },
 {
 "w": "through",
-"s": 266.3,
-"e": 266.56,
+"s": 266.84,
+"e": 267.1,
 "p": 0.996
 },
 {
 "w": "the",
-"s": 266.56,
-"e": 266.74,
-"p": 0.998
+"s": 267.1,
+"e": 267.28,
+"p": 0.999
 },
 {
 "w": "same",
-"s": 266.74,
-"e": 266.98,
-"p": 0.996
+"s": 267.28,
+"e": 267.54,
+"p": 0.994
 },
 {
 "w": "door.",
-"s": 266.98,
-"e": 267.32,
+"s": 267.54,
+"e": 267.84,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 268.06,
-"e": 268.38,
-"p": 0.753
+"s": 268.28,
+"e": 268.92,
+"p": 0.985
 },
 {
 "w": "next",
-"s": 268.38,
-"e": 268.6,
-"p": 0.997
+"s": 268.92,
+"e": 269.14,
+"p": 0.998
 },
 {
 "w": "step",
-"s": 268.6,
-"e": 268.92,
-"p": 0.999
+"s": 269.14,
+"e": 269.46,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 268.92,
-"e": 269.16,
-"p": 0.994
+"s": 269.46,
+"e": 269.7,
+"p": 0.995
 },
 {
 "w": "not",
-"s": 269.16,
-"e": 269.36,
+"s": 269.7,
+"e": 269.88,
 "p": 0.993
 },
 {
 "w": "only",
-"s": 269.36,
-"e": 269.64,
-"p": 0.997
+"s": 269.88,
+"e": 270.18,
+"p": 0.996
 },
 {
 "w": "opening",
-"s": 269.64,
-"e": 270.04,
-"p": 0.997
+"s": 270.18,
+"e": 270.58,
+"p": 0.992
 },
 {
 "w": "doors",
-"s": 270.04,
-"e": 270.46,
-"p": 0.998
+"s": 270.58,
+"e": 270.98,
+"p": 0.996
 },
 {
 "w": "but",
-"s": 270.46,
-"e": 270.72,
-"p": 0.646
+"s": 270.98,
+"e": 271.26,
+"p": 0.929
 },
 {
 "w": "making",
-"s": 270.72,
-"e": 271.04,
-"p": 0.997
+"s": 271.26,
+"e": 271.58,
+"p": 0.988
 },
 {
 "w": "people",
-"s": 271.04,
-"e": 271.44,
-"p": 0.999
+"s": 271.58,
+"e": 271.96,
+"p": 0.998
 },
 {
 "w": "want",
-"s": 271.44,
-"e": 271.72,
-"p": 0.999
+"s": 271.96,
+"e": 272.26,
+"p": 0.995
 },
 {
 "w": "to",
-"s": 271.72,
-"e": 271.86,
-"p": 0.999
+"s": 272.26,
+"e": 272.4,
+"p": 0.998
 },
 {
 "w": "use",
-"s": 271.86,
-"e": 272.18,
-"p": 0.999
+"s": 272.4,
+"e": 272.72,
+"p": 0.998
 },
 {
 "w": "them",
-"s": 272.18,
-"e": 272.38,
-"p": 0.998
-},
-{
-"w": "for",
-"s": 272.38,
-"e": 272.7,
-"p": 0.993
-},
-{
-"w": "saving,",
-"s": 272.7,
-"e": 273.1,
-"p": 0.917
-},
-{
-"w": "insurance,",
-"s": 273.36,
-"e": 273.82,
-"p": 0.998
-},
-{
-"w": "small",
-"s": 274.06,
-"e": 274.32,
-"p": 0.999
-},
-{
-"w": "loans",
-"s": 274.32,
-"e": 274.68,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 274.68,
-"e": 274.88,
-"p": 0.867
-},
-{
-"w": "pensions.",
-"s": 274.88,
-"e": 275.46,
-"p": 0.999
-},
-{
-"w": "Let",
-"s": 275.9,
-"e": 276.52,
+"s": 272.72,
+"e": 272.94,
 "p": 0.996
 },
 {
-"w": "us",
-"s": 276.52,
-"e": 276.66,
-"p": 0.931
-},
-{
-"w": "put",
-"s": 276.66,
-"e": 276.84,
-"p": 0.999
-},
-{
-"w": "it",
-"s": 276.84,
-"e": 276.96,
-"p": 0.998
-},
-{
-"w": "together.",
-"s": 276.96,
-"e": 277.32,
-"p": 0.999
-},
-{
-"w": "In",
-"s": 277.92,
-"e": 278.56,
-"p": 0.987
-},
-{
-"w": "2014,",
-"s": 278.56,
-"e": 279.26,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 279.76,
-"e": 279.92,
-"p": 0.998
-},
-{
-"w": "half",
-"s": 279.92,
-"e": 280.26,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 280.26,
-"e": 280.5,
-"p": 0.998
-},
-{
-"w": "Indian",
-"s": 280.5,
-"e": 280.88,
-"p": 0.998
-},
-{
-"w": "adults",
-"s": 280.88,
-"e": 281.42,
-"p": 0.996
-},
-{
-"w": "had",
-"s": 281.42,
-"e": 281.78,
-"p": 0.999
-},
-{
-"w": "no",
-"s": 281.78,
-"e": 282.1,
-"p": 0.998
-},
-{
-"w": "bank",
-"s": 282.1,
-"e": 282.44,
-"p": 0.998
-},
-{
-"w": "account.",
-"s": 282.44,
-"e": 282.82,
-"p": 0.998
-},
-{
-"w": "John",
-"s": 283.5,
-"e": 284.02,
-"p": 0.607
-},
-{
-"w": "Doon",
-"s": 284.02,
-"e": 284.26,
-"p": 0.944
-},
-{
-"w": "opened",
-"s": 284.26,
-"e": 284.64,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 284.64,
-"e": 284.86,
-"p": 0.994
-},
-{
-"w": "59",
-"s": 284.86,
-"e": 285.42,
-"p": 0.987
-},
-{
-"w": "crore",
-"s": 285.42,
-"e": 285.86,
-"p": 0.967
-},
-{
-"w": "accounts",
-"s": 285.86,
-"e": 286.24,
-"p": 0.998
-},
-{
-"w": "with",
-"s": 286.24,
-"e": 286.56,
-"p": 0.967
-},
-{
-"w": "no",
-"s": 286.56,
-"e": 286.84,
-"p": 1.0
-},
-{
-"w": "minimum",
-"s": 286.84,
-"e": 287.24,
-"p": 0.999
-},
-{
-"w": "balance,",
-"s": 287.24,
-"e": 287.82,
-"p": 0.999
-},
-{
-"w": "more",
-"s": 288.02,
-"e": 288.28,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 288.28,
-"e": 288.42,
-"p": 1.0
-},
-{
-"w": "half",
-"s": 288.42,
-"e": 288.72,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 288.72,
-"e": 288.92,
-"p": 1.0
-},
-{
-"w": "them",
-"s": 288.92,
-"e": 289.12,
-"p": 1.0
-},
-{
 "w": "for",
-"s": 289.12,
-"e": 289.38,
-"p": 0.998
-},
-{
-"w": "women.",
-"s": 289.38,
-"e": 289.68,
-"p": 0.999
-},
-{
-"w": "Together,",
-"s": 290.7,
-"e": 291.1,
-"p": 0.999
-},
-{
-"w": "they",
-"s": 291.3,
-"e": 291.4,
-"p": 1.0
-},
-{
-"w": "now",
-"s": 291.4,
-"e": 291.62,
-"p": 1.0
-},
-{
-"w": "hold",
-"s": 291.62,
-"e": 291.96,
-"p": 0.999
-},
-{
-"w": "more",
-"s": 291.96,
-"e": 292.16,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 292.16,
-"e": 292.36,
-"p": 1.0
-},
-{
-"w": "3",
-"s": 292.36,
-"e": 292.68,
-"p": 0.941
-},
-{
-"w": "lakh",
-"s": 292.68,
-"e": 292.92,
-"p": 0.985
-},
-{
-"w": "crore",
-"s": 292.92,
-"e": 293.34,
-"p": 0.998
-},
-{
-"w": "rupees.",
-"s": 293.34,
-"e": 293.62,
-"p": 0.975
-},
-{
-"w": "Government",
-"s": 294.44,
-"e": 295.04,
-"p": 0.648
-},
-{
-"w": "money",
-"s": 295.04,
-"e": 295.38,
-"p": 0.959
-},
-{
-"w": "now",
-"s": 295.38,
-"e": 295.68,
-"p": 0.99
-},
-{
-"w": "flows",
-"s": 295.68,
-"e": 296.12,
-"p": 0.994
-},
-{
-"w": "straight",
-"s": 296.12,
-"e": 296.46,
-"p": 0.986
-},
-{
-"w": "into",
-"s": 296.46,
-"e": 296.82,
-"p": 0.992
-},
-{
-"w": "these",
-"s": 296.82,
-"e": 297.08,
+"s": 272.94,
+"e": 273.24,
 "p": 0.976
 },
 {
-"w": "accounts.",
-"s": 297.08,
-"e": 297.5,
+"w": "saving,",
+"s": 273.24,
+"e": 273.64,
+"p": 0.901
+},
+{
+"w": "insurance,",
+"s": 273.9,
+"e": 274.34,
 "p": 0.992
 },
 {
-"w": "But",
-"s": 298.08,
-"e": 298.68,
-"p": 0.984
+"w": "small",
+"s": 274.6,
+"e": 274.86,
+"p": 0.994
 },
 {
-"w": "about",
-"s": 298.68,
-"e": 298.94,
-"p": 0.958
+"w": "loans",
+"s": 274.86,
+"e": 275.22,
+"p": 0.997
 },
 {
-"w": "1",
-"s": 298.94,
-"e": 299.2,
-"p": 0.743
+"w": "and",
+"s": 275.22,
+"e": 275.42,
+"p": 0.873
 },
 {
-"w": "in",
-"s": 299.2,
-"e": 299.38,
-"p": 0.973
+"w": "pensions.",
+"s": 275.42,
+"e": 276.0,
+"p": 0.997
 },
 {
-"w": "4",
-"s": 299.38,
-"e": 299.7,
-"p": 0.978
+"w": "Let",
+"s": 276.42,
+"e": 277.06,
+"p": 0.977
 },
 {
-"w": "Joondoon",
-"s": 299.7,
-"e": 300.12,
-"p": 0.7
+"w": "us",
+"s": 277.06,
+"e": 277.2,
+"p": 0.853
 },
 {
-"w": "accounts",
-"s": 300.12,
-"e": 300.58,
-"p": 0.933
+"w": "put",
+"s": 277.2,
+"e": 277.36,
+"p": 0.998
 },
 {
-"w": "is",
-"s": 300.58,
-"e": 300.78,
+"w": "it",
+"s": 277.36,
+"e": 277.5,
 "p": 0.99
 },
 {
+"w": "together.",
+"s": 277.5,
+"e": 277.86,
+"p": 0.998
+},
+{
+"w": "In",
+"s": 278.62,
+"e": 279.1,
+"p": 0.978
+},
+{
+"w": "2014,",
+"s": 279.1,
+"e": 279.76,
+"p": 0.997
+},
+{
+"w": "about",
+"s": 280.3,
+"e": 280.46,
+"p": 0.99
+},
+{
+"w": "half",
+"s": 280.46,
+"e": 280.8,
+"p": 0.992
+},
+{
+"w": "of",
+"s": 280.8,
+"e": 281.04,
+"p": 0.993
+},
+{
+"w": "Indian",
+"s": 281.04,
+"e": 281.42,
+"p": 0.988
+},
+{
+"w": "adults",
+"s": 281.42,
+"e": 281.96,
+"p": 0.983
+},
+{
+"w": "had",
+"s": 281.96,
+"e": 282.3,
+"p": 0.993
+},
+{
+"w": "no",
+"s": 282.3,
+"e": 282.64,
+"p": 0.987
+},
+{
+"w": "bank",
+"s": 282.64,
+"e": 282.98,
+"p": 0.992
+},
+{
+"w": "account.",
+"s": 282.98,
+"e": 283.38,
+"p": 0.987
+},
+{
+"w": "John",
+"s": 284.38,
+"e": 284.56,
+"p": 0.148
+},
+{
+"w": "Doon",
+"s": 284.56,
+"e": 284.8,
+"p": 0.953
+},
+{
+"w": "opened",
+"s": 284.8,
+"e": 285.18,
+"p": 0.995
+},
+{
+"w": "about",
+"s": 285.18,
+"e": 285.4,
+"p": 0.972
+},
+{
+"w": "59",
+"s": 285.4,
+"e": 285.96,
+"p": 0.974
+},
+{
+"w": "crore",
+"s": 285.96,
+"e": 286.4,
+"p": 0.932
+},
+{
+"w": "accounts",
+"s": 286.4,
+"e": 286.78,
+"p": 0.99
+},
+{
+"w": "with",
+"s": 286.78,
+"e": 287.1,
+"p": 0.822
+},
+{
+"w": "no",
+"s": 287.1,
+"e": 287.36,
+"p": 0.998
+},
+{
+"w": "minimum",
+"s": 287.36,
+"e": 287.76,
+"p": 0.994
+},
+{
+"w": "balance,",
+"s": 287.76,
+"e": 288.36,
+"p": 0.994
+},
+{
+"w": "more",
+"s": 288.54,
+"e": 288.82,
+"p": 0.997
+},
+{
+"w": "than",
+"s": 288.82,
+"e": 288.94,
+"p": 0.998
+},
+{
+"w": "half",
+"s": 288.94,
+"e": 289.24,
+"p": 0.993
+},
+{
+"w": "of",
+"s": 289.24,
+"e": 289.46,
+"p": 0.992
+},
+{
+"w": "them",
+"s": 289.46,
+"e": 289.66,
+"p": 0.998
+},
+{
+"w": "for",
+"s": 289.66,
+"e": 289.92,
+"p": 0.979
+},
+{
+"w": "women.",
+"s": 289.92,
+"e": 290.22,
+"p": 0.992
+},
+{
+"w": "Together,",
+"s": 291.0,
+"e": 291.64,
+"p": 0.997
+},
+{
+"w": "they",
+"s": 291.88,
+"e": 291.94,
+"p": 0.997
+},
+{
+"w": "now",
+"s": 291.94,
+"e": 292.16,
+"p": 0.995
+},
+{
+"w": "hold",
+"s": 292.16,
+"e": 292.5,
+"p": 0.996
+},
+{
+"w": "more",
+"s": 292.5,
+"e": 292.7,
+"p": 0.994
+},
+{
+"w": "than",
+"s": 292.7,
+"e": 292.9,
+"p": 0.997
+},
+{
+"w": "3",
+"s": 292.9,
+"e": 293.2,
+"p": 0.811
+},
+{
+"w": "lakh",
+"s": 293.2,
+"e": 293.48,
+"p": 0.968
+},
+{
+"w": "crore",
+"s": 293.48,
+"e": 293.88,
+"p": 0.991
+},
+{
+"w": "rupees.",
+"s": 293.88,
+"e": 294.16,
+"p": 0.926
+},
+{
+"w": "Government",
+"s": 295.0,
+"e": 295.58,
+"p": 0.984
+},
+{
+"w": "money",
+"s": 295.58,
+"e": 295.92,
+"p": 0.992
+},
+{
+"w": "now",
+"s": 295.92,
+"e": 296.22,
+"p": 0.995
+},
+{
+"w": "flows",
+"s": 296.22,
+"e": 296.66,
+"p": 0.995
+},
+{
+"w": "straight",
+"s": 296.66,
+"e": 297.0,
+"p": 0.995
+},
+{
+"w": "into",
+"s": 297.0,
+"e": 297.38,
+"p": 0.652
+},
+{
+"w": "these",
+"s": 297.38,
+"e": 297.62,
+"p": 0.966
+},
+{
+"w": "accounts.",
+"s": 297.62,
+"e": 298.06,
+"p": 0.995
+},
+{
+"w": "But",
+"s": 298.62,
+"e": 299.22,
+"p": 0.971
+},
+{
+"w": "about",
+"s": 299.22,
+"e": 299.46,
+"p": 0.934
+},
+{
+"w": "1",
+"s": 299.46,
+"e": 299.74,
+"p": 0.767
+},
+{
+"w": "in",
+"s": 299.74,
+"e": 299.92,
+"p": 0.975
+},
+{
+"w": "4",
+"s": 299.92,
+"e": 300.24,
+"p": 0.981
+},
+{
+"w": "Joondoon",
+"s": 300.24,
+"e": 300.66,
+"p": 0.712
+},
+{
+"w": "accounts",
+"s": 300.66,
+"e": 301.12,
+"p": 0.954
+},
+{
+"w": "is",
+"s": 301.12,
+"e": 301.32,
+"p": 0.989
+},
+{
 "w": "inactive.",
-"s": 300.78,
-"e": 301.3,
+"s": 301.32,
+"e": 301.86,
 "p": 0.995
 },
 {
 "w": "So",
-"s": 301.84,
-"e": 302.44,
-"p": 0.979
+"s": 302.38,
+"e": 302.98,
+"p": 0.982
 },
 {
 "w": "here",
-"s": 302.44,
-"e": 302.72,
-"p": 0.825
+"s": 302.98,
+"e": 303.26,
+"p": 0.819
 },
 {
 "w": "is",
-"s": 302.72,
-"e": 302.86,
-"p": 0.601
+"s": 303.26,
+"e": 303.4,
+"p": 0.608
 },
 {
 "w": "one",
-"s": 302.86,
-"e": 303.04,
-"p": 0.98
+"s": 303.4,
+"e": 303.58,
+"p": 0.977
 },
 {
 "w": "thing",
-"s": 303.04,
-"e": 303.2,
-"p": 0.994
+"s": 303.58,
+"e": 303.74,
+"p": 0.993
 },
 {
 "w": "to",
-"s": 303.2,
-"e": 303.38,
+"s": 303.74,
+"e": 303.9,
 "p": 0.997
 },
 {
 "w": "take",
-"s": 303.38,
-"e": 303.54,
+"s": 303.9,
+"e": 304.08,
 "p": 0.997
 },
 {
 "w": "with",
-"s": 303.54,
-"e": 303.7,
-"p": 0.996
+"s": 304.08,
+"e": 304.24,
+"p": 0.997
 },
 {
 "w": "you.",
-"s": 303.7,
-"e": 303.92,
+"s": 304.24,
+"e": 304.46,
 "p": 0.999
 },
 {
 "w": "Opening",
-"s": 304.54,
-"e": 305.14,
-"p": 0.985
+"s": 305.08,
+"e": 305.68,
+"p": 0.981
 },
 {
 "w": "a",
-"s": 305.14,
-"e": 305.36,
+"s": 305.68,
+"e": 305.9,
 "p": 0.997
 },
 {
 "w": "door",
-"s": 305.36,
-"e": 305.58,
-"p": 0.987
+"s": 305.9,
+"e": 306.12,
+"p": 0.988
 },
 {
 "w": "is",
-"s": 305.58,
-"e": 305.88,
-"p": 0.992
+"s": 306.12,
+"e": 306.42,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 305.88,
-"e": 306.02,
+"s": 306.42,
+"e": 306.56,
 "p": 0.993
 },
 {
 "w": "first",
-"s": 306.02,
-"e": 306.3,
-"p": 0.966
+"s": 306.56,
+"e": 306.82,
+"p": 0.97
 },
 {
 "w": "step.",
-"s": 306.3,
-"e": 306.66,
+"s": 306.82,
+"e": 307.2,
 "p": 0.998
 },
 {
 "w": "Real",
-"s": 307.32,
-"e": 307.92,
-"p": 0.988
+"s": 307.86,
+"e": 308.46,
+"p": 0.985
 },
 {
 "w": "change",
-"s": 307.92,
-"e": 308.28,
-"p": 0.994
-},
-{
-"w": "comes",
-"s": 308.28,
-"e": 308.6,
+"s": 308.46,
+"e": 308.82,
 "p": 0.995
 },
 {
+"w": "comes",
+"s": 308.82,
+"e": 309.16,
+"p": 0.994
+},
+{
 "w": "when",
-"s": 308.6,
-"e": 308.88,
-"p": 0.993
+"s": 309.16,
+"e": 309.42,
+"p": 0.995
 },
 {
 "w": "people",
-"s": 308.88,
-"e": 309.22,
-"p": 0.998
+"s": 309.42,
+"e": 309.76,
+"p": 0.997
 },
 {
 "w": "walk",
-"s": 309.22,
-"e": 309.6,
+"s": 309.76,
+"e": 310.14,
 "p": 0.995
 },
 {
 "w": "through",
-"s": 309.6,
-"e": 309.84,
-"p": 0.979
+"s": 310.14,
+"e": 310.38,
+"p": 0.973
 },
 {
 "w": "it",
-"s": 309.84,
-"e": 310.06,
+"s": 310.38,
+"e": 310.6,
 "p": 0.993
 },
 {
-"w": "every",
-"s": 310.06,
-"e": 310.32,
-"p": 0.5
-},
-{
-"w": "day.",
-"s": 310.32,
-"e": 310.56,
-"p": 0.996
+"w": "everyday.",
+"s": 310.6,
+"e": 310.9,
+"p": 0.518
 }
 ]
 }
