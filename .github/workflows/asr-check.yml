@@ -1,0 +1,55 @@
+name: Voice check (second listener)
+# Check only: transcribes check-audio/*.mp3 with Whisper large-v3-turbo and saves JSON to check-audio/out.
+on:
+  push:
+    paths: ["check-audio/run.txt"]
+permissions:
+  contents: read
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-whisper-large-v3-turbo
+      - name: Install
+        run: pip install -q faster-whisper
+      - name: Listen
+        run: |
+          files=$(ls check-audio/*.mp3 | awk -v g=${{ matrix.group }} 'NR%8==g')
+          python tools/asr_check.py /tmp/out $files
+      - uses: actions/upload-artifact@v4
+        with:
+          name: asr-${{ matrix.group }}
+          path: /tmp/out
+          retention-days: 2
+  save:
+    needs: listen
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: asr-*
+          merge-multiple: true
+          path: check-audio/out
+      - name: Save results to the branch
+        run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add check-audio/out && git commit -qm "Voice check transcripts [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1
