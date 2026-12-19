@@ -1,422 +1,414 @@
 {
 "model": "large-v3-turbo",
-"duration": 320.3573125,
+"duration": 320.001875,
 "segments": [
 {
 "s": 0.0,
 "e": 6.5,
 "text": " 10 years ago, out of every 100 rupees spent on healthcare in India, about 64 came straight",
-"lp": -0.155,
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 6.5,
 "e": 12.56,
-"text": " from families' own pockets. By 2023-24, that had fallen to about 43.",
-"lp": -0.155,
+"text": " from family's own pockets. By 2023-24, that had fallen to about 43.",
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 13.8,
-"e": 19.6,
-"text": " So who pays for healthcare in India? And why does it matter who pays? Picture a strip of",
-"lp": -0.155,
+"e": 17.44,
+"text": " So who pays for healthcare in India, and why does it matter who pays?",
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
-"s": 19.6,
-"e": 26.04,
-"text": " 100 pills. Each pill stands for 1 rupee of everything the country spends on healthcare",
-"lp": -0.155,
+"s": 18.26,
+"e": 25.42,
+"text": " Picture a strip of 100 pills. Each pill stands for 1 rupee of everything the country spends",
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
-"s": 26.04,
-"e": 32.8,
-"text": " care in a year, on doctors, hospitals, tests and medicines. Now color each pill by who paid",
-"lp": -0.15,
+"s": 25.42,
+"e": 32.5,
+"text": " on healthcare in a year, on doctors, hospitals, tests and medicines. Now colour each pill by who",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 32.8,
-"e": 38.72,
-"text": " for it. Orange for families paying from their own pocket, blue for the government and green",
-"lp": -0.15,
+"s": 32.5,
+"e": 38.98,
+"text": " paid for it. Orange for families paying from their own pocket, blue for the government and green for",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 38.72,
-"e": 45.98,
-"text": " for insurance. 10 years ago, most of the strip was orange. Today, the orange part is smaller",
-"lp": -0.15,
+"s": 38.98,
+"e": 46.52,
+"text": " insurance. 10 years ago, most of the strip was orange. Today the orange part is smaller and the",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 45.98,
-"e": 51.9,
-"text": " and the blue and green parts are bigger. So three questions. Who pays for healthcare?",
-"lp": -0.15,
+"s": 46.52,
+"e": 53.56,
+"text": " blue and green parts are bigger. So three questions. Who pays for healthcare? Why does the share paid",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 51.9,
-"e": 57.84,
-"text": " care? Why does the share paid from the pocket matter? And what has changed? First, who pays?",
-"lp": -0.123,
+"s": 53.56,
+"e": 60.08,
+"text": " from the pocket matter and what has changed? First, who pays? Every year the government",
+"lp": -0.139,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.54
 },
 {
-"s": 59.34,
-"e": 64.1,
-"text": " Every year the government publishes a report called the National Health Accounts. It adds",
-"lp": -0.123,
+"s": 60.08,
+"e": 65.5,
+"text": " publishes a report called the National Health Accounts. It adds up all the money spent on",
+"lp": -0.139,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.54
 },
 {
-"s": 64.1,
-"e": 66.52,
-"text": " up all the money spent on health in the country.",
-"lp": -0.123,
+"s": 65.5,
+"e": 71.66,
+"text": " health in the country. The latest report, released in November 2026, covers the year",
+"lp": -0.139,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.54
 },
 {
-"s": 67.24,
-"e": 74.9,
-"text": " The latest report, released in November 2026, covers the year 2023-24. The money comes",
-"lp": -0.123,
+"s": 71.66,
+"e": 79.4,
+"text": " 2023-24. The money comes from a few places. The central and state governments pay for public",
+"lp": -0.139,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.54
 },
 {
-"s": 74.9,
-"e": 80.9,
-"text": " from a few places. Central and state governments pay for public hospitals, health centres,",
-"lp": -0.123,
+"s": 79.4,
+"e": 85.4,
+"text": " hospitals, health centres, free medicines and health schemes. Insurance pays for some hospital",
+"lp": -0.147,
 "nsp": 0.0,
-"cr": 1.57
+"cr": 1.64
 },
 {
-"s": 80.9,
-"e": 87.5,
-"text": " free medicines and health schemes. Insurance pays for some hospital stays, whether the policy is",
-"lp": -0.1,
+"s": 85.4,
+"e": 91.28,
+"text": " stays, whether the policy is bought by a family, given by an employer or paid for by the government.",
+"lp": -0.147,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.64
 },
 {
-"s": 87.5,
-"e": 93.94,
-"text": " bought by a family, given by an employer, or paid for by the government. And families pay the rest",
-"lp": -0.1,
+"s": 91.9,
+"e": 97.72,
+"text": " And families pay the rest directly, at the clinic counter or the chemist shop. This is",
+"lp": -0.147,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.64
 },
 {
-"s": 93.94,
-"e": 99.78,
-"text": " directly, at the clinic counter or the chemist shop. This is called out-of-pocket spending.",
-"lp": -0.1,
+"s": 97.72,
+"e": 99.48,
+"text": " called out-of-pocket spending.",
+"lp": -0.147,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.64
 },
 {
-"s": 100.86,
-"e": 107.06,
-"text": " Second, why the out-of-pocket share matters. When a family pays from its own pocket,",
-"lp": -0.1,
+"s": 100.6,
+"e": 107.2,
+"text": " Second, why the out-of-pocket share matters. When a family pays from its own pocket, it",
+"lp": -0.147,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.64
 },
 {
-"s": 107.06,
-"e": 110.78,
-"text": " it pays at the moment it is weakest, when someone is sick.",
-"lp": -0.146,
+"s": 107.2,
+"e": 113.8,
+"text": " pays at the moment it is weakest, when someone is sick. There is no time to plan and the bill can be",
+"lp": -0.091,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.55
 },
 {
-"s": 111.28,
-"e": 114.6,
-"text": " There is no time to plan, and the bill can be large.",
-"lp": -0.146,
+"s": 113.8,
+"e": 120.06,
+"text": " large. Families may use their savings, borrow money or sell something just to get treatment.",
+"lp": -0.091,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.55
 },
 {
-"s": 115.38,
-"e": 120.42,
-"text": " Families may use their savings, borrow money or sell something, just to get treatment.",
-"lp": -0.146,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 120.88,
-"e": 125.4,
+"s": 120.78,
+"e": 125.04,
 "text": " A big medical bill can push a family that was getting by into hard times.",
-"lp": -0.146,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 126.34,
-"e": 129.1,
-"text": " Insurance and government spending work differently.",
-"lp": -0.146,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 129.74,
-"e": 133.4,
-"text": " They spread the cost across many people and many years,",
-"lp": -0.146,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 133.68,
-"e": 136.04,
-"text": " like many hands lifting one heavy load.",
-"lp": -0.146,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 137.06,
-"e": 142.62,
-"text": " A family pays a little, often through taxes or a small premium, before anyone falls sick,",
-"lp": -0.181,
-"nsp": 0.0,
-"cr": 1.44
-},
-{
-"s": 142.78,
-"e": 144.74,
-"text": " instead of a lot all at once.",
-"lp": -0.181,
-"nsp": 0.0,
-"cr": 1.44
-},
-{
-"s": 145.8,
-"e": 150.36,
-"text": " So the smaller the orange part of this trip, the fewer families face that shock alone.",
-"lp": -0.181,
-"nsp": 0.0,
-"cr": 1.44
-},
-{
-"s": 151.42,
-"e": 152.94,
-"text": " Third, what has changed?",
-"lp": -0.181,
-"nsp": 0.0,
-"cr": 1.44
-},
-{
-"s": 154.08,
-"e": 159.98,
-"text": " In 2013-14, about 64 rupees of every 100 spent on health came from the pocket.",
-"lp": -0.181,
-"nsp": 0.0,
-"cr": 1.44
-},
-{
-"s": 160.7,
-"e": 169.92,
-"text": " By 2022-23, it was about 43 and in 2023-24 about 42.7. Government spending on health",
-"lp": -0.15,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 169.92,
-"e": 179.7,
-"text": " rose from about 1 lakh in 2013-14 to about 4 lakh in 2023-24.",
-"lp": -0.15,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 180.04,
-"e": 188.1,
-"text": " For each person, that is from about 1,042 rupees to about 2,959 rupees a year.",
-"lp": -0.15,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 189.04,
-"e": 193.96,
-"text": " Spending through social security, such as government health insurance and employee health",
-"lp": -0.107,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 193.96,
-"e": 200.82,
-"text": " schemes, grew from about 6 to about 11 out of every 100 rupees. Private health insurance",
-"lp": -0.107,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 200.82,
-"e": 207.84,
-"text": " grew from about 3 to about 10 out of every 100 rupees. A big part of the change is a government",
-"lp": -0.107,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 207.84,
-"e": 215.24,
-"text": " scheme called Ayushman Bharat PMJAY. It covers hospital treatment of up to 5 lakh rupees per",
-"lp": -0.107,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 215.24,
-"e": 222.34,
-"text": " family every year, for about 12 crore poorer families. Since October 2024, every person",
-"lp": -0.139,
+"lp": -0.091,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 222.34,
-"e": 229.98,
-"text": " aged 70 or above can also join whatever their income. By December 2026, the government says",
-"lp": -0.139,
+"s": 126.02,
+"e": 131.14,
+"text": " Insurance and government spending work differently. They spread the cost across",
+"lp": -0.091,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 229.98,
-"e": 235.98,
-"text": " 50 crore Ayushman cards had been made. It says more than 14 crore hospital admissions",
-"lp": -0.139,
+"s": 131.14,
+"e": 137.24,
+"text": " many people and many years, like many hands lifting one heavy load. A family",
+"lp": -0.146,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 137.24,
+"e": 142.26,
+"text": " pays a little, often through taxes or a small premium, before anyone falls sick,",
+"lp": -0.146,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 142.64,
+"e": 147.48,
+"text": " instead of a lot all at once. So the smaller the orange part of this trip,",
+"lp": -0.146,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 147.7,
+"e": 155.04,
+"text": " the fewer families face that shock alone. Third, what has changed? In 2013-14,",
+"lp": -0.146,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 155.04,
+"e": 163.2,
+"text": " about 64 rupees of every hundred spent on health came from the pocket. By 2022-23 it was about 43",
+"lp": -0.106,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 163.2,
+"e": 172.76,
+"text": " and in 2023-24 about 42.7. Government spending on health rose from about 1,30,000 crore rupees",
+"lp": -0.106,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 172.76,
+"e": 182.18,
+"text": " in 2013-14 to about 4,14,000 crore rupees in 2023-24. For each person, that is from about",
+"lp": -0.106,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 182.18,
+"e": 191.26,
+"text": " 1,042 rupees to about 2,959 rupees a year. Spending through social security, such as",
+"lp": -0.116,
+"nsp": 0.0,
+"cr": 1.73
+},
+{
+"s": 191.26,
+"e": 197.22,
+"text": " government health insurance and employee health schemes, grew from about 6 to about 11 out of",
+"lp": -0.116,
+"nsp": 0.0,
+"cr": 1.73
+},
+{
+"s": 197.22,
+"e": 204.46,
+"text": " every 100 rupees. Private health insurance grew from about 3 to about 10 out of every 100 rupees.",
+"lp": -0.116,
+"nsp": 0.0,
+"cr": 1.73
+},
+{
+"s": 205.34,
+"e": 210.58,
+"text": " A big part of the change is a government scheme called Ayushman Bharat PMJAY.",
+"lp": -0.099,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 211.04,
+"e": 217.8,
+"text": " It covers hospital treatment of up to 5 lakh rupees per family every year for about 12 crore poorer",
+"lp": -0.099,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 217.8,
+"e": 225.82,
+"text": " families. Since October 2024, every person aged 70 or above can also join whatever their income.",
+"lp": -0.099,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 226.54,
+"e": 232.16,
+"text": " By December 2026, the government says 50 crore Ayushman cards had been made.",
+"lp": -0.099,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 232.88,
+"e": 236.76,
+"text": " It says more than 14 crore hospital admissions had been paid for,",
+"lp": -0.112,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 236.9,
+"e": 245.74,
+"text": " worth more than 2,18,000 crore rupees, across about 39,700 hospitals. But the strip is not finished.",
+"lp": -0.112,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 246.44,
+"e": 253.86,
+"text": " More than 40 out of every 100 rupees still come from family's pockets. Many costs happen outside",
+"lp": -0.112,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 253.86,
+"e": 259.52,
+"text": " the hospital, at the clinic or the chemist, and most insurance covers mainly hospital stays.",
+"lp": -0.112,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 260.32,
+"e": 265.24,
+"text": " A visit to a doctor for a fever, a blood test or a month of medicine for blood pressure",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.6
+},
+{
+"s": 265.24,
+"e": 271.5,
+"text": " is usually paid from the pocket. So a family can have a health card and still pay for medicines",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.6
+},
+{
+"s": 271.5,
+"e": 277.78,
+"text": " and tests on their own. Experts still debate how to cover these everyday costs and how much",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.6
+},
+{
+"s": 277.78,
+"e": 284.52,
+"text": " more the government should spend. Let us put it together. India spends money on health from three",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.6
+},
+{
+"s": 284.52,
+"e": 287.8,
+"text": " main places \u2013 families, governments and insurance.",
+"lp": -0.132,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 235.98,
-"e": 243.56,
-"text": " had been paid for, worth more than 2,18,000 crore rupees, across about 39,700 hospitals.",
-"lp": -0.139,
+"s": 288.98,
+"e": 294.9,
+"text": " The share paid straight from family's pockets has fallen from about 64 to about 43 out of",
+"lp": -0.132,
 "nsp": 0.0,
 "cr": 1.55
 },
 {
-"s": 243.56,
-"e": 251.34,
-"text": " But the strip is not finished. More than 40 out of every 100 rupees still come from family's",
-"lp": -0.08,
+"s": 294.9,
+"e": 297.04,
+"text": " every 100 rupees in 10 years.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.55
 },
 {
-"s": 251.34,
-"e": 257.98,
-"text": " pockets. Many costs happen outside the hospital, at the clinic or the chemist, and most insurance",
-"lp": -0.08,
+"s": 298.48,
+"e": 302.84,
+"text": " Government spending and insurance have grown, but everyday costs like medicines are still",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.55
 },
 {
-"s": 257.98,
-"e": 264.68,
-"text": " covers mainly hospital stays. A visit to a doctor for a fever, a blood test or a month of medicine",
-"lp": -0.08,
+"s": 302.84,
+"e": 304.32,
+"text": " mostly paid by families.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.55
 },
 {
-"s": 264.68,
-"e": 270.38,
-"text": " for blood pressure is usually paid from the pocket. So a family can have a health card",
-"lp": -0.08,
+"s": 305.48,
+"e": 307.16,
+"text": " So here is one thing to take with you.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.55
 },
 {
-"s": 270.38,
-"e": 276.1,
-"text": " and still pay for medicines and tests on their own. Experts still debate how to cover these",
-"lp": -0.103,
+"s": 308.3,
+"e": 313.26,
+"text": " Before anyone in your home falls sick, find out which cover your family already has, and",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.55
 },
 {
-"s": 276.1,
-"e": 281.54,
-"text": " everyday costs and how much more the government should spend. Let us put it together.",
-"lp": -0.103,
+"s": 313.26,
+"e": 319.2,
+"text": " which nearby hospitals accept it. Knowing this early can save a hard search on a bad day.",
+"lp": -0.141,
 "nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 282.3,
-"e": 288.18,
-"text": " India spends money on health from three main places \u2013 families, governments and insurance.",
-"lp": -0.103,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 288.76,
-"e": 295.24,
-"text": " The share paid straight from families' pockets has fallen from about 64 to about 43 out of",
-"lp": -0.103,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 295.24,
-"e": 302.12,
-"text": " every 100 rupees in 10 years. Government spending and insurance have grown, but everyday costs like",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 302.12,
-"e": 309.04,
-"text": " medicines are still mostly paid by families. So here is one thing to take with you. Before anyone",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 309.04,
-"e": 314.88,
-"text": " in your home falls sick, find out which cover your family already has, and which nearby hospitals",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 314.88,
-"e": 319.56,
-"text": " accept it. Knowing this early can save a hard search on a bad day.",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
+"cr": 1.1
 }
 ],
 "words": [
@@ -424,17 +416,17 @@
 "w": "10",
 "s": 0.0,
 "e": 0.22,
-"p": 0.513
+"p": 0.541
 },
 {
 "w": "years",
 "s": 0.22,
-"e": 0.52,
-"p": 0.93
+"e": 0.5,
+"p": 0.942
 },
 {
 "w": "ago,",
-"s": 0.52,
+"s": 0.5,
 "e": 0.86,
 "p": 0.999
 },
@@ -448,61 +440,61 @@
 "w": "of",
 "s": 1.24,
 "e": 1.36,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "every",
 "s": 1.36,
 "e": 1.74,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "100",
 "s": 1.74,
 "e": 2.1,
-"p": 0.645
+"p": 0.644
 },
 {
 "w": "rupees",
 "s": 2.1,
 "e": 2.48,
-"p": 0.852
+"p": 0.859
 },
 {
 "w": "spent",
 "s": 2.48,
 "e": 2.96,
-"p": 0.978
+"p": 0.981
 },
 {
 "w": "on",
 "s": 2.96,
 "e": 3.2,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "healthcare",
 "s": 3.2,
 "e": 3.62,
-"p": 0.745
+"p": 0.776
 },
 {
 "w": "in",
 "s": 3.62,
 "e": 4.04,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "India,",
 "s": 4.04,
 "e": 4.44,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "about",
 "s": 4.76,
 "e": 4.92,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "64",
@@ -513,14 +505,14 @@
 {
 "w": "came",
 "s": 5.4,
-"e": 6.18,
-"p": 0.931
+"e": 6.16,
+"p": 0.948
 },
 {
 "w": "straight",
-"s": 6.18,
+"s": 6.16,
 "e": 6.5,
-"p": 0.985
+"p": 0.986
 },
 {
 "w": "from",
@@ -529,22 +521,22 @@
 "p": 0.998
 },
 {
-"w": "families'",
+"w": "family's",
 "s": 6.8,
-"e": 7.26,
-"p": 0.59
+"e": 7.34,
+"p": 0.716
 },
 {
 "w": "own",
-"s": 7.44,
+"s": 7.34,
 "e": 7.54,
-"p": 0.956
+"p": 0.977
 },
 {
 "w": "pockets.",
 "s": 7.54,
 "e": 8.0,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "By",
@@ -556,23 +548,23 @@
 "w": "2023",
 "s": 9.16,
 "e": 9.8,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "-24,",
 "s": 9.8,
-"e": 10.62,
-"p": 0.805
+"e": 10.64,
+"p": 0.823
 },
 {
 "w": "that",
-"s": 10.96,
-"e": 11.18,
-"p": 0.995
+"s": 11.06,
+"e": 11.16,
+"p": 0.994
 },
 {
 "w": "had",
-"s": 11.18,
+"s": 11.16,
 "e": 11.32,
 "p": 0.992
 },
@@ -586,13 +578,13 @@
 "w": "to",
 "s": 11.64,
 "e": 11.86,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "about",
 "s": 11.86,
 "e": 12.04,
-"p": 0.982
+"p": 0.984
 },
 {
 "w": "43.",
@@ -610,7 +602,7 @@
 "w": "who",
 "s": 13.86,
 "e": 14.14,
-"p": 0.644
+"p": 0.705
 },
 {
 "w": "pays",
@@ -628,7 +620,7 @@
 "w": "healthcare",
 "s": 14.62,
 "e": 14.96,
-"p": 0.925
+"p": 0.91
 },
 {
 "w": "in",
@@ -637,28 +629,28 @@
 "p": 0.996
 },
 {
-"w": "India?",
+"w": "India,",
 "s": 15.28,
 "e": 15.64,
 "p": 0.998
 },
 {
-"w": "And",
-"s": 15.82,
+"w": "and",
+"s": 15.78,
 "e": 16.08,
-"p": 0.954
+"p": 0.996
 },
 {
 "w": "why",
 "s": 16.08,
 "e": 16.28,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "does",
 "s": 16.28,
 "e": 16.48,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "it",
@@ -676,7 +668,7 @@
 "w": "who",
 "s": 16.9,
 "e": 17.16,
-"p": 0.98
+"p": 0.987
 },
 {
 "w": "pays?",
@@ -686,15 +678,15 @@
 },
 {
 "w": "Picture",
-"s": 18.24,
-"e": 18.88,
-"p": 0.986
+"s": 18.26,
+"e": 18.9,
+"p": 0.989
 },
 {
 "w": "a",
-"s": 18.88,
+"s": 18.9,
 "e": 19.1,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "strip",
@@ -718,7 +710,7 @@
 "w": "pills.",
 "s": 20.12,
 "e": 20.66,
-"p": 0.949
+"p": 0.956
 },
 {
 "w": "Each",
@@ -730,31 +722,31 @@
 "w": "pill",
 "s": 22.06,
 "e": 22.38,
-"p": 0.97
+"p": 0.967
 },
 {
 "w": "stands",
 "s": 22.38,
-"e": 22.7,
+"e": 22.72,
 "p": 0.999
 },
 {
 "w": "for",
-"s": 22.7,
+"s": 22.72,
 "e": 23.04,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "1",
 "s": 23.04,
-"e": 23.32,
-"p": 0.594
+"e": 23.34,
+"p": 0.59
 },
 {
 "w": "rupee",
-"s": 23.32,
+"s": 23.34,
 "e": 23.72,
-"p": 0.969
+"p": 0.973
 },
 {
 "w": "of",
@@ -789,122 +781,116 @@
 {
 "w": "on",
 "s": 25.42,
-"e": 25.68,
-"p": 0.995
+"e": 25.66,
+"p": 0.836
 },
 {
 "w": "healthcare",
-"s": 25.68,
+"s": 25.66,
 "e": 26.04,
-"p": 0.905
-},
-{
-"w": "care",
-"s": 26.04,
-"e": 26.22,
-"p": 0.484
+"p": 0.795
 },
 {
 "w": "in",
-"s": 26.22,
+"s": 26.04,
 "e": 26.44,
-"p": 0.986
+"p": 0.99
 },
 {
 "w": "a",
 "s": 26.44,
 "e": 26.54,
-"p": 0.993
+"p": 0.99
 },
 {
 "w": "year,",
 "s": 26.54,
 "e": 26.82,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "on",
-"s": 27.2,
+"s": 27.02,
 "e": 27.28,
-"p": 0.994
+"p": 0.991
 },
 {
 "w": "doctors,",
 "s": 27.28,
-"e": 27.74,
-"p": 0.956
+"e": 27.76,
+"p": 0.964
 },
 {
 "w": "hospitals,",
 "s": 27.96,
-"e": 28.46,
-"p": 0.989
+"e": 28.48,
+"p": 0.991
 },
 {
 "w": "tests",
-"s": 28.72,
+"s": 28.66,
 "e": 28.98,
 "p": 0.998
 },
 {
 "w": "and",
 "s": 28.98,
-"e": 29.22,
-"p": 0.897
+"e": 29.2,
+"p": 0.906
 },
 {
 "w": "medicines.",
-"s": 29.22,
-"e": 29.64,
-"p": 0.995
+"s": 29.2,
+"e": 29.66,
+"p": 0.994
 },
 {
 "w": "Now",
-"s": 30.4,
+"s": 30.26,
 "e": 30.84,
-"p": 0.981
+"p": 0.978
 },
 {
-"w": "color",
+"w": "colour",
 "s": 30.84,
 "e": 31.2,
-"p": 0.172
+"p": 0.487
 },
 {
 "w": "each",
 "s": 31.2,
 "e": 31.6,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "pill",
 "s": 31.6,
 "e": 31.98,
-"p": 0.977
+"p": 0.978
 },
 {
 "w": "by",
 "s": 31.98,
 "e": 32.22,
-"p": 0.988
+"p": 0.992
 },
 {
 "w": "who",
 "s": 32.22,
-"e": 32.52,
-"p": 0.919
+"e": 32.5,
+"p": 0.903
 },
 {
 "w": "paid",
-"s": 32.52,
+"s": 32.5,
 "e": 32.8,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "for",
 "s": 32.8,
 "e": 33.0,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "it.",
@@ -914,27 +900,27 @@
 },
 {
 "w": "Orange",
-"s": 33.9,
-"e": 34.48,
-"p": 0.982
+"s": 33.86,
+"e": 34.46,
+"p": 0.96
 },
 {
 "w": "for",
-"s": 34.48,
+"s": 34.46,
 "e": 34.64,
-"p": 0.985
+"p": 0.98
 },
 {
 "w": "families",
 "s": 34.64,
 "e": 35.12,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "paying",
 "s": 35.12,
 "e": 35.4,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "from",
@@ -952,49 +938,49 @@
 "w": "own",
 "s": 35.84,
 "e": 36.08,
-"p": 0.986
+"p": 0.984
 },
 {
 "w": "pocket,",
 "s": 36.08,
-"e": 36.54,
-"p": 0.993
+"e": 36.52,
+"p": 0.994
 },
 {
 "w": "blue",
-"s": 36.78,
-"e": 37.18,
-"p": 0.922
+"s": 36.82,
+"e": 37.16,
+"p": 0.899
 },
 {
 "w": "for",
-"s": 37.18,
-"e": 37.38,
+"s": 37.16,
+"e": 37.4,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 37.38,
+"s": 37.4,
 "e": 37.54,
-"p": 0.98
+"p": 0.961
 },
 {
 "w": "government",
 "s": 37.54,
-"e": 37.92,
-"p": 0.977
+"e": 37.9,
+"p": 0.967
 },
 {
 "w": "and",
-"s": 37.92,
+"s": 37.9,
 "e": 38.38,
-"p": 0.739
+"p": 0.831
 },
 {
 "w": "green",
 "s": 38.38,
 "e": 38.72,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "for",
@@ -1010,27 +996,27 @@
 },
 {
 "w": "10",
-"s": 40.12,
+"s": 40.2,
 "e": 40.7,
-"p": 0.7
+"p": 0.738
 },
 {
 "w": "years",
 "s": 40.7,
 "e": 40.94,
-"p": 0.972
+"p": 0.963
 },
 {
 "w": "ago,",
 "s": 40.94,
-"e": 41.34,
+"e": 41.32,
 "p": 0.999
 },
 {
 "w": "most",
 "s": 41.72,
 "e": 41.82,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "of",
@@ -1042,13 +1028,13 @@
 "w": "the",
 "s": 41.96,
 "e": 42.12,
-"p": 0.823
+"p": 0.844
 },
 {
 "w": "strip",
 "s": 42.12,
 "e": 42.36,
-"p": 0.987
+"p": 0.982
 },
 {
 "w": "was",
@@ -1059,20 +1045,20 @@
 {
 "w": "orange.",
 "s": 42.68,
-"e": 43.18,
-"p": 0.982
+"e": 43.16,
+"p": 0.986
 },
 {
-"w": "Today,",
-"s": 43.94,
+"w": "Today",
+"s": 43.82,
 "e": 44.4,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "the",
-"s": 44.64,
+"s": 44.4,
 "e": 44.7,
-"p": 0.998
+"p": 0.494
 },
 {
 "w": "orange",
@@ -1096,43 +1082,43 @@
 "w": "smaller",
 "s": 45.52,
 "e": 45.98,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "and",
 "s": 45.98,
 "e": 46.36,
-"p": 0.824
+"p": 0.791
 },
 {
 "w": "the",
 "s": 46.36,
 "e": 46.52,
-"p": 0.987
+"p": 0.981
 },
 {
 "w": "blue",
 "s": 46.52,
 "e": 46.76,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "and",
 "s": 46.76,
 "e": 47.0,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "green",
 "s": 47.0,
 "e": 47.24,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "parts",
 "s": 47.24,
 "e": 47.66,
-"p": 0.992
+"p": 0.989
 },
 {
 "w": "are",
@@ -1144,223 +1130,217 @@
 "w": "bigger.",
 "s": 47.84,
 "e": 48.14,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "So",
-"s": 48.8,
+"s": 49.04,
 "e": 49.2,
-"p": 0.947
+"p": 0.906
 },
 {
 "w": "three",
 "s": 49.2,
 "e": 49.52,
-"p": 0.532
+"p": 0.411
 },
 {
 "w": "questions.",
 "s": 49.52,
 "e": 49.94,
-"p": 0.953
+"p": 0.938
 },
 {
 "w": "Who",
-"s": 50.74,
+"s": 50.58,
 "e": 51.04,
-"p": 0.976
+"p": 0.955
 },
 {
 "w": "pays",
 "s": 51.04,
-"e": 51.32,
-"p": 0.995
+"e": 51.3,
+"p": 0.988
 },
 {
 "w": "for",
-"s": 51.32,
+"s": 51.3,
 "e": 51.5,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "healthcare?",
 "s": 51.5,
-"e": 51.9,
-"p": 0.792
-},
-{
-"w": "care?",
-"s": 51.9,
-"e": 52.06,
-"p": 0.497
+"e": 51.92,
+"p": 0.941
 },
 {
 "w": "Why",
-"s": 52.26,
+"s": 52.2,
 "e": 52.6,
-"p": 0.984
+"p": 0.992
 },
 {
 "w": "does",
 "s": 52.6,
 "e": 52.78,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "the",
 "s": 52.78,
-"e": 52.94,
-"p": 0.962
+"e": 52.96,
+"p": 0.996
 },
 {
 "w": "share",
-"s": 52.94,
-"e": 53.24,
-"p": 0.986
+"s": 52.96,
+"e": 53.22,
+"p": 0.995
 },
 {
 "w": "paid",
-"s": 53.24,
+"s": 53.22,
 "e": 53.56,
-"p": 0.976
+"p": 0.993
 },
 {
 "w": "from",
 "s": 53.56,
 "e": 53.76,
-"p": 0.988
+"p": 0.959
 },
 {
 "w": "the",
 "s": 53.76,
-"e": 53.88,
-"p": 0.963
+"e": 53.9,
+"p": 0.977
 },
 {
 "w": "pocket",
-"s": 53.88,
-"e": 54.22,
-"p": 0.994
+"s": 53.9,
+"e": 54.2,
+"p": 0.989
 },
 {
-"w": "matter?",
-"s": 54.22,
-"e": 54.6,
-"p": 0.997
+"w": "matter",
+"s": 54.2,
+"e": 54.64,
+"p": 0.97
 },
 {
-"w": "And",
-"s": 54.98,
+"w": "and",
+"s": 54.64,
 "e": 55.02,
-"p": 0.864
+"p": 0.608
 },
 {
 "w": "what",
 "s": 55.02,
 "e": 55.22,
-"p": 0.986
+"p": 0.996
 },
 {
 "w": "has",
 "s": 55.22,
 "e": 55.44,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "changed?",
 "s": 55.44,
-"e": 55.84,
-"p": 0.998
+"e": 55.9,
+"p": 0.999
 },
 {
 "w": "First,",
-"s": 56.62,
-"e": 57.22,
-"p": 0.911
+"s": 56.64,
+"e": 57.24,
+"p": 0.955
 },
 {
 "w": "who",
-"s": 57.4,
+"s": 57.42,
 "e": 57.54,
-"p": 0.941
+"p": 0.972
 },
 {
 "w": "pays?",
 "s": 57.54,
-"e": 57.84,
-"p": 0.994
+"e": 57.88,
+"p": 0.996
 },
 {
 "w": "Every",
-"s": 59.08,
+"s": 58.78,
 "e": 59.38,
-"p": 0.986
+"p": 0.987
 },
 {
 "w": "year",
 "s": 59.38,
 "e": 59.6,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
 "s": 59.6,
 "e": 59.78,
-"p": 0.514
+"p": 0.51
 },
 {
 "w": "government",
 "s": 59.78,
 "e": 60.08,
-"p": 0.925
+"p": 0.954
 },
 {
 "w": "publishes",
 "s": 60.08,
 "e": 60.72,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "a",
 "s": 60.72,
-"e": 60.82,
-"p": 0.996
+"e": 60.84,
+"p": 0.994
 },
 {
 "w": "report",
-"s": 60.82,
-"e": 61.18,
-"p": 0.998
+"s": 60.84,
+"e": 61.2,
+"p": 0.999
 },
 {
 "w": "called",
-"s": 61.18,
-"e": 61.5,
-"p": 0.984
+"s": 61.2,
+"e": 61.52,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 61.5,
+"s": 61.52,
 "e": 61.66,
-"p": 0.834
+"p": 0.879
 },
 {
 "w": "National",
 "s": 61.66,
-"e": 62.0,
-"p": 0.852
+"e": 62.02,
+"p": 0.87
 },
 {
 "w": "Health",
-"s": 62.0,
-"e": 62.38,
-"p": 0.974
+"s": 62.02,
+"e": 62.4,
+"p": 0.984
 },
 {
 "w": "Accounts.",
-"s": 62.38,
+"s": 62.4,
 "e": 62.92,
-"p": 0.991
+"p": 0.994
 },
 {
 "w": "It",
@@ -1372,25 +1352,25 @@
 "w": "adds",
 "s": 63.78,
 "e": 64.1,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "up",
 "s": 64.1,
 "e": 64.28,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "all",
 "s": 64.28,
 "e": 64.56,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "the",
 "s": 64.56,
 "e": 64.72,
-"p": 0.989
+"p": 0.992
 },
 {
 "w": "money",
@@ -1402,25 +1382,25 @@
 "w": "spent",
 "s": 64.94,
 "e": 65.24,
-"p": 0.988
+"p": 0.991
 },
 {
 "w": "on",
 "s": 65.24,
-"e": 65.48,
+"e": 65.5,
 "p": 0.998
 },
 {
 "w": "health",
-"s": 65.48,
+"s": 65.5,
 "e": 65.86,
-"p": 0.976
+"p": 0.982
 },
 {
 "w": "in",
 "s": 65.86,
 "e": 66.08,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
@@ -1432,3643 +1412,3685 @@
 "w": "country.",
 "s": 66.18,
 "e": 66.52,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "The",
-"s": 67.24,
+"s": 67.02,
 "e": 67.62,
-"p": 0.991
+"p": 0.994
 },
 {
 "w": "latest",
 "s": 67.62,
-"e": 67.88,
+"e": 67.9,
 "p": 0.999
 },
 {
 "w": "report,",
-"s": 67.88,
+"s": 67.9,
 "e": 68.4,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "released",
-"s": 68.54,
+"s": 68.56,
 "e": 68.92,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "in",
 "s": 68.92,
 "e": 69.14,
-"p": 0.988
+"p": 0.993
 },
 {
 "w": "November",
 "s": 69.14,
-"e": 69.5,
-"p": 0.979
+"e": 69.48,
+"p": 0.985
 },
 {
 "w": "2026,",
-"s": 69.5,
-"e": 70.44,
-"p": 0.91
+"s": 69.48,
+"e": 70.46,
+"p": 0.928
 },
 {
 "w": "covers",
 "s": 70.8,
 "e": 71.24,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
 "s": 71.24,
 "e": 71.42,
-"p": 0.988
+"p": 0.993
 },
 {
 "w": "year",
 "s": 71.42,
 "e": 71.66,
-"p": 0.98
+"p": 0.979
 },
 {
 "w": "2023",
 "s": 71.66,
 "e": 72.34,
-"p": 0.982
+"p": 0.988
 },
 {
 "w": "-24.",
 "s": 72.34,
 "e": 73.28,
-"p": 0.91
+"p": 0.923
 },
 {
 "w": "The",
 "s": 73.78,
 "e": 74.38,
-"p": 0.993
+"p": 0.997
 },
 {
 "w": "money",
 "s": 74.38,
 "e": 74.6,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "comes",
 "s": 74.6,
 "e": 74.9,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "from",
 "s": 74.9,
 "e": 75.08,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "a",
 "s": 75.08,
 "e": 75.2,
-"p": 0.988
+"p": 0.993
 },
 {
 "w": "few",
 "s": 75.2,
 "e": 75.36,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "places.",
 "s": 75.36,
 "e": 75.82,
-"p": 0.996
-},
-{
-"w": "Central",
-"s": 76.84,
-"e": 77.44,
-"p": 0.684
-},
-{
-"w": "and",
-"s": 77.44,
-"e": 77.66,
-"p": 0.988
-},
-{
-"w": "state",
-"s": 77.66,
-"e": 77.94,
-"p": 0.853
-},
-{
-"w": "governments",
-"s": 77.94,
-"e": 78.4,
-"p": 0.982
-},
-{
-"w": "pay",
-"s": 78.4,
-"e": 78.76,
-"p": 0.995
-},
-{
-"w": "for",
-"s": 78.76,
-"e": 78.98,
-"p": 0.998
-},
-{
-"w": "public",
-"s": 78.98,
-"e": 79.34,
-"p": 0.98
-},
-{
-"w": "hospitals,",
-"s": 79.34,
-"e": 79.88,
-"p": 0.99
-},
-{
-"w": "health",
-"s": 80.2,
-"e": 80.5,
-"p": 0.993
-},
-{
-"w": "centres,",
-"s": 80.5,
-"e": 80.9,
-"p": 0.565
-},
-{
-"w": "free",
-"s": 80.9,
-"e": 81.46,
-"p": 0.854
-},
-{
-"w": "medicines",
-"s": 81.46,
-"e": 81.94,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 81.94,
-"e": 82.3,
-"p": 0.834
-},
-{
-"w": "health",
-"s": 82.3,
-"e": 82.58,
-"p": 0.999
-},
-{
-"w": "schemes.",
-"s": 82.58,
-"e": 83.0,
-"p": 1.0
-},
-{
-"w": "Insurance",
-"s": 83.86,
-"e": 84.5,
-"p": 0.999
-},
-{
-"w": "pays",
-"s": 84.5,
-"e": 84.8,
-"p": 1.0
-},
-{
-"w": "for",
-"s": 84.8,
-"e": 85.06,
-"p": 1.0
-},
-{
-"w": "some",
-"s": 85.06,
-"e": 85.26,
-"p": 1.0
-},
-{
-"w": "hospital",
-"s": 85.26,
-"e": 85.72,
-"p": 0.998
-},
-{
-"w": "stays,",
-"s": 85.72,
-"e": 86.16,
-"p": 0.999
-},
-{
-"w": "whether",
-"s": 86.4,
-"e": 86.74,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 86.74,
-"e": 86.9,
-"p": 1.0
-},
-{
-"w": "policy",
-"s": 86.9,
-"e": 87.3,
-"p": 1.0
-},
-{
-"w": "is",
-"s": 87.3,
-"e": 87.5,
-"p": 1.0
-},
-{
-"w": "bought",
-"s": 87.5,
-"e": 87.78,
-"p": 0.999
-},
-{
-"w": "by",
-"s": 87.78,
-"e": 87.98,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 87.98,
-"e": 88.12,
-"p": 0.999
-},
-{
-"w": "family,",
-"s": 88.12,
-"e": 88.58,
-"p": 1.0
-},
-{
-"w": "given",
-"s": 88.84,
-"e": 89.04,
-"p": 1.0
-},
-{
-"w": "by",
-"s": 89.04,
-"e": 89.26,
-"p": 1.0
-},
-{
-"w": "an",
-"s": 89.26,
-"e": 89.4,
-"p": 1.0
-},
-{
-"w": "employer,",
-"s": 89.4,
-"e": 89.88,
-"p": 1.0
-},
-{
-"w": "or",
-"s": 90.06,
-"e": 90.28,
-"p": 1.0
-},
-{
-"w": "paid",
-"s": 90.28,
-"e": 90.6,
-"p": 1.0
-},
-{
-"w": "for",
-"s": 90.6,
-"e": 90.86,
-"p": 0.999
-},
-{
-"w": "by",
-"s": 90.86,
-"e": 91.06,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 91.06,
-"e": 91.2,
-"p": 1.0
-},
-{
-"w": "government.",
-"s": 91.2,
-"e": 91.6,
-"p": 0.998
-},
-{
-"w": "And",
-"s": 92.16,
-"e": 92.8,
-"p": 0.993
-},
-{
-"w": "families",
-"s": 92.8,
-"e": 93.28,
-"p": 0.997
-},
-{
-"w": "pay",
-"s": 93.28,
-"e": 93.54,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 93.54,
-"e": 93.66,
-"p": 1.0
-},
-{
-"w": "rest",
-"s": 93.66,
-"e": 93.94,
-"p": 0.999
-},
-{
-"w": "directly,",
-"s": 93.94,
-"e": 94.54,
-"p": 0.999
-},
-{
-"w": "at",
-"s": 94.58,
-"e": 95.06,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 95.06,
-"e": 95.18,
-"p": 0.999
-},
-{
-"w": "clinic",
-"s": 95.18,
-"e": 95.5,
-"p": 0.998
-},
-{
-"w": "counter",
-"s": 95.5,
-"e": 95.96,
-"p": 0.976
-},
-{
-"w": "or",
-"s": 95.96,
-"e": 96.3,
-"p": 0.98
-},
-{
-"w": "the",
-"s": 96.3,
-"e": 96.44,
-"p": 0.994
-},
-{
-"w": "chemist",
-"s": 96.44,
-"e": 96.78,
-"p": 0.997
-},
-{
-"w": "shop.",
-"s": 96.78,
-"e": 97.0,
-"p": 0.805
-},
-{
-"w": "This",
-"s": 97.5,
-"e": 97.88,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 97.88,
-"e": 98.02,
-"p": 1.0
-},
-{
-"w": "called",
-"s": 98.02,
-"e": 98.38,
-"p": 1.0
-},
-{
-"w": "out",
-"s": 98.38,
-"e": 98.7,
-"p": 0.965
-},
-{
-"w": "-of",
-"s": 98.7,
-"e": 98.86,
-"p": 0.949
-},
-{
-"w": "-pocket",
-"s": 98.86,
-"e": 99.32,
-"p": 0.997
-},
-{
-"w": "spending.",
-"s": 99.32,
-"e": 99.78,
-"p": 0.999
-},
-{
-"w": "Second,",
-"s": 100.86,
-"e": 101.5,
-"p": 0.964
-},
-{
-"w": "why",
-"s": 102.02,
-"e": 102.28,
-"p": 0.994
-},
-{
-"w": "the",
-"s": 102.28,
-"e": 102.42,
-"p": 1.0
-},
-{
-"w": "out",
-"s": 102.42,
-"e": 102.7,
-"p": 1.0
-},
-{
-"w": "-of",
-"s": 102.7,
-"e": 102.84,
-"p": 0.999
-},
-{
-"w": "-pocket",
-"s": 102.84,
-"e": 103.22,
-"p": 0.999
-},
-{
-"w": "share",
-"s": 103.22,
-"e": 103.46,
-"p": 0.992
-},
-{
-"w": "matters.",
-"s": 103.46,
-"e": 103.88,
-"p": 1.0
-},
-{
-"w": "When",
-"s": 104.6,
-"e": 105.24,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 105.24,
-"e": 105.34,
-"p": 1.0
-},
-{
-"w": "family",
-"s": 105.34,
-"e": 105.68,
-"p": 1.0
-},
-{
-"w": "pays",
-"s": 105.68,
-"e": 106.02,
-"p": 1.0
-},
-{
-"w": "from",
-"s": 106.02,
-"e": 106.22,
-"p": 1.0
-},
-{
-"w": "its",
-"s": 106.22,
-"e": 106.4,
-"p": 0.999
-},
-{
-"w": "own",
-"s": 106.4,
-"e": 106.64,
-"p": 1.0
-},
-{
-"w": "pocket,",
-"s": 106.64,
-"e": 107.06,
-"p": 1.0
-},
-{
-"w": "it",
-"s": 107.06,
-"e": 107.18,
-"p": 0.661
-},
-{
-"w": "pays",
-"s": 107.18,
-"e": 107.84,
-"p": 0.409
-},
-{
-"w": "at",
-"s": 107.84,
-"e": 108.0,
-"p": 0.992
-},
-{
-"w": "the",
-"s": 108.0,
-"e": 108.12,
-"p": 0.999
-},
-{
-"w": "moment",
-"s": 108.12,
-"e": 108.42,
-"p": 0.995
-},
-{
-"w": "it",
-"s": 108.42,
-"e": 108.72,
-"p": 0.995
-},
-{
-"w": "is",
-"s": 108.72,
-"e": 108.86,
-"p": 0.985
-},
-{
-"w": "weakest,",
-"s": 108.86,
-"e": 109.32,
-"p": 0.997
-},
-{
-"w": "when",
-"s": 109.64,
-"e": 109.9,
-"p": 0.998
-},
-{
-"w": "someone",
-"s": 109.9,
-"e": 110.22,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 110.22,
-"e": 110.42,
-"p": 0.999
-},
-{
-"w": "sick.",
-"s": 110.42,
-"e": 110.78,
-"p": 0.999
-},
-{
-"w": "There",
-"s": 111.28,
-"e": 111.8,
-"p": 0.803
-},
-{
-"w": "is",
-"s": 111.8,
-"e": 111.96,
-"p": 0.964
-},
-{
-"w": "no",
-"s": 111.96,
-"e": 112.18,
-"p": 0.999
-},
-{
-"w": "time",
-"s": 112.18,
-"e": 112.48,
-"p": 0.999
-},
-{
-"w": "to",
-"s": 112.48,
-"e": 112.68,
-"p": 1.0
-},
-{
-"w": "plan,",
-"s": 112.68,
-"e": 113.04,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 113.24,
-"e": 113.48,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 113.48,
-"e": 113.6,
-"p": 0.999
-},
-{
-"w": "bill",
-"s": 113.6,
-"e": 113.82,
-"p": 0.997
-},
-{
-"w": "can",
-"s": 113.82,
-"e": 114.0,
-"p": 1.0
-},
-{
-"w": "be",
-"s": 114.0,
-"e": 114.18,
-"p": 0.993
-},
-{
-"w": "large.",
-"s": 114.18,
-"e": 114.6,
-"p": 0.999
-},
-{
-"w": "Families",
-"s": 115.38,
-"e": 116.02,
-"p": 0.994
-},
-{
-"w": "may",
-"s": 116.02,
-"e": 116.22,
-"p": 0.999
-},
-{
-"w": "use",
-"s": 116.22,
-"e": 116.46,
-"p": 0.999
-},
-{
-"w": "their",
-"s": 116.46,
-"e": 116.66,
-"p": 1.0
-},
-{
-"w": "savings,",
-"s": 116.66,
-"e": 117.18,
-"p": 0.998
-},
-{
-"w": "borrow",
-"s": 117.48,
-"e": 117.82,
-"p": 0.999
-},
-{
-"w": "money",
-"s": 117.82,
-"e": 118.14,
-"p": 1.0
-},
-{
-"w": "or",
-"s": 118.14,
-"e": 118.4,
-"p": 0.776
-},
-{
-"w": "sell",
-"s": 118.4,
-"e": 118.7,
-"p": 1.0
-},
-{
-"w": "something,",
-"s": 118.7,
-"e": 119.12,
-"p": 1.0
-},
-{
-"w": "just",
-"s": 119.36,
-"e": 119.6,
-"p": 0.998
-},
-{
-"w": "to",
-"s": 119.6,
-"e": 119.76,
-"p": 1.0
-},
-{
-"w": "get",
-"s": 119.76,
-"e": 119.94,
-"p": 1.0
-},
-{
-"w": "treatment.",
-"s": 119.94,
-"e": 120.42,
-"p": 0.998
-},
-{
-"w": "A",
-"s": 120.88,
-"e": 121.52,
-"p": 0.999
-},
-{
-"w": "big",
-"s": 121.52,
-"e": 121.78,
-"p": 0.999
-},
-{
-"w": "medical",
-"s": 121.78,
-"e": 122.16,
-"p": 0.999
-},
-{
-"w": "bill",
-"s": 122.16,
-"e": 122.48,
-"p": 0.999
-},
-{
-"w": "can",
-"s": 122.48,
-"e": 122.64,
-"p": 0.999
-},
-{
-"w": "push",
-"s": 122.64,
-"e": 122.96,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 122.96,
-"e": 123.08,
-"p": 0.999
-},
-{
-"w": "family",
-"s": 123.08,
-"e": 123.46,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 123.46,
-"e": 123.64,
-"p": 0.999
-},
-{
-"w": "was",
-"s": 123.64,
-"e": 123.84,
-"p": 0.999
-},
-{
-"w": "getting",
-"s": 123.84,
-"e": 124.1,
-"p": 0.999
-},
-{
-"w": "by",
-"s": 124.1,
-"e": 124.42,
-"p": 0.999
-},
-{
-"w": "into",
-"s": 124.42,
-"e": 124.68,
-"p": 0.997
-},
-{
-"w": "hard",
-"s": 124.68,
-"e": 125.0,
-"p": 0.998
-},
-{
-"w": "times.",
-"s": 125.0,
-"e": 125.4,
-"p": 1.0
-},
-{
-"w": "Insurance",
-"s": 126.34,
-"e": 126.98,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 126.98,
-"e": 127.3,
-"p": 0.997
-},
-{
-"w": "government",
-"s": 127.3,
-"e": 127.7,
-"p": 0.992
-},
-{
-"w": "spending",
-"s": 127.7,
-"e": 128.18,
-"p": 0.998
-},
-{
-"w": "work",
-"s": 128.18,
-"e": 128.58,
-"p": 0.996
-},
-{
-"w": "differently.",
-"s": 128.58,
-"e": 129.1,
-"p": 0.999
-},
-{
-"w": "They",
-"s": 129.74,
-"e": 130.38,
-"p": 0.998
-},
-{
-"w": "spread",
-"s": 130.38,
-"e": 130.72,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 130.72,
-"e": 130.88,
-"p": 0.999
-},
-{
-"w": "cost",
-"s": 130.88,
-"e": 131.2,
-"p": 0.985
-},
-{
-"w": "across",
-"s": 131.2,
-"e": 131.48,
-"p": 0.999
-},
-{
-"w": "many",
-"s": 131.48,
-"e": 131.92,
-"p": 0.999
-},
-{
-"w": "people",
-"s": 131.92,
-"e": 132.32,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 132.32,
-"e": 132.64,
-"p": 0.974
-},
-{
-"w": "many",
-"s": 132.64,
-"e": 132.94,
-"p": 0.999
-},
-{
-"w": "years,",
-"s": 132.94,
-"e": 133.4,
-"p": 0.999
-},
-{
-"w": "like",
-"s": 133.68,
-"e": 133.96,
-"p": 0.999
-},
-{
-"w": "many",
-"s": 133.96,
-"e": 134.24,
-"p": 0.999
-},
-{
-"w": "hands",
-"s": 134.24,
-"e": 134.62,
-"p": 1.0
-},
-{
-"w": "lifting",
-"s": 134.62,
-"e": 134.98,
-"p": 0.994
-},
-{
-"w": "one",
-"s": 134.98,
-"e": 135.36,
-"p": 0.999
-},
-{
-"w": "heavy",
-"s": 135.36,
-"e": 135.7,
-"p": 1.0
-},
-{
-"w": "load.",
-"s": 135.7,
-"e": 136.04,
-"p": 1.0
-},
-{
-"w": "A",
-"s": 137.06,
-"e": 137.22,
-"p": 0.881
-},
-{
-"w": "family",
-"s": 137.22,
-"e": 137.6,
-"p": 0.997
-},
-{
-"w": "pays",
-"s": 137.6,
-"e": 137.96,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 137.96,
-"e": 138.1,
-"p": 0.995
-},
-{
-"w": "little,",
-"s": 138.1,
-"e": 138.4,
-"p": 0.995
-},
-{
-"w": "often",
-"s": 138.58,
-"e": 139.04,
-"p": 0.998
-},
-{
-"w": "through",
-"s": 139.04,
-"e": 139.28,
-"p": 0.995
-},
-{
-"w": "taxes",
-"s": 139.28,
-"e": 139.72,
-"p": 0.997
-},
-{
-"w": "or",
-"s": 139.72,
-"e": 140.12,
-"p": 0.928
-},
-{
-"w": "a",
-"s": 140.12,
-"e": 140.28,
-"p": 0.994
-},
-{
-"w": "small",
-"s": 140.28,
-"e": 140.58,
-"p": 0.997
-},
-{
-"w": "premium,",
-"s": 140.58,
-"e": 141.06,
-"p": 0.996
-},
-{
-"w": "before",
-"s": 141.34,
-"e": 141.54,
-"p": 0.992
-},
-{
-"w": "anyone",
-"s": 141.54,
-"e": 141.84,
-"p": 0.996
-},
-{
-"w": "falls",
-"s": 141.84,
-"e": 142.26,
-"p": 0.987
-},
-{
-"w": "sick,",
-"s": 142.26,
-"e": 142.62,
-"p": 0.999
-},
-{
-"w": "instead",
-"s": 142.78,
-"e": 143.28,
-"p": 0.996
-},
-{
-"w": "of",
-"s": 143.28,
-"e": 143.48,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 143.48,
-"e": 143.6,
-"p": 0.994
-},
-{
-"w": "lot",
-"s": 143.6,
-"e": 143.88,
-"p": 0.998
-},
-{
-"w": "all",
-"s": 143.88,
-"e": 144.24,
-"p": 0.686
-},
-{
-"w": "at",
-"s": 144.24,
-"e": 144.46,
-"p": 0.998
-},
-{
-"w": "once.",
-"s": 144.46,
-"e": 144.74,
-"p": 0.998
-},
-{
-"w": "So",
-"s": 145.56,
-"e": 145.86,
-"p": 0.992
-},
-{
-"w": "the",
-"s": 145.86,
-"e": 146.0,
-"p": 0.785
-},
-{
-"w": "smaller",
-"s": 146.0,
-"e": 146.38,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 146.38,
-"e": 146.58,
-"p": 0.991
-},
-{
-"w": "orange",
-"s": 146.58,
-"e": 146.98,
-"p": 0.937
-},
-{
-"w": "part",
-"s": 146.98,
-"e": 147.28,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 147.28,
-"e": 147.4,
-"p": 0.997
-},
-{
-"w": "this",
-"s": 147.4,
-"e": 147.58,
-"p": 0.54
-},
-{
-"w": "trip,",
-"s": 147.58,
-"e": 147.84,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 148.06,
-"e": 148.3,
-"p": 0.995
-},
-{
-"w": "fewer",
-"s": 148.3,
-"e": 148.58,
-"p": 0.995
-},
-{
-"w": "families",
-"s": 148.58,
-"e": 149.1,
-"p": 0.998
-},
-{
-"w": "face",
-"s": 149.1,
-"e": 149.44,
-"p": 0.991
-},
-{
-"w": "that",
-"s": 149.44,
-"e": 149.68,
-"p": 0.983
-},
-{
-"w": "shock",
-"s": 149.68,
-"e": 150.0,
-"p": 0.999
-},
-{
-"w": "alone.",
-"s": 150.0,
-"e": 150.36,
-"p": 0.995
-},
-{
-"w": "Third,",
-"s": 151.42,
-"e": 151.7,
-"p": 0.725
-},
-{
-"w": "what",
-"s": 152.06,
-"e": 152.34,
-"p": 0.962
-},
-{
-"w": "has",
-"s": 152.34,
-"e": 152.52,
-"p": 0.998
-},
-{
-"w": "changed?",
-"s": 152.52,
-"e": 152.94,
-"p": 0.999
-},
-{
-"w": "In",
-"s": 153.84,
-"e": 154.14,
-"p": 0.992
-},
-{
-"w": "2013",
-"s": 154.14,
-"e": 154.76,
-"p": 0.977
-},
-{
-"w": "-14,",
-"s": 154.76,
-"e": 155.4,
-"p": 0.775
-},
-{
-"w": "about",
-"s": 155.74,
-"e": 156.08,
-"p": 0.993
-},
-{
-"w": "64",
-"s": 156.08,
-"e": 156.54,
-"p": 0.692
-},
-{
-"w": "rupees",
-"s": 156.54,
-"e": 157.0,
-"p": 0.874
-},
-{
-"w": "of",
-"s": 157.0,
-"e": 157.3,
-"p": 0.988
-},
-{
-"w": "every",
-"s": 157.3,
-"e": 157.62,
-"p": 0.998
-},
-{
-"w": "100",
-"s": 157.62,
-"e": 157.94,
-"p": 0.529
-},
-{
-"w": "spent",
-"s": 157.94,
-"e": 158.4,
-"p": 0.819
-},
-{
-"w": "on",
-"s": 158.4,
-"e": 158.64,
-"p": 0.998
-},
-{
-"w": "health",
-"s": 158.64,
-"e": 158.98,
-"p": 0.99
-},
-{
-"w": "came",
-"s": 158.98,
-"e": 159.28,
-"p": 0.964
-},
-{
-"w": "from",
-"s": 159.28,
-"e": 159.48,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 159.48,
-"e": 159.62,
-"p": 0.993
-},
-{
-"w": "pocket.",
-"s": 159.62,
-"e": 159.98,
-"p": 0.99
-},
-{
-"w": "By",
-"s": 160.65,
-"e": 161.02,
-"p": 0.77
-},
-{
-"w": "2022",
-"s": 161.02,
-"e": 161.68,
-"p": 0.956
-},
-{
-"w": "-23,",
-"s": 161.68,
-"e": 162.28,
-"p": 0.862
-},
-{
-"w": "it",
-"s": 162.56,
-"e": 162.6,
-"p": 0.993
-},
-{
-"w": "was",
-"s": 162.6,
-"e": 162.78,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 162.78,
-"e": 163.0,
-"p": 0.974
-},
-{
-"w": "43",
-"s": 163.0,
-"e": 163.56,
-"p": 0.933
-},
-{
-"w": "and",
-"s": 163.56,
-"e": 164.2,
-"p": 0.52
-},
-{
-"w": "in",
-"s": 164.2,
-"e": 164.38,
-"p": 0.983
-},
-{
-"w": "2023",
-"s": 164.38,
-"e": 165.0,
-"p": 0.99
-},
-{
-"w": "-24",
-"s": 165.0,
-"e": 165.88,
-"p": 0.979
-},
-{
-"w": "about",
-"s": 165.88,
-"e": 166.22,
-"p": 0.508
-},
-{
-"w": "42",
-"s": 166.22,
-"e": 166.78,
-"p": 0.993
-},
-{
-"w": ".7.",
-"s": 166.78,
-"e": 167.48,
-"p": 0.992
-},
-{
-"w": "Government",
-"s": 168.14,
-"e": 168.88,
-"p": 0.945
-},
-{
-"w": "spending",
-"s": 168.88,
-"e": 169.32,
-"p": 0.963
-},
-{
-"w": "on",
-"s": 169.32,
-"e": 169.54,
-"p": 0.999
-},
-{
-"w": "health",
-"s": 169.54,
-"e": 169.92,
-"p": 0.989
-},
-{
-"w": "rose",
-"s": 169.92,
-"e": 170.28,
-"p": 0.957
-},
-{
-"w": "from",
-"s": 170.28,
-"e": 170.46,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 170.46,
-"e": 170.76,
-"p": 0.956
-},
-{
-"w": "1",
-"s": 170.76,
-"e": 171.12,
-"p": 0.807
-},
-{
-"w": "lakh",
-"s": 171.12,
-"e": 171.46,
-"p": 0.769
-},
-{
-"w": "in",
-"s": 171.46,
-"e": 173.3,
-"p": 0.2
-},
-{
-"w": "2013",
-"s": 173.3,
-"e": 173.88,
-"p": 0.986
-},
-{
-"w": "-14",
-"s": 173.88,
-"e": 174.5,
-"p": 0.988
-},
-{
-"w": "to",
-"s": 174.5,
-"e": 175.26,
-"p": 0.927
-},
-{
-"w": "about",
-"s": 175.26,
-"e": 175.46,
-"p": 0.967
-},
-{
-"w": "4",
-"s": 175.46,
-"e": 175.86,
-"p": 0.985
-},
-{
-"w": "lakh",
-"s": 175.86,
-"e": 177.18,
-"p": 0.949
-},
-{
-"w": "in",
-"s": 177.18,
-"e": 178.12,
-"p": 0.913
-},
-{
-"w": "2023",
-"s": 178.12,
-"e": 178.7,
-"p": 0.989
-},
-{
-"w": "-24.",
-"s": 178.7,
-"e": 179.7,
-"p": 0.987
-},
-{
-"w": "For",
-"s": 180.04,
-"e": 180.78,
-"p": 0.993
-},
-{
-"w": "each",
-"s": 180.78,
-"e": 181.02,
-"p": 0.998
-},
-{
-"w": "person,",
-"s": 181.02,
-"e": 181.5,
-"p": 0.997
-},
-{
-"w": "that",
-"s": 181.78,
-"e": 181.84,
-"p": 0.995
-},
-{
-"w": "is",
-"s": 181.84,
-"e": 182.0,
-"p": 0.967
-},
-{
-"w": "from",
-"s": 182.0,
-"e": 182.22,
-"p": 0.987
-},
-{
-"w": "about",
-"s": 182.22,
-"e": 182.5,
-"p": 0.964
-},
-{
-"w": "1",
-"s": 182.5,
-"e": 182.84,
-"p": 0.596
-},
-{
-"w": ",042",
-"s": 182.84,
-"e": 184.04,
-"p": 0.972
-},
-{
-"w": "rupees",
-"s": 184.04,
-"e": 184.34,
-"p": 0.84
-},
-{
-"w": "to",
-"s": 184.34,
-"e": 184.74,
-"p": 0.996
-},
-{
-"w": "about",
-"s": 184.74,
-"e": 185.0,
-"p": 0.994
-},
-{
-"w": "2",
-"s": 185.0,
-"e": 185.36,
-"p": 0.97
-},
-{
-"w": ",959",
-"s": 185.36,
-"e": 187.22,
-"p": 0.995
-},
-{
-"w": "rupees",
-"s": 187.22,
-"e": 187.54,
-"p": 0.993
-},
-{
-"w": "a",
-"s": 187.54,
-"e": 187.82,
-"p": 0.985
-},
-{
-"w": "year.",
-"s": 187.82,
-"e": 188.1,
-"p": 0.998
-},
-{
-"w": "Spending",
-"s": 189.04,
-"e": 189.72,
-"p": 0.882
-},
-{
-"w": "through",
-"s": 189.72,
-"e": 189.92,
-"p": 0.994
-},
-{
-"w": "social",
-"s": 189.92,
-"e": 190.26,
-"p": 0.731
-},
-{
-"w": "security,",
-"s": 190.26,
-"e": 190.9,
-"p": 0.999
-},
-{
-"w": "such",
-"s": 190.9,
-"e": 191.34,
-"p": 0.999
-},
-{
-"w": "as",
-"s": 191.34,
-"e": 191.6,
-"p": 1.0
-},
-{
-"w": "government",
-"s": 191.6,
-"e": 191.94,
-"p": 0.976
-},
-{
-"w": "health",
-"s": 191.94,
-"e": 192.28,
-"p": 0.997
-},
-{
-"w": "insurance",
-"s": 192.28,
-"e": 192.84,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 192.84,
-"e": 193.24,
-"p": 0.983
-},
-{
-"w": "employee",
-"s": 193.24,
-"e": 193.66,
-"p": 0.997
-},
-{
-"w": "health",
-"s": 193.66,
-"e": 193.96,
-"p": 0.995
-},
-{
-"w": "schemes,",
-"s": 193.96,
-"e": 194.4,
-"p": 0.999
-},
-{
-"w": "grew",
-"s": 194.78,
-"e": 195.06,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 195.06,
-"e": 195.3,
-"p": 1.0
-},
-{
-"w": "about",
-"s": 195.3,
-"e": 195.52,
-"p": 0.978
-},
-{
-"w": "6",
-"s": 195.52,
-"e": 195.94,
-"p": 0.94
-},
-{
-"w": "to",
-"s": 195.94,
-"e": 196.2,
-"p": 0.988
-},
-{
-"w": "about",
-"s": 196.2,
-"e": 196.44,
-"p": 0.931
-},
-{
-"w": "11",
-"s": 196.44,
-"e": 196.96,
-"p": 0.999
-},
-{
-"w": "out",
-"s": 196.96,
-"e": 197.42,
-"p": 0.994
-},
-{
-"w": "of",
-"s": 197.42,
-"e": 197.58,
-"p": 0.997
-},
-{
-"w": "every",
-"s": 197.58,
-"e": 197.9,
-"p": 0.999
-},
-{
-"w": "100",
-"s": 197.9,
-"e": 198.2,
-"p": 0.86
-},
-{
-"w": "rupees.",
-"s": 198.2,
-"e": 198.56,
-"p": 0.953
-},
-{
-"w": "Private",
-"s": 199.38,
-"e": 200.06,
-"p": 0.963
-},
-{
-"w": "health",
-"s": 200.06,
-"e": 200.32,
-"p": 0.995
-},
-{
-"w": "insurance",
-"s": 200.32,
-"e": 200.82,
-"p": 1.0
-},
-{
-"w": "grew",
-"s": 200.82,
-"e": 201.14,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 201.14,
-"e": 201.42,
-"p": 1.0
-},
-{
-"w": "about",
-"s": 201.42,
-"e": 201.7,
-"p": 0.997
-},
-{
-"w": "3",
-"s": 201.7,
-"e": 202.1,
-"p": 0.997
-},
-{
-"w": "to",
-"s": 202.1,
-"e": 202.48,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 202.48,
-"e": 202.78,
-"p": 0.994
-},
-{
-"w": "10",
-"s": 202.78,
-"e": 203.18,
-"p": 1.0
-},
-{
-"w": "out",
-"s": 203.18,
-"e": 203.58,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 203.58,
-"e": 203.74,
-"p": 0.998
-},
-{
-"w": "every",
-"s": 203.74,
-"e": 204.12,
-"p": 0.999
-},
-{
-"w": "100",
-"s": 204.12,
-"e": 204.44,
-"p": 0.986
-},
-{
-"w": "rupees.",
-"s": 204.44,
-"e": 204.8,
-"p": 1.0
-},
-{
-"w": "A",
-"s": 205.26,
-"e": 205.94,
-"p": 0.998
-},
-{
-"w": "big",
-"s": 205.94,
-"e": 206.16,
-"p": 1.0
-},
-{
-"w": "part",
-"s": 206.16,
-"e": 206.42,
-"p": 1.0
-},
-{
-"w": "of",
-"s": 206.42,
-"e": 206.54,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 206.54,
-"e": 206.68,
-"p": 0.998
-},
-{
-"w": "change",
-"s": 206.68,
-"e": 207.02,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 207.02,
-"e": 207.32,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 207.32,
-"e": 207.46,
-"p": 0.999
-},
-{
-"w": "government",
-"s": 207.46,
-"e": 207.84,
-"p": 0.999
-},
-{
-"w": "scheme",
-"s": 207.84,
-"e": 208.28,
-"p": 0.999
-},
-{
-"w": "called",
-"s": 208.28,
-"e": 208.7,
-"p": 0.998
-},
-{
-"w": "Ayushman",
-"s": 208.7,
-"e": 209.3,
-"p": 0.969
-},
-{
-"w": "Bharat",
-"s": 209.3,
-"e": 209.78,
-"p": 0.754
-},
-{
-"w": "PMJAY.",
-"s": 209.78,
-"e": 210.92,
-"p": 0.897
-},
-{
-"w": "It",
-"s": 211.46,
-"e": 212.14,
-"p": 0.997
-},
-{
-"w": "covers",
-"s": 212.14,
-"e": 212.48,
-"p": 0.999
-},
-{
-"w": "hospital",
-"s": 212.48,
-"e": 213.0,
-"p": 0.99
-},
-{
-"w": "treatment",
-"s": 213.0,
-"e": 213.42,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 213.42,
-"e": 213.74,
-"p": 0.996
-},
-{
-"w": "up",
-"s": 213.74,
-"e": 213.94,
-"p": 0.996
-},
-{
-"w": "to",
-"s": 213.94,
-"e": 214.1,
-"p": 0.993
-},
-{
-"w": "5",
-"s": 214.1,
-"e": 214.38,
-"p": 0.938
-},
-{
-"w": "lakh",
-"s": 214.38,
-"e": 214.62,
-"p": 0.978
-},
-{
-"w": "rupees",
-"s": 214.62,
-"e": 214.98,
-"p": 0.996
-},
-{
-"w": "per",
-"s": 214.98,
-"e": 215.24,
-"p": 0.996
-},
-{
-"w": "family",
-"s": 215.24,
-"e": 215.68,
-"p": 0.663
-},
-{
-"w": "every",
-"s": 215.68,
-"e": 216.1,
-"p": 0.979
-},
-{
-"w": "year,",
-"s": 216.1,
-"e": 216.42,
-"p": 0.999
-},
-{
-"w": "for",
-"s": 216.7,
-"e": 216.78,
-"p": 0.994
-},
-{
-"w": "about",
-"s": 216.78,
-"e": 217.0,
-"p": 0.962
-},
-{
-"w": "12",
-"s": 217.0,
-"e": 217.38,
-"p": 0.848
-},
-{
-"w": "crore",
-"s": 217.38,
-"e": 217.82,
-"p": 0.944
-},
-{
-"w": "poorer",
-"s": 217.82,
-"e": 218.16,
-"p": 0.971
-},
-{
-"w": "families.",
-"s": 218.16,
-"e": 218.72,
-"p": 0.995
-},
-{
-"w": "Since",
-"s": 219.5,
-"e": 220.06,
-"p": 0.975
-},
-{
-"w": "October",
-"s": 220.06,
-"e": 220.46,
-"p": 0.976
-},
-{
-"w": "2024,",
-"s": 220.46,
-"e": 221.02,
-"p": 0.977
-},
-{
-"w": "every",
-"s": 221.64,
-"e": 221.98,
-"p": 0.996
-},
-{
-"w": "person",
-"s": 221.98,
-"e": 222.34,
-"p": 0.999
-},
-{
-"w": "aged",
-"s": 222.34,
-"e": 222.76,
-"p": 0.987
-},
-{
-"w": "70",
-"s": 222.76,
-"e": 223.24,
-"p": 0.991
-},
-{
-"w": "or",
-"s": 223.24,
-"e": 223.5,
-"p": 0.983
-},
-{
-"w": "above",
-"s": 223.5,
-"e": 223.92,
-"p": 0.997
-},
-{
-"w": "can",
-"s": 223.92,
-"e": 224.18,
-"p": 0.978
-},
-{
-"w": "also",
-"s": 224.18,
-"e": 224.52,
-"p": 0.992
-},
-{
-"w": "join",
-"s": 224.52,
-"e": 225.0,
-"p": 0.996
-},
-{
-"w": "whatever",
-"s": 225.0,
-"e": 225.44,
-"p": 0.889
-},
-{
-"w": "their",
-"s": 225.44,
-"e": 225.78,
-"p": 0.976
-},
-{
-"w": "income.",
-"s": 225.78,
-"e": 226.16,
-"p": 0.997
-},
-{
-"w": "By",
-"s": 226.82,
-"e": 227.34,
-"p": 0.996
-},
-{
-"w": "December",
-"s": 227.34,
-"e": 227.72,
-"p": 0.982
-},
-{
-"w": "2026,",
-"s": 227.72,
-"e": 228.76,
-"p": 0.972
-},
-{
-"w": "the",
-"s": 229.1,
-"e": 229.22,
-"p": 0.991
-},
-{
-"w": "government",
-"s": 229.22,
-"e": 229.58,
-"p": 0.971
-},
-{
-"w": "says",
-"s": 229.58,
-"e": 229.98,
-"p": 0.983
-},
-{
-"w": "50",
-"s": 229.98,
-"e": 230.46,
-"p": 0.967
-},
-{
-"w": "crore",
-"s": 230.46,
-"e": 230.96,
-"p": 0.982
-},
-{
-"w": "Ayushman",
-"s": 230.96,
-"e": 231.44,
-"p": 0.883
-},
-{
-"w": "cards",
-"s": 231.44,
-"e": 231.82,
-"p": 0.78
-},
-{
-"w": "had",
-"s": 231.82,
-"e": 232.02,
-"p": 0.975
-},
-{
-"w": "been",
-"s": 232.02,
-"e": 232.18,
-"p": 0.998
-},
-{
-"w": "made.",
-"s": 232.18,
-"e": 232.54,
-"p": 0.999
-},
-{
-"w": "It",
-"s": 232.72,
-"e": 233.48,
-"p": 0.988
-},
-{
-"w": "says",
-"s": 233.48,
-"e": 233.7,
-"p": 0.996
-},
-{
-"w": "more",
-"s": 233.7,
-"e": 233.96,
-"p": 0.978
-},
-{
-"w": "than",
-"s": 233.96,
-"e": 234.12,
-"p": 0.997
-},
-{
-"w": "14",
-"s": 234.12,
-"e": 234.58,
-"p": 0.989
-},
-{
-"w": "crore",
-"s": 234.58,
-"e": 235.04,
-"p": 0.996
-},
-{
-"w": "hospital",
-"s": 235.04,
-"e": 235.38,
-"p": 0.979
-},
-{
-"w": "admissions",
-"s": 235.38,
-"e": 235.98,
-"p": 0.989
-},
-{
-"w": "had",
-"s": 235.98,
-"e": 236.28,
-"p": 0.979
-},
-{
-"w": "been",
-"s": 236.28,
-"e": 236.44,
-"p": 0.998
-},
-{
-"w": "paid",
-"s": 236.44,
-"e": 236.74,
-"p": 0.998
-},
-{
-"w": "for,",
-"s": 236.74,
-"e": 237.12,
-"p": 0.983
-},
-{
-"w": "worth",
-"s": 237.22,
-"e": 237.66,
-"p": 0.988
-},
-{
-"w": "more",
-"s": 237.66,
-"e": 237.88,
-"p": 0.994
-},
-{
-"w": "than",
-"s": 237.88,
-"e": 238.08,
-"p": 0.997
-},
-{
-"w": "2",
-"s": 238.08,
-"e": 238.3,
-"p": 0.739
-},
-{
-"w": ",18",
-"s": 238.3,
-"e": 239.02,
-"p": 0.833
-},
-{
-"w": ",000",
-"s": 239.02,
-"e": 239.54,
-"p": 0.934
-},
-{
-"w": "crore",
-"s": 239.54,
-"e": 240.24,
-"p": 0.974
-},
-{
-"w": "rupees,",
-"s": 240.24,
-"e": 240.24,
-"p": 0.548
-},
-{
-"w": "across",
-"s": 240.6,
-"e": 240.92,
-"p": 0.994
-},
-{
-"w": "about",
-"s": 240.92,
-"e": 241.24,
-"p": 0.966
-},
-{
-"w": "39",
-"s": 241.24,
-"e": 241.74,
-"p": 0.994
-},
-{
-"w": ",700",
-"s": 241.74,
-"e": 242.76,
-"p": 0.988
-},
-{
-"w": "hospitals.",
-"s": 242.76,
-"e": 243.56,
-"p": 0.994
-},
-{
-"w": "But",
-"s": 243.56,
-"e": 244.72,
-"p": 0.898
-},
-{
-"w": "the",
-"s": 244.72,
-"e": 244.86,
-"p": 0.988
-},
-{
-"w": "strip",
-"s": 244.86,
-"e": 245.18,
-"p": 0.951
-},
-{
-"w": "is",
-"s": 245.18,
-"e": 245.42,
-"p": 0.998
-},
-{
-"w": "not",
-"s": 245.42,
-"e": 245.68,
-"p": 0.998
-},
-{
-"w": "finished.",
-"s": 245.68,
-"e": 246.1,
-"p": 0.999
-},
-{
-"w": "More",
-"s": 246.84,
-"e": 247.46,
-"p": 0.996
-},
-{
-"w": "than",
-"s": 247.46,
-"e": 247.64,
-"p": 0.999
-},
-{
-"w": "40",
-"s": 247.64,
-"e": 248.14,
-"p": 0.993
-},
-{
-"w": "out",
-"s": 248.14,
-"e": 248.42,
-"p": 0.993
-},
-{
-"w": "of",
-"s": 248.42,
-"e": 248.58,
-"p": 0.997
-},
-{
-"w": "every",
-"s": 248.58,
-"e": 248.94,
-"p": 0.998
-},
-{
-"w": "100",
-"s": 248.94,
-"e": 249.28,
-"p": 0.897
-},
-{
-"w": "rupees",
-"s": 249.28,
-"e": 249.64,
-"p": 0.98
-},
-{
-"w": "still",
-"s": 249.64,
-"e": 250.24,
-"p": 0.987
-},
-{
-"w": "come",
-"s": 250.24,
-"e": 250.54,
-"p": 0.991
-},
-{
-"w": "from",
-"s": 250.54,
-"e": 250.76,
-"p": 1.0
-},
-{
-"w": "family's",
-"s": 250.76,
-"e": 251.34,
-"p": 0.817
-},
-{
-"w": "pockets.",
-"s": 251.34,
-"e": 251.7,
-"p": 0.999
-},
-{
-"w": "Many",
-"s": 252.36,
-"e": 252.98,
-"p": 0.999
-},
-{
-"w": "costs",
-"s": 252.98,
-"e": 253.38,
-"p": 0.999
-},
-{
-"w": "happen",
-"s": 253.38,
-"e": 253.8,
-"p": 0.998
-},
-{
-"w": "outside",
-"s": 253.8,
-"e": 254.22,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 254.22,
-"e": 254.48,
-"p": 0.998
-},
-{
-"w": "hospital,",
-"s": 254.48,
-"e": 254.96,
-"p": 0.999
-},
-{
-"w": "at",
-"s": 255.18,
-"e": 255.44,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 255.44,
-"e": 255.56,
-"p": 0.998
-},
-{
-"w": "clinic",
-"s": 255.56,
-"e": 255.9,
-"p": 0.999
-},
-{
-"w": "or",
-"s": 255.9,
-"e": 256.22,
-"p": 0.954
-},
-{
-"w": "the",
-"s": 256.22,
-"e": 256.38,
-"p": 0.995
-},
-{
-"w": "chemist,",
-"s": 256.38,
-"e": 256.82,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 257.0,
-"e": 257.24,
-"p": 1.0
-},
-{
-"w": "most",
-"s": 257.24,
-"e": 257.52,
-"p": 0.999
-},
-{
-"w": "insurance",
-"s": 257.52,
-"e": 257.98,
-"p": 1.0
-},
-{
-"w": "covers",
-"s": 257.98,
-"e": 258.44,
-"p": 0.995
-},
-{
-"w": "mainly",
-"s": 258.44,
-"e": 258.88,
-"p": 0.998
-},
-{
-"w": "hospital",
-"s": 258.88,
-"e": 259.46,
-"p": 0.999
-},
-{
-"w": "stays.",
-"s": 259.46,
-"e": 259.86,
-"p": 0.999
-},
-{
-"w": "A",
-"s": 260.34,
-"e": 260.96,
-"p": 0.999
-},
-{
-"w": "visit",
-"s": 260.96,
-"e": 261.2,
-"p": 0.999
-},
-{
-"w": "to",
-"s": 261.2,
-"e": 261.4,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 261.4,
-"e": 261.5,
-"p": 0.999
-},
-{
-"w": "doctor",
-"s": 261.5,
-"e": 261.84,
-"p": 1.0
-},
-{
-"w": "for",
-"s": 261.84,
-"e": 262.12,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 262.12,
-"e": 262.24,
-"p": 0.999
-},
-{
-"w": "fever,",
-"s": 262.24,
-"e": 262.62,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 262.82,
-"e": 262.98,
-"p": 0.999
-},
-{
-"w": "blood",
-"s": 262.98,
-"e": 263.2,
-"p": 1.0
-},
-{
-"w": "test",
-"s": 263.2,
-"e": 263.56,
-"p": 1.0
-},
-{
-"w": "or",
-"s": 263.56,
-"e": 263.78,
-"p": 0.744
-},
-{
-"w": "a",
-"s": 263.78,
-"e": 263.94,
-"p": 1.0
-},
-{
-"w": "month",
-"s": 263.94,
-"e": 264.14,
-"p": 1.0
-},
-{
-"w": "of",
-"s": 264.14,
-"e": 264.32,
-"p": 0.999
-},
-{
-"w": "medicine",
-"s": 264.32,
-"e": 264.68,
-"p": 0.997
-},
-{
-"w": "for",
-"s": 264.68,
-"e": 264.96,
-"p": 1.0
-},
-{
-"w": "blood",
-"s": 264.96,
-"e": 265.22,
-"p": 1.0
-},
-{
-"w": "pressure",
-"s": 265.22,
-"e": 265.6,
-"p": 1.0
-},
-{
-"w": "is",
-"s": 265.6,
-"e": 265.94,
-"p": 0.998
-},
-{
-"w": "usually",
-"s": 265.94,
-"e": 266.42,
-"p": 1.0
-},
-{
-"w": "paid",
-"s": 266.42,
-"e": 266.8,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 266.8,
-"e": 267.0,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 267.0,
-"e": 267.12,
-"p": 0.998
-},
-{
-"w": "pocket.",
-"s": 267.12,
-"e": 267.46,
-"p": 0.998
-},
-{
-"w": "So",
-"s": 267.96,
-"e": 268.58,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 268.58,
-"e": 268.74,
-"p": 0.811
-},
-{
-"w": "family",
-"s": 268.74,
-"e": 269.12,
-"p": 1.0
-},
-{
-"w": "can",
-"s": 269.12,
-"e": 269.34,
-"p": 1.0
-},
-{
-"w": "have",
-"s": 269.34,
-"e": 269.6,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 269.6,
-"e": 269.76,
-"p": 1.0
-},
-{
-"w": "health",
-"s": 269.76,
-"e": 270.0,
-"p": 0.989
-},
-{
-"w": "card",
-"s": 270.0,
-"e": 270.38,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 270.38,
-"e": 270.7,
-"p": 0.882
-},
-{
-"w": "still",
-"s": 270.7,
-"e": 270.98,
-"p": 0.994
-},
-{
-"w": "pay",
-"s": 270.98,
-"e": 271.24,
-"p": 0.999
-},
-{
-"w": "for",
-"s": 271.24,
-"e": 271.44,
-"p": 1.0
-},
-{
-"w": "medicines",
-"s": 271.44,
-"e": 271.86,
-"p": 0.997
-},
-{
-"w": "and",
-"s": 271.86,
-"e": 272.16,
-"p": 0.998
-},
-{
-"w": "tests",
-"s": 272.16,
-"e": 272.48,
-"p": 0.999
-},
-{
-"w": "on",
-"s": 272.48,
-"e": 272.66,
-"p": 0.998
-},
-{
-"w": "their",
-"s": 272.66,
-"e": 272.82,
-"p": 1.0
-},
-{
-"w": "own.",
-"s": 272.82,
-"e": 273.1,
-"p": 1.0
-},
-{
-"w": "Experts",
-"s": 273.9,
-"e": 274.54,
-"p": 0.999
-},
-{
-"w": "still",
-"s": 274.54,
-"e": 274.78,
-"p": 0.998
-},
-{
-"w": "debate",
-"s": 274.78,
-"e": 275.14,
-"p": 1.0
-},
-{
-"w": "how",
-"s": 275.14,
-"e": 275.34,
-"p": 0.999
-},
-{
-"w": "to",
-"s": 275.34,
-"e": 275.52,
-"p": 0.999
-},
-{
-"w": "cover",
-"s": 275.52,
-"e": 275.82,
-"p": 0.999
-},
-{
-"w": "these",
-"s": 275.82,
-"e": 276.1,
-"p": 0.996
-},
-{
-"w": "everyday",
-"s": 276.1,
-"e": 276.58,
-"p": 0.988
-},
-{
-"w": "costs",
-"s": 276.58,
-"e": 277.12,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 277.12,
-"e": 277.64,
-"p": 0.714
-},
-{
-"w": "how",
-"s": 277.64,
-"e": 277.88,
-"p": 0.999
-},
-{
-"w": "much",
-"s": 277.88,
-"e": 278.14,
-"p": 1.0
-},
-{
-"w": "more",
-"s": 278.14,
-"e": 278.4,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 278.4,
-"e": 278.6,
-"p": 0.995
-},
-{
-"w": "government",
-"s": 278.6,
-"e": 278.92,
-"p": 0.995
-},
-{
-"w": "should",
-"s": 278.92,
-"e": 279.2,
-"p": 0.999
-},
-{
-"w": "spend.",
-"s": 279.2,
-"e": 279.62,
-"p": 0.999
-},
-{
-"w": "Let",
-"s": 280.22,
-"e": 280.74,
-"p": 0.986
-},
-{
-"w": "us",
-"s": 280.74,
-"e": 280.9,
-"p": 0.95
-},
-{
-"w": "put",
-"s": 280.9,
-"e": 281.06,
-"p": 1.0
-},
-{
-"w": "it",
-"s": 281.06,
-"e": 281.2,
-"p": 0.998
-},
-{
-"w": "together.",
-"s": 281.2,
-"e": 281.54,
-"p": 1.0
-},
-{
-"w": "India",
-"s": 282.3,
-"e": 282.94,
-"p": 0.988
-},
-{
-"w": "spends",
-"s": 282.94,
-"e": 283.38,
-"p": 0.998
-},
-{
-"w": "money",
-"s": 283.38,
-"e": 283.72,
-"p": 1.0
-},
-{
-"w": "on",
-"s": 283.72,
-"e": 283.94,
-"p": 1.0
-},
-{
-"w": "health",
-"s": 283.94,
-"e": 284.26,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 284.26,
-"e": 284.54,
-"p": 0.999
-},
-{
-"w": "three",
-"s": 284.54,
-"e": 284.88,
-"p": 0.876
-},
-{
-"w": "main",
-"s": 284.88,
-"e": 285.22,
-"p": 1.0
-},
-{
-"w": "places",
-"s": 285.22,
-"e": 285.76,
-"p": 0.999
-},
-{
-"w": "\u2013",
-"s": 285.76,
-"e": 286.0,
-"p": 0.538
-},
-{
-"w": "families,",
-"s": 286.0,
-"e": 286.6,
-"p": 0.988
-},
-{
-"w": "governments",
-"s": 286.86,
-"e": 287.36,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 287.36,
-"e": 287.64,
-"p": 0.839
-},
-{
-"w": "insurance.",
-"s": 287.64,
-"e": 288.18,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 288.76,
-"e": 289.4,
-"p": 0.997
+"s": 76.64,
+"e": 77.24,
+"p": 0.962
 },
 {
-"w": "share",
-"s": 289.4,
-"e": 289.7,
-"p": 0.998
-},
-{
-"w": "paid",
-"s": 289.7,
-"e": 290.0,
-"p": 0.997
-},
-{
-"w": "straight",
-"s": 290.0,
-"e": 290.34,
-"p": 0.993
-},
-{
-"w": "from",
-"s": 290.34,
-"e": 290.66,
-"p": 0.999
-},
-{
-"w": "families'",
-"s": 290.66,
-"e": 291.1,
-"p": 0.814
-},
-{
-"w": "pockets",
-"s": 291.26,
-"e": 291.48,
-"p": 0.999
-},
-{
-"w": "has",
-"s": 291.48,
-"e": 291.94,
-"p": 0.999
-},
-{
-"w": "fallen",
-"s": 291.94,
-"e": 292.3,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 292.3,
-"e": 292.54,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 292.54,
-"e": 292.8,
-"p": 0.959
-},
-{
-"w": "64",
-"s": 292.8,
-"e": 293.38,
-"p": 0.975
-},
-{
-"w": "to",
-"s": 293.38,
-"e": 293.78,
-"p": 0.988
-},
-{
-"w": "about",
-"s": 293.78,
-"e": 294.02,
-"p": 0.987
-},
-{
-"w": "43",
-"s": 294.02,
-"e": 294.64,
-"p": 0.999
-},
-{
-"w": "out",
-"s": 294.64,
-"e": 295.06,
-"p": 0.995
-},
-{
-"w": "of",
-"s": 295.06,
-"e": 295.24,
-"p": 0.998
-},
-{
-"w": "every",
-"s": 295.24,
-"e": 295.68,
-"p": 0.879
-},
-{
-"w": "100",
-"s": 295.68,
-"e": 296.0,
-"p": 0.61
-},
-{
-"w": "rupees",
-"s": 296.0,
-"e": 296.4,
-"p": 0.934
-},
-{
-"w": "in",
-"s": 296.4,
-"e": 296.84,
-"p": 0.997
-},
-{
-"w": "10",
-"s": 296.84,
-"e": 297.04,
-"p": 0.975
-},
-{
-"w": "years.",
-"s": 297.04,
-"e": 297.42,
-"p": 0.998
-},
-{
-"w": "Government",
-"s": 298.16,
-"e": 298.76,
-"p": 0.951
-},
-{
-"w": "spending",
-"s": 298.76,
-"e": 299.22,
-"p": 0.994
+"w": "central",
+"s": 77.24,
+"e": 77.58,
+"p": 0.888
 },
 {
 "w": "and",
-"s": 299.22,
-"e": 299.46,
-"p": 0.997
-},
-{
-"w": "insurance",
-"s": 299.46,
-"e": 299.9,
+"s": 77.58,
+"e": 77.82,
 "p": 0.998
 },
 {
-"w": "have",
-"s": 299.9,
-"e": 300.18,
-"p": 0.997
-},
-{
-"w": "grown,",
-"s": 300.18,
-"e": 300.56,
-"p": 0.999
-},
-{
-"w": "but",
-"s": 300.84,
-"e": 301.08,
-"p": 0.999
-},
-{
-"w": "everyday",
-"s": 301.08,
-"e": 301.42,
-"p": 0.991
-},
-{
-"w": "costs",
-"s": 301.42,
-"e": 301.9,
-"p": 0.999
-},
-{
-"w": "like",
-"s": 301.9,
-"e": 302.12,
-"p": 0.986
-},
-{
-"w": "medicines",
-"s": 302.12,
-"e": 302.62,
+"w": "state",
+"s": 77.82,
+"e": 78.14,
 "p": 0.995
 },
 {
-"w": "are",
-"s": 302.62,
-"e": 302.92,
+"w": "governments",
+"s": 78.14,
+"e": 78.54,
+"p": 0.992
+},
+{
+"w": "pay",
+"s": 78.54,
+"e": 78.84,
+"p": 0.999
+},
+{
+"w": "for",
+"s": 78.84,
+"e": 79.02,
+"p": 0.999
+},
+{
+"w": "public",
+"s": 79.02,
+"e": 79.4,
+"p": 0.991
+},
+{
+"w": "hospitals,",
+"s": 79.4,
+"e": 79.9,
+"p": 0.931
+},
+{
+"w": "health",
+"s": 80.2,
+"e": 80.44,
 "p": 0.996
 },
 {
-"w": "still",
-"s": 302.92,
-"e": 303.2,
-"p": 0.994
+"w": "centres,",
+"s": 80.44,
+"e": 80.82,
+"p": 0.584
 },
 {
-"w": "mostly",
-"s": 303.2,
-"e": 303.6,
+"w": "free",
+"s": 81.12,
+"e": 81.28,
 "p": 0.998
 },
 {
+"w": "medicines",
+"s": 81.28,
+"e": 81.68,
+"p": 0.992
+},
+{
+"w": "and",
+"s": 81.68,
+"e": 82.0,
+"p": 0.887
+},
+{
+"w": "health",
+"s": 82.0,
+"e": 82.3,
+"p": 0.997
+},
+{
+"w": "schemes.",
+"s": 82.3,
+"e": 82.7,
+"p": 0.998
+},
+{
+"w": "Insurance",
+"s": 83.62,
+"e": 84.22,
+"p": 0.993
+},
+{
+"w": "pays",
+"s": 84.22,
+"e": 84.5,
+"p": 0.999
+},
+{
+"w": "for",
+"s": 84.5,
+"e": 84.74,
+"p": 0.999
+},
+{
+"w": "some",
+"s": 84.74,
+"e": 84.96,
+"p": 0.996
+},
+{
+"w": "hospital",
+"s": 84.96,
+"e": 85.4,
+"p": 0.985
+},
+{
+"w": "stays,",
+"s": 85.4,
+"e": 85.9,
+"p": 0.993
+},
+{
+"w": "whether",
+"s": 86.08,
+"e": 86.42,
+"p": 0.994
+},
+{
+"w": "the",
+"s": 86.42,
+"e": 86.58,
+"p": 0.995
+},
+{
+"w": "policy",
+"s": 86.58,
+"e": 87.0,
+"p": 0.997
+},
+{
+"w": "is",
+"s": 87.0,
+"e": 87.18,
+"p": 0.999
+},
+{
+"w": "bought",
+"s": 87.18,
+"e": 87.44,
+"p": 0.992
+},
+{
+"w": "by",
+"s": 87.44,
+"e": 87.68,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 87.68,
+"e": 87.8,
+"p": 0.986
+},
+{
+"w": "family,",
+"s": 87.8,
+"e": 88.26,
+"p": 0.999
+},
+{
+"w": "given",
+"s": 88.56,
+"e": 88.74,
+"p": 0.998
+},
+{
+"w": "by",
+"s": 88.74,
+"e": 88.94,
+"p": 0.999
+},
+{
+"w": "an",
+"s": 88.94,
+"e": 89.08,
+"p": 0.997
+},
+{
+"w": "employer",
+"s": 89.08,
+"e": 89.56,
+"p": 0.998
+},
+{
+"w": "or",
+"s": 89.56,
+"e": 89.96,
+"p": 0.794
+},
+{
 "w": "paid",
-"s": 303.6,
-"e": 303.98,
+"s": 89.96,
+"e": 90.28,
+"p": 0.996
+},
+{
+"w": "for",
+"s": 90.28,
+"e": 90.54,
+"p": 0.996
+},
+{
+"w": "by",
+"s": 90.54,
+"e": 90.74,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 90.74,
+"e": 90.88,
+"p": 0.993
+},
+{
+"w": "government.",
+"s": 90.88,
+"e": 91.28,
+"p": 0.98
+},
+{
+"w": "And",
+"s": 91.9,
+"e": 92.5,
+"p": 0.981
+},
+{
+"w": "families",
+"s": 92.5,
+"e": 92.98,
+"p": 0.983
+},
+{
+"w": "pay",
+"s": 92.98,
+"e": 93.22,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 93.22,
+"e": 93.34,
+"p": 0.996
+},
+{
+"w": "rest",
+"s": 93.34,
+"e": 93.64,
+"p": 0.999
+},
+{
+"w": "directly,",
+"s": 93.64,
+"e": 94.24,
+"p": 0.995
+},
+{
+"w": "at",
+"s": 94.38,
+"e": 94.76,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 94.76,
+"e": 94.88,
+"p": 0.991
+},
+{
+"w": "clinic",
+"s": 94.88,
+"e": 95.18,
+"p": 0.989
+},
+{
+"w": "counter",
+"s": 95.18,
+"e": 95.64,
+"p": 0.855
+},
+{
+"w": "or",
+"s": 95.64,
+"e": 95.98,
+"p": 0.985
+},
+{
+"w": "the",
+"s": 95.98,
+"e": 96.12,
+"p": 0.954
+},
+{
+"w": "chemist",
+"s": 96.12,
+"e": 96.48,
+"p": 0.991
+},
+{
+"w": "shop.",
+"s": 96.48,
+"e": 96.68,
+"p": 0.775
+},
+{
+"w": "This",
+"s": 97.16,
+"e": 97.56,
+"p": 0.99
+},
+{
+"w": "is",
+"s": 97.56,
+"e": 97.72,
+"p": 0.998
+},
+{
+"w": "called",
+"s": 97.72,
+"e": 98.08,
+"p": 0.998
+},
+{
+"w": "out",
+"s": 98.08,
+"e": 98.38,
+"p": 0.777
+},
+{
+"w": "-of",
+"s": 98.38,
+"e": 98.54,
+"p": 0.813
+},
+{
+"w": "-pocket",
+"s": 98.54,
+"e": 99.02,
+"p": 0.994
+},
+{
+"w": "spending.",
+"s": 99.02,
+"e": 99.48,
+"p": 0.994
+},
+{
+"w": "Second,",
+"s": 100.6,
+"e": 101.2,
+"p": 0.891
+},
+{
+"w": "why",
+"s": 101.56,
+"e": 101.96,
+"p": 0.962
+},
+{
+"w": "the",
+"s": 101.96,
+"e": 102.12,
+"p": 0.998
+},
+{
+"w": "out",
+"s": 102.12,
+"e": 102.38,
+"p": 0.993
+},
+{
+"w": "-of",
+"s": 102.38,
+"e": 102.52,
+"p": 0.986
+},
+{
+"w": "-pocket",
+"s": 102.52,
+"e": 102.9,
+"p": 0.999
+},
+{
+"w": "share",
+"s": 102.9,
+"e": 103.14,
+"p": 0.979
+},
+{
+"w": "matters.",
+"s": 103.14,
+"e": 103.58,
+"p": 0.999
+},
+{
+"w": "When",
+"s": 104.32,
+"e": 104.92,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 104.92,
+"e": 105.04,
+"p": 0.999
+},
+{
+"w": "family",
+"s": 105.04,
+"e": 105.36,
+"p": 1.0
+},
+{
+"w": "pays",
+"s": 105.36,
+"e": 105.7,
+"p": 0.999
+},
+{
+"w": "from",
+"s": 105.7,
+"e": 105.9,
+"p": 0.997
+},
+{
+"w": "its",
+"s": 105.9,
+"e": 106.08,
+"p": 0.989
+},
+{
+"w": "own",
+"s": 106.08,
+"e": 106.32,
+"p": 0.999
+},
+{
+"w": "pocket,",
+"s": 106.32,
+"e": 106.74,
+"p": 0.999
+},
+{
+"w": "it",
+"s": 106.98,
+"e": 107.2,
+"p": 0.999
+},
+{
+"w": "pays",
+"s": 107.2,
+"e": 107.5,
+"p": 0.081
+},
+{
+"w": "at",
+"s": 107.5,
+"e": 107.68,
+"p": 0.985
+},
+{
+"w": "the",
+"s": 107.68,
+"e": 107.8,
+"p": 0.998
+},
+{
+"w": "moment",
+"s": 107.8,
+"e": 108.1,
+"p": 0.993
+},
+{
+"w": "it",
+"s": 108.1,
+"e": 108.4,
+"p": 0.988
+},
+{
+"w": "is",
+"s": 108.4,
+"e": 108.56,
+"p": 0.948
+},
+{
+"w": "weakest,",
+"s": 108.56,
+"e": 108.98,
+"p": 0.99
+},
+{
+"w": "when",
+"s": 109.34,
+"e": 109.6,
+"p": 0.994
+},
+{
+"w": "someone",
+"s": 109.6,
+"e": 109.92,
+"p": 0.996
+},
+{
+"w": "is",
+"s": 109.92,
+"e": 110.12,
+"p": 0.997
+},
+{
+"w": "sick.",
+"s": 110.12,
+"e": 110.44,
+"p": 0.999
+},
+{
+"w": "There",
+"s": 110.88,
+"e": 111.48,
+"p": 0.987
+},
+{
+"w": "is",
+"s": 111.48,
+"e": 111.62,
+"p": 0.969
+},
+{
+"w": "no",
+"s": 111.62,
+"e": 111.82,
+"p": 0.999
+},
+{
+"w": "time",
+"s": 111.82,
+"e": 112.04,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 112.04,
+"e": 112.22,
+"p": 0.999
+},
+{
+"w": "plan",
+"s": 112.22,
+"e": 112.56,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 112.56,
+"e": 113.06,
+"p": 0.483
+},
+{
+"w": "the",
+"s": 113.06,
+"e": 113.18,
+"p": 0.995
+},
+{
+"w": "bill",
+"s": 113.18,
+"e": 113.42,
+"p": 0.992
+},
+{
+"w": "can",
+"s": 113.42,
+"e": 113.62,
+"p": 0.999
+},
+{
+"w": "be",
+"s": 113.62,
+"e": 113.8,
+"p": 0.999
+},
+{
+"w": "large.",
+"s": 113.8,
+"e": 114.26,
+"p": 0.997
+},
+{
+"w": "Families",
+"s": 115.06,
+"e": 115.66,
+"p": 0.992
+},
+{
+"w": "may",
+"s": 115.66,
+"e": 115.86,
+"p": 0.992
+},
+{
+"w": "use",
+"s": 115.86,
+"e": 116.12,
+"p": 0.997
+},
+{
+"w": "their",
+"s": 116.12,
+"e": 116.3,
+"p": 0.997
+},
+{
+"w": "savings,",
+"s": 116.3,
+"e": 116.86,
+"p": 0.992
+},
+{
+"w": "borrow",
+"s": 117.08,
+"e": 117.46,
+"p": 0.998
+},
+{
+"w": "money",
+"s": 117.46,
+"e": 117.78,
+"p": 0.998
+},
+{
+"w": "or",
+"s": 117.78,
+"e": 118.04,
+"p": 0.88
+},
+{
+"w": "sell",
+"s": 118.04,
+"e": 118.34,
+"p": 0.999
+},
+{
+"w": "something",
+"s": 118.34,
+"e": 118.78,
+"p": 0.999
+},
+{
+"w": "just",
+"s": 118.78,
+"e": 119.22,
+"p": 0.707
+},
+{
+"w": "to",
+"s": 119.22,
+"e": 119.4,
+"p": 0.999
+},
+{
+"w": "get",
+"s": 119.4,
+"e": 119.6,
+"p": 0.999
+},
+{
+"w": "treatment.",
+"s": 119.6,
+"e": 120.06,
+"p": 0.991
+},
+{
+"w": "A",
+"s": 120.78,
+"e": 121.16,
+"p": 0.993
+},
+{
+"w": "big",
+"s": 121.16,
+"e": 121.42,
+"p": 0.995
+},
+{
+"w": "medical",
+"s": 121.42,
+"e": 121.8,
+"p": 0.998
+},
+{
+"w": "bill",
+"s": 121.8,
+"e": 122.12,
+"p": 0.999
+},
+{
+"w": "can",
+"s": 122.12,
+"e": 122.3,
+"p": 0.998
+},
+{
+"w": "push",
+"s": 122.3,
+"e": 122.6,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 122.6,
+"e": 122.72,
+"p": 0.997
+},
+{
+"w": "family",
+"s": 122.72,
+"e": 123.1,
+"p": 0.999
+},
+{
+"w": "that",
+"s": 123.1,
+"e": 123.28,
+"p": 0.998
+},
+{
+"w": "was",
+"s": 123.28,
+"e": 123.48,
+"p": 0.997
+},
+{
+"w": "getting",
+"s": 123.48,
+"e": 123.74,
 "p": 0.999
 },
 {
 "w": "by",
-"s": 303.98,
-"e": 304.18,
-"p": 0.999
+"s": 123.74,
+"e": 124.06,
+"p": 0.996
 },
 {
-"w": "families.",
-"s": 304.18,
-"e": 304.68,
-"p": 0.997
+"w": "into",
+"s": 124.06,
+"e": 124.34,
+"p": 0.995
 },
 {
-"w": "So",
-"s": 305.3,
-"e": 305.9,
+"w": "hard",
+"s": 124.34,
+"e": 124.66,
 "p": 0.994
 },
 {
-"w": "here",
-"s": 305.9,
-"e": 306.22,
-"p": 0.848
+"w": "times.",
+"s": 124.66,
+"e": 125.04,
+"p": 0.996
 },
 {
-"w": "is",
-"s": 306.22,
-"e": 306.4,
+"w": "Insurance",
+"s": 126.02,
+"e": 126.62,
+"p": 0.995
+},
+{
+"w": "and",
+"s": 126.62,
+"e": 126.96,
+"p": 0.997
+},
+{
+"w": "government",
+"s": 126.96,
+"e": 127.34,
+"p": 0.985
+},
+{
+"w": "spending",
+"s": 127.34,
+"e": 127.82,
+"p": 0.992
+},
+{
+"w": "work",
+"s": 127.82,
+"e": 128.22,
+"p": 0.983
+},
+{
+"w": "differently.",
+"s": 128.22,
+"e": 128.74,
+"p": 0.997
+},
+{
+"w": "They",
+"s": 129.42,
+"e": 130.02,
+"p": 0.993
+},
+{
+"w": "spread",
+"s": 130.02,
+"e": 130.36,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 130.36,
+"e": 130.52,
+"p": 0.997
+},
+{
+"w": "cost",
+"s": 130.52,
+"e": 130.84,
 "p": 0.956
 },
 {
+"w": "across",
+"s": 130.84,
+"e": 131.14,
+"p": 0.997
+},
+{
+"w": "many",
+"s": 131.14,
+"e": 131.56,
+"p": 0.243
+},
+{
+"w": "people",
+"s": 131.56,
+"e": 131.96,
+"p": 0.965
+},
+{
+"w": "and",
+"s": 131.96,
+"e": 132.28,
+"p": 0.958
+},
+{
+"w": "many",
+"s": 132.28,
+"e": 132.6,
+"p": 0.988
+},
+{
+"w": "years,",
+"s": 132.6,
+"e": 133.04,
+"p": 0.997
+},
+{
+"w": "like",
+"s": 133.48,
+"e": 133.6,
+"p": 0.995
+},
+{
+"w": "many",
+"s": 133.6,
+"e": 133.88,
+"p": 0.994
+},
+{
+"w": "hands",
+"s": 133.88,
+"e": 134.26,
+"p": 0.998
+},
+{
+"w": "lifting",
+"s": 134.26,
+"e": 134.62,
+"p": 0.988
+},
+{
 "w": "one",
-"s": 306.4,
-"e": 306.6,
+"s": 134.62,
+"e": 135.0,
+"p": 0.986
+},
+{
+"w": "heavy",
+"s": 135.0,
+"e": 135.34,
+"p": 0.998
+},
+{
+"w": "load.",
+"s": 135.34,
+"e": 135.7,
 "p": 0.999
 },
 {
-"w": "thing",
-"s": 306.6,
-"e": 306.78,
+"w": "A",
+"s": 136.4,
+"e": 136.86,
+"p": 0.986
+},
+{
+"w": "family",
+"s": 136.86,
+"e": 137.24,
+"p": 0.997
+},
+{
+"w": "pays",
+"s": 137.24,
+"e": 137.6,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 137.6,
+"e": 137.74,
+"p": 0.995
+},
+{
+"w": "little,",
+"s": 137.74,
+"e": 138.06,
+"p": 0.997
+},
+{
+"w": "often",
+"s": 138.22,
+"e": 138.66,
+"p": 0.998
+},
+{
+"w": "through",
+"s": 138.66,
+"e": 138.92,
+"p": 0.994
+},
+{
+"w": "taxes",
+"s": 138.92,
+"e": 139.36,
+"p": 0.996
+},
+{
+"w": "or",
+"s": 139.36,
+"e": 139.76,
+"p": 0.952
+},
+{
+"w": "a",
+"s": 139.76,
+"e": 139.92,
+"p": 0.991
+},
+{
+"w": "small",
+"s": 139.92,
+"e": 140.22,
+"p": 0.997
+},
+{
+"w": "premium,",
+"s": 140.22,
+"e": 140.7,
+"p": 0.997
+},
+{
+"w": "before",
+"s": 140.94,
+"e": 141.18,
+"p": 0.995
+},
+{
+"w": "anyone",
+"s": 141.18,
+"e": 141.48,
+"p": 0.995
+},
+{
+"w": "falls",
+"s": 141.48,
+"e": 141.9,
+"p": 0.986
+},
+{
+"w": "sick,",
+"s": 141.9,
+"e": 142.26,
 "p": 0.999
+},
+{
+"w": "instead",
+"s": 142.64,
+"e": 142.92,
+"p": 0.997
+},
+{
+"w": "of",
+"s": 142.92,
+"e": 143.1,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 143.1,
+"e": 143.24,
+"p": 0.992
+},
+{
+"w": "lot",
+"s": 143.24,
+"e": 143.54,
+"p": 0.998
+},
+{
+"w": "all",
+"s": 143.54,
+"e": 143.88,
+"p": 0.767
+},
+{
+"w": "at",
+"s": 143.88,
+"e": 144.1,
+"p": 0.998
+},
+{
+"w": "once.",
+"s": 144.1,
+"e": 144.44,
+"p": 0.998
+},
+{
+"w": "So",
+"s": 144.88,
+"e": 145.52,
+"p": 0.992
+},
+{
+"w": "the",
+"s": 145.52,
+"e": 145.66,
+"p": 0.849
+},
+{
+"w": "smaller",
+"s": 145.66,
+"e": 146.02,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 146.02,
+"e": 146.24,
+"p": 0.996
+},
+{
+"w": "orange",
+"s": 146.24,
+"e": 146.62,
+"p": 0.961
+},
+{
+"w": "part",
+"s": 146.62,
+"e": 146.9,
+"p": 0.995
+},
+{
+"w": "of",
+"s": 146.9,
+"e": 147.04,
+"p": 0.998
+},
+{
+"w": "this",
+"s": 147.04,
+"e": 147.24,
+"p": 0.481
+},
+{
+"w": "trip,",
+"s": 147.24,
+"e": 147.48,
+"p": 0.993
+},
+{
+"w": "the",
+"s": 147.7,
+"e": 147.94,
+"p": 0.994
+},
+{
+"w": "fewer",
+"s": 147.94,
+"e": 148.22,
+"p": 0.996
+},
+{
+"w": "families",
+"s": 148.22,
+"e": 148.76,
+"p": 0.997
+},
+{
+"w": "face",
+"s": 148.76,
+"e": 149.08,
+"p": 0.994
+},
+{
+"w": "that",
+"s": 149.08,
+"e": 149.34,
+"p": 0.978
+},
+{
+"w": "shock",
+"s": 149.34,
+"e": 149.64,
+"p": 0.998
+},
+{
+"w": "alone.",
+"s": 149.64,
+"e": 150.0,
+"p": 0.992
+},
+{
+"w": "Third,",
+"s": 151.0,
+"e": 151.34,
+"p": 0.781
+},
+{
+"w": "what",
+"s": 151.72,
+"e": 151.98,
+"p": 0.954
+},
+{
+"w": "has",
+"s": 151.98,
+"e": 152.18,
+"p": 0.997
+},
+{
+"w": "changed?",
+"s": 152.18,
+"e": 152.58,
+"p": 0.998
+},
+{
+"w": "In",
+"s": 153.12,
+"e": 153.8,
+"p": 0.989
+},
+{
+"w": "2013",
+"s": 153.8,
+"e": 154.4,
+"p": 0.975
+},
+{
+"w": "-14,",
+"s": 154.4,
+"e": 155.04,
+"p": 0.76
+},
+{
+"w": "about",
+"s": 155.04,
+"e": 155.68,
+"p": 0.365
+},
+{
+"w": "64",
+"s": 155.68,
+"e": 156.22,
+"p": 0.703
+},
+{
+"w": "rupees",
+"s": 156.22,
+"e": 156.64,
+"p": 0.957
+},
+{
+"w": "of",
+"s": 156.64,
+"e": 156.94,
+"p": 0.996
+},
+{
+"w": "every",
+"s": 156.94,
+"e": 157.28,
+"p": 0.999
+},
+{
+"w": "hundred",
+"s": 157.28,
+"e": 157.58,
+"p": 0.466
+},
+{
+"w": "spent",
+"s": 157.58,
+"e": 158.02,
+"p": 0.988
+},
+{
+"w": "on",
+"s": 158.02,
+"e": 158.28,
+"p": 1.0
+},
+{
+"w": "health",
+"s": 158.28,
+"e": 158.62,
+"p": 0.996
+},
+{
+"w": "came",
+"s": 158.62,
+"e": 158.92,
+"p": 0.99
+},
+{
+"w": "from",
+"s": 158.92,
+"e": 159.12,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 159.12,
+"e": 159.28,
+"p": 0.997
+},
+{
+"w": "pocket.",
+"s": 159.28,
+"e": 159.62,
+"p": 0.998
+},
+{
+"w": "By",
+"s": 160.3,
+"e": 160.68,
+"p": 1.0
+},
+{
+"w": "2022",
+"s": 160.68,
+"e": 161.32,
+"p": 0.979
+},
+{
+"w": "-23",
+"s": 161.32,
+"e": 161.92,
+"p": 0.98
+},
+{
+"w": "it",
+"s": 161.92,
+"e": 162.24,
+"p": 0.27
+},
+{
+"w": "was",
+"s": 162.24,
+"e": 162.42,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 162.42,
+"e": 162.66,
+"p": 0.992
+},
+{
+"w": "43",
+"s": 162.66,
+"e": 163.2,
+"p": 0.992
+},
+{
+"w": "and",
+"s": 163.2,
+"e": 163.86,
+"p": 0.579
+},
+{
+"w": "in",
+"s": 163.86,
+"e": 164.04,
+"p": 0.998
+},
+{
+"w": "2023",
+"s": 164.04,
+"e": 164.64,
+"p": 0.994
+},
+{
+"w": "-24",
+"s": 164.64,
+"e": 165.54,
+"p": 0.995
+},
+{
+"w": "about",
+"s": 165.54,
+"e": 165.86,
+"p": 0.949
+},
+{
+"w": "42",
+"s": 165.86,
+"e": 166.44,
+"p": 0.997
+},
+{
+"w": ".7.",
+"s": 166.44,
+"e": 167.14,
+"p": 0.998
+},
+{
+"w": "Government",
+"s": 167.8,
+"e": 168.52,
+"p": 0.976
+},
+{
+"w": "spending",
+"s": 168.52,
+"e": 168.96,
+"p": 0.994
+},
+{
+"w": "on",
+"s": 168.96,
+"e": 169.2,
+"p": 1.0
+},
+{
+"w": "health",
+"s": 169.2,
+"e": 169.56,
+"p": 0.999
+},
+{
+"w": "rose",
+"s": 169.56,
+"e": 169.92,
+"p": 0.996
+},
+{
+"w": "from",
+"s": 169.92,
+"e": 170.12,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 170.12,
+"e": 170.42,
+"p": 0.991
+},
+{
+"w": "1",
+"s": 170.42,
+"e": 170.78,
+"p": 0.931
+},
+{
+"w": ",30",
+"s": 170.78,
+"e": 171.58,
+"p": 0.541
+},
+{
+"w": ",000",
+"s": 171.58,
+"e": 172.1,
+"p": 0.951
+},
+{
+"w": "crore",
+"s": 172.1,
+"e": 172.46,
+"p": 0.976
+},
+{
+"w": "rupees",
+"s": 172.46,
+"e": 172.76,
+"p": 0.972
+},
+{
+"w": "in",
+"s": 172.76,
+"e": 173.06,
+"p": 0.997
+},
+{
+"w": "2013",
+"s": 173.06,
+"e": 173.6,
+"p": 0.998
+},
+{
+"w": "-14",
+"s": 173.6,
+"e": 174.14,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 306.78,
-"e": 306.96,
+"s": 174.14,
+"e": 174.9,
+"p": 0.974
+},
+{
+"w": "about",
+"s": 174.9,
+"e": 175.14,
+"p": 0.998
+},
+{
+"w": "4",
+"s": 175.14,
+"e": 175.54,
+"p": 0.997
+},
+{
+"w": ",14",
+"s": 175.54,
+"e": 176.4,
+"p": 0.975
+},
+{
+"w": ",000",
+"s": 176.4,
+"e": 176.88,
+"p": 0.989
+},
+{
+"w": "crore",
+"s": 176.88,
+"e": 177.22,
+"p": 0.998
+},
+{
+"w": "rupees",
+"s": 177.22,
+"e": 177.56,
+"p": 0.998
+},
+{
+"w": "in",
+"s": 177.56,
+"e": 177.84,
+"p": 1.0
+},
+{
+"w": "2023",
+"s": 177.84,
+"e": 178.5,
+"p": 0.996
+},
+{
+"w": "-24.",
+"s": 178.5,
+"e": 179.34,
+"p": 0.994
+},
+{
+"w": "For",
+"s": 179.72,
+"e": 180.44,
 "p": 0.999
 },
 {
+"w": "each",
+"s": 180.44,
+"e": 180.68,
+"p": 0.999
+},
+{
+"w": "person,",
+"s": 180.68,
+"e": 181.16,
+"p": 0.999
+},
+{
+"w": "that",
+"s": 181.4,
+"e": 181.5,
+"p": 0.998
+},
+{
+"w": "is",
+"s": 181.5,
+"e": 181.64,
+"p": 0.997
+},
+{
+"w": "from",
+"s": 181.64,
+"e": 181.86,
+"p": 0.992
+},
+{
+"w": "about",
+"s": 181.86,
+"e": 182.18,
+"p": 0.996
+},
+{
+"w": "1",
+"s": 182.18,
+"e": 182.5,
+"p": 0.353
+},
+{
+"w": ",042",
+"s": 182.5,
+"e": 183.68,
+"p": 0.992
+},
+{
+"w": "rupees",
+"s": 183.68,
+"e": 183.96,
+"p": 0.897
+},
+{
+"w": "to",
+"s": 183.96,
+"e": 184.4,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 184.4,
+"e": 184.7,
+"p": 0.995
+},
+{
+"w": "2",
+"s": 184.7,
+"e": 185.02,
+"p": 0.978
+},
+{
+"w": ",959",
+"s": 185.02,
+"e": 186.9,
+"p": 0.997
+},
+{
+"w": "rupees",
+"s": 186.9,
+"e": 187.18,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 187.18,
+"e": 187.48,
+"p": 0.995
+},
+{
+"w": "year.",
+"s": 187.48,
+"e": 187.74,
+"p": 0.999
+},
+{
+"w": "Spending",
+"s": 188.68,
+"e": 189.36,
+"p": 0.99
+},
+{
+"w": "through",
+"s": 189.36,
+"e": 189.56,
+"p": 0.997
+},
+{
+"w": "social",
+"s": 189.56,
+"e": 189.9,
+"p": 0.736
+},
+{
+"w": "security,",
+"s": 189.9,
+"e": 190.54,
+"p": 0.999
+},
+{
+"w": "such",
+"s": 190.54,
+"e": 190.98,
+"p": 0.999
+},
+{
+"w": "as",
+"s": 190.98,
+"e": 191.26,
+"p": 0.999
+},
+{
+"w": "government",
+"s": 191.26,
+"e": 191.6,
+"p": 0.975
+},
+{
+"w": "health",
+"s": 191.6,
+"e": 191.94,
+"p": 0.997
+},
+{
+"w": "insurance",
+"s": 191.94,
+"e": 192.48,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 192.48,
+"e": 192.9,
+"p": 0.972
+},
+{
+"w": "employee",
+"s": 192.9,
+"e": 193.28,
+"p": 0.998
+},
+{
+"w": "health",
+"s": 193.28,
+"e": 193.6,
+"p": 0.997
+},
+{
+"w": "schemes,",
+"s": 193.6,
+"e": 194.02,
+"p": 0.999
+},
+{
+"w": "grew",
+"s": 194.24,
+"e": 194.7,
+"p": 0.999
+},
+{
+"w": "from",
+"s": 194.7,
+"e": 194.94,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 194.94,
+"e": 195.2,
+"p": 0.994
+},
+{
+"w": "6",
+"s": 195.2,
+"e": 195.58,
+"p": 0.933
+},
+{
+"w": "to",
+"s": 195.58,
+"e": 195.84,
+"p": 0.992
+},
+{
+"w": "about",
+"s": 195.84,
+"e": 196.1,
+"p": 0.955
+},
+{
+"w": "11",
+"s": 196.1,
+"e": 196.58,
+"p": 1.0
+},
+{
+"w": "out",
+"s": 196.58,
+"e": 197.08,
+"p": 0.988
+},
+{
+"w": "of",
+"s": 197.08,
+"e": 197.22,
+"p": 0.999
+},
+{
+"w": "every",
+"s": 197.22,
+"e": 197.54,
+"p": 0.999
+},
+{
+"w": "100",
+"s": 197.54,
+"e": 197.84,
+"p": 0.873
+},
+{
+"w": "rupees.",
+"s": 197.84,
+"e": 198.26,
+"p": 0.999
+},
+{
+"w": "Private",
+"s": 199.02,
+"e": 199.7,
+"p": 0.971
+},
+{
+"w": "health",
+"s": 199.7,
+"e": 199.96,
+"p": 0.995
+},
+{
+"w": "insurance",
+"s": 199.96,
+"e": 200.46,
+"p": 1.0
+},
+{
+"w": "grew",
+"s": 200.46,
+"e": 200.8,
+"p": 0.999
+},
+{
+"w": "from",
+"s": 200.8,
+"e": 201.06,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 201.06,
+"e": 201.34,
+"p": 0.998
+},
+{
+"w": "3",
+"s": 201.34,
+"e": 201.72,
+"p": 0.994
+},
+{
+"w": "to",
+"s": 201.72,
+"e": 202.14,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 202.14,
+"e": 202.42,
+"p": 0.991
+},
+{
+"w": "10",
+"s": 202.42,
+"e": 202.84,
+"p": 1.0
+},
+{
+"w": "out",
+"s": 202.84,
+"e": 203.22,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 203.22,
+"e": 203.4,
+"p": 0.998
+},
+{
+"w": "every",
+"s": 203.4,
+"e": 203.76,
+"p": 0.998
+},
+{
+"w": "100",
+"s": 203.76,
+"e": 204.08,
+"p": 0.982
+},
+{
+"w": "rupees.",
+"s": 204.08,
+"e": 204.46,
+"p": 1.0
+},
+{
+"w": "A",
+"s": 205.21,
+"e": 205.58,
+"p": 0.958
+},
+{
+"w": "big",
+"s": 205.58,
+"e": 205.8,
+"p": 0.993
+},
+{
+"w": "part",
+"s": 205.8,
+"e": 206.08,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 206.08,
+"e": 206.18,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 206.18,
+"e": 206.32,
+"p": 0.977
+},
+{
+"w": "change",
+"s": 206.32,
+"e": 206.62,
+"p": 0.996
+},
+{
+"w": "is",
+"s": 206.62,
+"e": 206.96,
+"p": 0.98
+},
+{
+"w": "a",
+"s": 206.96,
+"e": 207.1,
+"p": 0.981
+},
+{
+"w": "government",
+"s": 207.1,
+"e": 207.48,
+"p": 0.973
+},
+{
+"w": "scheme",
+"s": 207.48,
+"e": 207.92,
+"p": 0.982
+},
+{
+"w": "called",
+"s": 207.92,
+"e": 208.34,
+"p": 0.988
+},
+{
+"w": "Ayushman",
+"s": 208.34,
+"e": 208.94,
+"p": 0.947
+},
+{
+"w": "Bharat",
+"s": 208.94,
+"e": 209.42,
+"p": 0.726
+},
+{
+"w": "PMJAY.",
+"s": 209.42,
+"e": 210.58,
+"p": 0.766
+},
+{
+"w": "It",
+"s": 211.04,
+"e": 211.78,
+"p": 0.993
+},
+{
+"w": "covers",
+"s": 211.78,
+"e": 212.12,
+"p": 0.998
+},
+{
+"w": "hospital",
+"s": 212.12,
+"e": 212.64,
+"p": 0.976
+},
+{
+"w": "treatment",
+"s": 212.64,
+"e": 213.08,
+"p": 0.996
+},
+{
+"w": "of",
+"s": 213.08,
+"e": 213.38,
+"p": 0.99
+},
+{
+"w": "up",
+"s": 213.38,
+"e": 213.58,
+"p": 0.988
+},
+{
+"w": "to",
+"s": 213.58,
+"e": 213.72,
+"p": 0.953
+},
+{
+"w": "5",
+"s": 213.72,
+"e": 214.02,
+"p": 0.501
+},
+{
+"w": "lakh",
+"s": 214.02,
+"e": 214.26,
+"p": 0.981
+},
+{
+"w": "rupees",
+"s": 214.26,
+"e": 214.58,
+"p": 0.952
+},
+{
+"w": "per",
+"s": 214.58,
+"e": 214.88,
+"p": 0.996
+},
+{
+"w": "family",
+"s": 214.88,
+"e": 215.34,
+"p": 0.997
+},
+{
+"w": "every",
+"s": 215.34,
+"e": 215.74,
+"p": 0.965
+},
+{
+"w": "year",
+"s": 215.74,
+"e": 216.06,
+"p": 0.999
+},
+{
+"w": "for",
+"s": 216.06,
+"e": 216.42,
+"p": 0.517
+},
+{
+"w": "about",
+"s": 216.42,
+"e": 216.66,
+"p": 0.934
+},
+{
+"w": "12",
+"s": 216.66,
+"e": 216.98,
+"p": 0.967
+},
+{
+"w": "crore",
+"s": 216.98,
+"e": 217.44,
+"p": 0.966
+},
+{
+"w": "poorer",
+"s": 217.44,
+"e": 217.8,
+"p": 0.987
+},
+{
+"w": "families.",
+"s": 217.8,
+"e": 218.4,
+"p": 0.994
+},
+{
+"w": "Since",
+"s": 218.96,
+"e": 219.7,
+"p": 0.984
+},
+{
+"w": "October",
+"s": 219.7,
+"e": 220.1,
+"p": 0.979
+},
+{
+"w": "2024,",
+"s": 220.1,
+"e": 220.72,
+"p": 0.982
+},
+{
+"w": "every",
+"s": 221.34,
+"e": 221.62,
+"p": 0.996
+},
+{
+"w": "person",
+"s": 221.62,
+"e": 221.98,
+"p": 0.999
+},
+{
+"w": "aged",
+"s": 221.98,
+"e": 222.38,
+"p": 0.989
+},
+{
+"w": "70",
+"s": 222.38,
+"e": 222.88,
+"p": 0.994
+},
+{
+"w": "or",
+"s": 222.88,
+"e": 223.16,
+"p": 0.99
+},
+{
+"w": "above",
+"s": 223.16,
+"e": 223.56,
+"p": 0.997
+},
+{
+"w": "can",
+"s": 223.56,
+"e": 223.82,
+"p": 0.989
+},
+{
+"w": "also",
+"s": 223.82,
+"e": 224.16,
+"p": 0.995
+},
+{
+"w": "join",
+"s": 224.16,
+"e": 224.64,
+"p": 0.996
+},
+{
+"w": "whatever",
+"s": 224.64,
+"e": 225.08,
+"p": 0.954
+},
+{
+"w": "their",
+"s": 225.08,
+"e": 225.44,
+"p": 0.98
+},
+{
+"w": "income.",
+"s": 225.44,
+"e": 225.82,
+"p": 0.998
+},
+{
+"w": "By",
+"s": 226.54,
+"e": 226.98,
+"p": 0.993
+},
+{
+"w": "December",
+"s": 226.98,
+"e": 227.36,
+"p": 0.99
+},
+{
+"w": "2026,",
+"s": 227.36,
+"e": 228.38,
+"p": 0.973
+},
+{
+"w": "the",
+"s": 228.78,
+"e": 228.86,
+"p": 0.994
+},
+{
+"w": "government",
+"s": 228.86,
+"e": 229.22,
+"p": 0.99
+},
+{
+"w": "says",
+"s": 229.22,
+"e": 229.62,
+"p": 0.986
+},
+{
+"w": "50",
+"s": 229.62,
+"e": 230.1,
+"p": 0.984
+},
+{
+"w": "crore",
+"s": 230.1,
+"e": 230.58,
+"p": 0.986
+},
+{
+"w": "Ayushman",
+"s": 230.58,
+"e": 231.08,
+"p": 0.986
+},
+{
+"w": "cards",
+"s": 231.08,
+"e": 231.46,
+"p": 0.858
+},
+{
+"w": "had",
+"s": 231.46,
+"e": 231.66,
+"p": 0.969
+},
+{
+"w": "been",
+"s": 231.66,
+"e": 231.84,
+"p": 0.998
+},
+{
+"w": "made.",
+"s": 231.84,
+"e": 232.16,
+"p": 0.999
+},
+{
+"w": "It",
+"s": 232.78,
+"e": 233.12,
+"p": 0.836
+},
+{
+"w": "says",
+"s": 233.12,
+"e": 233.36,
+"p": 0.992
+},
+{
+"w": "more",
+"s": 233.36,
+"e": 233.6,
+"p": 0.952
+},
+{
+"w": "than",
+"s": 233.6,
+"e": 233.78,
+"p": 0.996
+},
+{
+"w": "14",
+"s": 233.78,
+"e": 234.24,
+"p": 0.937
+},
+{
+"w": "crore",
+"s": 234.24,
+"e": 234.66,
+"p": 0.98
+},
+{
+"w": "hospital",
+"s": 234.66,
+"e": 235.02,
+"p": 0.977
+},
+{
+"w": "admissions",
+"s": 235.02,
+"e": 235.64,
+"p": 0.991
+},
+{
+"w": "had",
+"s": 235.64,
+"e": 235.92,
+"p": 0.928
+},
+{
+"w": "been",
+"s": 235.92,
+"e": 236.08,
+"p": 0.999
+},
+{
+"w": "paid",
+"s": 236.08,
+"e": 236.4,
+"p": 0.999
+},
+{
+"w": "for,",
+"s": 236.4,
+"e": 236.76,
+"p": 0.984
+},
+{
+"w": "worth",
+"s": 236.9,
+"e": 237.3,
+"p": 0.991
+},
+{
+"w": "more",
+"s": 237.3,
+"e": 237.54,
+"p": 0.992
+},
+{
+"w": "than",
+"s": 237.54,
+"e": 237.72,
+"p": 0.997
+},
+{
+"w": "2",
+"s": 237.72,
+"e": 237.96,
+"p": 0.686
+},
+{
+"w": ",18",
+"s": 237.96,
+"e": 238.64,
+"p": 0.849
+},
+{
+"w": ",000",
+"s": 238.64,
+"e": 239.2,
+"p": 0.908
+},
+{
+"w": "crore",
+"s": 239.2,
+"e": 239.54,
+"p": 0.982
+},
+{
+"w": "rupees,",
+"s": 239.54,
+"e": 239.86,
+"p": 0.932
+},
+{
+"w": "across",
+"s": 240.24,
+"e": 240.58,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 240.58,
+"e": 240.9,
+"p": 0.978
+},
+{
+"w": "39",
+"s": 240.9,
+"e": 241.36,
+"p": 0.989
+},
+{
+"w": ",700",
+"s": 241.36,
+"e": 242.38,
+"p": 0.989
+},
+{
+"w": "hospitals.",
+"s": 242.38,
+"e": 243.18,
+"p": 0.996
+},
+{
+"w": "But",
+"s": 243.72,
+"e": 244.36,
+"p": 0.99
+},
+{
+"w": "the",
+"s": 244.36,
+"e": 244.5,
+"p": 0.933
+},
+{
+"w": "strip",
+"s": 244.5,
+"e": 244.78,
+"p": 0.753
+},
+{
+"w": "is",
+"s": 244.78,
+"e": 245.06,
+"p": 0.995
+},
+{
+"w": "not",
+"s": 245.06,
+"e": 245.32,
+"p": 0.998
+},
+{
+"w": "finished.",
+"s": 245.32,
+"e": 245.74,
+"p": 0.999
+},
+{
+"w": "More",
+"s": 246.44,
+"e": 247.12,
+"p": 0.994
+},
+{
+"w": "than",
+"s": 247.12,
+"e": 247.28,
+"p": 0.997
+},
+{
+"w": "40",
+"s": 247.28,
+"e": 247.78,
+"p": 0.993
+},
+{
+"w": "out",
+"s": 247.78,
+"e": 248.06,
+"p": 0.982
+},
+{
+"w": "of",
+"s": 248.06,
+"e": 248.24,
+"p": 0.994
+},
+{
+"w": "every",
+"s": 248.24,
+"e": 248.58,
+"p": 0.993
+},
+{
+"w": "100",
+"s": 248.58,
+"e": 248.9,
+"p": 0.752
+},
+{
+"w": "rupees",
+"s": 248.9,
+"e": 249.34,
+"p": 0.992
+},
+{
+"w": "still",
+"s": 249.34,
+"e": 249.88,
+"p": 0.921
+},
+{
+"w": "come",
+"s": 249.88,
+"e": 250.18,
+"p": 0.987
+},
+{
+"w": "from",
+"s": 250.18,
+"e": 250.4,
+"p": 1.0
+},
+{
+"w": "family's",
+"s": 250.4,
+"e": 250.98,
+"p": 0.76
+},
+{
+"w": "pockets.",
+"s": 250.98,
+"e": 251.34,
+"p": 0.997
+},
+{
+"w": "Many",
+"s": 252.06,
+"e": 252.62,
+"p": 0.998
+},
+{
+"w": "costs",
+"s": 252.62,
+"e": 253.0,
+"p": 0.998
+},
+{
+"w": "happen",
+"s": 253.0,
+"e": 253.42,
+"p": 0.993
+},
+{
+"w": "outside",
+"s": 253.42,
+"e": 253.86,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 253.86,
+"e": 254.12,
+"p": 0.994
+},
+{
+"w": "hospital,",
+"s": 254.12,
+"e": 254.62,
+"p": 0.996
+},
+{
+"w": "at",
+"s": 254.84,
+"e": 255.08,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 255.08,
+"e": 255.22,
+"p": 0.997
+},
+{
+"w": "clinic",
+"s": 255.22,
+"e": 255.56,
+"p": 0.998
+},
+{
+"w": "or",
+"s": 255.56,
+"e": 255.86,
+"p": 0.921
+},
+{
+"w": "the",
+"s": 255.86,
+"e": 256.02,
+"p": 0.987
+},
+{
+"w": "chemist,",
+"s": 256.02,
+"e": 256.46,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 256.64,
+"e": 256.88,
+"p": 0.999
+},
+{
+"w": "most",
+"s": 256.88,
+"e": 257.16,
+"p": 0.998
+},
+{
+"w": "insurance",
+"s": 257.16,
+"e": 257.6,
+"p": 0.999
+},
+{
+"w": "covers",
+"s": 257.6,
+"e": 258.1,
+"p": 0.987
+},
+{
+"w": "mainly",
+"s": 258.1,
+"e": 258.5,
+"p": 0.994
+},
+{
+"w": "hospital",
+"s": 258.5,
+"e": 259.12,
+"p": 0.996
+},
+{
+"w": "stays.",
+"s": 259.12,
+"e": 259.52,
+"p": 0.992
+},
+{
+"w": "A",
+"s": 260.32,
+"e": 260.6,
+"p": 0.798
+},
+{
+"w": "visit",
+"s": 260.6,
+"e": 260.84,
+"p": 0.982
+},
+{
+"w": "to",
+"s": 260.84,
+"e": 261.04,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 261.04,
+"e": 261.16,
+"p": 0.986
+},
+{
+"w": "doctor",
+"s": 261.16,
+"e": 261.48,
+"p": 0.994
+},
+{
+"w": "for",
+"s": 261.48,
+"e": 261.76,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 261.76,
+"e": 261.9,
+"p": 0.989
+},
+{
+"w": "fever,",
+"s": 261.9,
+"e": 262.24,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 262.56,
+"e": 262.62,
+"p": 0.992
+},
+{
+"w": "blood",
+"s": 262.62,
+"e": 262.86,
+"p": 0.998
+},
+{
+"w": "test",
+"s": 262.86,
+"e": 263.22,
+"p": 0.996
+},
+{
+"w": "or",
+"s": 263.22,
+"e": 263.42,
+"p": 0.791
+},
+{
+"w": "a",
+"s": 263.42,
+"e": 263.56,
+"p": 0.991
+},
+{
+"w": "month",
+"s": 263.56,
+"e": 263.78,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 263.78,
+"e": 263.96,
+"p": 0.995
+},
+{
+"w": "medicine",
+"s": 263.96,
+"e": 264.34,
+"p": 0.985
+},
+{
+"w": "for",
+"s": 264.34,
+"e": 264.6,
+"p": 0.998
+},
+{
+"w": "blood",
+"s": 264.6,
+"e": 264.86,
+"p": 0.996
+},
+{
+"w": "pressure",
+"s": 264.86,
+"e": 265.24,
+"p": 0.997
+},
+{
+"w": "is",
+"s": 265.24,
+"e": 265.58,
+"p": 0.98
+},
+{
+"w": "usually",
+"s": 265.58,
+"e": 266.06,
+"p": 0.999
+},
+{
+"w": "paid",
+"s": 266.06,
+"e": 266.42,
+"p": 0.997
+},
+{
+"w": "from",
+"s": 266.42,
+"e": 266.64,
+"p": 0.994
+},
+{
+"w": "the",
+"s": 266.64,
+"e": 266.76,
+"p": 0.98
+},
+{
+"w": "pocket.",
+"s": 266.76,
+"e": 267.12,
+"p": 0.998
+},
+{
+"w": "So",
+"s": 267.66,
+"e": 268.22,
+"p": 0.989
+},
+{
+"w": "a",
+"s": 268.22,
+"e": 268.38,
+"p": 0.696
+},
+{
+"w": "family",
+"s": 268.38,
+"e": 268.76,
+"p": 0.997
+},
+{
+"w": "can",
+"s": 268.76,
+"e": 268.98,
+"p": 0.998
+},
+{
+"w": "have",
+"s": 268.98,
+"e": 269.24,
+"p": 0.992
+},
+{
+"w": "a",
+"s": 269.24,
+"e": 269.4,
+"p": 0.993
+},
+{
+"w": "health",
+"s": 269.4,
+"e": 269.64,
+"p": 0.936
+},
+{
+"w": "card",
+"s": 269.64,
+"e": 270.02,
+"p": 0.992
+},
+{
+"w": "and",
+"s": 270.02,
+"e": 270.34,
+"p": 0.969
+},
+{
+"w": "still",
+"s": 270.34,
+"e": 270.62,
+"p": 0.996
+},
+{
+"w": "pay",
+"s": 270.62,
+"e": 270.88,
+"p": 0.999
+},
+{
+"w": "for",
+"s": 270.88,
+"e": 271.08,
+"p": 1.0
+},
+{
+"w": "medicines",
+"s": 271.08,
+"e": 271.5,
+"p": 0.99
+},
+{
+"w": "and",
+"s": 271.5,
+"e": 271.8,
+"p": 0.995
+},
+{
+"w": "tests",
+"s": 271.8,
+"e": 272.12,
+"p": 0.996
+},
+{
+"w": "on",
+"s": 272.12,
+"e": 272.3,
+"p": 0.996
+},
+{
+"w": "their",
+"s": 272.3,
+"e": 272.48,
+"p": 0.999
+},
+{
+"w": "own.",
+"s": 272.48,
+"e": 272.74,
+"p": 1.0
+},
+{
+"w": "Experts",
+"s": 273.62,
+"e": 274.18,
+"p": 0.998
+},
+{
+"w": "still",
+"s": 274.18,
+"e": 274.42,
+"p": 0.988
+},
+{
+"w": "debate",
+"s": 274.42,
+"e": 274.78,
+"p": 0.999
+},
+{
+"w": "how",
+"s": 274.78,
+"e": 275.0,
+"p": 0.992
+},
+{
+"w": "to",
+"s": 275.0,
+"e": 275.16,
+"p": 0.999
+},
+{
+"w": "cover",
+"s": 275.16,
+"e": 275.46,
+"p": 0.999
+},
+{
+"w": "these",
+"s": 275.46,
+"e": 275.76,
+"p": 0.988
+},
+{
+"w": "everyday",
+"s": 275.76,
+"e": 276.22,
+"p": 0.963
+},
+{
+"w": "costs",
+"s": 276.22,
+"e": 276.8,
+"p": 0.997
+},
+{
+"w": "and",
+"s": 276.8,
+"e": 277.3,
+"p": 0.821
+},
+{
+"w": "how",
+"s": 277.3,
+"e": 277.52,
+"p": 0.998
+},
+{
+"w": "much",
+"s": 277.52,
+"e": 277.78,
+"p": 0.999
+},
+{
+"w": "more",
+"s": 277.78,
+"e": 278.04,
+"p": 0.991
+},
+{
+"w": "the",
+"s": 278.04,
+"e": 278.24,
+"p": 0.99
+},
+{
+"w": "government",
+"s": 278.24,
+"e": 278.58,
+"p": 0.978
+},
+{
+"w": "should",
+"s": 278.58,
+"e": 278.84,
+"p": 0.998
+},
+{
+"w": "spend.",
+"s": 278.84,
+"e": 279.26,
+"p": 0.998
+},
+{
+"w": "Let",
+"s": 279.84,
+"e": 280.38,
+"p": 0.98
+},
+{
+"w": "us",
+"s": 280.38,
+"e": 280.54,
+"p": 0.957
+},
+{
+"w": "put",
+"s": 280.54,
+"e": 280.7,
+"p": 0.998
+},
+{
+"w": "it",
+"s": 280.7,
+"e": 280.84,
+"p": 0.993
+},
+{
+"w": "together.",
+"s": 280.84,
+"e": 281.18,
+"p": 0.999
+},
+{
+"w": "India",
+"s": 282.04,
+"e": 282.6,
+"p": 0.988
+},
+{
+"w": "spends",
+"s": 282.6,
+"e": 283.0,
+"p": 0.992
+},
+{
+"w": "money",
+"s": 283.0,
+"e": 283.34,
+"p": 0.999
+},
+{
+"w": "on",
+"s": 283.34,
+"e": 283.58,
+"p": 0.999
+},
+{
+"w": "health",
+"s": 283.58,
+"e": 283.92,
+"p": 0.991
+},
+{
+"w": "from",
+"s": 283.92,
+"e": 284.18,
+"p": 0.998
+},
+{
+"w": "three",
+"s": 284.18,
+"e": 284.52,
+"p": 0.773
+},
+{
+"w": "main",
+"s": 284.52,
+"e": 284.84,
+"p": 0.702
+},
+{
+"w": "places",
+"s": 284.84,
+"e": 285.36,
+"p": 0.983
+},
+{
+"w": "\u2013",
+"s": 285.36,
+"e": 285.64,
+"p": 0.318
+},
+{
+"w": "families,",
+"s": 285.64,
+"e": 286.26,
+"p": 0.787
+},
+{
+"w": "governments",
+"s": 286.48,
+"e": 287.02,
+"p": 0.963
+},
+{
+"w": "and",
+"s": 287.02,
+"e": 287.3,
+"p": 0.795
+},
+{
+"w": "insurance.",
+"s": 287.3,
+"e": 287.8,
+"p": 0.985
+},
+{
+"w": "The",
+"s": 288.71,
+"e": 289.04,
+"p": 0.983
+},
+{
+"w": "share",
+"s": 289.04,
+"e": 289.34,
+"p": 0.993
+},
+{
+"w": "paid",
+"s": 289.34,
+"e": 289.66,
+"p": 0.979
+},
+{
+"w": "straight",
+"s": 289.66,
+"e": 289.98,
+"p": 0.987
+},
+{
+"w": "from",
+"s": 289.98,
+"e": 290.3,
+"p": 0.998
+},
+{
+"w": "family's",
+"s": 290.3,
+"e": 290.82,
+"p": 0.641
+},
+{
+"w": "pockets",
+"s": 290.82,
+"e": 291.18,
+"p": 0.983
+},
+{
+"w": "has",
+"s": 291.18,
+"e": 291.58,
+"p": 0.971
+},
+{
+"w": "fallen",
+"s": 291.58,
+"e": 291.94,
+"p": 0.996
+},
+{
+"w": "from",
+"s": 291.94,
+"e": 292.18,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 292.18,
+"e": 292.44,
+"p": 0.903
+},
+{
+"w": "64",
+"s": 292.44,
+"e": 293.02,
+"p": 0.962
+},
+{
+"w": "to",
+"s": 293.02,
+"e": 293.42,
+"p": 0.948
+},
+{
+"w": "about",
+"s": 293.42,
+"e": 293.66,
+"p": 0.87
+},
+{
+"w": "43",
+"s": 293.66,
+"e": 294.28,
+"p": 0.996
+},
+{
+"w": "out",
+"s": 294.28,
+"e": 294.72,
+"p": 0.965
+},
+{
+"w": "of",
+"s": 294.72,
+"e": 294.9,
+"p": 0.99
+},
+{
+"w": "every",
+"s": 294.9,
+"e": 295.32,
+"p": 0.992
+},
+{
+"w": "100",
+"s": 295.32,
+"e": 295.66,
+"p": 0.739
+},
+{
+"w": "rupees",
+"s": 295.66,
+"e": 296.0,
+"p": 0.806
+},
+{
+"w": "in",
+"s": 296.0,
+"e": 296.5,
+"p": 0.997
+},
+{
+"w": "10",
+"s": 296.5,
+"e": 296.66,
+"p": 0.93
+},
+{
+"w": "years.",
+"s": 296.66,
+"e": 297.04,
+"p": 0.993
+},
+{
+"w": "Government",
+"s": 298.19,
+"e": 298.52,
+"p": 0.958
+},
+{
+"w": "spending",
+"s": 298.52,
+"e": 298.88,
+"p": 0.978
+},
+{
+"w": "and",
+"s": 298.88,
+"e": 299.1,
+"p": 0.993
+},
+{
+"w": "insurance",
+"s": 299.1,
+"e": 299.52,
+"p": 0.996
+},
+{
+"w": "have",
+"s": 299.52,
+"e": 299.82,
+"p": 0.994
+},
+{
+"w": "grown,",
+"s": 299.82,
+"e": 300.22,
+"p": 0.998
+},
+{
+"w": "but",
+"s": 300.46,
+"e": 300.72,
+"p": 0.998
+},
+{
+"w": "everyday",
+"s": 300.72,
+"e": 301.08,
+"p": 0.975
+},
+{
+"w": "costs",
+"s": 301.08,
+"e": 301.54,
+"p": 0.992
+},
+{
+"w": "like",
+"s": 301.54,
+"e": 301.76,
+"p": 0.974
+},
+{
+"w": "medicines",
+"s": 301.76,
+"e": 302.3,
+"p": 0.979
+},
+{
+"w": "are",
+"s": 302.3,
+"e": 302.58,
+"p": 0.988
+},
+{
+"w": "still",
+"s": 302.58,
+"e": 302.84,
+"p": 0.99
+},
+{
+"w": "mostly",
+"s": 302.84,
+"e": 303.26,
+"p": 0.994
+},
+{
+"w": "paid",
+"s": 303.26,
+"e": 303.64,
+"p": 0.996
+},
+{
+"w": "by",
+"s": 303.64,
+"e": 303.82,
+"p": 0.998
+},
+{
+"w": "families.",
+"s": 303.82,
+"e": 304.32,
+"p": 0.986
+},
+{
+"w": "So",
+"s": 305.21,
+"e": 305.54,
+"p": 0.94
+},
+{
+"w": "here",
+"s": 305.54,
+"e": 305.88,
+"p": 0.794
+},
+{
+"w": "is",
+"s": 305.88,
+"e": 306.04,
+"p": 0.785
+},
+{
+"w": "one",
+"s": 306.04,
+"e": 306.22,
+"p": 0.993
+},
+{
+"w": "thing",
+"s": 306.22,
+"e": 306.44,
+"p": 0.997
+},
+{
+"w": "to",
+"s": 306.44,
+"e": 306.62,
+"p": 0.997
+},
+{
 "w": "take",
+"s": 306.62,
+"e": 306.78,
+"p": 0.998
+},
+{
+"w": "with",
+"s": 306.78,
+"e": 306.96,
+"p": 0.996
+},
+{
+"w": "you.",
 "s": 306.96,
 "e": 307.16,
 "p": 0.999
 },
 {
-"w": "with",
-"s": 307.16,
-"e": 307.32,
-"p": 0.999
-},
-{
-"w": "you.",
-"s": 307.32,
-"e": 307.52,
-"p": 1.0
-},
-{
 "w": "Before",
-"s": 308.06,
-"e": 308.66,
-"p": 0.998
+"s": 307.99,
+"e": 308.32,
+"p": 0.978
 },
 {
 "w": "anyone",
-"s": 308.66,
-"e": 309.04,
-"p": 0.999
+"s": 308.32,
+"e": 308.68,
+"p": 0.996
 },
 {
 "w": "in",
-"s": 309.04,
-"e": 309.26,
-"p": 0.996
+"s": 308.68,
+"e": 308.9,
+"p": 0.992
 },
 {
 "w": "your",
-"s": 309.26,
-"e": 309.42,
-"p": 0.999
+"s": 308.9,
+"e": 309.06,
+"p": 0.996
 },
 {
 "w": "home",
-"s": 309.42,
-"e": 309.68,
-"p": 0.998
+"s": 309.06,
+"e": 309.32,
+"p": 0.995
 },
 {
 "w": "falls",
-"s": 309.68,
-"e": 310.12,
-"p": 0.996
+"s": 309.32,
+"e": 309.74,
+"p": 0.989
 },
 {
 "w": "sick,",
-"s": 310.12,
-"e": 310.48,
-"p": 1.0
+"s": 309.74,
+"e": 310.12,
+"p": 0.999
 },
 {
 "w": "find",
-"s": 310.7,
-"e": 310.98,
-"p": 0.999
-},
-{
-"w": "out",
-"s": 310.98,
-"e": 311.18,
-"p": 0.999
-},
-{
-"w": "which",
-"s": 311.18,
-"e": 311.44,
-"p": 0.999
-},
-{
-"w": "cover",
-"s": 311.44,
-"e": 311.74,
-"p": 0.999
-},
-{
-"w": "your",
-"s": 311.74,
-"e": 311.94,
-"p": 0.998
-},
-{
-"w": "family",
-"s": 311.94,
-"e": 312.32,
-"p": 0.999
-},
-{
-"w": "already",
-"s": 312.32,
-"e": 312.7,
-"p": 0.985
-},
-{
-"w": "has,",
-"s": 312.7,
-"e": 313.22,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 313.38,
-"e": 313.6,
-"p": 0.998
-},
-{
-"w": "which",
-"s": 313.6,
-"e": 313.82,
-"p": 0.999
-},
-{
-"w": "nearby",
-"s": 313.82,
-"e": 314.22,
-"p": 0.994
-},
-{
-"w": "hospitals",
-"s": 314.22,
-"e": 314.88,
-"p": 0.996
-},
-{
-"w": "accept",
-"s": 314.88,
-"e": 315.4,
-"p": 0.994
-},
-{
-"w": "it.",
-"s": 315.4,
-"e": 315.68,
-"p": 0.998
-},
-{
-"w": "Knowing",
-"s": 316.12,
-"e": 316.72,
-"p": 0.998
-},
-{
-"w": "this",
-"s": 316.72,
-"e": 316.96,
-"p": 1.0
-},
-{
-"w": "early",
-"s": 316.96,
-"e": 317.3,
-"p": 0.998
-},
-{
-"w": "can",
-"s": 317.3,
-"e": 317.64,
-"p": 0.977
-},
-{
-"w": "save",
-"s": 317.64,
-"e": 317.9,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 317.9,
-"e": 318.06,
+"s": 310.3,
+"e": 310.64,
 "p": 0.997
 },
 {
-"w": "hard",
-"s": 318.06,
-"e": 318.36,
-"p": 0.999
+"w": "out",
+"s": 310.64,
+"e": 310.84,
+"p": 0.989
 },
 {
-"w": "search",
-"s": 318.36,
-"e": 318.72,
+"w": "which",
+"s": 310.84,
+"e": 311.08,
 "p": 0.998
 },
 {
-"w": "on",
-"s": 318.72,
-"e": 318.94,
-"p": 0.999
+"w": "cover",
+"s": 311.08,
+"e": 311.38,
+"p": 0.995
+},
+{
+"w": "your",
+"s": 311.38,
+"e": 311.58,
+"p": 0.993
+},
+{
+"w": "family",
+"s": 311.58,
+"e": 311.96,
+"p": 0.997
+},
+{
+"w": "already",
+"s": 311.96,
+"e": 312.34,
+"p": 0.975
+},
+{
+"w": "has,",
+"s": 312.34,
+"e": 312.86,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 313.0,
+"e": 313.26,
+"p": 0.993
+},
+{
+"w": "which",
+"s": 313.26,
+"e": 313.5,
+"p": 0.931
+},
+{
+"w": "nearby",
+"s": 313.5,
+"e": 313.82,
+"p": 0.969
+},
+{
+"w": "hospitals",
+"s": 313.82,
+"e": 314.46,
+"p": 0.98
+},
+{
+"w": "accept",
+"s": 314.46,
+"e": 315.06,
+"p": 0.983
+},
+{
+"w": "it.",
+"s": 315.06,
+"e": 315.32,
+"p": 0.986
+},
+{
+"w": "Knowing",
+"s": 315.86,
+"e": 316.38,
+"p": 0.991
+},
+{
+"w": "this",
+"s": 316.38,
+"e": 316.6,
+"p": 0.997
+},
+{
+"w": "early",
+"s": 316.6,
+"e": 316.96,
+"p": 0.993
+},
+{
+"w": "can",
+"s": 316.96,
+"e": 317.28,
+"p": 0.984
+},
+{
+"w": "save",
+"s": 317.28,
+"e": 317.56,
+"p": 0.996
 },
 {
 "w": "a",
-"s": 318.94,
-"e": 319.06,
-"p": 1.0
+"s": 317.56,
+"e": 317.7,
+"p": 0.984
+},
+{
+"w": "hard",
+"s": 317.7,
+"e": 318.0,
+"p": 0.997
+},
+{
+"w": "search",
+"s": 318.0,
+"e": 318.36,
+"p": 0.996
+},
+{
+"w": "on",
+"s": 318.36,
+"e": 318.6,
+"p": 0.991
+},
+{
+"w": "a",
+"s": 318.6,
+"e": 318.72,
+"p": 0.997
 },
 {
 "w": "bad",
-"s": 319.06,
-"e": 319.3,
-"p": 0.999
+"s": 318.72,
+"e": 318.96,
+"p": 0.997
 },
 {
 "w": "day.",
-"s": 319.3,
-"e": 319.56,
-"p": 1.0
+"s": 318.96,
+"e": 319.2,
+"p": 0.999
 }
 ]
 }

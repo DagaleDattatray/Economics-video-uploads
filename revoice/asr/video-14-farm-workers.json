@@ -1,12 +1,12 @@
 {
 "model": "large-v3-turbo",
-"duration": 322.76225,
+"duration": 323.085625,
 "segments": [
 {
 "s": 0.0,
 "e": 4.02,
 "text": " In India, 43 out of every 100 workers work in farming.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
@@ -14,7 +14,7 @@
 "s": 4.48,
 "e": 10.24,
 "text": " But farming produces only about 18 out of every 100 rupees that the economy earns.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
@@ -22,7 +22,7 @@
 "s": 10.72,
 "e": 14.88,
 "text": " So almost half the workers share less than a fifth of the income.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
@@ -30,23 +30,23 @@
 "s": 15.46,
 "e": 18.58,
 "text": " Why does that happen and what would change it?",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 19.32,
+"s": 19.16,
 "e": 20.78,
 "text": " Start with a simple picture.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 21.32,
+"s": 21.8,
 "e": 26.1,
 "text": " A cart full of grain needs three people to push it up a small slope.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.57
 },
@@ -54,7 +54,7 @@
 "s": 26.92,
 "e": 30.48,
 "text": " Now, five people from one family push the same cart.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
@@ -62,23 +62,23 @@
 "s": 30.9,
 "e": 33.18,
 "text": " The cart moves at the same speed.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
 {
 "s": 33.7,
-"e": 37.18,
+"e": 37.2,
 "text": " Two of them are working hard, but they add almost nothing.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
 {
-"s": 37.98,
+"s": 38.0,
 "e": 39.48,
 "text": " Economists have a name for this.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
@@ -86,7 +86,7 @@
 "s": 39.8,
 "e": 41.92,
 "text": " It is called disguised unemployment.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
@@ -94,7 +94,7 @@
 "s": 42.72,
 "e": 46.4,
 "text": " Everyone looks busy, but if two people left for other work,",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
@@ -102,345 +102,409 @@
 "s": 46.54,
 "e": 48.68,
 "text": " the farm would produce almost the same.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
 {
-"s": 49.22,
+"s": 49.24,
 "e": 51.56,
 "text": " This is not about people being lazy.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
 {
 "s": 51.9,
-"e": 54.9,
+"e": 54.88,
 "text": " It is about too many hands on too little work.",
-"lp": -0.198,
+"lp": -0.195,
 "nsp": 0.0,
 "cr": 1.64
 },
 {
-"s": 55.74,
-"e": 57.34,
-"text": " So let us ask three things.",
-"lp": -0.248,
+"s": 55.68,
+"e": 61.72,
+"text": " So let us ask three things. How many people farm, how much land do they have,",
+"lp": -0.135,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.43
 },
 {
-"s": 58.26,
-"e": 63.6,
-"text": " How many people farm, how much land do they have, and where can the extra hands go?",
-"lp": -0.248,
+"s": 61.84,
+"e": 66.32,
+"text": " and where can the extra hands go? First, how many people farm?",
+"lp": -0.135,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.43
 },
 {
-"s": 64.36,
-"e": 66.58,
-"text": " First, how many people farm?",
-"lp": -0.248,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 66.9,
-"e": 73.16,
+"s": 66.74,
+"e": 72.96,
 "text": " The government's labour survey for 2025 puts it at 43 out of every 100 workers.",
-"lp": -0.248,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 73.82,
-"e": 76.38,
-"text": " A year earlier, it was about 45.",
-"lp": -0.248,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 77.22,
-"e": 83.06,
-"text": " Next come trade, hotels and restaurants, other services, construction and manufacturing,",
-"lp": -0.248,
-"nsp": 0.0,
-"cr": 1.46
-},
-{
-"s": 83.06,
-"e": 90.34,
-"text": " each at about 12 or 13 out of 100. Farming is still the single biggest employer in India,",
-"lp": -0.089,
-"nsp": 0.0,
-"cr": 1.37
-},
-{
-"s": 90.56,
-"e": 99.0,
-"text": " by far. Now look at what farming produces. In 2025-26, agriculture, livestock, forestry and",
-"lp": -0.089,
-"nsp": 0.0,
-"cr": 1.37
-},
-{
-"s": 99.0,
-"e": 105.92,
-"text": " fishing added about 56 lakh crore rupees of value, by the government's estimate. Out of the",
-"lp": -0.089,
-"nsp": 0.0,
-"cr": 1.37
-},
-{
-"s": 105.92,
-"e": 115.02,
-"text": " whole economy's 314 lakh crore that is about 18 out of every 100. 43 out of 100 workers and 18",
-"lp": -0.105,
-"nsp": 0.0,
-"cr": 1.65
-},
-{
-"s": 115.02,
-"e": 121.4,
-"text": " out of 100 rupees. That means the average farm worker produces less than a third of what the",
-"lp": -0.105,
-"nsp": 0.0,
-"cr": 1.65
-},
-{
-"s": 121.4,
-"e": 128.58,
-"text": " average worker produces outside farming. That gap is the main reason why so many farm families earn",
-"lp": -0.105,
-"nsp": 0.0,
-"cr": 1.65
-},
-{
-"s": 128.58,
-"e": 138.94,
-"text": " so little. The new agriculture census for 2021-22, released in December 2026, says the average",
-"lp": -0.147,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 138.94,
-"e": 146.84,
-"text": " farm in India is now just 0.96 hectares. That is about the size of one and a third football grounds.",
-"lp": -0.147,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 147.46,
-"e": 155.64,
-"text": " In 2015-16, the average was 1.08 hectares. And more than 70 out of every 100 farms are",
-"lp": -0.147,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 155.64,
-"e": 162.54,
-"text": " smaller than one hectare. Why do farms keep getting smaller? Picture a grandfather with one",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 162.54,
-"e": 170.28,
-"text": " field and three sons. The field is split three ways. Then each son has children and each piece",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 170.28,
-"e": 177.74,
-"text": " is split again. With every generation, there are more people with the same land. India had about",
-"lp": -0.07,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 177.74,
-"e": 185.68,
-"text": " 16 crore 80 lakh farm holdings in 2021-22 up from about 14 crore 60 lakh 6 years earlier.",
-"lp": -0.109,
-"nsp": 0.0,
-"cr": 1.47
-},
-{
-"s": 186.24,
-"e": 193.3,
-"text": " A small plot can still feed a family. But on less than 1 hectare, it is hard to pay for a tractor,",
-"lp": -0.109,
-"nsp": 0.0,
-"cr": 1.47
-},
-{
-"s": 193.6,
-"e": 201.44,
-"text": " a pump or a cold store. So the work stays slow and the income per person stays small. And when the rain",
-"lp": -0.109,
-"nsp": 0.0,
-"cr": 1.47
-},
-{
-"s": 201.44,
-"e": 206.02,
-"text": " fails or prices fall, a small farm has very little to fall back on.",
-"lp": -0.116,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 206.84,
-"e": 212.18,
-"text": " Third, where can the extra hands go? This is the most important part.",
-"lp": -0.116,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 213.56,
-"e": 219.2,
-"text": " Farming in India is not failing. Farm output keeps growing and livestock and fishing have",
-"lp": -0.116,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 219.2,
-"e": 225.6,
-"text": " grown faster than crops. The problem is that too many people depend on it. Every country",
-"lp": -0.116,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 225.6,
-"e": 231.34,
-"text": " that became richer moved people out of farms and into factories, building sites, shops",
-"lp": -0.122,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 231.34,
-"e": 238.64,
-"text": " and offices. In South Korea and China, that move took a few decades. Now go back to the",
-"lp": -0.122,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 238.64,
-"e": 245.92,
-"text": " cut. When two of the five people find jobs in a nearby town, three things happen. The",
-"lp": -0.122,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 245.92,
-"e": 252.44,
-"text": " farm produces about the same. The two now earn more in the town. And the family's total",
-"lp": -0.122,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 252.44,
-"e": 259.72,
-"text": " income goes up. That is why jobs outside farming, close to villages, matter so much. In small",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 259.72,
-"e": 268.08,
-"text": " factories, food processing, repairs, transport and services. Between 2024 and 2025, the farm",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 268.08,
-"e": 273.12,
-"text": " share of workers fell by nearly 2 points, while other kinds of work took a larger share.",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 273.7,
-"e": 282.16,
-"text": " That is exactly the shift that economists look for. Let us put it together. 43 out of 100 workers",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 282.16,
-"e": 288.94,
-"text": " farm, but farming produces about 18 out of 100 rupees. The average farm is now under",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 288.94,
-"e": 294.96,
-"text": " one hectare and it gets smaller as families grow. Like five people pushing a cart that",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 294.96,
-"e": 301.38,
-"text": " needs three, many farm workers add little extra output. Incomes rise when some of those",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 301.38,
-"e": 307.42,
-"text": " hands find work that produces more while the farm keeps producing. So here is one thing",
-"lp": -0.091,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 307.42,
-"e": 313.14,
-"text": " to take with you. When you read about farm incomes, look at two numbers together, the",
 "lp": -0.135,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 73.58,
+"e": 79.72,
+"text": " A year earlier, it was about 45. Next come trade, hotels and restaurants,",
+"lp": -0.135,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 79.72,
+"e": 85.88,
+"text": " other services, construction and manufacturing, each at about 12 or 13 out of 100.",
+"lp": -0.145,
 "nsp": 0.0,
 "cr": 1.39
 },
 {
-"s": 313.14,
-"e": 319.18,
-"text": " share of workers in farming and the share of output from farming. The gap between them",
-"lp": -0.135,
+"s": 86.62,
+"e": 93.44,
+"text": " Farming is still the single biggest employer in India, by far. Now look at what farming produces.",
+"lp": -0.145,
 "nsp": 0.0,
 "cr": 1.39
 },
 {
-"s": 319.18,
-"e": 321.96,
-"text": " tells you how much room there is for incomes to grow.",
-"lp": -0.11,
+"s": 94.5,
+"e": 102.76,
+"text": " In 2025-26, agriculture, livestock, forestry and fishing added about 56 lakh crore rupees of value",
+"lp": -0.145,
 "nsp": 0.0,
-"cr": 0.95
+"cr": 1.39
+},
+{
+"s": 102.76,
+"e": 110.0,
+"text": " by the government's estimate. Out of the whole economy's 314 lakh crore, that is about 18 out",
+"lp": -0.072,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 110.0,
+"e": 118.82,
+"text": " of every 100. 43 out of 100 workers and 18 out of 100 rupees. That means the average farm worker",
+"lp": -0.072,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 118.82,
+"e": 125.68,
+"text": " produces less than a third of what the average worker produces outside farming. That gap is the",
+"lp": -0.072,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 125.68,
+"e": 129.0,
+"text": " main reason why so many farm families earn so little.",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 129.58,
+"e": 131.46,
+"text": " Second, how much land?",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 132.08,
+"e": 139.06,
+"text": " The new agriculture census for 2021-22, released in December 2026, says the",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 139.06,
+"e": 143.42,
+"text": " average farm in India is now just 0.96 hectares.",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 143.84,
+"e": 147.4,
+"text": " That is about the size of one and a third football grounds.",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 147.84,
+"e": 152.44,
+"text": " In 2015-16, the average was 1.08 hectares.",
+"lp": -0.217,
+"nsp": 0.0,
+"cr": 1.43
+},
+{
+"s": 152.44,
+"e": 157.46,
+"text": " And more than 70 out of every 100 farms are smaller than one hectare.",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 158.1,
+"e": 160.28,
+"text": " Why do farms keep getting smaller?",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 161.02,
+"e": 164.66,
+"text": " Picture a grandfather with one field and three sons.",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 165.2,
+"e": 167.5,
+"text": " The field is split three ways.",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 167.72,
+"e": 171.82,
+"text": " Then each son has children and each piece is split again.",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 172.38,
+"e": 176.3,
+"text": " With every generation, there are more people but the same land.",
+"lp": -0.138,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 176.96,
+"e": 184.84,
+"text": " India had about 16 crore 80 lakh farm holdings in 2021-22, up from about 14 crore 60 lakh",
+"lp": -0.086,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 184.84,
+"e": 191.66,
+"text": " six years earlier. A small plot can still feed a family. But on less than one hectare,",
+"lp": -0.086,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 191.8,
+"e": 197.86,
+"text": " it is hard to pay for a tractor, a pump or a cold store. So the work stays slow,",
+"lp": -0.086,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 198.06,
+"e": 203.3,
+"text": " and the income per person stays small. And when the rain fails or prices fall,",
+"lp": -0.086,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 203.3,
+"e": 209.7,
+"text": " a small farm has very little to fall back on. Third, where can the extra hands go?",
+"lp": -0.098,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 210.38,
+"e": 217.68,
+"text": " This is the most important part. Farming in India is not failing. Farm output keeps growing,",
+"lp": -0.098,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 218.1,
+"e": 223.96,
+"text": " and livestock and fishing have grown faster than crops. The problem is that too many people depend",
+"lp": -0.098,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 223.96,
+"e": 230.5,
+"text": " on it. Every country that became richer moved people out of farms and into factories, building",
+"lp": -0.098,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 230.5,
+"e": 232.46,
+"text": " sites, shops and offices.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 233.66,
+"e": 236.92,
+"text": " In South Korea and China, that move took a few decades.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 238.18,
+"e": 239.24,
+"text": " Now go back to the card.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 240.44,
+"e": 244.92,
+"text": " When two of the five people find jobs in a nearby town, three things happen.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 245.7,
+"e": 247.9,
+"text": " The farm produces about the same.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 248.62,
+"e": 250.84,
+"text": " The two now earn more in the town.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 251.9,
+"e": 253.86,
+"text": " And the family's total income goes up.",
+"lp": -0.121,
+"nsp": 0.0,
+"cr": 1.46
+},
+{
+"s": 254.82,
+"e": 260.62,
+"text": " That is why jobs outside farming, close to villages, matter so much \u2013 in small factories,",
+"lp": -0.103,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 260.9,
+"e": 269.2,
+"text": " food processing, repairs, transport and services. Between 2024 and 2025, the farm share of workers",
+"lp": -0.103,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 269.2,
+"e": 275.94,
+"text": " fell by nearly two points, while other kinds of work took a larger share. That is exactly the shift",
+"lp": -0.103,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 275.94,
+"e": 282.9,
+"text": " that economists look for. Let us put it together. 43 out of 100 workers farm,",
+"lp": -0.103,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 282.9,
+"e": 290.52,
+"text": " but farming produces about 18 out of 100 rupees. The average farm is now under one hectare and it",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 290.52,
+"e": 297.42,
+"text": " gets smaller as families grow. Like five people pushing a cart that needs three, many farm workers",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 297.42,
+"e": 303.92,
+"text": " add little extra output. Incomes rise when some of those hands find work that produces more",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 303.92,
+"e": 310.64,
+"text": " while the farm keeps producing. So here is one thing to take with you. When you read about farm",
+"lp": -0.057,
+"nsp": 0.0,
+"cr": 1.58
+},
+{
+"s": 310.64,
+"e": 315.7,
+"text": " incomes, look at two numbers together, the share of workers in farming and the",
+"lp": -0.172,
+"nsp": 0.0,
+"cr": 1.42
+},
+{
+"s": 315.7,
+"e": 320.76,
+"text": " share of output from farming. The gap between them tells you how much room",
+"lp": -0.172,
+"nsp": 0.0,
+"cr": 1.42
+},
+{
+"s": 320.76,
+"e": 322.28,
+"text": " there is for incomes to grow.",
+"lp": -0.172,
+"nsp": 0.0,
+"cr": 1.42
 }
 ],
 "words": [
@@ -448,23 +512,23 @@
 "w": "In",
 "s": 0.0,
 "e": 0.2,
-"p": 0.984
+"p": 0.977
 },
 {
 "w": "India,",
 "s": 0.2,
 "e": 0.54,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "43",
 "s": 0.88,
-"e": 1.24,
-"p": 0.993
+"e": 1.36,
+"p": 0.992
 },
 {
 "w": "out",
-"s": 1.24,
+"s": 1.36,
 "e": 1.72,
 "p": 0.974
 },
@@ -478,25 +542,25 @@
 "w": "every",
 "s": 1.88,
 "e": 2.18,
-"p": 0.984
+"p": 0.981
 },
 {
 "w": "100",
 "s": 2.18,
 "e": 2.5,
-"p": 0.689
+"p": 0.73
 },
 {
 "w": "workers",
 "s": 2.5,
 "e": 3.04,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "work",
 "s": 3.04,
 "e": 3.4,
-"p": 0.987
+"p": 0.985
 },
 {
 "w": "in",
@@ -508,23 +572,23 @@
 "w": "farming.",
 "s": 3.56,
 "e": 4.02,
-"p": 0.984
+"p": 0.988
 },
 {
 "w": "But",
 "s": 4.48,
 "e": 5.16,
-"p": 0.995
+"p": 0.993
 },
 {
 "w": "farming",
 "s": 5.16,
-"e": 5.52,
-"p": 0.989
+"e": 5.54,
+"p": 0.99
 },
 {
 "w": "produces",
-"s": 5.52,
+"s": 5.54,
 "e": 6.06,
 "p": 0.995
 },
@@ -532,7 +596,7 @@
 "w": "only",
 "s": 6.06,
 "e": 6.48,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "about",
@@ -543,12 +607,12 @@
 {
 "w": "18",
 "s": 6.78,
-"e": 7.24,
-"p": 0.992
+"e": 7.26,
+"p": 0.99
 },
 {
 "w": "out",
-"s": 7.24,
+"s": 7.26,
 "e": 7.58,
 "p": 0.991
 },
@@ -556,37 +620,37 @@
 "w": "of",
 "s": 7.58,
 "e": 7.74,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "every",
 "s": 7.74,
-"e": 8.08,
-"p": 0.982
+"e": 8.1,
+"p": 0.983
 },
 {
 "w": "100",
-"s": 8.08,
+"s": 8.1,
 "e": 8.44,
-"p": 0.82
+"p": 0.798
 },
 {
 "w": "rupees",
 "s": 8.44,
-"e": 8.78,
-"p": 0.919
+"e": 8.8,
+"p": 0.925
 },
 {
 "w": "that",
-"s": 8.78,
+"s": 8.8,
 "e": 9.22,
-"p": 0.981
+"p": 0.978
 },
 {
 "w": "the",
 "s": 9.22,
 "e": 9.38,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "economy",
@@ -604,25 +668,25 @@
 "w": "So",
 "s": 10.72,
 "e": 11.4,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "almost",
 "s": 11.4,
 "e": 11.78,
-"p": 0.716
+"p": 0.695
 },
 {
 "w": "half",
 "s": 11.78,
 "e": 12.16,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "the",
 "s": 12.16,
 "e": 12.4,
-"p": 0.967
+"p": 0.968
 },
 {
 "w": "workers",
@@ -634,7 +698,7 @@
 "w": "share",
 "s": 12.78,
 "e": 13.14,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "less",
@@ -651,14 +715,14 @@
 {
 "w": "a",
 "s": 13.68,
-"e": 13.84,
-"p": 0.967
+"e": 13.86,
+"p": 0.969
 },
 {
 "w": "fifth",
-"s": 13.84,
+"s": 13.86,
 "e": 14.18,
-"p": 0.989
+"p": 0.987
 },
 {
 "w": "of",
@@ -670,13 +734,13 @@
 "w": "the",
 "s": 14.4,
 "e": 14.54,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "income.",
 "s": 14.54,
 "e": 14.88,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "Why",
@@ -706,7 +770,7 @@
 "w": "and",
 "s": 17.0,
 "e": 17.36,
-"p": 0.695
+"p": 0.68
 },
 {
 "w": "what",
@@ -734,7 +798,7 @@
 },
 {
 "w": "Start",
-"s": 19.32,
+"s": 19.16,
 "e": 19.78,
 "p": 0.992
 },
@@ -748,7 +812,7 @@
 "w": "a",
 "s": 20.0,
 "e": 20.12,
-"p": 0.55
+"p": 0.615
 },
 {
 "w": "simple",
@@ -764,7 +828,7 @@
 },
 {
 "w": "A",
-"s": 21.32,
+"s": 21.6,
 "e": 21.94,
 "p": 0.991
 },
@@ -772,19 +836,19 @@
 "w": "cart",
 "s": 21.94,
 "e": 22.32,
-"p": 0.983
+"p": 0.979
 },
 {
 "w": "full",
 "s": 22.32,
 "e": 22.56,
-"p": 0.952
+"p": 0.946
 },
 {
 "w": "of",
 "s": 22.56,
 "e": 22.74,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "grain",
@@ -802,7 +866,7 @@
 "w": "three",
 "s": 23.48,
 "e": 23.82,
-"p": 0.834
+"p": 0.815
 },
 {
 "w": "people",
@@ -814,7 +878,7 @@
 "w": "to",
 "s": 24.24,
 "e": 24.5,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "push",
@@ -826,17 +890,17 @@
 "w": "it",
 "s": 24.78,
 "e": 24.9,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "up",
 "s": 24.9,
-"e": 25.1,
-"p": 1.0
+"e": 25.12,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 25.1,
+"s": 25.12,
 "e": 25.28,
 "p": 0.996
 },
@@ -850,19 +914,19 @@
 "w": "slope.",
 "s": 25.6,
 "e": 26.1,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "Now,",
 "s": 26.86,
 "e": 27.16,
-"p": 0.862
+"p": 0.816
 },
 {
 "w": "five",
 "s": 27.54,
 "e": 27.74,
-"p": 0.521
+"p": 0.496
 },
 {
 "w": "people",
@@ -885,20 +949,20 @@
 {
 "w": "family",
 "s": 28.76,
-"e": 29.24,
+"e": 29.22,
 "p": 1.0
 },
 {
 "w": "push",
-"s": 29.24,
+"s": 29.22,
 "e": 29.62,
-"p": 0.989
+"p": 0.982
 },
 {
 "w": "the",
 "s": 29.62,
 "e": 29.8,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "same",
@@ -910,19 +974,19 @@
 "w": "cart.",
 "s": 30.12,
 "e": 30.48,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "The",
 "s": 30.9,
 "e": 31.5,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "cart",
 "s": 31.5,
 "e": 31.8,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "moves",
@@ -934,7 +998,7 @@
 "w": "at",
 "s": 32.18,
 "e": 32.36,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
@@ -976,7 +1040,7 @@
 "w": "are",
 "s": 34.6,
 "e": 34.78,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "working",
@@ -1006,7 +1070,7 @@
 "w": "add",
 "s": 35.92,
 "e": 36.24,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "almost",
@@ -1017,18 +1081,18 @@
 {
 "w": "nothing.",
 "s": 36.66,
-"e": 37.18,
+"e": 37.2,
 "p": 1.0
 },
 {
 "w": "Economists",
-"s": 37.98,
-"e": 38.58,
+"s": 38.0,
+"e": 38.56,
 "p": 0.997
 },
 {
 "w": "have",
-"s": 38.58,
+"s": 38.56,
 "e": 38.76,
 "p": 1.0
 },
@@ -1066,25 +1130,25 @@
 "w": "is",
 "s": 40.24,
 "e": 40.4,
-"p": 0.991
+"p": 0.987
 },
 {
 "w": "called",
 "s": 40.4,
 "e": 40.7,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "disguised",
 "s": 40.7,
-"e": 41.34,
+"e": 41.36,
 "p": 0.968
 },
 {
 "w": "unemployment.",
-"s": 41.34,
+"s": 41.36,
 "e": 41.92,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "Everyone",
@@ -1120,7 +1184,7 @@
 "w": "two",
 "s": 44.64,
 "e": 44.84,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "people",
@@ -1173,12 +1237,12 @@
 {
 "w": "produce",
 "s": 47.28,
-"e": 47.74,
+"e": 47.76,
 "p": 1.0
 },
 {
 "w": "almost",
-"s": 47.74,
+"s": 47.76,
 "e": 48.22,
 "p": 1.0
 },
@@ -1196,7 +1260,7 @@
 },
 {
 "w": "This",
-"s": 49.22,
+"s": 49.24,
 "e": 49.82,
 "p": 0.999
 },
@@ -1257,24 +1321,24 @@
 {
 "w": "too",
 "s": 52.88,
-"e": 53.1,
+"e": 53.12,
 "p": 1.0
 },
 {
 "w": "many",
-"s": 53.1,
+"s": 53.12,
 "e": 53.34,
 "p": 1.0
 },
 {
 "w": "hands",
 "s": 53.34,
-"e": 53.7,
+"e": 53.74,
 "p": 1.0
 },
 {
 "w": "on",
-"s": 53.7,
+"s": 53.74,
 "e": 53.98,
 "p": 1.0
 },
@@ -1293,3788 +1357,3818 @@
 {
 "w": "work.",
 "s": 54.44,
-"e": 54.9,
+"e": 54.88,
 "p": 1.0
 },
 {
 "w": "So",
 "s": 55.62,
 "e": 55.94,
-"p": 0.794
+"p": 0.748
 },
 {
 "w": "let",
 "s": 55.94,
 "e": 56.14,
-"p": 0.63
+"p": 0.595
 },
 {
 "w": "us",
 "s": 56.14,
 "e": 56.32,
-"p": 0.968
+"p": 0.934
 },
 {
 "w": "ask",
 "s": 56.32,
 "e": 56.66,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "three",
 "s": 56.66,
 "e": 56.94,
-"p": 0.858
+"p": 0.695
 },
 {
 "w": "things.",
 "s": 56.94,
-"e": 57.34,
-"p": 0.999
+"e": 57.3,
+"p": 0.997
 },
 {
 "w": "How",
 "s": 58.26,
 "e": 58.9,
-"p": 0.771
+"p": 0.87
 },
 {
 "w": "many",
 "s": 58.9,
 "e": 59.12,
-"p": 0.998
+"p": 0.992
 },
 {
 "w": "people",
 "s": 59.12,
 "e": 59.46,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "farm,",
 "s": 59.46,
 "e": 59.98,
-"p": 0.999
+"p": 0.994
 },
 {
 "w": "how",
 "s": 60.24,
 "e": 60.5,
-"p": 0.999
+"p": 0.992
 },
 {
 "w": "much",
 "s": 60.5,
 "e": 60.72,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "land",
 "s": 60.72,
 "e": 61.04,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "do",
 "s": 61.04,
 "e": 61.2,
-"p": 0.999
+"p": 0.993
 },
 {
 "w": "they",
 "s": 61.2,
 "e": 61.34,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "have,",
 "s": 61.34,
 "e": 61.72,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "and",
-"s": 61.8,
+"s": 61.84,
 "e": 62.08,
-"p": 0.998
+"p": 0.987
 },
 {
 "w": "where",
 "s": 62.08,
 "e": 62.28,
-"p": 1.0
+"p": 0.997
 },
 {
 "w": "can",
 "s": 62.28,
 "e": 62.48,
-"p": 1.0
+"p": 0.998
 },
 {
 "w": "the",
 "s": 62.48,
 "e": 62.64,
-"p": 0.999
+"p": 0.989
 },
 {
 "w": "extra",
 "s": 62.64,
 "e": 62.96,
-"p": 0.998
+"p": 0.99
 },
 {
 "w": "hands",
 "s": 62.96,
 "e": 63.32,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "go?",
 "s": 63.32,
 "e": 63.6,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "First,",
 "s": 64.36,
 "e": 65.0,
-"p": 0.952
+"p": 0.925
 },
 {
 "w": "how",
-"s": 65.4,
-"e": 65.52,
-"p": 0.994
+"s": 65.26,
+"e": 65.42,
+"p": 0.97
 },
 {
 "w": "many",
-"s": 65.52,
-"e": 65.8,
-"p": 1.0
+"s": 65.42,
+"e": 65.6,
+"p": 0.999
 },
 {
 "w": "people",
-"s": 65.8,
-"e": 66.18,
-"p": 1.0
+"s": 65.6,
+"e": 65.94,
+"p": 0.999
 },
 {
 "w": "farm?",
-"s": 66.18,
-"e": 66.58,
+"s": 65.94,
+"e": 66.32,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 66.9,
-"e": 67.54,
-"p": 0.998
+"s": 66.74,
+"e": 67.34,
+"p": 0.994
 },
 {
 "w": "government's",
-"s": 67.54,
-"e": 68.06,
-"p": 0.965
+"s": 67.34,
+"e": 67.84,
+"p": 0.931
 },
 {
 "w": "labour",
-"s": 68.06,
-"e": 68.28,
-"p": 0.636
+"s": 67.84,
+"e": 68.04,
+"p": 0.687
 },
 {
 "w": "survey",
-"s": 68.28,
-"e": 68.68,
-"p": 0.999
+"s": 68.04,
+"e": 68.48,
+"p": 0.998
 },
 {
 "w": "for",
-"s": 68.68,
-"e": 68.88,
-"p": 0.998
-},
-{
-"w": "2025",
-"s": 68.88,
-"e": 69.52,
-"p": 0.984
-},
-{
-"w": "puts",
-"s": 69.52,
-"e": 70.46,
+"s": 68.48,
+"e": 68.66,
 "p": 0.992
 },
 {
+"w": "2025",
+"s": 68.66,
+"e": 69.3,
+"p": 0.978
+},
+{
+"w": "puts",
+"s": 69.3,
+"e": 70.26,
+"p": 0.969
+},
+{
 "w": "it",
-"s": 70.46,
-"e": 70.62,
-"p": 0.999
+"s": 70.26,
+"e": 70.4,
+"p": 0.998
 },
 {
 "w": "at",
-"s": 70.62,
-"e": 70.78,
-"p": 0.999
-},
-{
-"w": "43",
-"s": 70.78,
-"e": 71.24,
-"p": 0.999
-},
-{
-"w": "out",
-"s": 71.24,
-"e": 71.84,
+"s": 70.4,
+"e": 70.56,
 "p": 0.996
 },
 {
+"w": "43",
+"s": 70.56,
+"e": 71.02,
+"p": 0.996
+},
+{
+"w": "out",
+"s": 71.02,
+"e": 71.62,
+"p": 0.975
+},
+{
 "w": "of",
-"s": 71.84,
-"e": 72.0,
-"p": 0.998
+"s": 71.62,
+"e": 71.78,
+"p": 0.994
 },
 {
 "w": "every",
-"s": 72.0,
-"e": 72.34,
-"p": 0.998
+"s": 71.78,
+"e": 72.12,
+"p": 0.988
 },
 {
 "w": "100",
-"s": 72.34,
-"e": 72.64,
-"p": 0.929
+"s": 72.12,
+"e": 72.42,
+"p": 0.877
 },
 {
 "w": "workers.",
-"s": 72.64,
-"e": 73.16,
-"p": 0.999
+"s": 72.42,
+"e": 72.96,
+"p": 0.997
 },
 {
 "w": "A",
-"s": 73.82,
-"e": 74.28,
-"p": 0.999
+"s": 73.58,
+"e": 74.06,
+"p": 0.989
 },
 {
 "w": "year",
-"s": 74.28,
-"e": 74.5,
+"s": 74.06,
+"e": 74.28,
 "p": 1.0
 },
 {
 "w": "earlier,",
-"s": 74.5,
-"e": 74.92,
-"p": 1.0
+"s": 74.28,
+"e": 74.7,
+"p": 0.999
 },
 {
 "w": "it",
-"s": 75.3,
-"e": 75.36,
-"p": 1.0
+"s": 75.08,
+"e": 75.14,
+"p": 0.999
 },
 {
 "w": "was",
-"s": 75.36,
-"e": 75.54,
-"p": 1.0
+"s": 75.14,
+"e": 75.32,
+"p": 0.999
 },
 {
 "w": "about",
-"s": 75.54,
-"e": 75.8,
-"p": 0.999
+"s": 75.32,
+"e": 75.58,
+"p": 0.995
 },
 {
 "w": "45.",
-"s": 75.8,
-"e": 76.38,
-"p": 0.999
-},
-{
-"w": "Next",
-"s": 77.22,
-"e": 77.82,
-"p": 0.999
-},
-{
-"w": "come",
-"s": 77.82,
-"e": 78.1,
-"p": 0.977
-},
-{
-"w": "trade,",
-"s": 78.1,
-"e": 78.46,
-"p": 0.996
-},
-{
-"w": "hotels",
-"s": 78.66,
-"e": 79.02,
-"p": 0.998
-},
-{
-"w": "and",
-"s": 79.02,
-"e": 79.32,
-"p": 0.762
-},
-{
-"w": "restaurants,",
-"s": 79.32,
-"e": 79.94,
-"p": 0.999
-},
-{
-"w": "other",
-"s": 80.22,
-"e": 80.52,
-"p": 0.998
-},
-{
-"w": "services,",
-"s": 80.52,
-"e": 81.12,
-"p": 0.999
-},
-{
-"w": "construction",
-"s": 81.38,
-"e": 81.88,
+"s": 75.58,
+"e": 76.16,
 "p": 0.997
 },
 {
+"w": "Next",
+"s": 76.98,
+"e": 77.62,
+"p": 0.996
+},
+{
+"w": "come",
+"s": 77.62,
+"e": 77.88,
+"p": 0.9
+},
+{
+"w": "trade,",
+"s": 77.88,
+"e": 78.26,
+"p": 0.983
+},
+{
+"w": "hotels",
+"s": 78.42,
+"e": 78.82,
+"p": 0.994
+},
+{
 "w": "and",
-"s": 81.88,
-"e": 82.3,
-"p": 0.892
+"s": 78.82,
+"e": 79.1,
+"p": 0.773
+},
+{
+"w": "restaurants,",
+"s": 79.1,
+"e": 79.72,
+"p": 0.997
+},
+{
+"w": "other",
+"s": 79.72,
+"e": 80.24,
+"p": 0.23
+},
+{
+"w": "services,",
+"s": 80.24,
+"e": 80.86,
+"p": 0.989
+},
+{
+"w": "construction",
+"s": 81.14,
+"e": 81.66,
+"p": 0.991
+},
+{
+"w": "and",
+"s": 81.66,
+"e": 82.08,
+"p": 0.787
 },
 {
 "w": "manufacturing,",
-"s": 82.3,
-"e": 83.06,
-"p": 0.999
+"s": 82.08,
+"e": 82.82,
+"p": 0.998
 },
 {
 "w": "each",
-"s": 83.06,
-"e": 83.66,
-"p": 0.579
+"s": 83.18,
+"e": 83.48,
+"p": 0.998
 },
 {
 "w": "at",
-"s": 83.66,
-"e": 83.92,
-"p": 0.982
+"s": 83.48,
+"e": 83.7,
+"p": 0.996
 },
 {
 "w": "about",
-"s": 83.92,
-"e": 84.14,
+"s": 83.7,
+"e": 83.92,
 "p": 0.96
 },
 {
 "w": "12",
-"s": 84.14,
-"e": 84.58,
-"p": 0.986
+"s": 83.92,
+"e": 84.32,
+"p": 0.991
 },
 {
 "w": "or",
-"s": 84.58,
-"e": 84.82,
-"p": 0.951
+"s": 84.32,
+"e": 84.58,
+"p": 0.937
 },
 {
 "w": "13",
-"s": 84.82,
-"e": 85.22,
+"s": 84.58,
+"e": 85.0,
 "p": 1.0
 },
 {
 "w": "out",
-"s": 85.22,
-"e": 85.58,
-"p": 0.993
+"s": 85.0,
+"e": 85.36,
+"p": 0.991
 },
 {
 "w": "of",
-"s": 85.58,
-"e": 85.74,
+"s": 85.36,
+"e": 85.52,
 "p": 0.999
 },
 {
 "w": "100.",
-"s": 85.74,
-"e": 86.08,
-"p": 0.923
+"s": 85.52,
+"e": 85.88,
+"p": 0.909
 },
 {
 "w": "Farming",
-"s": 86.84,
-"e": 87.6,
+"s": 86.62,
+"e": 87.38,
 "p": 0.997
 },
 {
 "w": "is",
-"s": 87.6,
-"e": 87.8,
+"s": 87.38,
+"e": 87.58,
 "p": 0.999
 },
 {
 "w": "still",
-"s": 87.8,
-"e": 88.12,
-"p": 0.995
+"s": 87.58,
+"e": 87.88,
+"p": 0.992
 },
 {
 "w": "the",
-"s": 88.12,
-"e": 88.34,
+"s": 87.88,
+"e": 88.12,
 "p": 0.999
 },
 {
 "w": "single",
-"s": 88.34,
-"e": 88.74,
+"s": 88.12,
+"e": 88.52,
 "p": 0.999
 },
 {
 "w": "biggest",
-"s": 88.74,
-"e": 89.12,
-"p": 0.985
+"s": 88.52,
+"e": 88.9,
+"p": 0.981
 },
 {
 "w": "employer",
-"s": 89.12,
-"e": 89.7,
+"s": 88.9,
+"e": 89.48,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 89.7,
-"e": 89.96,
+"s": 89.48,
+"e": 89.74,
 "p": 0.999
 },
 {
 "w": "India,",
-"s": 89.96,
-"e": 90.34,
+"s": 89.74,
+"e": 90.12,
 "p": 0.999
 },
 {
 "w": "by",
-"s": 90.56,
-"e": 90.82,
+"s": 90.32,
+"e": 90.6,
 "p": 0.999
 },
 {
 "w": "far.",
-"s": 90.82,
-"e": 91.18,
+"s": 90.6,
+"e": 90.96,
 "p": 1.0
 },
 {
 "w": "Now",
-"s": 91.72,
-"e": 92.18,
-"p": 0.993
+"s": 91.28,
+"e": 91.98,
+"p": 0.988
 },
 {
 "w": "look",
-"s": 92.18,
-"e": 92.42,
-"p": 0.92
+"s": 91.98,
+"e": 92.2,
+"p": 0.933
 },
 {
 "w": "at",
-"s": 92.42,
-"e": 92.56,
-"p": 0.999
+"s": 92.2,
+"e": 92.34,
+"p": 0.998
 },
 {
 "w": "what",
-"s": 92.56,
-"e": 92.74,
+"s": 92.34,
+"e": 92.52,
 "p": 0.999
 },
 {
 "w": "farming",
-"s": 92.74,
-"e": 93.12,
-"p": 0.998
+"s": 92.52,
+"e": 92.9,
+"p": 0.996
 },
 {
 "w": "produces.",
-"s": 93.12,
-"e": 93.66,
-"p": 0.999
+"s": 92.9,
+"e": 93.44,
+"p": 0.998
 },
 {
 "w": "In",
 "s": 94.5,
-"e": 95.1,
+"e": 94.88,
 "p": 0.997
 },
 {
 "w": "2025",
-"s": 95.1,
-"e": 95.68,
-"p": 0.992
+"s": 94.88,
+"e": 95.46,
+"p": 0.988
 },
 {
 "w": "-26,",
-"s": 95.68,
-"e": 96.38,
-"p": 0.981
+"s": 95.46,
+"e": 96.16,
+"p": 0.969
 },
 {
 "w": "agriculture,",
-"s": 96.68,
-"e": 97.24,
-"p": 0.956
+"s": 96.46,
+"e": 97.04,
+"p": 0.95
 },
 {
 "w": "livestock,",
-"s": 97.54,
-"e": 97.94,
+"s": 97.34,
+"e": 97.72,
 "p": 1.0
 },
 {
 "w": "forestry",
-"s": 98.3,
-"e": 98.82,
+"s": 98.06,
+"e": 98.6,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 98.82,
-"e": 99.0,
-"p": 0.765
+"s": 98.6,
+"e": 98.78,
+"p": 0.959
 },
 {
 "w": "fishing",
-"s": 99.0,
-"e": 99.38,
-"p": 1.0
-},
-{
-"w": "added",
-"s": 99.38,
-"e": 100.06,
-"p": 0.981
-},
-{
-"w": "about",
-"s": 100.06,
-"e": 100.42,
-"p": 0.998
-},
-{
-"w": "56",
-"s": 100.42,
-"e": 101.06,
-"p": 0.943
-},
-{
-"w": "lakh",
-"s": 101.06,
-"e": 101.56,
-"p": 0.977
-},
-{
-"w": "crore",
-"s": 101.56,
-"e": 102.0,
-"p": 0.952
-},
-{
-"w": "rupees",
-"s": 102.0,
-"e": 102.28,
-"p": 0.884
-},
-{
-"w": "of",
-"s": 102.28,
-"e": 102.54,
+"s": 98.78,
+"e": 99.16,
 "p": 0.999
 },
 {
-"w": "value,",
-"s": 102.54,
-"e": 102.98,
+"w": "added",
+"s": 99.16,
+"e": 99.86,
+"p": 0.97
+},
+{
+"w": "about",
+"s": 99.86,
+"e": 100.2,
+"p": 0.994
+},
+{
+"w": "56",
+"s": 100.2,
+"e": 100.9,
+"p": 0.836
+},
+{
+"w": "lakh",
+"s": 100.9,
+"e": 101.34,
+"p": 0.965
+},
+{
+"w": "crore",
+"s": 101.34,
+"e": 101.78,
+"p": 0.961
+},
+{
+"w": "rupees",
+"s": 101.78,
+"e": 102.02,
+"p": 0.877
+},
+{
+"w": "of",
+"s": 102.02,
+"e": 102.34,
+"p": 0.999
+},
+{
+"w": "value",
+"s": 102.34,
+"e": 102.76,
 "p": 1.0
 },
 {
 "w": "by",
-"s": 103.28,
-"e": 103.46,
+"s": 102.76,
+"e": 103.24,
+"p": 0.122
+},
+{
+"w": "the",
+"s": 103.24,
+"e": 103.38,
+"p": 0.985
+},
+{
+"w": "government's",
+"s": 103.38,
+"e": 103.88,
+"p": 0.975
+},
+{
+"w": "estimate.",
+"s": 103.88,
+"e": 104.3,
+"p": 0.991
+},
+{
+"w": "Out",
+"s": 104.7,
+"e": 105.38,
+"p": 0.786
+},
+{
+"w": "of",
+"s": 105.38,
+"e": 105.56,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 103.46,
-"e": 103.62,
-"p": 0.999
+"s": 105.56,
+"e": 105.7,
+"p": 0.996
 },
 {
-"w": "government's",
-"s": 103.62,
-"e": 104.08,
-"p": 0.994
+"w": "whole",
+"s": 105.7,
+"e": 105.94,
+"p": 0.995
 },
 {
-"w": "estimate.",
-"s": 104.08,
-"e": 104.52,
+"w": "economy's",
+"s": 105.94,
+"e": 106.58,
+"p": 0.983
+},
+{
+"w": "314",
+"s": 106.58,
+"e": 107.68,
+"p": 0.982
+},
+{
+"w": "lakh",
+"s": 107.68,
+"e": 107.98,
+"p": 0.937
+},
+{
+"w": "crore,",
+"s": 107.98,
+"e": 108.5,
+"p": 0.988
+},
+{
+"w": "that",
+"s": 108.76,
+"e": 108.82,
+"p": 0.995
+},
+{
+"w": "is",
+"s": 108.82,
+"e": 108.96,
+"p": 0.986
+},
+{
+"w": "about",
+"s": 108.96,
+"e": 109.22,
+"p": 0.975
+},
+{
+"w": "18",
+"s": 109.22,
+"e": 109.7,
 "p": 0.998
 },
 {
-"w": "Out",
-"s": 105.06,
-"e": 105.64,
-"p": 0.997
+"w": "out",
+"s": 109.7,
+"e": 110.0,
+"p": 0.994
 },
 {
 "w": "of",
-"s": 105.64,
-"e": 105.78,
+"s": 110.0,
+"e": 110.18,
+"p": 0.997
+},
+{
+"w": "every",
+"s": 110.18,
+"e": 110.56,
+"p": 0.999
+},
+{
+"w": "100.",
+"s": 110.56,
+"e": 110.9,
+"p": 0.796
+},
+{
+"w": "43",
+"s": 111.64,
+"e": 112.32,
+"p": 0.991
+},
+{
+"w": "out",
+"s": 112.32,
+"e": 112.96,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 112.96,
+"e": 113.1,
+"p": 1.0
+},
+{
+"w": "100",
+"s": 113.1,
+"e": 113.46,
+"p": 0.956
+},
+{
+"w": "workers",
+"s": 113.46,
+"e": 114.0,
+"p": 1.0
+},
+{
+"w": "and",
+"s": 114.0,
+"e": 114.44,
+"p": 0.807
+},
+{
+"w": "18",
+"s": 114.44,
+"e": 114.82,
+"p": 1.0
+},
+{
+"w": "out",
+"s": 114.82,
+"e": 115.1,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 115.1,
+"e": 115.24,
+"p": 1.0
+},
+{
+"w": "100",
+"s": 115.24,
+"e": 115.56,
+"p": 0.994
+},
+{
+"w": "rupees.",
+"s": 115.56,
+"e": 115.92,
+"p": 0.991
+},
+{
+"w": "That",
+"s": 116.68,
+"e": 117.3,
+"p": 0.999
+},
+{
+"w": "means",
+"s": 117.3,
+"e": 117.52,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 105.78,
-"e": 105.92,
-"p": 0.995
-},
-{
-"w": "whole",
-"s": 105.92,
-"e": 106.1,
-"p": 0.52
-},
-{
-"w": "economy's",
-"s": 106.1,
-"e": 106.82,
-"p": 0.795
-},
-{
-"w": "314",
-"s": 106.82,
-"e": 107.9,
-"p": 0.953
-},
-{
-"w": "lakh",
-"s": 107.9,
-"e": 108.2,
-"p": 0.899
-},
-{
-"w": "crore",
-"s": 108.2,
-"e": 108.7,
-"p": 0.978
-},
-{
-"w": "that",
-"s": 108.7,
-"e": 109.02,
-"p": 0.268
-},
-{
-"w": "is",
-"s": 109.02,
-"e": 109.18,
-"p": 0.978
-},
-{
-"w": "about",
-"s": 109.18,
-"e": 109.4,
-"p": 0.985
-},
-{
-"w": "18",
-"s": 109.4,
-"e": 109.88,
-"p": 0.982
-},
-{
-"w": "out",
-"s": 109.88,
-"e": 110.22,
-"p": 0.972
-},
-{
-"w": "of",
-"s": 110.22,
-"e": 110.38,
-"p": 0.993
-},
-{
-"w": "every",
-"s": 110.38,
-"e": 110.78,
-"p": 0.992
-},
-{
-"w": "100.",
-"s": 110.78,
-"e": 111.12,
-"p": 0.641
-},
-{
-"w": "43",
-"s": 111.96,
-"e": 112.64,
-"p": 0.974
-},
-{
-"w": "out",
-"s": 112.64,
-"e": 113.18,
-"p": 0.981
-},
-{
-"w": "of",
-"s": 113.18,
-"e": 113.32,
+"s": 117.52,
+"e": 117.78,
 "p": 0.997
-},
-{
-"w": "100",
-"s": 113.32,
-"e": 113.68,
-"p": 0.794
-},
-{
-"w": "workers",
-"s": 113.68,
-"e": 114.2,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 114.2,
-"e": 114.66,
-"p": 0.898
-},
-{
-"w": "18",
-"s": 114.66,
-"e": 115.02,
-"p": 0.996
-},
-{
-"w": "out",
-"s": 115.02,
-"e": 115.3,
-"p": 0.991
-},
-{
-"w": "of",
-"s": 115.3,
-"e": 115.44,
-"p": 0.998
-},
-{
-"w": "100",
-"s": 115.44,
-"e": 115.76,
-"p": 0.931
-},
-{
-"w": "rupees.",
-"s": 115.76,
-"e": 116.1,
-"p": 0.948
-},
-{
-"w": "That",
-"s": 116.82,
-"e": 117.5,
-"p": 0.987
-},
-{
-"w": "means",
-"s": 117.5,
-"e": 117.76,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 117.76,
-"e": 118.0,
-"p": 0.98
 },
 {
 "w": "average",
-"s": 118.0,
-"e": 118.38,
-"p": 0.998
+"s": 117.78,
+"e": 118.18,
+"p": 1.0
 },
 {
 "w": "farm",
-"s": 118.38,
-"e": 118.74,
-"p": 0.974
-},
-{
-"w": "worker",
-"s": 118.74,
-"e": 119.06,
-"p": 0.958
-},
-{
-"w": "produces",
-"s": 119.06,
-"e": 119.62,
-"p": 0.997
-},
-{
-"w": "less",
-"s": 119.62,
-"e": 120.04,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 120.04,
-"e": 120.26,
-"p": 0.996
-},
-{
-"w": "a",
-"s": 120.26,
-"e": 120.44,
-"p": 0.973
-},
-{
-"w": "third",
-"s": 120.44,
-"e": 120.74,
-"p": 0.991
-},
-{
-"w": "of",
-"s": 120.74,
-"e": 121.06,
-"p": 0.998
-},
-{
-"w": "what",
-"s": 121.06,
-"e": 121.26,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 121.26,
-"e": 121.4,
-"p": 0.998
-},
-{
-"w": "average",
-"s": 121.4,
-"e": 121.78,
-"p": 0.99
-},
-{
-"w": "worker",
-"s": 121.78,
-"e": 122.12,
-"p": 0.991
-},
-{
-"w": "produces",
-"s": 122.12,
-"e": 122.62,
-"p": 0.997
-},
-{
-"w": "outside",
-"s": 122.62,
-"e": 123.18,
-"p": 0.997
-},
-{
-"w": "farming.",
-"s": 123.18,
-"e": 123.76,
-"p": 0.996
-},
-{
-"w": "That",
-"s": 124.4,
-"e": 125.08,
-"p": 0.996
-},
-{
-"w": "gap",
-"s": 125.08,
-"e": 125.42,
-"p": 0.99
-},
-{
-"w": "is",
-"s": 125.42,
-"e": 125.72,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 125.72,
-"e": 125.88,
-"p": 0.999
-},
-{
-"w": "main",
-"s": 125.88,
-"e": 126.14,
-"p": 0.995
-},
-{
-"w": "reason",
-"s": 126.14,
-"e": 126.56,
-"p": 0.999
-},
-{
-"w": "why",
-"s": 126.56,
-"e": 126.86,
-"p": 0.998
-},
-{
-"w": "so",
-"s": 126.86,
-"e": 127.1,
-"p": 0.998
-},
-{
-"w": "many",
-"s": 127.1,
-"e": 127.36,
-"p": 0.999
-},
-{
-"w": "farm",
-"s": 127.36,
-"e": 127.74,
-"p": 0.996
-},
-{
-"w": "families",
-"s": 127.74,
-"e": 128.24,
-"p": 0.997
-},
-{
-"w": "earn",
-"s": 128.24,
-"e": 128.58,
-"p": 0.994
-},
-{
-"w": "so",
-"s": 128.58,
-"e": 128.88,
-"p": 0.722
-},
-{
-"w": "little.",
-"s": 128.88,
-"e": 129.22,
-"p": 0.99
-},
-{
-"w": "The",
-"s": 131.46,
-"e": 132.14,
-"p": 0.183
-},
-{
-"w": "new",
-"s": 132.14,
-"e": 132.3,
-"p": 0.822
-},
-{
-"w": "agriculture",
-"s": 132.3,
-"e": 132.82,
-"p": 0.755
-},
-{
-"w": "census",
-"s": 132.82,
-"e": 133.26,
-"p": 0.981
-},
-{
-"w": "for",
-"s": 133.26,
-"e": 133.56,
-"p": 0.985
-},
-{
-"w": "2021",
-"s": 133.56,
-"e": 134.22,
-"p": 0.974
-},
-{
-"w": "-22,",
-"s": 134.22,
-"e": 135.08,
-"p": 0.932
-},
-{
-"w": "released",
-"s": 135.38,
-"e": 135.92,
+"s": 118.18,
+"e": 118.52,
 "p": 0.984
 },
 {
-"w": "in",
-"s": 135.92,
-"e": 136.12,
-"p": 0.986
-},
-{
-"w": "December",
-"s": 136.12,
-"e": 136.54,
-"p": 0.978
-},
-{
-"w": "2026,",
-"s": 136.54,
-"e": 137.56,
-"p": 0.945
-},
-{
-"w": "says",
-"s": 137.86,
-"e": 138.3,
-"p": 0.991
-},
-{
-"w": "the",
-"s": 138.3,
-"e": 138.52,
-"p": 0.985
-},
-{
-"w": "average",
-"s": 138.52,
-"e": 138.94,
-"p": 0.996
-},
-{
-"w": "farm",
-"s": 138.94,
-"e": 139.38,
-"p": 0.99
-},
-{
-"w": "in",
-"s": 139.38,
-"e": 139.54,
-"p": 0.991
-},
-{
-"w": "India",
-"s": 139.54,
-"e": 139.94,
-"p": 0.993
-},
-{
-"w": "is",
-"s": 139.94,
-"e": 140.34,
-"p": 0.979
-},
-{
-"w": "now",
-"s": 140.34,
-"e": 140.54,
-"p": 0.972
-},
-{
-"w": "just",
-"s": 140.54,
-"e": 140.86,
+"w": "worker",
+"s": 118.52,
+"e": 118.82,
 "p": 0.975
 },
 {
+"w": "produces",
+"s": 118.82,
+"e": 119.4,
+"p": 0.999
+},
+{
+"w": "less",
+"s": 119.4,
+"e": 119.82,
+"p": 1.0
+},
+{
+"w": "than",
+"s": 119.82,
+"e": 120.06,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 120.06,
+"e": 120.2,
+"p": 0.995
+},
+{
+"w": "third",
+"s": 120.2,
+"e": 120.5,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 120.5,
+"e": 120.84,
+"p": 1.0
+},
+{
+"w": "what",
+"s": 120.84,
+"e": 121.04,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 121.04,
+"e": 121.2,
+"p": 1.0
+},
+{
+"w": "average",
+"s": 121.2,
+"e": 121.56,
+"p": 0.998
+},
+{
+"w": "worker",
+"s": 121.56,
+"e": 121.9,
+"p": 0.996
+},
+{
+"w": "produces",
+"s": 121.9,
+"e": 122.4,
+"p": 0.999
+},
+{
+"w": "outside",
+"s": 122.4,
+"e": 122.96,
+"p": 0.999
+},
+{
+"w": "farming.",
+"s": 122.96,
+"e": 123.52,
+"p": 0.999
+},
+{
+"w": "That",
+"s": 124.32,
+"e": 124.86,
+"p": 1.0
+},
+{
+"w": "gap",
+"s": 124.86,
+"e": 125.16,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 125.16,
+"e": 125.5,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 125.5,
+"e": 125.68,
+"p": 1.0
+},
+{
+"w": "main",
+"s": 125.68,
+"e": 125.9,
+"p": 0.659
+},
+{
+"w": "reason",
+"s": 125.9,
+"e": 126.34,
+"p": 0.994
+},
+{
+"w": "why",
+"s": 126.34,
+"e": 126.66,
+"p": 0.989
+},
+{
+"w": "so",
+"s": 126.66,
+"e": 126.9,
+"p": 0.991
+},
+{
+"w": "many",
+"s": 126.9,
+"e": 127.16,
+"p": 0.998
+},
+{
+"w": "farm",
+"s": 127.16,
+"e": 127.54,
+"p": 0.993
+},
+{
+"w": "families",
+"s": 127.54,
+"e": 128.02,
+"p": 0.993
+},
+{
+"w": "earn",
+"s": 128.02,
+"e": 128.36,
+"p": 0.987
+},
+{
+"w": "so",
+"s": 128.36,
+"e": 128.64,
+"p": 0.996
+},
+{
+"w": "little.",
+"s": 128.64,
+"e": 129.0,
+"p": 0.997
+},
+{
+"w": "Second,",
+"s": 129.58,
+"e": 130.22,
+"p": 0.674
+},
+{
+"w": "how",
+"s": 130.58,
+"e": 130.8,
+"p": 0.902
+},
+{
+"w": "much",
+"s": 130.8,
+"e": 131.04,
+"p": 0.997
+},
+{
+"w": "land?",
+"s": 131.04,
+"e": 131.46,
+"p": 0.989
+},
+{
+"w": "The",
+"s": 132.08,
+"e": 132.72,
+"p": 0.991
+},
+{
+"w": "new",
+"s": 132.72,
+"e": 132.88,
+"p": 0.801
+},
+{
+"w": "agriculture",
+"s": 132.88,
+"e": 133.36,
+"p": 0.599
+},
+{
+"w": "census",
+"s": 133.36,
+"e": 133.84,
+"p": 0.983
+},
+{
+"w": "for",
+"s": 133.84,
+"e": 134.12,
+"p": 0.994
+},
+{
+"w": "2021",
+"s": 134.12,
+"e": 134.82,
+"p": 0.976
+},
+{
+"w": "-22,",
+"s": 134.82,
+"e": 135.66,
+"p": 0.939
+},
+{
+"w": "released",
+"s": 136.02,
+"e": 136.48,
+"p": 0.993
+},
+{
+"w": "in",
+"s": 136.48,
+"e": 136.68,
+"p": 0.992
+},
+{
+"w": "December",
+"s": 136.68,
+"e": 137.1,
+"p": 0.99
+},
+{
+"w": "2026,",
+"s": 137.1,
+"e": 138.12,
+"p": 0.939
+},
+{
+"w": "says",
+"s": 138.4,
+"e": 138.86,
+"p": 0.995
+},
+{
+"w": "the",
+"s": 138.86,
+"e": 139.06,
+"p": 0.991
+},
+{
+"w": "average",
+"s": 139.06,
+"e": 139.5,
+"p": 0.999
+},
+{
+"w": "farm",
+"s": 139.5,
+"e": 139.94,
+"p": 0.996
+},
+{
+"w": "in",
+"s": 139.94,
+"e": 140.1,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 140.1,
+"e": 140.48,
+"p": 0.998
+},
+{
+"w": "is",
+"s": 140.48,
+"e": 140.88,
+"p": 0.991
+},
+{
+"w": "now",
+"s": 140.88,
+"e": 141.1,
+"p": 0.991
+},
+{
+"w": "just",
+"s": 141.1,
+"e": 141.42,
+"p": 0.989
+},
+{
 "w": "0",
-"s": 140.86,
-"e": 141.3,
+"s": 141.42,
+"e": 141.84,
 "p": 0.994
 },
 {
 "w": ".96",
-"s": 141.3,
-"e": 142.24,
-"p": 0.996
+"s": 141.84,
+"e": 142.8,
+"p": 0.997
 },
 {
 "w": "hectares.",
-"s": 142.24,
-"e": 142.88,
-"p": 0.907
+"s": 142.8,
+"e": 143.42,
+"p": 0.948
 },
 {
 "w": "That",
-"s": 143.24,
-"e": 143.92,
-"p": 0.965
+"s": 143.84,
+"e": 144.48,
+"p": 0.989
 },
 {
 "w": "is",
-"s": 143.92,
-"e": 144.06,
-"p": 0.882
+"s": 144.48,
+"e": 144.6,
+"p": 0.926
 },
 {
 "w": "about",
-"s": 144.06,
-"e": 144.26,
-"p": 0.982
+"s": 144.6,
+"e": 144.82,
+"p": 0.986
 },
 {
 "w": "the",
-"s": 144.26,
-"e": 144.44,
-"p": 0.992
+"s": 144.82,
+"e": 145.0,
+"p": 0.997
 },
 {
 "w": "size",
-"s": 144.44,
-"e": 144.72,
+"s": 145.0,
+"e": 145.28,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 144.72,
-"e": 144.96,
-"p": 0.997
+"s": 145.28,
+"e": 145.52,
+"p": 0.998
 },
 {
 "w": "one",
-"s": 144.96,
-"e": 145.24,
-"p": 0.739
+"s": 145.52,
+"e": 145.8,
+"p": 0.802
 },
 {
 "w": "and",
-"s": 145.24,
-"e": 145.44,
-"p": 0.957
+"s": 145.8,
+"e": 146.0,
+"p": 0.928
 },
 {
 "w": "a",
-"s": 145.44,
-"e": 145.56,
-"p": 0.977
+"s": 146.0,
+"e": 146.12,
+"p": 0.973
 },
 {
 "w": "third",
-"s": 145.56,
-"e": 145.86,
+"s": 146.12,
+"e": 146.4,
 "p": 0.995
 },
 {
 "w": "football",
-"s": 145.86,
-"e": 146.3,
+"s": 146.4,
+"e": 146.86,
 "p": 0.993
 },
 {
 "w": "grounds.",
-"s": 146.3,
-"e": 146.84,
-"p": 0.995
+"s": 146.86,
+"e": 147.4,
+"p": 0.992
 },
 {
 "w": "In",
-"s": 147.46,
-"e": 147.9,
-"p": 0.994
+"s": 147.84,
+"e": 148.48,
+"p": 0.997
 },
 {
 "w": "2015",
-"s": 147.9,
-"e": 148.38,
-"p": 0.996
+"s": 148.48,
+"e": 148.98,
+"p": 0.997
 },
 {
 "w": "-16,",
-"s": 148.38,
-"e": 148.92,
+"s": 148.98,
+"e": 149.44,
 "p": 0.983
 },
 {
 "w": "the",
-"s": 149.24,
-"e": 149.38,
-"p": 0.997
+"s": 149.76,
+"e": 149.94,
+"p": 0.999
 },
 {
 "w": "average",
-"s": 149.38,
-"e": 149.72,
+"s": 149.94,
+"e": 150.24,
 "p": 0.999
 },
 {
 "w": "was",
-"s": 149.72,
-"e": 150.0,
-"p": 0.995
+"s": 150.24,
+"e": 150.56,
+"p": 0.997
 },
 {
 "w": "1",
-"s": 150.0,
-"e": 150.24,
+"s": 150.56,
+"e": 150.82,
 "p": 0.997
 },
 {
 "w": ".08",
-"s": 150.24,
-"e": 151.14,
+"s": 150.82,
+"e": 151.7,
 "p": 0.999
 },
 {
 "w": "hectares.",
-"s": 151.14,
-"e": 151.88,
-"p": 0.978
+"s": 151.7,
+"e": 152.44,
+"p": 0.981
 },
 {
 "w": "And",
-"s": 152.24,
-"e": 152.92,
-"p": 0.976
+"s": 152.44,
+"e": 153.44,
+"p": 0.57
 },
 {
 "w": "more",
-"s": 152.92,
-"e": 153.12,
-"p": 0.974
+"s": 153.44,
+"e": 153.66,
+"p": 0.971
 },
 {
 "w": "than",
-"s": 153.12,
-"e": 153.26,
-"p": 0.994
+"s": 153.66,
+"e": 153.82,
+"p": 0.998
 },
 {
 "w": "70",
-"s": 153.26,
-"e": 153.76,
-"p": 0.991
+"s": 153.82,
+"e": 154.32,
+"p": 0.985
 },
 {
 "w": "out",
-"s": 153.76,
-"e": 154.02,
-"p": 0.987
+"s": 154.32,
+"e": 154.58,
+"p": 0.993
 },
 {
 "w": "of",
-"s": 154.02,
-"e": 154.18,
+"s": 154.58,
+"e": 154.74,
 "p": 0.993
 },
 {
 "w": "every",
-"s": 154.18,
-"e": 154.6,
-"p": 0.994
+"s": 154.74,
+"e": 155.16,
+"p": 0.996
 },
 {
 "w": "100",
-"s": 154.6,
-"e": 154.9,
-"p": 0.674
+"s": 155.16,
+"e": 155.46,
+"p": 0.686
 },
 {
 "w": "farms",
-"s": 154.9,
-"e": 155.44,
-"p": 0.989
+"s": 155.46,
+"e": 156.0,
+"p": 0.998
 },
 {
 "w": "are",
-"s": 155.44,
-"e": 155.64,
-"p": 0.991
+"s": 156.0,
+"e": 156.18,
+"p": 0.997
 },
 {
 "w": "smaller",
-"s": 155.64,
-"e": 156.02,
-"p": 0.344
+"s": 156.18,
+"e": 156.58,
+"p": 0.998
 },
 {
 "w": "than",
-"s": 156.02,
-"e": 156.24,
-"p": 0.995
+"s": 156.58,
+"e": 156.8,
+"p": 0.999
 },
 {
 "w": "one",
-"s": 156.24,
-"e": 156.46,
-"p": 0.59
+"s": 156.8,
+"e": 157.02,
+"p": 0.362
 },
 {
 "w": "hectare.",
-"s": 156.46,
-"e": 156.9,
-"p": 0.883
+"s": 157.02,
+"e": 157.46,
+"p": 0.943
 },
 {
 "w": "Why",
-"s": 157.38,
-"e": 158.1,
-"p": 0.98
-},
-{
-"w": "do",
 "s": 158.1,
-"e": 158.26,
-"p": 0.989
-},
-{
-"w": "farms",
-"s": 158.26,
-"e": 158.62,
-"p": 0.993
-},
-{
-"w": "keep",
-"s": 158.62,
-"e": 158.86,
-"p": 0.982
-},
-{
-"w": "getting",
-"s": 158.86,
-"e": 159.2,
-"p": 0.997
-},
-{
-"w": "smaller?",
-"s": 159.2,
-"e": 159.72,
-"p": 0.997
-},
-{
-"w": "Picture",
-"s": 160.4,
-"e": 161.12,
-"p": 0.987
-},
-{
-"w": "a",
-"s": 161.12,
-"e": 161.38,
-"p": 0.991
-},
-{
-"w": "grandfather",
-"s": 161.38,
-"e": 161.9,
-"p": 0.988
-},
-{
-"w": "with",
-"s": 161.9,
-"e": 162.24,
-"p": 0.995
-},
-{
-"w": "one",
-"s": 162.24,
-"e": 162.54,
-"p": 0.992
-},
-{
-"w": "field",
-"s": 162.54,
-"e": 162.98,
-"p": 0.998
-},
-{
-"w": "and",
-"s": 162.98,
-"e": 163.3,
-"p": 0.969
-},
-{
-"w": "three",
-"s": 163.3,
-"e": 163.66,
-"p": 0.939
-},
-{
-"w": "sons.",
-"s": 163.66,
-"e": 164.08,
-"p": 0.997
-},
-{
-"w": "The",
-"s": 164.64,
-"e": 165.36,
-"p": 0.993
-},
-{
-"w": "field",
-"s": 165.36,
-"e": 165.66,
-"p": 0.995
-},
-{
-"w": "is",
-"s": 165.66,
-"e": 165.82,
-"p": 0.998
-},
-{
-"w": "split",
-"s": 165.82,
-"e": 166.2,
-"p": 0.999
-},
-{
-"w": "three",
-"s": 166.2,
-"e": 166.52,
-"p": 0.976
-},
-{
-"w": "ways.",
-"s": 166.52,
-"e": 166.94,
-"p": 0.996
-},
-{
-"w": "Then",
-"s": 167.16,
-"e": 167.86,
-"p": 0.994
-},
-{
-"w": "each",
-"s": 167.86,
-"e": 168.22,
-"p": 0.966
-},
-{
-"w": "son",
-"s": 168.22,
-"e": 168.48,
-"p": 0.986
-},
-{
-"w": "has",
-"s": 168.48,
-"e": 168.78,
-"p": 0.999
-},
-{
-"w": "children",
-"s": 168.78,
-"e": 169.22,
-"p": 0.997
-},
-{
-"w": "and",
-"s": 169.22,
-"e": 169.68,
-"p": 0.806
-},
-{
-"w": "each",
-"s": 169.68,
-"e": 169.98,
-"p": 0.999
-},
-{
-"w": "piece",
-"s": 169.98,
-"e": 170.28,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 170.28,
-"e": 170.52,
-"p": 0.999
-},
-{
-"w": "split",
-"s": 170.52,
-"e": 170.88,
-"p": 0.999
-},
-{
-"w": "again.",
-"s": 170.88,
-"e": 171.26,
-"p": 0.982
-},
-{
-"w": "With",
-"s": 171.84,
-"e": 172.32,
-"p": 0.991
-},
-{
-"w": "every",
-"s": 172.32,
-"e": 172.64,
-"p": 0.998
-},
-{
-"w": "generation,",
-"s": 172.64,
-"e": 173.22,
-"p": 0.998
-},
-{
-"w": "there",
-"s": 173.22,
-"e": 173.64,
-"p": 0.998
-},
-{
-"w": "are",
-"s": 173.64,
-"e": 173.78,
-"p": 0.997
-},
-{
-"w": "more",
-"s": 173.78,
-"e": 174.02,
-"p": 0.999
-},
-{
-"w": "people",
-"s": 174.02,
-"e": 174.46,
-"p": 0.999
-},
-{
-"w": "with",
-"s": 174.46,
-"e": 174.96,
-"p": 0.807
-},
-{
-"w": "the",
-"s": 174.96,
-"e": 175.1,
-"p": 0.997
-},
-{
-"w": "same",
-"s": 175.1,
-"e": 175.36,
-"p": 0.999
-},
-{
-"w": "land.",
-"s": 175.36,
-"e": 175.8,
-"p": 0.998
-},
-{
-"w": "India",
-"s": 176.5,
-"e": 177.22,
-"p": 0.997
-},
-{
-"w": "had",
-"s": 177.22,
-"e": 177.48,
-"p": 0.996
-},
-{
-"w": "about",
-"s": 177.48,
-"e": 177.74,
-"p": 0.994
-},
-{
-"w": "16",
-"s": 177.74,
-"e": 178.28,
-"p": 0.807
-},
-{
-"w": "crore",
-"s": 178.28,
-"e": 178.78,
-"p": 0.867
-},
-{
-"w": "80",
-"s": 178.78,
-"e": 179.06,
-"p": 0.946
-},
-{
-"w": "lakh",
-"s": 179.06,
-"e": 179.32,
-"p": 0.956
-},
-{
-"w": "farm",
-"s": 179.32,
-"e": 179.72,
-"p": 0.941
-},
-{
-"w": "holdings",
-"s": 179.72,
-"e": 180.26,
-"p": 0.981
-},
-{
-"w": "in",
-"s": 180.26,
-"e": 180.54,
-"p": 0.972
-},
-{
-"w": "2021",
-"s": 180.54,
-"e": 181.18,
-"p": 0.982
-},
-{
-"w": "-22",
-"s": 181.18,
-"e": 181.98,
-"p": 0.876
-},
-{
-"w": "up",
-"s": 181.98,
-"e": 182.54,
-"p": 0.613
-},
-{
-"w": "from",
-"s": 182.54,
-"e": 182.78,
-"p": 0.995
-},
-{
-"w": "about",
-"s": 182.78,
-"e": 183.04,
-"p": 0.925
-},
-{
-"w": "14",
-"s": 183.04,
-"e": 183.48,
-"p": 0.981
-},
-{
-"w": "crore",
-"s": 183.48,
-"e": 184.0,
-"p": 0.995
-},
-{
-"w": "60",
-"s": 184.0,
-"e": 184.22,
-"p": 0.992
-},
-{
-"w": "lakh",
-"s": 184.22,
-"e": 184.52,
-"p": 0.994
-},
-{
-"w": "6",
-"s": 184.52,
-"e": 184.92,
-"p": 0.366
-},
-{
-"w": "years",
-"s": 184.92,
-"e": 185.2,
-"p": 0.991
-},
-{
-"w": "earlier.",
-"s": 185.2,
-"e": 185.68,
-"p": 0.993
-},
-{
-"w": "A",
-"s": 186.24,
-"e": 186.84,
-"p": 0.991
-},
-{
-"w": "small",
-"s": 186.84,
-"e": 187.16,
-"p": 0.996
-},
-{
-"w": "plot",
-"s": 187.16,
-"e": 187.5,
-"p": 0.984
-},
-{
-"w": "can",
-"s": 187.5,
-"e": 187.74,
-"p": 0.996
-},
-{
-"w": "still",
-"s": 187.74,
-"e": 187.98,
-"p": 0.996
-},
-{
-"w": "feed",
-"s": 187.98,
-"e": 188.32,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 188.32,
-"e": 188.48,
-"p": 0.995
-},
-{
-"w": "family.",
-"s": 188.48,
-"e": 188.84,
-"p": 0.998
-},
-{
-"w": "But",
-"s": 189.38,
-"e": 189.98,
-"p": 0.99
-},
-{
-"w": "on",
-"s": 189.98,
-"e": 190.16,
+"e": 158.66,
 "p": 0.983
 },
 {
-"w": "less",
-"s": 190.16,
-"e": 190.38,
+"w": "do",
+"s": 158.66,
+"e": 158.82,
+"p": 0.998
+},
+{
+"w": "farms",
+"s": 158.82,
+"e": 159.18,
+"p": 0.999
+},
+{
+"w": "keep",
+"s": 159.18,
+"e": 159.42,
 "p": 0.997
 },
 {
-"w": "than",
-"s": 190.38,
-"e": 190.56,
-"p": 0.993
+"w": "getting",
+"s": 159.42,
+"e": 159.76,
+"p": 0.999
 },
 {
-"w": "1",
-"s": 190.56,
-"e": 190.82,
-"p": 0.695
+"w": "smaller?",
+"s": 159.76,
+"e": 160.28,
+"p": 0.999
 },
 {
-"w": "hectare,",
-"s": 190.82,
-"e": 191.34,
-"p": 0.845
+"w": "Picture",
+"s": 161.02,
+"e": 161.68,
+"p": 0.996
 },
 {
-"w": "it",
-"s": 191.48,
-"e": 191.66,
+"w": "a",
+"s": 161.68,
+"e": 161.94,
+"p": 0.999
+},
+{
+"w": "grandfather",
+"s": 161.94,
+"e": 162.44,
+"p": 0.997
+},
+{
+"w": "with",
+"s": 162.44,
+"e": 162.8,
+"p": 1.0
+},
+{
+"w": "one",
+"s": 162.8,
+"e": 163.1,
+"p": 0.99
+},
+{
+"w": "field",
+"s": 163.1,
+"e": 163.54,
+"p": 1.0
+},
+{
+"w": "and",
+"s": 163.54,
+"e": 163.86,
 "p": 0.992
+},
+{
+"w": "three",
+"s": 163.86,
+"e": 164.22,
+"p": 0.9
+},
+{
+"w": "sons.",
+"s": 164.22,
+"e": 164.66,
+"p": 0.999
+},
+{
+"w": "The",
+"s": 165.2,
+"e": 165.92,
+"p": 0.998
+},
+{
+"w": "field",
+"s": 165.92,
+"e": 166.22,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 191.66,
-"e": 191.78,
-"p": 0.949
+"s": 166.22,
+"e": 166.38,
+"p": 1.0
 },
 {
-"w": "hard",
-"s": 191.78,
-"e": 192.08,
-"p": 0.997
+"w": "split",
+"s": 166.38,
+"e": 166.76,
+"p": 1.0
 },
 {
-"w": "to",
-"s": 192.08,
-"e": 192.26,
+"w": "three",
+"s": 166.76,
+"e": 167.08,
+"p": 0.989
+},
+{
+"w": "ways.",
+"s": 167.08,
+"e": 167.5,
 "p": 0.999
 },
 {
-"w": "pay",
-"s": 192.26,
-"e": 192.5,
+"w": "Then",
+"s": 167.72,
+"e": 168.44,
 "p": 0.999
 },
 {
-"w": "for",
-"s": 192.5,
-"e": 192.74,
-"p": 0.997
+"w": "each",
+"s": 168.44,
+"e": 168.78,
+"p": 0.99
 },
 {
-"w": "a",
-"s": 192.74,
-"e": 192.9,
-"p": 0.986
+"w": "son",
+"s": 168.78,
+"e": 169.04,
+"p": 0.996
 },
 {
-"w": "tractor,",
-"s": 192.9,
-"e": 193.3,
-"p": 0.992
+"w": "has",
+"s": 169.04,
+"e": 169.34,
+"p": 1.0
 },
 {
-"w": "a",
-"s": 193.6,
-"e": 193.74,
-"p": 0.962
+"w": "children",
+"s": 169.34,
+"e": 169.76,
+"p": 1.0
 },
 {
-"w": "pump",
-"s": 193.74,
-"e": 194.08,
-"p": 0.994
+"w": "and",
+"s": 169.76,
+"e": 170.24,
+"p": 0.748
 },
 {
-"w": "or",
-"s": 194.08,
-"e": 194.4,
-"p": 0.798
+"w": "each",
+"s": 170.24,
+"e": 170.54,
+"p": 1.0
 },
 {
-"w": "a",
-"s": 194.4,
-"e": 194.56,
-"p": 0.988
+"w": "piece",
+"s": 170.54,
+"e": 170.86,
+"p": 0.999
 },
 {
-"w": "cold",
-"s": 194.56,
-"e": 194.82,
-"p": 0.982
+"w": "is",
+"s": 170.86,
+"e": 171.08,
+"p": 1.0
 },
 {
-"w": "store.",
-"s": 194.82,
-"e": 195.18,
-"p": 0.979
+"w": "split",
+"s": 171.08,
+"e": 171.46,
+"p": 1.0
 },
 {
-"w": "So",
-"s": 195.62,
-"e": 196.22,
-"p": 0.993
+"w": "again.",
+"s": 171.46,
+"e": 171.82,
+"p": 0.999
+},
+{
+"w": "With",
+"s": 172.38,
+"e": 172.9,
+"p": 0.999
+},
+{
+"w": "every",
+"s": 172.9,
+"e": 173.22,
+"p": 1.0
+},
+{
+"w": "generation,",
+"s": 173.22,
+"e": 173.76,
+"p": 1.0
+},
+{
+"w": "there",
+"s": 173.78,
+"e": 174.16,
+"p": 1.0
+},
+{
+"w": "are",
+"s": 174.16,
+"e": 174.3,
+"p": 1.0
+},
+{
+"w": "more",
+"s": 174.3,
+"e": 174.56,
+"p": 1.0
+},
+{
+"w": "people",
+"s": 174.56,
+"e": 174.98,
+"p": 1.0
+},
+{
+"w": "but",
+"s": 174.98,
+"e": 175.5,
+"p": 0.716
 },
 {
 "w": "the",
-"s": 196.22,
-"e": 196.38,
-"p": 0.885
+"s": 175.5,
+"e": 175.64,
+"p": 1.0
+},
+{
+"w": "same",
+"s": 175.64,
+"e": 175.88,
+"p": 1.0
+},
+{
+"w": "land.",
+"s": 175.88,
+"e": 176.3,
+"p": 1.0
+},
+{
+"w": "India",
+"s": 176.96,
+"e": 177.52,
+"p": 0.957
+},
+{
+"w": "had",
+"s": 177.52,
+"e": 177.8,
+"p": 0.983
+},
+{
+"w": "about",
+"s": 177.8,
+"e": 178.06,
+"p": 0.976
+},
+{
+"w": "16",
+"s": 178.06,
+"e": 178.62,
+"p": 0.87
+},
+{
+"w": "crore",
+"s": 178.62,
+"e": 179.1,
+"p": 0.944
+},
+{
+"w": "80",
+"s": 179.1,
+"e": 179.38,
+"p": 0.962
+},
+{
+"w": "lakh",
+"s": 179.38,
+"e": 179.64,
+"p": 0.976
+},
+{
+"w": "farm",
+"s": 179.64,
+"e": 180.04,
+"p": 0.984
+},
+{
+"w": "holdings",
+"s": 180.04,
+"e": 180.58,
+"p": 0.987
+},
+{
+"w": "in",
+"s": 180.58,
+"e": 180.86,
+"p": 0.989
+},
+{
+"w": "2021",
+"s": 180.86,
+"e": 181.5,
+"p": 0.991
+},
+{
+"w": "-22,",
+"s": 181.5,
+"e": 182.28,
+"p": 0.958
+},
+{
+"w": "up",
+"s": 182.54,
+"e": 182.88,
+"p": 0.998
+},
+{
+"w": "from",
+"s": 182.88,
+"e": 183.12,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 183.12,
+"e": 183.36,
+"p": 0.973
+},
+{
+"w": "14",
+"s": 183.36,
+"e": 183.82,
+"p": 0.989
+},
+{
+"w": "crore",
+"s": 183.82,
+"e": 184.3,
+"p": 0.998
+},
+{
+"w": "60",
+"s": 184.3,
+"e": 184.56,
+"p": 0.997
+},
+{
+"w": "lakh",
+"s": 184.56,
+"e": 184.84,
+"p": 0.997
+},
+{
+"w": "six",
+"s": 184.84,
+"e": 185.22,
+"p": 0.51
+},
+{
+"w": "years",
+"s": 185.22,
+"e": 185.52,
+"p": 0.999
+},
+{
+"w": "earlier.",
+"s": 185.52,
+"e": 186.0,
+"p": 0.997
+},
+{
+"w": "A",
+"s": 186.6,
+"e": 187.16,
+"p": 0.993
+},
+{
+"w": "small",
+"s": 187.16,
+"e": 187.48,
+"p": 0.999
+},
+{
+"w": "plot",
+"s": 187.48,
+"e": 187.82,
+"p": 0.992
+},
+{
+"w": "can",
+"s": 187.82,
+"e": 188.04,
+"p": 0.999
+},
+{
+"w": "still",
+"s": 188.04,
+"e": 188.3,
+"p": 0.998
+},
+{
+"w": "feed",
+"s": 188.3,
+"e": 188.64,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 188.64,
+"e": 188.78,
+"p": 0.998
+},
+{
+"w": "family.",
+"s": 188.78,
+"e": 189.16,
+"p": 0.999
+},
+{
+"w": "But",
+"s": 189.74,
+"e": 190.3,
+"p": 0.996
+},
+{
+"w": "on",
+"s": 190.3,
+"e": 190.48,
+"p": 0.991
+},
+{
+"w": "less",
+"s": 190.48,
+"e": 190.7,
+"p": 0.999
+},
+{
+"w": "than",
+"s": 190.7,
+"e": 190.9,
+"p": 0.998
+},
+{
+"w": "one",
+"s": 190.9,
+"e": 191.16,
+"p": 0.609
+},
+{
+"w": "hectare,",
+"s": 191.16,
+"e": 191.66,
+"p": 0.962
+},
+{
+"w": "it",
+"s": 191.8,
+"e": 191.98,
+"p": 0.998
+},
+{
+"w": "is",
+"s": 191.98,
+"e": 192.1,
+"p": 0.983
+},
+{
+"w": "hard",
+"s": 192.1,
+"e": 192.4,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 192.4,
+"e": 192.6,
+"p": 1.0
+},
+{
+"w": "pay",
+"s": 192.6,
+"e": 192.82,
+"p": 1.0
+},
+{
+"w": "for",
+"s": 192.82,
+"e": 193.06,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 193.06,
+"e": 193.22,
+"p": 0.997
+},
+{
+"w": "tractor,",
+"s": 193.22,
+"e": 193.64,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 193.94,
+"e": 194.06,
+"p": 0.991
+},
+{
+"w": "pump",
+"s": 194.06,
+"e": 194.42,
+"p": 0.998
+},
+{
+"w": "or",
+"s": 194.42,
+"e": 194.72,
+"p": 0.784
+},
+{
+"w": "a",
+"s": 194.72,
+"e": 194.88,
+"p": 0.998
+},
+{
+"w": "cold",
+"s": 194.88,
+"e": 195.16,
+"p": 0.983
+},
+{
+"w": "store.",
+"s": 195.16,
+"e": 195.5,
+"p": 0.981
+},
+{
+"w": "So",
+"s": 195.98,
+"e": 196.54,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 196.54,
+"e": 196.7,
+"p": 0.912
 },
 {
 "w": "work",
-"s": 196.38,
-"e": 196.72,
+"s": 196.7,
+"e": 197.04,
+"p": 0.999
+},
+{
+"w": "stays",
+"s": 197.04,
+"e": 197.38,
+"p": 0.999
+},
+{
+"w": "slow,",
+"s": 197.38,
+"e": 197.86,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 198.06,
+"e": 198.28,
+"p": 0.99
+},
+{
+"w": "the",
+"s": 198.28,
+"e": 198.4,
+"p": 0.989
+},
+{
+"w": "income",
+"s": 198.4,
+"e": 198.78,
+"p": 0.999
+},
+{
+"w": "per",
+"s": 198.78,
+"e": 199.02,
+"p": 0.994
+},
+{
+"w": "person",
+"s": 199.02,
+"e": 199.4,
 "p": 0.998
 },
 {
 "w": "stays",
-"s": 196.72,
-"e": 197.02,
+"s": 199.4,
+"e": 199.78,
 "p": 0.995
 },
 {
-"w": "slow",
-"s": 197.02,
-"e": 197.54,
-"p": 0.996
-},
-{
-"w": "and",
-"s": 197.54,
-"e": 197.94,
-"p": 0.877
-},
-{
-"w": "the",
-"s": 197.94,
-"e": 198.08,
-"p": 0.977
-},
-{
-"w": "income",
-"s": 198.08,
-"e": 198.44,
-"p": 0.997
-},
-{
-"w": "per",
-"s": 198.44,
-"e": 198.7,
-"p": 0.99
-},
-{
-"w": "person",
-"s": 198.7,
-"e": 199.1,
-"p": 0.997
-},
-{
-"w": "stays",
-"s": 199.1,
-"e": 199.46,
-"p": 0.992
-},
-{
 "w": "small.",
-"s": 199.46,
-"e": 199.9,
+"s": 199.78,
+"e": 200.22,
 "p": 0.999
 },
 {
 "w": "And",
-"s": 200.3,
-"e": 200.9,
-"p": 0.987
+"s": 200.66,
+"e": 201.22,
+"p": 0.995
 },
 {
 "w": "when",
-"s": 200.9,
-"e": 201.08,
-"p": 0.993
+"s": 201.22,
+"e": 201.4,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 201.08,
-"e": 201.2,
-"p": 0.982
-},
-{
-"w": "rain",
-"s": 201.2,
-"e": 201.44,
-"p": 0.996
-},
-{
-"w": "fails",
-"s": 201.44,
-"e": 201.9,
-"p": 0.91
-},
-{
-"w": "or",
-"s": 201.9,
-"e": 202.12,
-"p": 0.968
-},
-{
-"w": "prices",
-"s": 202.12,
-"e": 202.54,
-"p": 0.987
-},
-{
-"w": "fall,",
-"s": 202.54,
-"e": 203.0,
+"s": 201.4,
+"e": 201.52,
 "p": 0.994
 },
 {
+"w": "rain",
+"s": 201.52,
+"e": 201.78,
+"p": 0.997
+},
+{
+"w": "fails",
+"s": 201.78,
+"e": 202.24,
+"p": 0.997
+},
+{
+"w": "or",
+"s": 202.24,
+"e": 202.44,
+"p": 0.875
+},
+{
+"w": "prices",
+"s": 202.44,
+"e": 202.86,
+"p": 0.99
+},
+{
+"w": "fall,",
+"s": 202.86,
+"e": 203.3,
+"p": 0.998
+},
+{
 "w": "a",
-"s": 203.28,
-"e": 203.52,
-"p": 0.992
+"s": 203.3,
+"e": 203.82,
+"p": 0.645
 },
 {
 "w": "small",
-"s": 203.52,
-"e": 203.82,
+"s": 203.82,
+"e": 204.12,
 "p": 0.999
 },
 {
 "w": "farm",
-"s": 203.82,
-"e": 204.24,
-"p": 0.996
+"s": 204.12,
+"e": 204.56,
+"p": 0.999
 },
 {
 "w": "has",
-"s": 204.24,
-"e": 204.48,
-"p": 0.997
+"s": 204.56,
+"e": 204.8,
+"p": 0.999
 },
 {
 "w": "very",
-"s": 204.48,
-"e": 204.76,
-"p": 0.991
+"s": 204.8,
+"e": 205.1,
+"p": 0.998
 },
 {
 "w": "little",
-"s": 204.76,
-"e": 205.1,
-"p": 0.999
+"s": 205.1,
+"e": 205.42,
+"p": 1.0
 },
 {
 "w": "to",
-"s": 205.1,
-"e": 205.3,
-"p": 0.998
+"s": 205.42,
+"e": 205.62,
+"p": 1.0
 },
 {
 "w": "fall",
-"s": 205.3,
-"e": 205.56,
-"p": 0.998
+"s": 205.62,
+"e": 205.88,
+"p": 1.0
 },
 {
 "w": "back",
-"s": 205.56,
-"e": 205.76,
-"p": 0.992
+"s": 205.88,
+"e": 206.08,
+"p": 0.999
 },
 {
 "w": "on.",
-"s": 205.76,
-"e": 206.02,
-"p": 0.997
+"s": 206.08,
+"e": 206.36,
+"p": 1.0
 },
 {
 "w": "Third,",
-"s": 206.84,
-"e": 207.24,
-"p": 0.855
+"s": 207.18,
+"e": 207.6,
+"p": 0.964
 },
 {
 "w": "where",
-"s": 207.64,
-"e": 208.02,
-"p": 0.922
-},
-{
-"w": "can",
-"s": 208.02,
-"e": 208.22,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 208.22,
-"e": 208.38,
-"p": 0.985
-},
-{
-"w": "extra",
-"s": 208.38,
-"e": 208.72,
-"p": 0.989
-},
-{
-"w": "hands",
-"s": 208.72,
-"e": 209.06,
-"p": 0.994
-},
-{
-"w": "go?",
-"s": 209.06,
-"e": 209.38,
-"p": 0.998
-},
-{
-"w": "This",
-"s": 210.1,
-"e": 210.74,
-"p": 0.949
-},
-{
-"w": "is",
-"s": 210.74,
-"e": 210.88,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 210.88,
-"e": 211.0,
-"p": 0.998
-},
-{
-"w": "most",
-"s": 211.0,
-"e": 211.26,
-"p": 0.995
-},
-{
-"w": "important",
-"s": 211.26,
-"e": 211.78,
-"p": 0.998
-},
-{
-"w": "part.",
-"s": 211.78,
-"e": 212.18,
-"p": 0.997
-},
-{
-"w": "Farming",
-"s": 213.29,
-"e": 213.62,
-"p": 0.995
-},
-{
-"w": "in",
-"s": 213.62,
-"e": 213.8,
-"p": 0.998
-},
-{
-"w": "India",
-"s": 213.8,
-"e": 214.14,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 214.14,
-"e": 214.46,
-"p": 0.994
-},
-{
-"w": "not",
-"s": 214.46,
-"e": 214.66,
-"p": 0.998
-},
-{
-"w": "failing.",
-"s": 214.66,
-"e": 215.08,
-"p": 0.998
-},
-{
-"w": "Farm",
-"s": 215.66,
-"e": 216.22,
-"p": 0.996
-},
-{
-"w": "output",
-"s": 216.22,
-"e": 216.58,
-"p": 0.996
-},
-{
-"w": "keeps",
-"s": 216.58,
-"e": 216.92,
-"p": 0.995
-},
-{
-"w": "growing",
-"s": 216.92,
-"e": 217.34,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 217.34,
-"e": 217.82,
-"p": 0.606
-},
-{
-"w": "livestock",
-"s": 217.82,
-"e": 218.24,
-"p": 0.988
-},
-{
-"w": "and",
-"s": 218.24,
-"e": 218.52,
-"p": 0.992
-},
-{
-"w": "fishing",
-"s": 218.52,
-"e": 218.88,
-"p": 0.994
-},
-{
-"w": "have",
-"s": 218.88,
-"e": 219.2,
-"p": 0.988
-},
-{
-"w": "grown",
-"s": 219.2,
-"e": 219.5,
-"p": 0.997
-},
-{
-"w": "faster",
-"s": 219.5,
-"e": 219.92,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 219.92,
-"e": 220.14,
-"p": 0.996
-},
-{
-"w": "crops.",
-"s": 220.14,
-"e": 220.56,
-"p": 0.996
-},
-{
-"w": "The",
-"s": 221.22,
-"e": 221.66,
-"p": 0.996
-},
-{
-"w": "problem",
-"s": 221.66,
-"e": 221.98,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 221.98,
-"e": 222.26,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 222.26,
-"e": 222.46,
-"p": 0.992
-},
-{
-"w": "too",
-"s": 222.46,
-"e": 222.7,
-"p": 0.991
-},
-{
-"w": "many",
-"s": 222.7,
-"e": 222.94,
-"p": 0.999
-},
-{
-"w": "people",
-"s": 222.94,
-"e": 223.32,
-"p": 0.991
-},
-{
-"w": "depend",
-"s": 223.32,
-"e": 223.64,
-"p": 0.996
-},
-{
-"w": "on",
-"s": 223.64,
-"e": 223.9,
-"p": 0.994
-},
-{
-"w": "it.",
-"s": 223.9,
-"e": 224.1,
-"p": 0.996
-},
-{
-"w": "Every",
-"s": 224.62,
-"e": 225.28,
-"p": 0.997
-},
-{
-"w": "country",
-"s": 225.28,
-"e": 225.6,
-"p": 0.998
-},
-{
-"w": "that",
-"s": 225.6,
-"e": 225.8,
-"p": 0.825
-},
-{
-"w": "became",
-"s": 225.8,
-"e": 226.1,
-"p": 0.974
-},
-{
-"w": "richer",
-"s": 226.1,
-"e": 226.58,
-"p": 0.995
-},
-{
-"w": "moved",
-"s": 226.58,
-"e": 227.08,
-"p": 0.499
-},
-{
-"w": "people",
-"s": 227.08,
-"e": 227.44,
-"p": 0.991
-},
-{
-"w": "out",
-"s": 227.44,
-"e": 227.64,
-"p": 0.991
-},
-{
-"w": "of",
-"s": 227.64,
-"e": 227.8,
-"p": 0.996
-},
-{
-"w": "farms",
-"s": 227.8,
-"e": 228.22,
-"p": 0.979
-},
-{
-"w": "and",
-"s": 228.22,
-"e": 228.62,
-"p": 0.926
-},
-{
-"w": "into",
-"s": 228.62,
-"e": 228.88,
+"s": 207.98,
+"e": 208.34,
 "p": 0.99
 },
 {
+"w": "can",
+"s": 208.34,
+"e": 208.54,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 208.54,
+"e": 208.7,
+"p": 0.999
+},
+{
+"w": "extra",
+"s": 208.7,
+"e": 209.04,
+"p": 0.998
+},
+{
+"w": "hands",
+"s": 209.04,
+"e": 209.38,
+"p": 0.999
+},
+{
+"w": "go?",
+"s": 209.38,
+"e": 209.7,
+"p": 1.0
+},
+{
+"w": "This",
+"s": 210.38,
+"e": 211.06,
+"p": 0.994
+},
+{
+"w": "is",
+"s": 211.06,
+"e": 211.2,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 211.2,
+"e": 211.32,
+"p": 1.0
+},
+{
+"w": "most",
+"s": 211.32,
+"e": 211.58,
+"p": 0.999
+},
+{
+"w": "important",
+"s": 211.58,
+"e": 212.1,
+"p": 1.0
+},
+{
+"w": "part.",
+"s": 212.1,
+"e": 212.5,
+"p": 0.999
+},
+{
+"w": "Farming",
+"s": 213.26,
+"e": 213.94,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 213.94,
+"e": 214.12,
+"p": 1.0
+},
+{
+"w": "India",
+"s": 214.12,
+"e": 214.46,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 214.46,
+"e": 214.78,
+"p": 0.999
+},
+{
+"w": "not",
+"s": 214.78,
+"e": 214.98,
+"p": 1.0
+},
+{
+"w": "failing.",
+"s": 214.98,
+"e": 215.4,
+"p": 1.0
+},
+{
+"w": "Farm",
+"s": 215.84,
+"e": 216.52,
+"p": 0.998
+},
+{
+"w": "output",
+"s": 216.52,
+"e": 216.9,
+"p": 1.0
+},
+{
+"w": "keeps",
+"s": 216.9,
+"e": 217.24,
+"p": 0.999
+},
+{
+"w": "growing,",
+"s": 217.24,
+"e": 217.68,
+"p": 1.0
+},
+{
+"w": "and",
+"s": 218.1,
+"e": 218.16,
+"p": 0.999
+},
+{
+"w": "livestock",
+"s": 218.16,
+"e": 218.6,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 218.6,
+"e": 218.84,
+"p": 0.999
+},
+{
+"w": "fishing",
+"s": 218.84,
+"e": 219.2,
+"p": 0.999
+},
+{
+"w": "have",
+"s": 219.2,
+"e": 219.54,
+"p": 0.998
+},
+{
+"w": "grown",
+"s": 219.54,
+"e": 219.82,
+"p": 0.999
+},
+{
+"w": "faster",
+"s": 219.82,
+"e": 220.26,
+"p": 1.0
+},
+{
+"w": "than",
+"s": 220.26,
+"e": 220.46,
+"p": 1.0
+},
+{
+"w": "crops.",
+"s": 220.46,
+"e": 220.88,
+"p": 0.999
+},
+{
+"w": "The",
+"s": 221.36,
+"e": 221.98,
+"p": 1.0
+},
+{
+"w": "problem",
+"s": 221.98,
+"e": 222.3,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 222.3,
+"e": 222.58,
+"p": 1.0
+},
+{
+"w": "that",
+"s": 222.58,
+"e": 222.8,
+"p": 0.999
+},
+{
+"w": "too",
+"s": 222.8,
+"e": 223.04,
+"p": 0.999
+},
+{
+"w": "many",
+"s": 223.04,
+"e": 223.26,
+"p": 1.0
+},
+{
+"w": "people",
+"s": 223.26,
+"e": 223.64,
+"p": 0.995
+},
+{
+"w": "depend",
+"s": 223.64,
+"e": 223.96,
+"p": 0.999
+},
+{
+"w": "on",
+"s": 223.96,
+"e": 224.22,
+"p": 0.998
+},
+{
+"w": "it.",
+"s": 224.22,
+"e": 224.42,
+"p": 1.0
+},
+{
+"w": "Every",
+"s": 225.0,
+"e": 225.58,
+"p": 1.0
+},
+{
+"w": "country",
+"s": 225.58,
+"e": 225.92,
+"p": 1.0
+},
+{
+"w": "that",
+"s": 225.92,
+"e": 226.12,
+"p": 1.0
+},
+{
+"w": "became",
+"s": 226.12,
+"e": 226.44,
+"p": 0.993
+},
+{
+"w": "richer",
+"s": 226.44,
+"e": 226.9,
+"p": 1.0
+},
+{
+"w": "moved",
+"s": 226.9,
+"e": 227.4,
+"p": 0.677
+},
+{
+"w": "people",
+"s": 227.4,
+"e": 227.76,
+"p": 0.998
+},
+{
+"w": "out",
+"s": 227.76,
+"e": 227.96,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 227.96,
+"e": 228.12,
+"p": 1.0
+},
+{
+"w": "farms",
+"s": 228.12,
+"e": 228.58,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 228.58,
+"e": 228.96,
+"p": 0.945
+},
+{
+"w": "into",
+"s": 228.96,
+"e": 229.2,
+"p": 1.0
+},
+{
 "w": "factories,",
-"s": 228.88,
-"e": 229.44,
-"p": 0.996
+"s": 229.2,
+"e": 229.76,
+"p": 1.0
 },
 {
 "w": "building",
-"s": 229.78,
-"e": 230.2,
-"p": 0.988
+"s": 230.12,
+"e": 230.5,
+"p": 0.999
 },
 {
 "w": "sites,",
-"s": 230.2,
-"e": 230.62,
-"p": 0.987
+"s": 230.5,
+"e": 230.98,
+"p": 0.626
 },
 {
 "w": "shops",
-"s": 230.92,
-"e": 231.34,
+"s": 231.42,
+"e": 231.68,
 "p": 0.996
 },
 {
 "w": "and",
-"s": 231.34,
-"e": 231.68,
-"p": 0.887
+"s": 231.68,
+"e": 231.98,
+"p": 0.863
 },
 {
 "w": "offices.",
-"s": 231.68,
-"e": 232.14,
-"p": 0.997
+"s": 231.98,
+"e": 232.46,
+"p": 0.996
 },
 {
 "w": "In",
-"s": 232.76,
-"e": 233.4,
-"p": 0.977
+"s": 233.4,
+"e": 233.72,
+"p": 0.978
 },
 {
 "w": "South",
-"s": 233.4,
-"e": 233.62,
+"s": 233.72,
+"e": 233.94,
 "p": 0.986
 },
 {
 "w": "Korea",
-"s": 233.62,
-"e": 233.94,
+"s": 233.94,
+"e": 234.26,
 "p": 0.997
 },
 {
 "w": "and",
-"s": 233.94,
-"e": 234.16,
-"p": 0.975
+"s": 234.26,
+"e": 234.48,
+"p": 0.976
 },
 {
 "w": "China,",
-"s": 234.16,
-"e": 234.52,
-"p": 0.99
+"s": 234.48,
+"e": 234.86,
+"p": 0.994
 },
 {
 "w": "that",
-"s": 234.74,
-"e": 235.2,
-"p": 0.99
+"s": 235.08,
+"e": 235.54,
+"p": 0.992
 },
 {
 "w": "move",
-"s": 235.2,
-"e": 235.54,
-"p": 0.964
+"s": 235.54,
+"e": 235.84,
+"p": 0.991
 },
 {
 "w": "took",
-"s": 235.54,
-"e": 235.76,
-"p": 0.996
+"s": 235.84,
+"e": 236.08,
+"p": 0.995
 },
 {
 "w": "a",
-"s": 235.76,
-"e": 235.92,
-"p": 0.985
+"s": 236.08,
+"e": 236.24,
+"p": 0.991
 },
 {
 "w": "few",
-"s": 235.92,
-"e": 236.06,
+"s": 236.24,
+"e": 236.38,
 "p": 0.999
 },
 {
 "w": "decades.",
-"s": 236.06,
-"e": 236.64,
+"s": 236.38,
+"e": 236.92,
 "p": 0.999
 },
 {
 "w": "Now",
-"s": 237.28,
-"e": 237.92,
-"p": 0.945
+"s": 237.92,
+"e": 238.24,
+"p": 0.966
 },
 {
 "w": "go",
-"s": 237.92,
-"e": 238.12,
-"p": 0.87
+"s": 238.24,
+"e": 238.44,
+"p": 0.89
 },
 {
 "w": "back",
-"s": 238.12,
-"e": 238.36,
+"s": 238.44,
+"e": 238.68,
 "p": 0.995
 },
 {
 "w": "to",
-"s": 238.36,
-"e": 238.52,
+"s": 238.68,
+"e": 238.84,
 "p": 0.995
 },
 {
 "w": "the",
-"s": 238.52,
-"e": 238.64,
-"p": 0.986
+"s": 238.84,
+"e": 238.96,
+"p": 0.989
 },
 {
-"w": "cut.",
-"s": 238.64,
-"e": 238.92,
-"p": 0.599
+"w": "card.",
+"s": 238.96,
+"e": 239.24,
+"p": 0.434
 },
 {
 "w": "When",
-"s": 239.54,
-"e": 240.18,
-"p": 0.986
+"s": 240.18,
+"e": 240.5,
+"p": 0.989
 },
 {
 "w": "two",
-"s": 240.18,
-"e": 240.36,
-"p": 0.671
+"s": 240.5,
+"e": 240.68,
+"p": 0.707
 },
 {
 "w": "of",
-"s": 240.36,
-"e": 240.5,
+"s": 240.68,
+"e": 240.84,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 240.5,
-"e": 240.64,
-"p": 0.989
+"s": 240.84,
+"e": 240.96,
+"p": 0.988
 },
 {
 "w": "five",
-"s": 240.64,
-"e": 241.0,
-"p": 0.948
+"s": 240.96,
+"e": 241.3,
+"p": 0.955
 },
 {
 "w": "people",
-"s": 241.0,
-"e": 241.38,
-"p": 0.996
+"s": 241.3,
+"e": 241.7,
+"p": 0.997
 },
 {
 "w": "find",
-"s": 241.38,
-"e": 241.7,
-"p": 0.986
+"s": 241.7,
+"e": 242.04,
+"p": 0.995
 },
 {
 "w": "jobs",
-"s": 241.7,
-"e": 242.12,
+"s": 242.04,
+"e": 242.44,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 242.12,
-"e": 242.34,
+"s": 242.44,
+"e": 242.66,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 242.34,
-"e": 242.42,
-"p": 0.985
+"s": 242.66,
+"e": 242.74,
+"p": 0.99
 },
 {
 "w": "nearby",
-"s": 242.42,
-"e": 242.72,
-"p": 0.992
+"s": 242.74,
+"e": 243.06,
+"p": 0.99
 },
 {
 "w": "town,",
-"s": 242.72,
-"e": 243.22,
+"s": 243.06,
+"e": 243.54,
 "p": 0.999
 },
 {
 "w": "three",
-"s": 243.56,
-"e": 243.82,
-"p": 0.974
+"s": 243.88,
+"e": 244.14,
+"p": 0.981
 },
 {
 "w": "things",
-"s": 243.82,
-"e": 244.18,
-"p": 0.995
+"s": 244.14,
+"e": 244.52,
+"p": 0.996
 },
 {
 "w": "happen.",
-"s": 244.18,
-"e": 244.58,
-"p": 0.988
+"s": 244.52,
+"e": 244.92,
+"p": 0.994
 },
 {
 "w": "The",
-"s": 245.36,
-"e": 245.92,
-"p": 0.988
+"s": 245.7,
+"e": 246.24,
+"p": 0.993
 },
 {
 "w": "farm",
-"s": 245.92,
-"e": 246.24,
-"p": 0.989
-},
-{
-"w": "produces",
 "s": 246.24,
-"e": 246.74,
+"e": 246.56,
 "p": 0.991
 },
 {
+"w": "produces",
+"s": 246.56,
+"e": 247.06,
+"p": 0.992
+},
+{
 "w": "about",
-"s": 246.74,
-"e": 247.08,
+"s": 247.06,
+"e": 247.42,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 247.08,
-"e": 247.3,
-"p": 0.998
+"s": 247.42,
+"e": 247.64,
+"p": 0.999
 },
 {
 "w": "same.",
-"s": 247.3,
-"e": 247.58,
+"s": 247.64,
+"e": 247.9,
 "p": 1.0
 },
 {
 "w": "The",
-"s": 248.14,
-"e": 248.78,
-"p": 0.989
+"s": 248.62,
+"e": 249.1,
+"p": 0.991
 },
 {
 "w": "two",
-"s": 248.78,
-"e": 248.98,
-"p": 0.997
-},
-{
-"w": "now",
-"s": 248.98,
-"e": 249.28,
-"p": 0.996
-},
-{
-"w": "earn",
-"s": 249.28,
-"e": 249.58,
+"s": 249.1,
+"e": 249.3,
 "p": 0.998
 },
 {
-"w": "more",
-"s": 249.58,
+"w": "now",
+"s": 249.3,
+"e": 249.6,
+"p": 0.997
+},
+{
+"w": "earn",
+"s": 249.6,
 "e": 249.92,
 "p": 0.999
 },
 {
-"w": "in",
+"w": "more",
 "s": 249.92,
-"e": 250.12,
-"p": 0.995
+"e": 250.24,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 250.24,
+"e": 250.44,
+"p": 0.996
 },
 {
 "w": "the",
-"s": 250.12,
-"e": 250.24,
-"p": 0.988
+"s": 250.44,
+"e": 250.56,
+"p": 0.987
 },
 {
 "w": "town.",
-"s": 250.24,
-"e": 250.52,
-"p": 0.998
+"s": 250.56,
+"e": 250.84,
+"p": 0.999
 },
 {
 "w": "And",
-"s": 250.94,
-"e": 251.58,
-"p": 0.977
+"s": 251.6,
+"e": 251.92,
+"p": 0.982
 },
 {
 "w": "the",
-"s": 251.58,
-"e": 251.7,
+"s": 251.92,
+"e": 252.02,
 "p": 0.993
 },
 {
 "w": "family's",
-"s": 251.7,
-"e": 252.2,
-"p": 0.97
+"s": 252.02,
+"e": 252.52,
+"p": 0.979
 },
 {
 "w": "total",
-"s": 252.2,
-"e": 252.44,
+"s": 252.52,
+"e": 252.76,
 "p": 0.998
 },
 {
 "w": "income",
-"s": 252.44,
-"e": 252.86,
-"p": 0.48
+"s": 252.76,
+"e": 253.18,
+"p": 0.999
 },
 {
 "w": "goes",
-"s": 252.86,
-"e": 253.26,
-"p": 0.99
+"s": 253.18,
+"e": 253.58,
+"p": 0.998
 },
 {
 "w": "up.",
-"s": 253.26,
-"e": 253.56,
+"s": 253.58,
+"e": 253.86,
 "p": 0.999
 },
 {
 "w": "That",
-"s": 254.28,
-"e": 254.76,
-"p": 0.991
+"s": 254.74,
+"e": 255.06,
+"p": 0.757
 },
 {
 "w": "is",
-"s": 254.76,
-"e": 254.92,
-"p": 0.791
+"s": 255.06,
+"e": 255.24,
+"p": 0.784
 },
 {
 "w": "why",
-"s": 254.92,
-"e": 255.16,
+"s": 255.24,
+"e": 255.48,
 "p": 0.999
 },
 {
 "w": "jobs",
-"s": 255.16,
-"e": 255.62,
-"p": 0.993
+"s": 255.48,
+"e": 255.94,
+"p": 0.989
 },
 {
 "w": "outside",
-"s": 255.62,
-"e": 256.04,
-"p": 0.999
-},
-{
-"w": "farming,",
-"s": 256.04,
-"e": 256.66,
-"p": 0.992
-},
-{
-"w": "close",
-"s": 256.8,
-"e": 257.12,
+"s": 255.94,
+"e": 256.38,
 "p": 0.998
 },
 {
+"w": "farming,",
+"s": 256.38,
+"e": 256.98,
+"p": 0.982
+},
+{
+"w": "close",
+"s": 257.16,
+"e": 257.44,
+"p": 0.996
+},
+{
 "w": "to",
-"s": 257.12,
-"e": 257.28,
-"p": 1.0
+"s": 257.44,
+"e": 257.6,
+"p": 0.999
 },
 {
 "w": "villages,",
-"s": 257.28,
-"e": 257.68,
-"p": 0.991
+"s": 257.6,
+"e": 258.0,
+"p": 0.988
 },
 {
 "w": "matter",
-"s": 258.06,
-"e": 258.28,
-"p": 0.983
+"s": 258.38,
+"e": 258.6,
+"p": 0.974
 },
 {
 "w": "so",
-"s": 258.28,
-"e": 258.54,
+"s": 258.6,
+"e": 258.86,
+"p": 0.998
+},
+{
+"w": "much",
+"s": 258.86,
+"e": 259.24,
 "p": 0.999
 },
 {
-"w": "much.",
-"s": 258.54,
-"e": 258.92,
-"p": 0.999
+"w": "\u2013",
+"s": 259.24,
+"e": 259.46,
+"p": 0.181
 },
 {
-"w": "In",
-"s": 259.14,
-"e": 259.4,
-"p": 0.987
+"w": "in",
+"s": 259.46,
+"e": 259.72,
+"p": 0.992
 },
 {
 "w": "small",
-"s": 259.4,
-"e": 259.72,
-"p": 0.997
+"s": 259.72,
+"e": 260.04,
+"p": 0.998
 },
 {
 "w": "factories,",
-"s": 259.72,
-"e": 260.28,
+"s": 260.04,
+"e": 260.62,
 "p": 0.997
 },
 {
 "w": "food",
-"s": 260.58,
-"e": 260.8,
+"s": 260.9,
+"e": 261.12,
 "p": 0.998
 },
 {
 "w": "processing,",
-"s": 260.8,
-"e": 261.28,
-"p": 0.992
+"s": 261.12,
+"e": 261.6,
+"p": 0.986
 },
 {
 "w": "repairs,",
-"s": 261.52,
-"e": 262.0,
-"p": 0.998
+"s": 261.86,
+"e": 262.32,
+"p": 0.995
 },
 {
 "w": "transport",
-"s": 262.2,
-"e": 262.62,
-"p": 0.998
+"s": 262.54,
+"e": 262.94,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 262.62,
-"e": 262.84,
-"p": 0.866
+"s": 262.94,
+"e": 263.18,
+"p": 0.851
 },
 {
 "w": "services.",
-"s": 262.84,
-"e": 263.32,
+"s": 263.18,
+"e": 263.68,
 "p": 0.997
 },
 {
 "w": "Between",
-"s": 264.1,
-"e": 264.74,
-"p": 0.996
-},
-{
-"w": "2024",
-"s": 264.74,
-"e": 265.66,
+"s": 264.44,
+"e": 265.08,
 "p": 0.994
 },
 {
+"w": "2024",
+"s": 265.08,
+"e": 265.96,
+"p": 0.992
+},
+{
 "w": "and",
-"s": 265.66,
-"e": 266.14,
-"p": 0.971
+"s": 265.96,
+"e": 266.46,
+"p": 0.958
 },
 {
 "w": "2025,",
-"s": 266.14,
-"e": 266.98,
+"s": 266.46,
+"e": 267.3,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 267.42,
-"e": 267.78,
+"s": 267.76,
+"e": 268.1,
 "p": 0.999
 },
 {
 "w": "farm",
-"s": 267.78,
-"e": 268.08,
-"p": 0.929
+"s": 268.1,
+"e": 268.42,
+"p": 0.902
 },
 {
 "w": "share",
-"s": 268.08,
-"e": 268.3,
-"p": 0.926
+"s": 268.42,
+"e": 268.62,
+"p": 0.904
 },
 {
 "w": "of",
-"s": 268.3,
-"e": 268.48,
+"s": 268.62,
+"e": 268.8,
 "p": 0.999
 },
 {
 "w": "workers",
-"s": 268.48,
-"e": 268.88,
-"p": 0.998
+"s": 268.8,
+"e": 269.2,
+"p": 0.997
 },
 {
 "w": "fell",
-"s": 268.88,
-"e": 269.26,
+"s": 269.2,
+"e": 269.6,
 "p": 0.998
 },
 {
 "w": "by",
-"s": 269.26,
-"e": 269.44,
+"s": 269.6,
+"e": 269.76,
 "p": 0.998
 },
 {
 "w": "nearly",
-"s": 269.44,
-"e": 269.78,
-"p": 0.984
+"s": 269.76,
+"e": 270.1,
+"p": 0.983
 },
 {
-"w": "2",
-"s": 269.78,
-"e": 270.08,
-"p": 0.56
+"w": "two",
+"s": 270.1,
+"e": 270.4,
+"p": 0.537
 },
 {
 "w": "points,",
-"s": 270.08,
-"e": 270.56,
-"p": 0.991
-},
-{
-"w": "while",
-"s": 270.8,
-"e": 271.08,
-"p": 0.997
-},
-{
-"w": "other",
-"s": 271.08,
-"e": 271.38,
+"s": 270.4,
+"e": 270.88,
 "p": 0.998
 },
 {
-"w": "kinds",
-"s": 271.38,
-"e": 271.6,
-"p": 0.992
-},
-{
-"w": "of",
-"s": 271.6,
-"e": 271.8,
-"p": 1.0
-},
-{
-"w": "work",
-"s": 271.8,
-"e": 272.1,
-"p": 0.992
-},
-{
-"w": "took",
-"s": 272.1,
-"e": 272.32,
+"w": "while",
+"s": 271.06,
+"e": 271.4,
 "p": 0.996
 },
 {
+"w": "other",
+"s": 271.4,
+"e": 271.7,
+"p": 0.996
+},
+{
+"w": "kinds",
+"s": 271.7,
+"e": 271.92,
+"p": 0.99
+},
+{
+"w": "of",
+"s": 271.92,
+"e": 272.12,
+"p": 0.999
+},
+{
+"w": "work",
+"s": 272.12,
+"e": 272.44,
+"p": 0.987
+},
+{
+"w": "took",
+"s": 272.44,
+"e": 272.66,
+"p": 0.997
+},
+{
 "w": "a",
-"s": 272.32,
-"e": 272.48,
-"p": 0.995
+"s": 272.66,
+"e": 272.8,
+"p": 0.996
 },
 {
 "w": "larger",
-"s": 272.48,
-"e": 272.78,
+"s": 272.8,
+"e": 273.1,
 "p": 0.996
 },
 {
 "w": "share.",
-"s": 272.78,
-"e": 273.12,
+"s": 273.1,
+"e": 273.44,
 "p": 0.996
 },
 {
 "w": "That",
-"s": 273.7,
-"e": 274.34,
-"p": 0.993
+"s": 274.02,
+"e": 274.66,
+"p": 0.99
 },
 {
 "w": "is",
-"s": 274.34,
-"e": 274.52,
-"p": 0.946
+"s": 274.66,
+"e": 274.84,
+"p": 0.956
 },
 {
 "w": "exactly",
-"s": 274.52,
-"e": 275.0,
-"p": 0.985
+"s": 274.84,
+"e": 275.34,
+"p": 0.988
 },
 {
 "w": "the",
-"s": 275.0,
-"e": 275.28,
+"s": 275.34,
+"e": 275.6,
 "p": 0.998
 },
 {
 "w": "shift",
-"s": 275.28,
-"e": 275.62,
-"p": 0.996
+"s": 275.6,
+"e": 275.94,
+"p": 0.995
 },
 {
 "w": "that",
-"s": 275.62,
-"e": 275.88,
-"p": 0.965
+"s": 275.94,
+"e": 276.22,
+"p": 0.958
 },
 {
 "w": "economists",
-"s": 275.88,
-"e": 276.42,
-"p": 0.988
+"s": 276.22,
+"e": 276.76,
+"p": 0.991
 },
 {
 "w": "look",
-"s": 276.42,
-"e": 276.76,
+"s": 276.76,
+"e": 277.08,
 "p": 0.995
 },
 {
 "w": "for.",
-"s": 276.76,
-"e": 277.08,
-"p": 0.998
+"s": 277.08,
+"e": 277.4,
+"p": 0.997
 },
 {
 "w": "Let",
-"s": 277.56,
-"e": 278.2,
-"p": 0.995
+"s": 277.86,
+"e": 278.5,
+"p": 0.992
 },
 {
 "w": "us",
-"s": 278.2,
-"e": 278.34,
-"p": 0.937
+"s": 278.5,
+"e": 278.66,
+"p": 0.924
 },
 {
 "w": "put",
-"s": 278.34,
-"e": 278.5,
+"s": 278.66,
+"e": 278.84,
 "p": 0.998
 },
 {
 "w": "it",
-"s": 278.5,
-"e": 278.64,
-"p": 0.995
+"s": 278.84,
+"e": 278.98,
+"p": 0.991
 },
 {
 "w": "together.",
-"s": 278.64,
-"e": 278.98,
+"s": 278.98,
+"e": 279.34,
 "p": 0.999
 },
 {
 "w": "43",
-"s": 280.18,
-"e": 280.82,
-"p": 0.966
+"s": 280.52,
+"e": 281.16,
+"p": 0.94
 },
 {
 "w": "out",
-"s": 280.82,
-"e": 281.16,
-"p": 0.977
+"s": 281.16,
+"e": 281.5,
+"p": 0.943
 },
 {
 "w": "of",
-"s": 281.16,
-"e": 281.3,
-"p": 0.999
+"s": 281.5,
+"e": 281.62,
+"p": 0.998
 },
 {
 "w": "100",
-"s": 281.3,
-"e": 281.7,
-"p": 0.917
+"s": 281.62,
+"e": 282.02,
+"p": 0.894
 },
 {
 "w": "workers",
-"s": 281.7,
-"e": 282.16,
-"p": 0.929
-},
-{
-"w": "farm,",
-"s": 282.16,
-"e": 282.58,
-"p": 0.765
-},
-{
-"w": "but",
-"s": 282.84,
-"e": 283.14,
-"p": 0.997
-},
-{
-"w": "farming",
-"s": 283.14,
-"e": 283.52,
-"p": 0.995
-},
-{
-"w": "produces",
-"s": 283.52,
-"e": 284.04,
-"p": 0.991
-},
-{
-"w": "about",
-"s": 284.04,
-"e": 284.44,
-"p": 0.98
-},
-{
-"w": "18",
-"s": 284.44,
-"e": 284.94,
-"p": 0.964
-},
-{
-"w": "out",
-"s": 284.94,
-"e": 285.28,
-"p": 0.885
-},
-{
-"w": "of",
-"s": 285.28,
-"e": 285.44,
-"p": 0.996
-},
-{
-"w": "100",
-"s": 285.44,
-"e": 285.78,
-"p": 0.775
-},
-{
-"w": "rupees.",
-"s": 285.78,
-"e": 286.12,
-"p": 0.825
-},
-{
-"w": "The",
-"s": 286.72,
-"e": 287.4,
-"p": 0.996
-},
-{
-"w": "average",
-"s": 287.4,
-"e": 287.78,
-"p": 0.999
-},
-{
-"w": "farm",
-"s": 287.78,
-"e": 288.2,
-"p": 0.997
-},
-{
-"w": "is",
-"s": 288.2,
-"e": 288.38,
-"p": 0.995
-},
-{
-"w": "now",
-"s": 288.38,
-"e": 288.62,
-"p": 0.989
-},
-{
-"w": "under",
-"s": 288.62,
-"e": 288.94,
-"p": 0.999
-},
-{
-"w": "one",
-"s": 288.94,
-"e": 289.2,
-"p": 0.531
-},
-{
-"w": "hectare",
-"s": 289.2,
-"e": 289.72,
-"p": 0.981
-},
-{
-"w": "and",
-"s": 289.72,
-"e": 290.06,
-"p": 0.611
-},
-{
-"w": "it",
-"s": 290.06,
-"e": 290.2,
-"p": 0.981
-},
-{
-"w": "gets",
-"s": 290.2,
-"e": 290.44,
-"p": 0.994
-},
-{
-"w": "smaller",
-"s": 290.44,
-"e": 290.88,
-"p": 0.998
-},
-{
-"w": "as",
-"s": 290.88,
-"e": 291.18,
-"p": 0.999
-},
-{
-"w": "families",
-"s": 291.18,
-"e": 291.64,
-"p": 0.991
-},
-{
-"w": "grow.",
-"s": 291.64,
-"e": 291.98,
-"p": 0.999
-},
-{
-"w": "Like",
-"s": 292.52,
-"e": 293.2,
-"p": 0.986
-},
-{
-"w": "five",
-"s": 293.2,
-"e": 293.5,
-"p": 0.62
-},
-{
-"w": "people",
-"s": 293.5,
-"e": 293.92,
-"p": 0.997
-},
-{
-"w": "pushing",
-"s": 293.92,
-"e": 294.28,
-"p": 0.996
-},
-{
-"w": "a",
-"s": 294.28,
-"e": 294.46,
-"p": 0.995
-},
-{
-"w": "cart",
-"s": 294.46,
-"e": 294.74,
-"p": 0.998
-},
-{
-"w": "that",
-"s": 294.74,
-"e": 294.96,
-"p": 0.996
-},
-{
-"w": "needs",
-"s": 294.96,
-"e": 295.28,
-"p": 0.994
-},
-{
-"w": "three,",
-"s": 295.28,
-"e": 295.6,
-"p": 0.956
-},
-{
-"w": "many",
-"s": 295.92,
-"e": 296.42,
-"p": 0.995
-},
-{
-"w": "farm",
-"s": 296.42,
-"e": 296.72,
+"s": 282.02,
+"e": 282.5,
 "p": 0.976
 },
 {
-"w": "workers",
-"s": 296.72,
-"e": 297.12,
-"p": 0.866
+"w": "farm,",
+"s": 282.5,
+"e": 282.9,
+"p": 0.882
 },
 {
-"w": "add",
-"s": 297.12,
-"e": 297.52,
-"p": 0.991
-},
-{
-"w": "little",
-"s": 297.52,
-"e": 297.86,
-"p": 0.996
-},
-{
-"w": "extra",
-"s": 297.86,
-"e": 298.3,
-"p": 0.991
-},
-{
-"w": "output.",
-"s": 298.3,
-"e": 298.76,
-"p": 0.997
-},
-{
-"w": "Incomes",
-"s": 299.44,
-"e": 300.12,
-"p": 0.985
-},
-{
-"w": "rise",
-"s": 300.12,
-"e": 300.44,
-"p": 0.996
-},
-{
-"w": "when",
-"s": 300.44,
-"e": 300.74,
-"p": 0.992
-},
-{
-"w": "some",
-"s": 300.74,
-"e": 300.96,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 300.96,
-"e": 301.14,
-"p": 0.998
-},
-{
-"w": "those",
-"s": 301.14,
-"e": 301.38,
-"p": 0.991
-},
-{
-"w": "hands",
-"s": 301.38,
-"e": 301.72,
-"p": 0.996
-},
-{
-"w": "find",
-"s": 301.72,
-"e": 302.06,
-"p": 0.991
-},
-{
-"w": "work",
-"s": 302.06,
-"e": 302.44,
-"p": 0.996
-},
-{
-"w": "that",
-"s": 302.44,
-"e": 302.68,
-"p": 0.998
-},
-{
-"w": "produces",
-"s": 302.68,
-"e": 303.12,
-"p": 0.995
-},
-{
-"w": "more",
-"s": 303.12,
-"e": 303.6,
-"p": 0.999
-},
-{
-"w": "while",
-"s": 303.6,
-"e": 304.04,
-"p": 0.639
-},
-{
-"w": "the",
-"s": 304.04,
-"e": 304.18,
-"p": 0.997
-},
-{
-"w": "farm",
-"s": 304.18,
-"e": 304.46,
-"p": 0.992
-},
-{
-"w": "keeps",
-"s": 304.46,
-"e": 304.8,
-"p": 0.993
-},
-{
-"w": "producing.",
-"s": 304.8,
-"e": 305.32,
-"p": 0.999
-},
-{
-"w": "So",
-"s": 305.9,
-"e": 306.38,
-"p": 0.979
-},
-{
-"w": "here",
-"s": 306.38,
-"e": 306.72,
-"p": 0.89
-},
-{
-"w": "is",
-"s": 306.72,
-"e": 306.9,
-"p": 0.88
-},
-{
-"w": "one",
-"s": 306.9,
-"e": 307.18,
-"p": 0.996
-},
-{
-"w": "thing",
-"s": 307.18,
-"e": 307.42,
-"p": 0.998
-},
-{
-"w": "to",
-"s": 307.42,
-"e": 307.6,
-"p": 0.929
-},
-{
-"w": "take",
-"s": 307.6,
-"e": 307.84,
-"p": 0.995
-},
-{
-"w": "with",
-"s": 307.84,
-"e": 308.02,
-"p": 0.995
-},
-{
-"w": "you.",
-"s": 308.02,
-"e": 308.26,
-"p": 0.998
-},
-{
-"w": "When",
-"s": 308.76,
-"e": 309.36,
-"p": 0.982
-},
-{
-"w": "you",
-"s": 309.36,
-"e": 309.48,
-"p": 0.997
-},
-{
-"w": "read",
-"s": 309.48,
-"e": 309.72,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 309.72,
-"e": 309.96,
-"p": 0.996
-},
-{
-"w": "farm",
-"s": 309.96,
-"e": 310.32,
-"p": 0.9
-},
-{
-"w": "incomes,",
-"s": 310.32,
-"e": 310.8,
-"p": 0.992
-},
-{
-"w": "look",
-"s": 311.12,
-"e": 311.4,
-"p": 0.996
-},
-{
-"w": "at",
-"s": 311.4,
-"e": 311.52,
-"p": 0.998
-},
-{
-"w": "two",
-"s": 311.52,
-"e": 311.72,
-"p": 0.914
-},
-{
-"w": "numbers",
-"s": 311.72,
-"e": 312.12,
-"p": 0.996
-},
-{
-"w": "together,",
-"s": 312.12,
-"e": 312.48,
-"p": 0.992
-},
-{
-"w": "the",
-"s": 312.8,
-"e": 313.14,
-"p": 0.989
-},
-{
-"w": "share",
-"s": 313.14,
-"e": 313.42,
-"p": 0.985
-},
-{
-"w": "of",
-"s": 313.42,
-"e": 313.62,
-"p": 0.999
-},
-{
-"w": "workers",
-"s": 313.62,
-"e": 314.04,
-"p": 0.993
-},
-{
-"w": "in",
-"s": 314.04,
-"e": 314.26,
-"p": 0.993
+"w": "but",
+"s": 282.9,
+"e": 283.44,
+"p": 0.936
 },
 {
 "w": "farming",
-"s": 314.26,
-"e": 314.66,
+"s": 283.44,
+"e": 283.84,
+"p": 1.0
+},
+{
+"w": "produces",
+"s": 283.84,
+"e": 284.36,
+"p": 0.999
+},
+{
+"w": "about",
+"s": 284.36,
+"e": 284.78,
+"p": 0.999
+},
+{
+"w": "18",
+"s": 284.78,
+"e": 285.28,
+"p": 0.996
+},
+{
+"w": "out",
+"s": 285.28,
+"e": 285.6,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 285.6,
+"e": 285.74,
+"p": 1.0
+},
+{
+"w": "100",
+"s": 285.74,
+"e": 286.12,
+"p": 0.977
+},
+{
+"w": "rupees.",
+"s": 286.12,
+"e": 286.48,
+"p": 0.989
+},
+{
+"w": "The",
+"s": 287.04,
+"e": 287.72,
+"p": 1.0
+},
+{
+"w": "average",
+"s": 287.72,
+"e": 288.12,
+"p": 1.0
+},
+{
+"w": "farm",
+"s": 288.12,
+"e": 288.52,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 288.52,
+"e": 288.7,
+"p": 1.0
+},
+{
+"w": "now",
+"s": 288.7,
+"e": 288.96,
+"p": 1.0
+},
+{
+"w": "under",
+"s": 288.96,
+"e": 289.26,
+"p": 1.0
+},
+{
+"w": "one",
+"s": 289.26,
+"e": 289.52,
+"p": 0.742
+},
+{
+"w": "hectare",
+"s": 289.52,
+"e": 290.04,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 290.04,
+"e": 290.38,
+"p": 0.602
+},
+{
+"w": "it",
+"s": 290.38,
+"e": 290.52,
+"p": 1.0
+},
+{
+"w": "gets",
+"s": 290.52,
+"e": 290.78,
+"p": 1.0
+},
+{
+"w": "smaller",
+"s": 290.78,
+"e": 291.2,
+"p": 1.0
+},
+{
+"w": "as",
+"s": 291.2,
+"e": 291.52,
+"p": 1.0
+},
+{
+"w": "families",
+"s": 291.52,
+"e": 291.96,
+"p": 1.0
+},
+{
+"w": "grow.",
+"s": 291.96,
+"e": 292.32,
+"p": 1.0
+},
+{
+"w": "Like",
+"s": 292.84,
+"e": 293.52,
+"p": 0.998
+},
+{
+"w": "five",
+"s": 293.52,
+"e": 293.84,
+"p": 0.929
+},
+{
+"w": "people",
+"s": 293.84,
+"e": 294.24,
+"p": 1.0
+},
+{
+"w": "pushing",
+"s": 294.24,
+"e": 294.6,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 294.6,
+"e": 294.78,
+"p": 1.0
+},
+{
+"w": "cart",
+"s": 294.78,
+"e": 295.08,
+"p": 1.0
+},
+{
+"w": "that",
+"s": 295.08,
+"e": 295.28,
+"p": 1.0
+},
+{
+"w": "needs",
+"s": 295.28,
+"e": 295.62,
+"p": 1.0
+},
+{
+"w": "three,",
+"s": 295.62,
+"e": 295.94,
+"p": 0.999
+},
+{
+"w": "many",
+"s": 296.44,
+"e": 296.74,
+"p": 1.0
+},
+{
+"w": "farm",
+"s": 296.74,
+"e": 297.06,
+"p": 0.998
+},
+{
+"w": "workers",
+"s": 297.06,
+"e": 297.42,
+"p": 0.965
+},
+{
+"w": "add",
+"s": 297.42,
+"e": 297.86,
+"p": 1.0
+},
+{
+"w": "little",
+"s": 297.86,
+"e": 298.2,
+"p": 1.0
+},
+{
+"w": "extra",
+"s": 298.2,
+"e": 298.62,
+"p": 0.999
+},
+{
+"w": "output.",
+"s": 298.62,
+"e": 299.08,
+"p": 0.999
+},
+{
+"w": "Incomes",
+"s": 299.74,
+"e": 300.42,
+"p": 0.988
+},
+{
+"w": "rise",
+"s": 300.42,
+"e": 300.76,
+"p": 0.999
+},
+{
+"w": "when",
+"s": 300.76,
+"e": 301.06,
+"p": 1.0
+},
+{
+"w": "some",
+"s": 301.06,
+"e": 301.28,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 301.28,
+"e": 301.46,
+"p": 1.0
+},
+{
+"w": "those",
+"s": 301.46,
+"e": 301.7,
+"p": 0.999
+},
+{
+"w": "hands",
+"s": 301.7,
+"e": 302.04,
+"p": 1.0
+},
+{
+"w": "find",
+"s": 302.04,
+"e": 302.4,
+"p": 1.0
+},
+{
+"w": "work",
+"s": 302.4,
+"e": 302.78,
+"p": 1.0
+},
+{
+"w": "that",
+"s": 302.78,
+"e": 303.0,
+"p": 1.0
+},
+{
+"w": "produces",
+"s": 303.0,
+"e": 303.46,
+"p": 1.0
+},
+{
+"w": "more",
+"s": 303.46,
+"e": 303.92,
+"p": 1.0
+},
+{
+"w": "while",
+"s": 303.92,
+"e": 304.36,
+"p": 0.89
+},
+{
+"w": "the",
+"s": 304.36,
+"e": 304.5,
+"p": 1.0
+},
+{
+"w": "farm",
+"s": 304.5,
+"e": 304.78,
+"p": 0.997
+},
+{
+"w": "keeps",
+"s": 304.78,
+"e": 305.14,
+"p": 1.0
+},
+{
+"w": "producing.",
+"s": 305.14,
+"e": 305.62,
+"p": 1.0
+},
+{
+"w": "So",
+"s": 306.02,
+"e": 306.7,
+"p": 0.999
+},
+{
+"w": "here",
+"s": 306.7,
+"e": 307.02,
+"p": 0.918
+},
+{
+"w": "is",
+"s": 307.02,
+"e": 307.24,
+"p": 0.997
+},
+{
+"w": "one",
+"s": 307.24,
+"e": 307.5,
+"p": 1.0
+},
+{
+"w": "thing",
+"s": 307.5,
+"e": 307.72,
+"p": 1.0
+},
+{
+"w": "to",
+"s": 307.72,
+"e": 307.92,
+"p": 1.0
+},
+{
+"w": "take",
+"s": 307.92,
+"e": 308.16,
+"p": 1.0
+},
+{
+"w": "with",
+"s": 308.16,
+"e": 308.34,
+"p": 1.0
+},
+{
+"w": "you.",
+"s": 308.34,
+"e": 308.58,
+"p": 1.0
+},
+{
+"w": "When",
+"s": 309.0,
+"e": 309.68,
+"p": 0.999
+},
+{
+"w": "you",
+"s": 309.68,
+"e": 309.8,
+"p": 1.0
+},
+{
+"w": "read",
+"s": 309.8,
+"e": 310.04,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 310.04,
+"e": 310.3,
+"p": 1.0
+},
+{
+"w": "farm",
+"s": 310.3,
+"e": 310.64,
+"p": 0.997
+},
+{
+"w": "incomes,",
+"s": 310.64,
+"e": 311.04,
+"p": 0.503
+},
+{
+"w": "look",
+"s": 311.6,
+"e": 311.72,
+"p": 0.995
+},
+{
+"w": "at",
+"s": 311.72,
+"e": 311.86,
+"p": 0.999
+},
+{
+"w": "two",
+"s": 311.86,
+"e": 312.06,
+"p": 0.968
+},
+{
+"w": "numbers",
+"s": 312.06,
+"e": 312.44,
+"p": 0.997
+},
+{
+"w": "together,",
+"s": 312.44,
+"e": 312.82,
+"p": 0.993
+},
+{
+"w": "the",
+"s": 313.12,
+"e": 313.46,
+"p": 0.994
+},
+{
+"w": "share",
+"s": 313.46,
+"e": 313.74,
+"p": 0.991
+},
+{
+"w": "of",
+"s": 313.74,
+"e": 313.94,
+"p": 0.999
+},
+{
+"w": "workers",
+"s": 313.94,
+"e": 314.34,
+"p": 0.997
+},
+{
+"w": "in",
+"s": 314.34,
+"e": 314.58,
+"p": 0.994
+},
+{
+"w": "farming",
+"s": 314.58,
+"e": 314.98,
 "p": 0.997
 },
 {
 "w": "and",
-"s": 314.66,
-"e": 315.22,
-"p": 0.783
+"s": 314.98,
+"e": 315.54,
+"p": 0.853
 },
 {
 "w": "the",
-"s": 315.22,
-"e": 315.38,
-"p": 0.99
+"s": 315.54,
+"e": 315.7,
+"p": 0.996
 },
 {
 "w": "share",
-"s": 315.38,
-"e": 315.7,
-"p": 0.989
+"s": 315.7,
+"e": 316.02,
+"p": 0.992
 },
 {
 "w": "of",
-"s": 315.7,
-"e": 315.92,
-"p": 0.997
+"s": 316.02,
+"e": 316.26,
+"p": 0.998
 },
 {
 "w": "output",
-"s": 315.92,
-"e": 316.48,
-"p": 0.982
+"s": 316.26,
+"e": 316.8,
+"p": 0.993
 },
 {
 "w": "from",
-"s": 316.48,
-"e": 316.72,
+"s": 316.8,
+"e": 317.04,
 "p": 0.997
 },
 {
 "w": "farming.",
-"s": 316.72,
-"e": 317.12,
+"s": 317.04,
+"e": 317.44,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 317.62,
-"e": 318.22,
-"p": 0.995
+"s": 317.98,
+"e": 318.54,
+"p": 0.988
 },
 {
 "w": "gap",
-"s": 318.22,
-"e": 318.48,
+"s": 318.54,
+"e": 318.82,
 "p": 0.998
 },
 {
 "w": "between",
-"s": 318.48,
-"e": 318.84,
-"p": 0.998
+"s": 318.82,
+"e": 319.18,
+"p": 0.999
 },
 {
 "w": "them",
-"s": 318.84,
-"e": 319.18,
-"p": 0.997
+"s": 319.18,
+"e": 319.5,
+"p": 0.998
 },
 {
 "w": "tells",
-"s": 319.18,
-"e": 319.6,
-"p": 0.852
+"s": 319.5,
+"e": 319.9,
+"p": 0.975
 },
 {
 "w": "you",
-"s": 319.6,
-"e": 319.76,
-"p": 0.996
+"s": 319.9,
+"e": 320.08,
+"p": 0.997
 },
 {
 "w": "how",
-"s": 319.76,
-"e": 319.96,
+"s": 320.08,
+"e": 320.28,
 "p": 0.993
 },
 {
 "w": "much",
-"s": 319.96,
-"e": 320.2,
-"p": 0.998
+"s": 320.28,
+"e": 320.5,
+"p": 0.999
 },
 {
 "w": "room",
-"s": 320.2,
-"e": 320.42,
-"p": 0.995
+"s": 320.5,
+"e": 320.76,
+"p": 0.997
 },
 {
 "w": "there",
-"s": 320.42,
-"e": 320.68,
-"p": 0.989
+"s": 320.76,
+"e": 320.98,
+"p": 0.997
 },
 {
 "w": "is",
-"s": 320.68,
-"e": 320.86,
-"p": 0.993
+"s": 320.98,
+"e": 321.16,
+"p": 0.998
 },
 {
 "w": "for",
-"s": 320.86,
-"e": 321.04,
-"p": 0.997
+"s": 321.16,
+"e": 321.38,
+"p": 0.998
 },
 {
 "w": "incomes",
-"s": 321.04,
-"e": 321.48,
-"p": 0.959
+"s": 321.38,
+"e": 321.82,
+"p": 0.978
 },
 {
 "w": "to",
-"s": 321.48,
-"e": 321.72,
-"p": 0.997
+"s": 321.82,
+"e": 322.04,
+"p": 0.998
 },
 {
 "w": "grow.",
-"s": 321.72,
-"e": 321.96,
-"p": 0.998
+"s": 322.04,
+"e": 322.28,
+"p": 0.999
 }
 ]
 }

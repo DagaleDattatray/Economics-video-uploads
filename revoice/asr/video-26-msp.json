@@ -1,430 +1,398 @@
 {
 "model": "large-v3-turbo",
-"duration": 315.186625,
+"duration": 314.336625,
 "segments": [
 {
 "s": 0.0,
-"e": 7.74,
+"e": 7.56,
 "text": " For the 2027-28 season, the government has set a minimum price for wheat of 2610 rupees",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 7.74,
-"e": 9.54,
-"text": " for every quintessence.",
+"s": 7.56,
+"e": 8.94,
+"text": " for every quintal.",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 9.98,
-"e": 14.38,
+"s": 9.44,
+"e": 14.04,
 "text": " A quintal is 100 kilograms, about two big sacks of grain.",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 15.52,
-"e": 17.98,
+"s": 15.16,
+"e": 17.56,
 "text": " That number is called the minimum support price.",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 18.9,
-"e": 21.3,
+"s": 18.52,
+"e": 20.94,
 "text": " But who actually gets it and who pays for it?",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 22.48,
-"e": 24.82,
+"s": 22.12,
+"e": 24.44,
 "text": " Picture an auction, like a cricket player auction.",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 26.0,
-"e": 27.44,
+"s": 25.64,
+"e": 27.08,
 "text": " Every player has a base price.",
 "lp": -0.213,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 27.44,
-"e": 33.84,
-"text": " Bidding cannot start below it. And in this auction, if no team bids, one buyer is",
-"lp": -0.127,
+"s": 27.52,
+"e": 29.32,
+"text": " Bidding cannot start below it.",
+"lp": -0.213,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.52
 },
 {
-"s": 33.84,
-"e": 39.0,
-"text": " always ready to pay the base price. For many crops, the minimum support price",
-"lp": -0.127,
+"s": 30.0,
+"e": 35.4,
+"text": " And in this auction, if no team bids, one buyer is always ready to pay the base price.",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.6
 },
 {
-"s": 39.0,
-"e": 43.4,
-"text": " works like that base price and the government is the buyer who raises its",
-"lp": -0.127,
+"s": 36.02,
+"e": 41.8,
+"text": " For many crops, the minimum support price works like that base price and the government is the",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.6
 },
 {
-"s": 43.4,
-"e": 50.82,
-"text": " paddle. So, three questions. How is the price set, who actually gets it and what",
-"lp": -0.127,
+"s": 41.8,
+"e": 50.18,
+"text": " buyer who raises its paddle. So, three questions. How is the price set, who actually gets it and",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.6
 },
 {
-"s": 50.82,
-"e": 57.0,
-"text": " does it cost the country? First, how the price is set. Every year before sowing,",
-"lp": -0.127,
+"s": 50.18,
+"e": 56.64,
+"text": " what does it cost the country? First, how the price is set. Every year before sowing,",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.6
 },
 {
-"s": 57.0,
-"e": 64.26,
+"s": 56.64,
+"e": 63.88,
 "text": " the government announces minimum support prices for 22 crops. They include paddy and wheat pulses",
-"lp": -0.094,
+"lp": -0.099,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 64.26,
-"e": 70.72,
+"s": 63.88,
+"e": 70.36,
 "text": " like tur and moong, oilseeds like mustard and groundnut and cotton. The numbers come from an",
-"lp": -0.094,
+"lp": -0.099,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 70.72,
-"e": 76.84,
+"s": 70.36,
+"e": 76.48,
 "text": " expert body, the Commission for Agricultural Costs and Prices, after it studies what farming costs.",
-"lp": -0.094,
+"lp": -0.099,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 77.78,
-"e": 83.4,
+"s": 77.42,
+"e": 83.02,
 "text": " The cost counts what the farmer pays out for seed, fertilizer, water and hired hands,",
-"lp": -0.094,
+"lp": -0.099,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 83.4,
-"e": 86.52,
+"s": 83.02,
+"e": 86.16,
 "text": " plus a value for the work of the farmer's own family.",
-"lp": -0.167,
+"lp": -0.165,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.44
 },
 {
-"s": 86.98,
-"e": 92.46,
+"s": 86.6,
+"e": 92.1,
 "text": " This matters because the price is tied to what farming actually costs, and not to a guess.",
-"lp": -0.167,
+"lp": -0.165,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.44
 },
 {
-"s": 93.06,
-"e": 99.52,
+"s": 92.74,
+"e": 99.14,
 "text": " Since 2018-19, the rule has been that the minimum price must be at least one and a half times this cost.",
-"lp": -0.167,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 100.1,
-"e": 107.44,
-"text": " For wheat in 2027-28, the cost is about Rs 1,264 a quintile.",
-"lp": -0.167,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 108.06,
-"e": 112.96,
-"text": " The minimum price of 2,610 is more than double that.",
-"lp": -0.167,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 112.96,
-"e": 117.88,
-"text": " a margin of about 106 rupees on every 100 rupees of cost.",
-"lp": -0.152,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 118.82,
-"e": 128.16,
-"text": " For common paddy in 2026-27, the minimum price is 2441 rupees, about one and a half times its cost.",
-"lp": -0.152,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 128.7,
-"e": 130.86,
-"text": " Second, who actually gets it?",
-"lp": -0.152,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 131.36,
-"e": 135.36,
-"text": " A price on paper only helps if someone buys at that price.",
-"lp": -0.152,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 136.2,
-"e": 142.64,
-"text": " Government agencies, led by the Food Corporation of India, buy wheat and paddy in large amounts.",
-"lp": -0.152,
-"nsp": 0.0,
-"cr": 1.5
-},
-{
-"s": 142.96,
-"e": 148.64,
-"text": " Pulses, oilseeds and cotton are bought by other agencies, usually when market prices",
-"lp": -0.128,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 148.64,
-"e": 149.86,
-"text": " fall below the minimum.",
-"lp": -0.128,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 151.12,
-"e": 157.96,
-"text": " In 2024-25, about 1 crore 84 lakh farmers sold grain to the government at these prices.",
-"lp": -0.128,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 159.0,
-"e": 166.06,
-"text": " In the 2024-25 wheat season alone, the Food Corporation of India bought about 266 lakh",
-"lp": -0.128,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 166.06,
-"e": 169.1,
-"text": " tonnes of wheat from more than 22 lakh farmers.",
-"lp": -0.128,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 169.98,
-"e": 176.98,
-"text": " But the paddle is not raised everywhere. Buying centres are many in some states and few are far",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 176.98,
-"e": 183.2,
-"text": " away in others. Where there is no centre nearby, many small farmers sell to private traders,",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 183.46,
-"e": 190.04,
-"text": " sometimes below the minimum price. So, the minimum price is a promise. How much it helps",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 190.04,
-"e": 196.32,
-"text": " depends on whether a buyer is close by on the day the farmer sells. Third, what it costs the",
-"lp": -0.11,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 196.32,
-"e": 202.24,
-"text": " country. The grain the government buys feeds the public distribution system, the",
-"lp": -0.154,
-"nsp": 0.0,
-"cr": 1.59
-},
-{
-"s": 202.24,
-"e": 208.52,
-"text": " ration shops that sell cheap grain to millions of families. Between 2014-15 and",
-"lp": -0.154,
-"nsp": 0.0,
-"cr": 1.59
-},
-{
-"s": 208.52,
-"e": 214.6,
-"text": " 2025-26, the government paid paddy farmers about 16 lakh crore rupees at",
-"lp": -0.154,
-"nsp": 0.0,
-"cr": 1.59
-},
-{
-"s": 214.6,
-"e": 220.66,
-"text": " minimum prices. Over the same years, it paid wheat farmers about 7 lakh crore rupees.",
-"lp": -0.154,
-"nsp": 0.0,
-"cr": 1.59
-},
-{
-"s": 221.48,
-"e": 227.08,
-"text": " Buying, storing and moving all this grain costs money too and it is paid for through the food",
-"lp": -0.083,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 227.08,
-"e": 233.32,
-"text": " subsidy in the union budget. That money also buys something useful, a store of grain for",
-"lp": -0.083,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 233.32,
-"e": 240.72,
-"text": " the ration shops and for years when the harvest is poor. There is also a side effect. When wheat and",
-"lp": -0.083,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 240.72,
-"e": 246.76,
-"text": " rice have a sure buyer, farmers grow more of them because the risk is lower even in places that are",
-"lp": -0.083,
-"nsp": 0.0,
-"cr": 1.67
-},
-{
-"s": 246.76,
-"e": 254.74,
-"text": " short of water. Meanwhile, India still imports pulses and cooking oil. In recent years, minimum",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 254.74,
-"e": 260.78,
-"text": " prices for some pulses and oilseeds have risen faster, which can encourage farmers to grow more",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 260.78,
-"e": 272.16,
-"text": " of them. For mustard, the increase for 2027-28 is Rs 413 a quintile. For wheat, it is 25. Economists",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.42
-},
-{
-"s": 272.16,
-"e": 277.74,
-"text": " still debate the right balance between a sure income for farmers, the cost to the budget and",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 277.74,
-"e": 285.18,
-"text": " the crops the country needs most. Let us put it together. The minimum support price is like a base",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 285.18,
-"e": 291.98,
-"text": " price in an auction worked out from what farming costs. It is announced for 22 crops, but most of",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 291.98,
-"e": 298.34,
-"text": " the buying is of wheat and paddy. Where a buying centre is close, farmers have a floor under their",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 298.34,
-"e": 302.64,
-"text": " income. Where it is not, the price can stay a number on paper.",
-"lp": -0.19,
+"lp": -0.165,
 "nsp": 0.0,
 "cr": 1.44
 },
 {
-"s": 303.44,
-"e": 308.78,
-"text": " So here is one thing to take with you. The next time you read that a minimum price has",
-"lp": -0.19,
+"s": 99.76,
+"e": 107.02,
+"text": " For wheat in 2027-28, the cost is about Rs 1,264 a quintal.",
+"lp": -0.165,
 "nsp": 0.0,
 "cr": 1.44
 },
 {
-"s": 308.78,
-"e": 314.32,
-"text": " gone up, ask one more question. Is there a buyer near the farmer ready to pay it?",
-"lp": -0.19,
+"s": 107.02,
+"e": 116.34,
+"text": " The minimum price of 2610 is more than double that, a margin of about 106 rupees on every 100",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.48
+},
+{
+"s": 116.34,
+"e": 126.68,
+"text": " rupees of cost. For Common Paddy in 2026-27, the minimum price is 2441 rupees, about one and a half",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 126.68,
+"e": 134.44,
+"text": " times its cost. Second, who actually gets it? A price on paper only helps if someone buys at that",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 134.44,
+"e": 141.3,
+"text": " price. Government agencies, led by the Food Corporation of India, buy wheat and paddy in",
+"lp": -0.077,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 141.3,
+"e": 147.72,
+"text": " large amounts. Pulses, oilseeds and cotton are bought by other agencies, usually when market",
+"lp": -0.077,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 147.72,
+"e": 156.44,
+"text": " prices fall below the minimum. In 2024-25, about 1 crore 84 lakh farmers sold grain to the government",
+"lp": -0.077,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 156.44,
+"e": 163.78,
+"text": " at these prices. In the 2024-25 wheat season alone, the Food Corporation of India bought about",
+"lp": -0.077,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 164.66,
+"e": 171.76,
+"text": " 266 lakh tons of wheat from more than 22 lakh farmers. But the paddle is not raised everywhere.",
+"lp": -0.088,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 172.64,
+"e": 179.46,
+"text": " Buying centres are many in some states and few are far away in others. Where there is no centre",
+"lp": -0.088,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 179.46,
+"e": 184.7,
+"text": " nearby, many small farmers sell to private traders, sometimes below the minimum price.",
+"lp": -0.088,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 185.22,
+"e": 191.86,
+"text": " So the minimum price is a promise. How much it helps depends on whether a buyer is close by on",
+"lp": -0.088,
+"nsp": 0.0,
+"cr": 1.62
+},
+{
+"s": 191.86,
+"e": 199.44,
+"text": " the day, the farmer sells. Third, what it costs the country. The grain the government buys feeds",
+"lp": -0.104,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 199.44,
+"e": 205.06,
+"text": " the public distribution system, the ration shops that sell cheap grain to millions of families.",
+"lp": -0.104,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 205.72,
+"e": 213.68,
+"text": " Between 2014-15 and 2025-26, the government paid paddy farmers about 16 lakh crore rupees",
+"lp": -0.104,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 213.68,
+"e": 220.2,
+"text": " at minimum prices. Over the same years, it paid wheat farmers about 7 lakh crore rupees.",
+"lp": -0.104,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 220.96,
+"e": 226.56,
+"text": " Buying, storing and moving all this grain costs money too, and it is paid for through the food",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 226.56,
+"e": 232.94,
+"text": " subsidy in the union budget. That money also buys something useful, a store of grain for the",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 232.94,
+"e": 240.02,
+"text": " ration shops and for years when the harvest is poor. There is also a side effect. When wheat",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 240.02,
+"e": 245.82,
+"text": " and rice have a sure buyer, farmers grow more of them because the risk is lower even in places",
+"lp": -0.089,
+"nsp": 0.0,
+"cr": 1.66
+},
+{
+"s": 245.82,
+"e": 253.66,
+"text": " that are short of water. Meanwhile, India still imports pulses and cooking oil. In recent years,",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 253.96,
+"e": 259.98,
+"text": " minimum prices for some pulses and oilseeds have risen faster, which can encourage farmers to grow",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 259.98,
+"e": 269.44,
+"text": " more of them. For mustard, the increase for 2027-28 is 413 rupees a quintal. For wheat, it is 25.",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 270.64,
+"e": 274.78,
+"text": " Economists still debate the right balance between a sure income for farmers,",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 274.78,
+"e": 280.94,
+"text": " the cost to the budget, and the crops the country needs most. Let us put it together.",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 281.62,
+"e": 287.4,
+"text": " The minimum support price is like a base price in an auction worked out from what farming costs.",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 287.88,
+"e": 294.6,
+"text": " It is announced for 22 crops, but most of the buying is of wheat and paddy. Where a buying",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 294.6,
+"e": 300.64,
+"text": " center is closed, farmers have a floor under their income. Where it is not, the price can stay",
+"lp": -0.11,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 300.64,
+"e": 307.28,
+"text": " a number on paper. So here is one thing to take with you. The next time you read that a minimum",
+"lp": -0.087,
+"nsp": 0.0,
+"cr": 1.36
+},
+{
+"s": 307.28,
+"e": 313.46,
+"text": " price has gone up, ask one more question. Is there a buyer near the farmer ready to pay it?",
+"lp": -0.087,
+"nsp": 0.0,
+"cr": 1.36
 }
 ],
 "words": [
@@ -432,4609 +400,4603 @@
 "w": "For",
 "s": 0.0,
 "e": 0.16,
-"p": 0.956
+"p": 0.987
 },
 {
 "w": "the",
 "s": 0.16,
-"e": 0.26,
-"p": 0.995
+"e": 0.28,
+"p": 0.996
 },
 {
 "w": "2027",
-"s": 0.26,
-"e": 1.16,
-"p": 0.954
+"s": 0.28,
+"e": 1.22,
+"p": 0.97
 },
 {
 "w": "-28",
-"s": 1.16,
-"e": 1.78,
-"p": 0.773
+"s": 1.22,
+"e": 1.84,
+"p": 0.709
 },
 {
 "w": "season,",
-"s": 1.78,
-"e": 2.28,
-"p": 0.934
+"s": 1.84,
+"e": 2.34,
+"p": 0.919
 },
 {
 "w": "the",
-"s": 2.54,
-"e": 2.62,
-"p": 0.986
+"s": 2.6,
+"e": 2.8,
+"p": 0.991
 },
 {
 "w": "government",
-"s": 2.62,
-"e": 2.96,
-"p": 0.95
+"s": 2.8,
+"e": 3.1,
+"p": 0.939
 },
 {
 "w": "has",
-"s": 2.96,
-"e": 3.32,
-"p": 0.992
+"s": 3.1,
+"e": 3.38,
+"p": 0.989
 },
 {
 "w": "set",
-"s": 3.32,
-"e": 3.66,
+"s": 3.38,
+"e": 3.62,
 "p": 0.996
 },
 {
 "w": "a",
-"s": 3.66,
-"e": 3.88,
-"p": 0.993
+"s": 3.62,
+"e": 3.78,
+"p": 0.996
 },
 {
 "w": "minimum",
-"s": 3.88,
-"e": 4.26,
-"p": 0.992
+"s": 3.78,
+"e": 4.1,
+"p": 0.993
 },
 {
 "w": "price",
-"s": 4.26,
-"e": 4.66,
-"p": 0.995
+"s": 4.1,
+"e": 4.52,
+"p": 0.992
 },
 {
 "w": "for",
-"s": 4.66,
-"e": 5.02,
-"p": 0.99
+"s": 4.52,
+"e": 4.9,
+"p": 0.976
 },
 {
 "w": "wheat",
-"s": 5.02,
-"e": 5.36,
-"p": 0.929
+"s": 4.9,
+"e": 5.28,
+"p": 0.947
 },
 {
 "w": "of",
-"s": 5.36,
+"s": 5.28,
 "e": 5.62,
-"p": 0.992
+"p": 0.983
 },
 {
 "w": "2610",
 "s": 5.62,
-"e": 7.4,
-"p": 0.745
+"e": 7.24,
+"p": 0.567
 },
 {
 "w": "rupees",
-"s": 7.4,
-"e": 7.74,
-"p": 0.749
+"s": 7.24,
+"e": 7.56,
+"p": 0.528
 },
 {
 "w": "for",
-"s": 7.74,
-"e": 8.46,
-"p": 0.714
+"s": 7.56,
+"e": 8.04,
+"p": 0.931
 },
 {
 "w": "every",
-"s": 8.46,
-"e": 8.82,
-"p": 0.997
+"s": 8.04,
+"e": 8.42,
+"p": 0.998
 },
 {
-"w": "quintessence.",
-"s": 8.82,
-"e": 9.54,
-"p": 0.717
+"w": "quintal.",
+"s": 8.42,
+"e": 8.94,
+"p": 0.922
 },
 {
 "w": "A",
-"s": 9.98,
-"e": 10.4,
-"p": 0.973
+"s": 9.44,
+"e": 9.88,
+"p": 0.991
 },
 {
 "w": "quintal",
-"s": 10.4,
-"e": 10.86,
-"p": 0.827
+"s": 9.88,
+"e": 10.46,
+"p": 0.991
 },
 {
 "w": "is",
-"s": 10.86,
-"e": 11.06,
+"s": 10.46,
+"e": 10.66,
 "p": 0.996
 },
 {
 "w": "100",
-"s": 11.06,
-"e": 11.6,
-"p": 0.979
+"s": 10.66,
+"e": 11.2,
+"p": 0.982
 },
 {
 "w": "kilograms,",
-"s": 11.6,
-"e": 12.1,
-"p": 0.757
+"s": 11.2,
+"e": 11.72,
+"p": 0.678
 },
 {
 "w": "about",
-"s": 12.46,
-"e": 12.82,
+"s": 12.1,
+"e": 12.48,
 "p": 0.996
 },
 {
 "w": "two",
-"s": 12.82,
-"e": 13.1,
-"p": 0.812
+"s": 12.48,
+"e": 12.82,
+"p": 0.677
 },
 {
 "w": "big",
-"s": 13.1,
-"e": 13.4,
-"p": 0.997
-},
-{
-"w": "sacks",
-"s": 13.4,
-"e": 13.84,
-"p": 0.981
-},
-{
-"w": "of",
-"s": 13.84,
-"e": 14.04,
-"p": 0.998
-},
-{
-"w": "grain.",
-"s": 14.04,
-"e": 14.38,
+"s": 12.82,
+"e": 13.14,
 "p": 0.992
 },
 {
-"w": "That",
-"s": 15.22,
-"e": 15.56,
-"p": 0.996
+"w": "sacks",
+"s": 13.14,
+"e": 13.52,
+"p": 0.983
 },
 {
-"w": "number",
-"s": 15.56,
-"e": 15.86,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 15.86,
-"e": 16.1,
+"w": "of",
+"s": 13.52,
+"e": 13.7,
 "p": 0.999
 },
 {
+"w": "grain.",
+"s": 13.7,
+"e": 14.04,
+"p": 0.988
+},
+{
+"w": "That",
+"s": 14.88,
+"e": 15.2,
+"p": 0.995
+},
+{
+"w": "number",
+"s": 15.2,
+"e": 15.5,
+"p": 0.996
+},
+{
+"w": "is",
+"s": 15.5,
+"e": 15.74,
+"p": 0.998
+},
+{
 "w": "called",
-"s": 16.1,
-"e": 16.4,
+"s": 15.74,
+"e": 16.04,
 "p": 0.996
 },
 {
 "w": "the",
-"s": 16.4,
-"e": 16.6,
-"p": 0.987
+"s": 16.04,
+"e": 16.24,
+"p": 0.983
 },
 {
 "w": "minimum",
-"s": 16.6,
-"e": 16.94,
-"p": 0.916
+"s": 16.24,
+"e": 16.56,
+"p": 0.906
 },
 {
 "w": "support",
-"s": 16.94,
-"e": 17.46,
-"p": 0.994
+"s": 16.56,
+"e": 17.1,
+"p": 0.988
 },
 {
 "w": "price.",
-"s": 17.46,
-"e": 17.98,
+"s": 17.1,
+"e": 17.56,
 "p": 0.999
 },
 {
 "w": "But",
-"s": 18.58,
-"e": 18.92,
-"p": 0.996
+"s": 18.24,
+"e": 18.56,
+"p": 0.995
 },
 {
 "w": "who",
-"s": 18.92,
-"e": 19.1,
-"p": 0.987
+"s": 18.56,
+"e": 18.74,
+"p": 0.986
 },
 {
 "w": "actually",
-"s": 19.1,
-"e": 19.5,
-"p": 0.997
+"s": 18.74,
+"e": 19.14,
+"p": 0.996
 },
 {
 "w": "gets",
-"s": 19.5,
-"e": 19.84,
-"p": 0.996
+"s": 19.14,
+"e": 19.48,
+"p": 0.993
 },
 {
 "w": "it",
-"s": 19.84,
-"e": 20.1,
-"p": 0.997
+"s": 19.48,
+"e": 19.74,
+"p": 0.994
 },
 {
 "w": "and",
-"s": 20.1,
-"e": 20.4,
-"p": 0.623
+"s": 19.74,
+"e": 20.04,
+"p": 0.63
 },
 {
 "w": "who",
-"s": 20.4,
-"e": 20.58,
-"p": 0.999
+"s": 20.04,
+"e": 20.22,
+"p": 0.997
 },
 {
 "w": "pays",
-"s": 20.58,
-"e": 20.9,
-"p": 0.996
+"s": 20.22,
+"e": 20.52,
+"p": 0.994
 },
 {
 "w": "for",
-"s": 20.9,
-"e": 21.1,
-"p": 0.998
+"s": 20.52,
+"e": 20.74,
+"p": 0.997
 },
 {
 "w": "it?",
-"s": 21.1,
-"e": 21.3,
+"s": 20.74,
+"e": 20.94,
 "p": 0.999
 },
 {
 "w": "Picture",
-"s": 22.22,
-"e": 22.56,
-"p": 0.999
-},
-{
-"w": "an",
-"s": 22.56,
-"e": 22.8,
-"p": 0.997
-},
-{
-"w": "auction,",
-"s": 22.8,
-"e": 23.24,
+"s": 21.84,
+"e": 22.16,
 "p": 0.998
 },
 {
+"w": "an",
+"s": 22.16,
+"e": 22.44,
+"p": 0.994
+},
+{
+"w": "auction,",
+"s": 22.44,
+"e": 22.88,
+"p": 0.997
+},
+{
 "w": "like",
-"s": 23.42,
-"e": 23.68,
+"s": 23.06,
+"e": 23.32,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 23.68,
-"e": 23.8,
-"p": 0.997
+"s": 23.32,
+"e": 23.42,
+"p": 0.996
 },
 {
 "w": "cricket",
-"s": 23.8,
-"e": 24.12,
-"p": 0.995
+"s": 23.42,
+"e": 23.74,
+"p": 0.994
 },
 {
 "w": "player",
-"s": 24.12,
-"e": 24.42,
-"p": 0.99
+"s": 23.74,
+"e": 24.06,
+"p": 0.984
 },
 {
 "w": "auction.",
-"s": 24.42,
-"e": 24.82,
-"p": 0.998
+"s": 24.06,
+"e": 24.44,
+"p": 0.997
 },
 {
 "w": "Every",
-"s": 25.72,
-"e": 26.06,
+"s": 25.38,
+"e": 25.7,
 "p": 0.998
 },
 {
 "w": "player",
-"s": 26.06,
-"e": 26.38,
+"s": 25.7,
+"e": 26.02,
 "p": 0.999
 },
 {
 "w": "has",
-"s": 26.38,
-"e": 26.68,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 26.68,
-"e": 26.8,
+"s": 26.02,
+"e": 26.32,
 "p": 0.998
 },
 {
+"w": "a",
+"s": 26.32,
+"e": 26.44,
+"p": 0.997
+},
+{
 "w": "base",
-"s": 26.8,
-"e": 27.06,
+"s": 26.44,
+"e": 26.7,
 "p": 0.998
 },
 {
 "w": "price.",
-"s": 27.06,
-"e": 27.44,
+"s": 26.7,
+"e": 27.08,
 "p": 0.998
 },
 {
 "w": "Bidding",
-"s": 27.44,
-"e": 28.54,
-"p": 0.876
+"s": 27.52,
+"e": 28.16,
+"p": 0.999
 },
 {
 "w": "cannot",
-"s": 28.54,
-"e": 28.78,
-"p": 0.952
+"s": 28.16,
+"e": 28.42,
+"p": 0.966
 },
 {
 "w": "start",
-"s": 28.78,
-"e": 29.16,
+"s": 28.42,
+"e": 28.8,
 "p": 0.998
 },
 {
 "w": "below",
-"s": 29.16,
-"e": 29.44,
-"p": 0.996
+"s": 28.8,
+"e": 29.08,
+"p": 0.998
 },
 {
 "w": "it.",
-"s": 29.44,
-"e": 29.72,
-"p": 0.992
-},
-{
-"w": "And",
-"s": 30.18,
-"e": 30.74,
-"p": 0.977
-},
-{
-"w": "in",
-"s": 30.74,
-"e": 30.9,
-"p": 0.977
-},
-{
-"w": "this",
-"s": 30.9,
-"e": 31.14,
-"p": 0.997
-},
-{
-"w": "auction,",
-"s": 31.14,
-"e": 31.5,
-"p": 0.982
-},
-{
-"w": "if",
-"s": 31.7,
-"e": 31.92,
-"p": 0.991
-},
-{
-"w": "no",
-"s": 31.92,
-"e": 32.14,
-"p": 0.997
-},
-{
-"w": "team",
-"s": 32.14,
-"e": 32.38,
-"p": 0.998
-},
-{
-"w": "bids,",
-"s": 32.38,
-"e": 32.82,
-"p": 0.999
-},
-{
-"w": "one",
-"s": 33.08,
-"e": 33.32,
-"p": 0.973
-},
-{
-"w": "buyer",
-"s": 33.32,
-"e": 33.62,
-"p": 0.995
-},
-{
-"w": "is",
-"s": 33.62,
-"e": 33.84,
-"p": 0.998
-},
-{
-"w": "always",
-"s": 33.84,
-"e": 34.2,
+"s": 29.08,
+"e": 29.32,
 "p": 0.996
 },
 {
+"w": "And",
+"s": 30.0,
+"e": 30.36,
+"p": 0.838
+},
+{
+"w": "in",
+"s": 30.36,
+"e": 30.54,
+"p": 0.952
+},
+{
+"w": "this",
+"s": 30.54,
+"e": 30.78,
+"p": 0.996
+},
+{
+"w": "auction,",
+"s": 30.78,
+"e": 31.14,
+"p": 0.979
+},
+{
+"w": "if",
+"s": 31.36,
+"e": 31.54,
+"p": 0.993
+},
+{
+"w": "no",
+"s": 31.54,
+"e": 31.76,
+"p": 0.995
+},
+{
+"w": "team",
+"s": 31.76,
+"e": 32.02,
+"p": 0.997
+},
+{
+"w": "bids,",
+"s": 32.02,
+"e": 32.46,
+"p": 0.998
+},
+{
+"w": "one",
+"s": 32.68,
+"e": 32.96,
+"p": 0.965
+},
+{
+"w": "buyer",
+"s": 32.96,
+"e": 33.28,
+"p": 0.99
+},
+{
+"w": "is",
+"s": 33.28,
+"e": 33.48,
+"p": 0.997
+},
+{
+"w": "always",
+"s": 33.48,
+"e": 33.84,
+"p": 0.995
+},
+{
 "w": "ready",
-"s": 34.2,
-"e": 34.56,
+"s": 33.84,
+"e": 34.18,
 "p": 0.999
 },
 {
 "w": "to",
-"s": 34.56,
-"e": 34.76,
+"s": 34.18,
+"e": 34.4,
 "p": 0.999
 },
 {
 "w": "pay",
-"s": 34.76,
-"e": 34.98,
+"s": 34.4,
+"e": 34.6,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 34.98,
-"e": 35.18,
-"p": 0.996
+"s": 34.6,
+"e": 34.82,
+"p": 0.994
 },
 {
 "w": "base",
-"s": 35.18,
-"e": 35.46,
-"p": 0.995
+"s": 34.82,
+"e": 35.08,
+"p": 0.993
 },
 {
 "w": "price.",
-"s": 35.46,
-"e": 35.78,
-"p": 0.998
-},
-{
-"w": "For",
-"s": 36.38,
-"e": 36.94,
+"s": 35.08,
+"e": 35.4,
 "p": 0.997
 },
 {
+"w": "For",
+"s": 36.02,
+"e": 36.56,
+"p": 0.993
+},
+{
 "w": "many",
-"s": 36.94,
-"e": 37.16,
+"s": 36.56,
+"e": 36.8,
 "p": 0.999
 },
 {
 "w": "crops,",
-"s": 37.16,
-"e": 37.54,
-"p": 0.992
+"s": 36.8,
+"e": 37.22,
+"p": 0.989
 },
 {
 "w": "the",
-"s": 37.8,
-"e": 37.88,
-"p": 0.998
+"s": 37.44,
+"e": 37.52,
+"p": 0.997
 },
 {
 "w": "minimum",
-"s": 37.88,
-"e": 38.16,
-"p": 0.978
+"s": 37.52,
+"e": 37.78,
+"p": 0.968
 },
 {
 "w": "support",
-"s": 38.16,
-"e": 38.58,
-"p": 0.995
+"s": 37.78,
+"e": 38.2,
+"p": 0.994
 },
 {
 "w": "price",
-"s": 38.58,
-"e": 39.0,
+"s": 38.2,
+"e": 38.64,
 "p": 0.998
 },
 {
 "w": "works",
-"s": 39.0,
-"e": 39.42,
-"p": 0.996
+"s": 38.64,
+"e": 39.06,
+"p": 0.993
 },
 {
 "w": "like",
-"s": 39.42,
-"e": 39.72,
+"s": 39.06,
+"e": 39.34,
 "p": 0.999
 },
 {
 "w": "that",
-"s": 39.72,
-"e": 39.92,
-"p": 0.985
+"s": 39.34,
+"e": 39.56,
+"p": 0.976
 },
 {
 "w": "base",
-"s": 39.92,
-"e": 40.26,
-"p": 0.996
+"s": 39.56,
+"e": 39.9,
+"p": 0.995
 },
 {
 "w": "price",
-"s": 40.26,
-"e": 40.72,
-"p": 0.998
+"s": 39.9,
+"e": 40.34,
+"p": 0.995
 },
 {
 "w": "and",
-"s": 40.72,
-"e": 41.22,
-"p": 0.4
+"s": 40.34,
+"e": 40.86,
+"p": 0.479
 },
 {
 "w": "the",
-"s": 41.22,
-"e": 41.34,
+"s": 40.86,
+"e": 40.98,
 "p": 0.995
 },
 {
 "w": "government",
-"s": 41.34,
+"s": 40.98,
+"e": 41.26,
+"p": 0.899
+},
+{
+"w": "is",
+"s": 41.26,
 "e": 41.64,
-"p": 0.963
+"p": 0.999
 },
 {
-"w": "is",
+"w": "the",
 "s": 41.64,
-"e": 42.02,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 42.02,
-"e": 42.18,
-"p": 0.999
-},
-{
-"w": "buyer",
-"s": 42.18,
-"e": 42.5,
-"p": 0.996
-},
-{
-"w": "who",
-"s": 42.5,
-"e": 42.74,
-"p": 0.997
-},
-{
-"w": "raises",
-"s": 42.74,
-"e": 43.14,
-"p": 0.993
-},
-{
-"w": "its",
-"s": 43.14,
-"e": 43.4,
-"p": 0.96
-},
-{
-"w": "paddle.",
-"s": 43.4,
-"e": 43.76,
-"p": 0.979
-},
-{
-"w": "So,",
-"s": 44.46,
-"e": 45.02,
-"p": 0.962
-},
-{
-"w": "three",
-"s": 45.36,
-"e": 45.62,
-"p": 0.566
-},
-{
-"w": "questions.",
-"s": 45.62,
-"e": 46.18,
-"p": 0.999
-},
-{
-"w": "How",
-"s": 47.36,
-"e": 47.92,
-"p": 0.844
-},
-{
-"w": "is",
-"s": 47.92,
-"e": 48.12,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 48.12,
-"e": 48.24,
-"p": 0.999
-},
-{
-"w": "price",
-"s": 48.24,
-"e": 48.5,
-"p": 0.996
-},
-{
-"w": "set,",
-"s": 48.5,
-"e": 48.86,
-"p": 1.0
-},
-{
-"w": "who",
-"s": 48.94,
-"e": 49.18,
-"p": 0.999
-},
-{
-"w": "actually",
-"s": 49.18,
-"e": 49.64,
-"p": 0.999
-},
-{
-"w": "gets",
-"s": 49.64,
-"e": 50.02,
+"e": 41.8,
 "p": 0.998
 },
 {
-"w": "it",
-"s": 50.02,
-"e": 50.3,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 50.3,
-"e": 50.56,
-"p": 0.9
-},
-{
-"w": "what",
-"s": 50.56,
-"e": 50.82,
-"p": 1.0
-},
-{
-"w": "does",
-"s": 50.82,
-"e": 50.98,
-"p": 0.999
-},
-{
-"w": "it",
-"s": 50.98,
-"e": 51.12,
-"p": 0.999
-},
-{
-"w": "cost",
-"s": 51.12,
-"e": 51.4,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 51.4,
-"e": 51.58,
-"p": 0.999
-},
-{
-"w": "country?",
-"s": 51.58,
-"e": 51.94,
-"p": 0.999
-},
-{
-"w": "First,",
-"s": 52.72,
-"e": 53.28,
+"w": "buyer",
+"s": 41.8,
+"e": 42.14,
 "p": 0.992
 },
 {
-"w": "how",
-"s": 53.5,
-"e": 53.72,
-"p": 0.968
+"w": "who",
+"s": 42.14,
+"e": 42.38,
+"p": 0.994
 },
 {
-"w": "the",
-"s": 53.72,
-"e": 53.88,
+"w": "raises",
+"s": 42.38,
+"e": 42.76,
+"p": 0.99
+},
+{
+"w": "its",
+"s": 42.76,
+"e": 43.04,
+"p": 0.937
+},
+{
+"w": "paddle.",
+"s": 43.04,
+"e": 43.4,
+"p": 0.97
+},
+{
+"w": "So,",
+"s": 44.1,
+"e": 44.66,
+"p": 0.958
+},
+{
+"w": "three",
+"s": 44.94,
+"e": 45.26,
+"p": 0.623
+},
+{
+"w": "questions.",
+"s": 45.26,
+"e": 45.82,
 "p": 0.996
 },
 {
-"w": "price",
-"s": 53.88,
-"e": 54.2,
-"p": 1.0
+"w": "How",
+"s": 47.0,
+"e": 47.56,
+"p": 0.766
 },
 {
 "w": "is",
-"s": 54.2,
-"e": 54.4,
-"p": 1.0
+"s": 47.56,
+"e": 47.74,
+"p": 0.987
+},
+{
+"w": "the",
+"s": 47.74,
+"e": 47.88,
+"p": 0.997
+},
+{
+"w": "price",
+"s": 47.88,
+"e": 48.14,
+"p": 0.994
+},
+{
+"w": "set,",
+"s": 48.14,
+"e": 48.5,
+"p": 0.999
+},
+{
+"w": "who",
+"s": 48.58,
+"e": 48.82,
+"p": 0.995
+},
+{
+"w": "actually",
+"s": 48.82,
+"e": 49.26,
+"p": 0.997
+},
+{
+"w": "gets",
+"s": 49.26,
+"e": 49.64,
+"p": 0.991
+},
+{
+"w": "it",
+"s": 49.64,
+"e": 49.94,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 49.94,
+"e": 50.18,
+"p": 0.835
+},
+{
+"w": "what",
+"s": 50.18,
+"e": 50.46,
+"p": 0.998
+},
+{
+"w": "does",
+"s": 50.46,
+"e": 50.6,
+"p": 0.996
+},
+{
+"w": "it",
+"s": 50.6,
+"e": 50.74,
+"p": 0.996
+},
+{
+"w": "cost",
+"s": 50.74,
+"e": 51.04,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 51.04,
+"e": 51.22,
+"p": 0.996
+},
+{
+"w": "country?",
+"s": 51.22,
+"e": 51.58,
+"p": 0.997
+},
+{
+"w": "First,",
+"s": 52.36,
+"e": 52.92,
+"p": 0.947
+},
+{
+"w": "how",
+"s": 53.12,
+"e": 53.36,
+"p": 0.965
+},
+{
+"w": "the",
+"s": 53.36,
+"e": 53.52,
+"p": 0.991
+},
+{
+"w": "price",
+"s": 53.52,
+"e": 53.84,
+"p": 0.998
+},
+{
+"w": "is",
+"s": 53.84,
+"e": 54.04,
+"p": 0.999
 },
 {
 "w": "set.",
-"s": 54.4,
-"e": 54.72,
+"s": 54.04,
+"e": 54.36,
 "p": 1.0
 },
 {
 "w": "Every",
-"s": 55.46,
-"e": 56.02,
-"p": 0.997
+"s": 55.1,
+"e": 55.66,
+"p": 0.995
 },
 {
 "w": "year",
-"s": 56.02,
-"e": 56.24,
-"p": 1.0
-},
-{
-"w": "before",
-"s": 56.24,
-"e": 56.6,
+"s": 55.66,
+"e": 55.88,
 "p": 0.998
 },
 {
+"w": "before",
+"s": 55.88,
+"e": 56.24,
+"p": 0.983
+},
+{
 "w": "sowing,",
-"s": 56.6,
-"e": 57.0,
-"p": 0.937
+"s": 56.24,
+"e": 56.64,
+"p": 0.918
 },
 {
 "w": "the",
-"s": 57.0,
-"e": 57.36,
-"p": 0.951
+"s": 56.64,
+"e": 57.0,
+"p": 0.956
 },
 {
 "w": "government",
-"s": 57.36,
-"e": 57.74,
-"p": 0.99
+"s": 57.0,
+"e": 57.36,
+"p": 0.991
 },
 {
 "w": "announces",
-"s": 57.74,
+"s": 57.36,
+"e": 58.04,
+"p": 0.999
+},
+{
+"w": "minimum",
+"s": 58.04,
 "e": 58.42,
 "p": 0.999
 },
 {
-"w": "minimum",
-"s": 58.42,
-"e": 58.78,
-"p": 0.999
-},
-{
 "w": "support",
-"s": 58.78,
-"e": 59.28,
+"s": 58.42,
+"e": 58.9,
 "p": 0.999
 },
 {
 "w": "prices",
-"s": 59.28,
-"e": 59.74,
+"s": 58.9,
+"e": 59.36,
 "p": 1.0
 },
 {
 "w": "for",
-"s": 59.74,
-"e": 60.06,
+"s": 59.36,
+"e": 59.7,
 "p": 1.0
 },
 {
 "w": "22",
-"s": 60.06,
-"e": 60.52,
+"s": 59.7,
+"e": 60.14,
 "p": 0.999
 },
 {
 "w": "crops.",
-"s": 60.52,
-"e": 61.06,
+"s": 60.14,
+"e": 60.7,
 "p": 1.0
 },
 {
 "w": "They",
-"s": 61.52,
-"e": 62.24,
+"s": 61.16,
+"e": 61.88,
 "p": 0.999
 },
 {
 "w": "include",
-"s": 62.24,
-"e": 62.62,
+"s": 61.88,
+"e": 62.26,
 "p": 1.0
 },
 {
 "w": "paddy",
-"s": 62.62,
-"e": 63.08,
-"p": 0.959
+"s": 62.26,
+"e": 62.72,
+"p": 0.964
 },
 {
 "w": "and",
-"s": 63.08,
-"e": 63.34,
+"s": 62.72,
+"e": 62.98,
 "p": 0.998
 },
 {
 "w": "wheat",
-"s": 63.34,
-"e": 63.76,
+"s": 62.98,
+"e": 63.38,
 "p": 1.0
 },
 {
 "w": "pulses",
-"s": 63.76,
-"e": 64.26,
-"p": 0.945
+"s": 63.38,
+"e": 63.88,
+"p": 0.894
 },
 {
 "w": "like",
-"s": 64.26,
-"e": 64.64,
-"p": 0.997
+"s": 63.88,
+"e": 64.26,
+"p": 0.995
 },
 {
 "w": "tur",
-"s": 64.64,
-"e": 64.92,
-"p": 0.546
+"s": 64.26,
+"e": 64.56,
+"p": 0.541
 },
 {
 "w": "and",
-"s": 64.92,
-"e": 65.22,
-"p": 0.855
+"s": 64.56,
+"e": 64.84,
+"p": 0.897
 },
 {
 "w": "moong,",
-"s": 65.22,
-"e": 65.56,
+"s": 64.84,
+"e": 65.18,
 "p": 0.957
 },
 {
 "w": "oilseeds",
-"s": 65.82,
-"e": 66.42,
-"p": 0.889
+"s": 65.4,
+"e": 66.06,
+"p": 0.882
 },
 {
 "w": "like",
-"s": 66.42,
-"e": 66.68,
+"s": 66.06,
+"e": 66.3,
 "p": 1.0
 },
 {
 "w": "mustard",
-"s": 66.68,
-"e": 67.14,
+"s": 66.3,
+"e": 66.78,
 "p": 1.0
 },
 {
 "w": "and",
-"s": 67.14,
-"e": 67.44,
-"p": 0.995
+"s": 66.78,
+"e": 67.08,
+"p": 0.996
 },
 {
 "w": "groundnut",
-"s": 67.44,
-"e": 68.0,
-"p": 0.984
+"s": 67.08,
+"e": 67.62,
+"p": 0.983
 },
 {
 "w": "and",
-"s": 68.0,
-"e": 68.24,
-"p": 0.971
+"s": 67.62,
+"e": 67.88,
+"p": 0.958
 },
 {
 "w": "cotton.",
-"s": 68.24,
-"e": 68.64,
+"s": 67.88,
+"e": 68.28,
 "p": 1.0
 },
 {
 "w": "The",
-"s": 68.94,
-"e": 69.66,
+"s": 68.58,
+"e": 69.3,
 "p": 0.999
 },
 {
 "w": "numbers",
-"s": 69.66,
-"e": 70.04,
+"s": 69.3,
+"e": 69.68,
 "p": 1.0
 },
 {
 "w": "come",
-"s": 70.04,
-"e": 70.34,
+"s": 69.68,
+"e": 69.98,
 "p": 0.999
 },
 {
 "w": "from",
-"s": 70.34,
-"e": 70.56,
+"s": 69.98,
+"e": 70.18,
 "p": 1.0
 },
 {
 "w": "an",
-"s": 70.56,
-"e": 70.72,
+"s": 70.18,
+"e": 70.36,
 "p": 0.999
 },
 {
 "w": "expert",
-"s": 70.72,
-"e": 71.18,
-"p": 0.999
+"s": 70.36,
+"e": 70.82,
+"p": 0.998
 },
 {
 "w": "body,",
-"s": 71.18,
-"e": 71.66,
+"s": 70.82,
+"e": 71.28,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 71.68,
-"e": 72.08,
+"s": 71.3,
+"e": 71.72,
 "p": 0.995
 },
 {
 "w": "Commission",
-"s": 72.08,
-"e": 72.4,
-"p": 0.903
+"s": 71.72,
+"e": 72.04,
+"p": 0.876
 },
 {
 "w": "for",
-"s": 72.4,
-"e": 72.7,
+"s": 72.04,
+"e": 72.34,
 "p": 0.999
 },
 {
 "w": "Agricultural",
-"s": 72.7,
-"e": 73.4,
-"p": 0.996
+"s": 72.34,
+"e": 73.02,
+"p": 0.997
 },
 {
 "w": "Costs",
-"s": 73.4,
-"e": 73.88,
-"p": 0.976
+"s": 73.02,
+"e": 73.5,
+"p": 0.978
 },
 {
 "w": "and",
-"s": 73.88,
-"e": 74.08,
+"s": 73.5,
+"e": 73.7,
 "p": 0.995
 },
 {
 "w": "Prices,",
-"s": 74.08,
-"e": 74.5,
-"p": 0.995
+"s": 73.7,
+"e": 74.14,
+"p": 0.996
 },
 {
 "w": "after",
-"s": 74.9,
-"e": 75.24,
+"s": 74.44,
+"e": 74.88,
 "p": 1.0
 },
 {
 "w": "it",
-"s": 75.24,
-"e": 75.4,
-"p": 0.998
-},
-{
-"w": "studies",
-"s": 75.4,
-"e": 75.74,
+"s": 74.88,
+"e": 75.02,
 "p": 0.999
 },
 {
+"w": "studies",
+"s": 75.02,
+"e": 75.38,
+"p": 1.0
+},
+{
 "w": "what",
-"s": 75.74,
+"s": 75.38,
+"e": 75.72,
+"p": 1.0
+},
+{
+"w": "farming",
+"s": 75.72,
 "e": 76.08,
 "p": 1.0
 },
 {
-"w": "farming",
-"s": 76.08,
-"e": 76.46,
-"p": 1.0
-},
-{
 "w": "costs.",
-"s": 76.46,
-"e": 76.84,
+"s": 76.08,
+"e": 76.48,
 "p": 1.0
 },
 {
 "w": "The",
-"s": 77.6,
-"e": 77.96,
+"s": 77.22,
+"e": 77.58,
 "p": 1.0
 },
 {
 "w": "cost",
-"s": 77.96,
-"e": 78.3,
+"s": 77.58,
+"e": 77.92,
 "p": 0.999
 },
 {
 "w": "counts",
+"s": 77.92,
+"e": 78.3,
+"p": 1.0
+},
+{
+"w": "what",
 "s": 78.3,
+"e": 78.54,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 78.54,
 "e": 78.66,
 "p": 1.0
 },
 {
-"w": "what",
-"s": 78.66,
-"e": 78.9,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 78.9,
-"e": 79.04,
-"p": 1.0
-},
-{
 "w": "farmer",
-"s": 79.04,
-"e": 79.36,
+"s": 78.66,
+"e": 79.0,
 "p": 0.999
 },
 {
 "w": "pays",
-"s": 79.36,
-"e": 79.76,
+"s": 79.0,
+"e": 79.38,
 "p": 1.0
 },
 {
 "w": "out",
-"s": 79.76,
-"e": 80.06,
-"p": 0.998
+"s": 79.38,
+"e": 79.7,
+"p": 0.999
 },
 {
 "w": "for",
-"s": 80.06,
-"e": 80.44,
-"p": 0.773
+"s": 79.7,
+"e": 80.08,
+"p": 0.764
 },
 {
 "w": "seed,",
-"s": 80.44,
-"e": 80.86,
+"s": 80.08,
+"e": 80.5,
 "p": 0.998
 },
 {
 "w": "fertilizer,",
-"s": 81.1,
-"e": 81.66,
-"p": 0.679
+"s": 80.72,
+"e": 81.26,
+"p": 0.683
 },
 {
 "w": "water",
-"s": 82.04,
-"e": 82.3,
+"s": 81.68,
+"e": 81.94,
 "p": 1.0
 },
 {
 "w": "and",
-"s": 82.3,
-"e": 82.64,
-"p": 0.893
+"s": 81.94,
+"e": 82.28,
+"p": 0.931
 },
 {
 "w": "hired",
-"s": 82.64,
-"e": 82.94,
+"s": 82.28,
+"e": 82.56,
 "p": 0.999
 },
 {
 "w": "hands,",
-"s": 82.94,
-"e": 83.4,
+"s": 82.56,
+"e": 83.02,
 "p": 0.999
 },
 {
 "w": "plus",
-"s": 83.4,
-"e": 84.02,
-"p": 0.859
+"s": 83.02,
+"e": 83.66,
+"p": 0.677
 },
 {
 "w": "a",
-"s": 84.02,
-"e": 84.22,
-"p": 0.993
+"s": 83.66,
+"e": 83.84,
+"p": 0.979
 },
 {
 "w": "value",
-"s": 84.22,
-"e": 84.54,
+"s": 83.84,
+"e": 84.2,
 "p": 1.0
 },
 {
 "w": "for",
-"s": 84.54,
-"e": 84.76,
-"p": 0.999
+"s": 84.2,
+"e": 84.38,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 84.76,
-"e": 84.88,
-"p": 1.0
+"s": 84.38,
+"e": 84.5,
+"p": 0.999
 },
 {
 "w": "work",
-"s": 84.88,
-"e": 85.14,
-"p": 0.996
+"s": 84.5,
+"e": 84.78,
+"p": 0.992
 },
 {
 "w": "of",
-"s": 85.14,
-"e": 85.28,
-"p": 0.999
+"s": 84.78,
+"e": 84.92,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 85.28,
-"e": 85.4,
-"p": 0.999
+"s": 84.92,
+"e": 85.04,
+"p": 0.998
 },
 {
 "w": "farmer's",
-"s": 85.4,
-"e": 85.84,
-"p": 0.986
+"s": 85.04,
+"e": 85.46,
+"p": 0.976
 },
 {
 "w": "own",
-"s": 85.84,
-"e": 86.08,
-"p": 0.999
+"s": 85.46,
+"e": 85.72,
+"p": 0.998
 },
 {
 "w": "family.",
-"s": 86.08,
-"e": 86.52,
+"s": 85.72,
+"e": 86.16,
 "p": 1.0
 },
 {
 "w": "This",
-"s": 86.98,
-"e": 87.5,
-"p": 0.999
+"s": 86.6,
+"e": 87.14,
+"p": 0.996
 },
 {
 "w": "matters",
-"s": 87.5,
-"e": 87.92,
+"s": 87.14,
+"e": 87.56,
 "p": 0.999
 },
 {
 "w": "because",
-"s": 87.92,
-"e": 88.28,
-"p": 0.993
+"s": 87.56,
+"e": 87.9,
+"p": 0.988
 },
 {
 "w": "the",
-"s": 88.28,
-"e": 88.5,
-"p": 1.0
+"s": 87.9,
+"e": 88.14,
+"p": 0.999
 },
 {
 "w": "price",
-"s": 88.5,
-"e": 88.86,
-"p": 1.0
+"s": 88.14,
+"e": 88.48,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 88.86,
-"e": 89.08,
+"s": 88.48,
+"e": 88.72,
 "p": 1.0
 },
 {
 "w": "tied",
-"s": 89.08,
-"e": 89.36,
+"s": 88.72,
+"e": 88.98,
 "p": 1.0
 },
 {
 "w": "to",
-"s": 89.36,
-"e": 89.6,
+"s": 88.98,
+"e": 89.22,
 "p": 1.0
 },
 {
 "w": "what",
-"s": 89.6,
-"e": 89.8,
+"s": 89.22,
+"e": 89.42,
 "p": 1.0
 },
 {
 "w": "farming",
-"s": 89.8,
-"e": 90.22,
+"s": 89.42,
+"e": 89.86,
 "p": 1.0
 },
 {
 "w": "actually",
-"s": 90.22,
-"e": 90.68,
+"s": 89.86,
+"e": 90.3,
 "p": 0.999
 },
 {
 "w": "costs,",
-"s": 90.68,
-"e": 91.26,
-"p": 1.0
+"s": 90.3,
+"e": 90.88,
+"p": 0.999
 },
 {
 "w": "and",
-"s": 91.4,
-"e": 91.68,
-"p": 0.998
+"s": 91.06,
+"e": 91.3,
+"p": 0.997
 },
 {
 "w": "not",
-"s": 91.68,
-"e": 91.88,
-"p": 1.0
+"s": 91.3,
+"e": 91.5,
+"p": 0.999
 },
 {
 "w": "to",
-"s": 91.88,
-"e": 92.04,
+"s": 91.5,
+"e": 91.66,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 92.04,
-"e": 92.16,
-"p": 0.999
+"s": 91.66,
+"e": 91.8,
+"p": 0.998
 },
 {
 "w": "guess.",
-"s": 92.16,
-"e": 92.46,
-"p": 0.997
+"s": 91.8,
+"e": 92.1,
+"p": 0.996
 },
 {
 "w": "Since",
-"s": 93.06,
-"e": 93.64,
+"s": 92.74,
+"e": 93.28,
 "p": 0.999
 },
 {
 "w": "2018",
-"s": 93.64,
-"e": 94.18,
-"p": 0.999
+"s": 93.28,
+"e": 93.82,
+"p": 0.998
 },
 {
 "w": "-19,",
-"s": 94.18,
-"e": 94.6,
-"p": 0.993
+"s": 93.82,
+"e": 94.24,
+"p": 0.99
 },
 {
 "w": "the",
-"s": 94.96,
-"e": 95.16,
-"p": 1.0
+"s": 94.58,
+"e": 94.78,
+"p": 0.999
 },
 {
 "w": "rule",
-"s": 95.16,
-"e": 95.4,
+"s": 94.78,
+"e": 95.02,
 "p": 1.0
 },
 {
 "w": "has",
-"s": 95.4,
-"e": 95.64,
+"s": 95.02,
+"e": 95.28,
 "p": 1.0
 },
 {
 "w": "been",
-"s": 95.64,
-"e": 95.88,
+"s": 95.28,
+"e": 95.5,
 "p": 1.0
 },
 {
 "w": "that",
-"s": 95.88,
-"e": 96.08,
-"p": 1.0
+"s": 95.5,
+"e": 95.72,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 96.08,
-"e": 96.22,
+"s": 95.72,
+"e": 95.86,
 "p": 0.999
 },
 {
 "w": "minimum",
-"s": 96.22,
-"e": 96.5,
-"p": 0.999
+"s": 95.86,
+"e": 96.14,
+"p": 0.998
 },
 {
 "w": "price",
-"s": 96.5,
-"e": 96.9,
-"p": 1.0
+"s": 96.14,
+"e": 96.52,
+"p": 0.999
 },
 {
 "w": "must",
-"s": 96.9,
-"e": 97.22,
+"s": 96.52,
+"e": 96.84,
 "p": 1.0
 },
 {
 "w": "be",
-"s": 97.22,
-"e": 97.38,
-"p": 1.0
+"s": 96.84,
+"e": 97.02,
+"p": 0.999
 },
 {
 "w": "at",
-"s": 97.38,
-"e": 97.6,
+"s": 97.02,
+"e": 97.22,
 "p": 1.0
 },
 {
 "w": "least",
-"s": 97.6,
-"e": 97.82,
+"s": 97.22,
+"e": 97.44,
 "p": 1.0
 },
 {
 "w": "one",
-"s": 97.82,
-"e": 98.08,
-"p": 0.781
+"s": 97.44,
+"e": 97.72,
+"p": 0.701
 },
 {
 "w": "and",
-"s": 98.08,
-"e": 98.26,
-"p": 0.987
+"s": 97.72,
+"e": 97.88,
+"p": 0.982
 },
 {
 "w": "a",
-"s": 98.26,
-"e": 98.38,
-"p": 0.998
+"s": 97.88,
+"e": 98.0,
+"p": 0.995
 },
 {
 "w": "half",
-"s": 98.38,
-"e": 98.56,
+"s": 98.0,
+"e": 98.2,
 "p": 1.0
 },
 {
 "w": "times",
-"s": 98.56,
-"e": 98.9,
+"s": 98.2,
+"e": 98.54,
 "p": 1.0
 },
 {
 "w": "this",
-"s": 98.9,
-"e": 99.16,
-"p": 0.997
+"s": 98.54,
+"e": 98.78,
+"p": 0.994
 },
 {
 "w": "cost.",
-"s": 99.16,
-"e": 99.52,
+"s": 98.78,
+"e": 99.14,
 "p": 1.0
 },
 {
 "w": "For",
-"s": 100.1,
-"e": 100.68,
+"s": 99.76,
+"e": 100.3,
 "p": 0.999
 },
 {
 "w": "wheat",
-"s": 100.68,
-"e": 100.98,
-"p": 0.948
+"s": 100.3,
+"e": 100.62,
+"p": 0.983
 },
 {
 "w": "in",
-"s": 100.98,
-"e": 101.18,
-"p": 0.999
+"s": 100.62,
+"e": 100.86,
+"p": 0.97
 },
 {
 "w": "2027",
-"s": 101.18,
-"e": 102.08,
-"p": 0.996
+"s": 100.86,
+"e": 101.82,
+"p": 0.997
 },
 {
 "w": "-28,",
-"s": 102.08,
-"e": 102.76,
-"p": 0.994
+"s": 101.82,
+"e": 102.5,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 103.12,
-"e": 103.36,
+"s": 102.82,
+"e": 103.02,
 "p": 1.0
 },
 {
 "w": "cost",
-"s": 103.36,
-"e": 103.74,
+"s": 103.02,
+"e": 103.34,
 "p": 1.0
 },
 {
 "w": "is",
-"s": 103.74,
-"e": 103.96,
-"p": 1.0
+"s": 103.34,
+"e": 103.52,
+"p": 0.999
 },
 {
 "w": "about",
-"s": 103.96,
-"e": 104.28,
-"p": 0.999
+"s": 103.52,
+"e": 103.8,
+"p": 0.998
 },
 {
 "w": "Rs",
-"s": 104.28,
-"e": 104.64,
-"p": 0.646
+"s": 103.8,
+"e": 104.16,
+"p": 0.561
 },
 {
 "w": "1",
-"s": 104.64,
-"e": 104.64,
-"p": 0.454
+"s": 104.16,
+"e": 104.16,
+"p": 0.505
 },
 {
 "w": ",264",
-"s": 104.64,
-"e": 106.46,
+"s": 104.16,
+"e": 105.94,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 106.46,
-"e": 107.0,
-"p": 0.971
+"s": 105.94,
+"e": 106.56,
+"p": 0.974
 },
 {
-"w": "quintile.",
-"s": 107.0,
-"e": 107.44,
-"p": 0.864
+"w": "quintal.",
+"s": 106.56,
+"e": 107.02,
+"p": 0.787
 },
 {
 "w": "The",
-"s": 108.06,
-"e": 108.64,
-"p": 0.999
+"s": 107.02,
+"e": 108.1,
+"p": 0.572
 },
 {
 "w": "minimum",
-"s": 108.64,
-"e": 108.94,
-"p": 0.999
+"s": 108.1,
+"e": 108.4,
+"p": 0.975
 },
 {
 "w": "price",
-"s": 108.94,
-"e": 109.36,
-"p": 1.0
+"s": 108.4,
+"e": 108.84,
+"p": 0.996
 },
 {
 "w": "of",
-"s": 109.36,
-"e": 109.58,
-"p": 1.0
+"s": 108.84,
+"e": 109.06,
+"p": 0.995
 },
 {
-"w": "2",
-"s": 109.58,
-"e": 109.9,
-"p": 0.521
-},
-{
-"w": ",610",
-"s": 109.9,
-"e": 111.22,
-"p": 1.0
+"w": "2610",
+"s": 109.06,
+"e": 110.44,
+"p": 0.803
 },
 {
 "w": "is",
-"s": 111.22,
-"e": 111.68,
-"p": 0.999
+"s": 110.44,
+"e": 111.16,
+"p": 0.988
 },
 {
 "w": "more",
-"s": 111.68,
-"e": 112.06,
-"p": 1.0
+"s": 111.16,
+"e": 111.5,
+"p": 0.999
 },
 {
 "w": "than",
-"s": 112.06,
-"e": 112.24,
-"p": 1.0
+"s": 111.5,
+"e": 111.72,
+"p": 0.999
 },
 {
 "w": "double",
-"s": 112.24,
-"e": 112.6,
-"p": 1.0
-},
-{
-"w": "that.",
-"s": 112.6,
-"e": 112.96,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 112.96,
-"e": 113.46,
-"p": 0.605
-},
-{
-"w": "margin",
-"s": 113.46,
-"e": 113.84,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 113.84,
-"e": 114.04,
-"p": 1.0
-},
-{
-"w": "about",
-"s": 114.04,
-"e": 114.3,
+"s": 111.72,
+"e": 112.06,
 "p": 0.998
 },
 {
-"w": "106",
-"s": 114.3,
-"e": 115.42,
-"p": 0.959
+"w": "that,",
+"s": 112.06,
+"e": 112.44,
+"p": 0.999
 },
 {
-"w": "rupees",
-"s": 115.42,
-"e": 115.68,
-"p": 0.963
+"w": "a",
+"s": 112.7,
+"e": 112.94,
+"p": 0.998
 },
 {
-"w": "on",
-"s": 115.68,
-"e": 116.12,
-"p": 0.997
-},
-{
-"w": "every",
-"s": 116.12,
-"e": 116.56,
-"p": 1.0
-},
-{
-"w": "100",
-"s": 116.56,
-"e": 116.88,
-"p": 0.91
-},
-{
-"w": "rupees",
-"s": 116.88,
-"e": 117.28,
-"p": 1.0
+"w": "margin",
+"s": 112.94,
+"e": 113.32,
+"p": 0.999
 },
 {
 "w": "of",
-"s": 117.28,
-"e": 117.52,
+"s": 113.32,
+"e": 113.52,
 "p": 0.999
+},
+{
+"w": "about",
+"s": 113.52,
+"e": 113.78,
+"p": 0.996
+},
+{
+"w": "106",
+"s": 113.78,
+"e": 114.9,
+"p": 0.986
+},
+{
+"w": "rupees",
+"s": 114.9,
+"e": 115.16,
+"p": 0.953
+},
+{
+"w": "on",
+"s": 115.16,
+"e": 115.6,
+"p": 0.995
+},
+{
+"w": "every",
+"s": 115.6,
+"e": 116.04,
+"p": 0.999
+},
+{
+"w": "100",
+"s": 116.04,
+"e": 116.34,
+"p": 0.789
+},
+{
+"w": "rupees",
+"s": 116.34,
+"e": 116.76,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 116.76,
+"e": 117.0,
+"p": 0.998
 },
 {
 "w": "cost.",
-"s": 117.52,
-"e": 117.88,
-"p": 1.0
+"s": 117.0,
+"e": 117.36,
+"p": 0.998
 },
 {
 "w": "For",
-"s": 118.6,
-"e": 118.92,
-"p": 0.999
+"s": 117.9,
+"e": 118.4,
+"p": 0.988
 },
 {
-"w": "common",
-"s": 118.92,
-"e": 119.24,
-"p": 0.742
+"w": "Common",
+"s": 118.4,
+"e": 118.68,
+"p": 0.642
 },
 {
-"w": "paddy",
-"s": 119.24,
-"e": 119.62,
-"p": 0.958
+"w": "Paddy",
+"s": 118.68,
+"e": 119.12,
+"p": 0.926
 },
 {
 "w": "in",
-"s": 119.62,
-"e": 119.8,
-"p": 0.997
+"s": 119.12,
+"e": 119.3,
+"p": 0.981
 },
 {
 "w": "2026",
-"s": 119.8,
-"e": 120.74,
+"s": 119.3,
+"e": 120.24,
 "p": 0.998
 },
 {
 "w": "-27,",
-"s": 120.74,
-"e": 121.48,
-"p": 0.962
+"s": 120.24,
+"e": 120.94,
+"p": 0.901
 },
 {
 "w": "the",
-"s": 121.9,
-"e": 122.18,
-"p": 1.0
+"s": 121.34,
+"e": 121.66,
+"p": 0.999
 },
 {
 "w": "minimum",
-"s": 122.18,
-"e": 122.46,
-"p": 1.0
+"s": 121.66,
+"e": 121.94,
+"p": 0.999
 },
 {
 "w": "price",
-"s": 122.46,
-"e": 122.9,
-"p": 1.0
+"s": 121.94,
+"e": 122.32,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 122.9,
-"e": 123.18,
-"p": 1.0
+"s": 122.32,
+"e": 122.66,
+"p": 0.999
 },
 {
 "w": "2441",
-"s": 123.18,
-"e": 125.28,
-"p": 0.748
+"s": 122.66,
+"e": 124.76,
+"p": 0.933
 },
 {
 "w": "rupees,",
-"s": 125.28,
-"e": 125.64,
-"p": 0.996
+"s": 124.76,
+"e": 125.12,
+"p": 0.964
 },
 {
 "w": "about",
-"s": 126.16,
-"e": 126.42,
+"s": 125.64,
+"e": 125.92,
 "p": 1.0
 },
 {
 "w": "one",
-"s": 126.42,
-"e": 126.68,
-"p": 0.884
+"s": 125.92,
+"e": 126.16,
+"p": 0.81
 },
 {
 "w": "and",
-"s": 126.68,
-"e": 126.86,
-"p": 0.989
+"s": 126.16,
+"e": 126.34,
+"p": 0.969
 },
 {
 "w": "a",
-"s": 126.86,
-"e": 126.98,
-"p": 0.998
+"s": 126.34,
+"e": 126.44,
+"p": 0.994
 },
 {
 "w": "half",
-"s": 126.98,
-"e": 127.2,
+"s": 126.44,
+"e": 126.68,
 "p": 1.0
 },
 {
 "w": "times",
-"s": 127.2,
-"e": 127.54,
-"p": 1.0
+"s": 126.68,
+"e": 127.04,
+"p": 0.999
 },
 {
 "w": "its",
-"s": 127.54,
-"e": 127.76,
-"p": 0.993
+"s": 127.04,
+"e": 127.24,
+"p": 0.978
 },
 {
 "w": "cost.",
-"s": 127.76,
-"e": 128.16,
+"s": 127.24,
+"e": 127.64,
 "p": 1.0
 },
 {
 "w": "Second,",
-"s": 128.7,
-"e": 129.34,
-"p": 0.989
+"s": 128.18,
+"e": 128.82,
+"p": 0.97
 },
 {
 "w": "who",
-"s": 129.62,
-"e": 129.78,
-"p": 0.999
+"s": 129.1,
+"e": 129.26,
+"p": 0.994
 },
 {
 "w": "actually",
-"s": 129.78,
-"e": 130.18,
+"s": 129.26,
+"e": 129.68,
 "p": 1.0
 },
 {
 "w": "gets",
-"s": 130.18,
-"e": 130.58,
-"p": 1.0
+"s": 129.68,
+"e": 130.06,
+"p": 0.998
 },
 {
 "w": "it?",
-"s": 130.58,
-"e": 130.86,
+"s": 130.06,
+"e": 130.34,
 "p": 1.0
 },
 {
 "w": "A",
-"s": 131.36,
+"s": 130.76,
+"e": 131.48,
+"p": 0.998
+},
+{
+"w": "price",
+"s": 131.48,
+"e": 131.82,
+"p": 0.998
+},
+{
+"w": "on",
+"s": 131.82,
 "e": 132.0,
 "p": 1.0
 },
 {
-"w": "price",
-"s": 132.0,
-"e": 132.34,
-"p": 1.0
-},
-{
-"w": "on",
-"s": 132.34,
-"e": 132.52,
-"p": 1.0
-},
-{
 "w": "paper",
-"s": 132.52,
-"e": 132.9,
-"p": 1.0
+"s": 132.0,
+"e": 132.38,
+"p": 0.999
 },
 {
 "w": "only",
-"s": 132.9,
-"e": 133.28,
-"p": 1.0
+"s": 132.38,
+"e": 132.76,
+"p": 0.999
 },
 {
 "w": "helps",
-"s": 133.28,
-"e": 133.68,
+"s": 132.76,
+"e": 133.16,
 "p": 1.0
 },
 {
 "w": "if",
-"s": 133.68,
-"e": 133.84,
-"p": 1.0
+"s": 133.16,
+"e": 133.32,
+"p": 0.998
 },
 {
 "w": "someone",
-"s": 133.84,
-"e": 134.14,
+"s": 133.32,
+"e": 133.64,
 "p": 1.0
 },
 {
 "w": "buys",
-"s": 134.14,
-"e": 134.56,
-"p": 1.0
+"s": 133.64,
+"e": 134.04,
+"p": 0.999
 },
 {
 "w": "at",
-"s": 134.56,
-"e": 134.76,
-"p": 1.0
+"s": 134.04,
+"e": 134.24,
+"p": 0.999
 },
 {
 "w": "that",
-"s": 134.76,
-"e": 134.96,
-"p": 1.0
+"s": 134.24,
+"e": 134.44,
+"p": 0.999
 },
 {
 "w": "price.",
-"s": 134.96,
-"e": 135.36,
-"p": 1.0
+"s": 134.44,
+"e": 134.82,
+"p": 0.43
 },
 {
 "w": "Government",
-"s": 136.2,
-"e": 136.84,
-"p": 0.995
+"s": 135.62,
+"e": 136.34,
+"p": 0.98
 },
 {
 "w": "agencies,",
-"s": 136.84,
-"e": 137.48,
-"p": 1.0
+"s": 136.34,
+"e": 136.96,
+"p": 0.993
 },
 {
 "w": "led",
-"s": 137.76,
-"e": 138.06,
-"p": 0.998
+"s": 137.16,
+"e": 137.54,
+"p": 0.985
 },
 {
 "w": "by",
-"s": 138.06,
-"e": 138.28,
-"p": 1.0
+"s": 137.54,
+"e": 137.76,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 138.28,
-"e": 138.42,
-"p": 0.998
+"s": 137.76,
+"e": 137.9,
+"p": 0.981
 },
 {
 "w": "Food",
-"s": 138.42,
-"e": 138.72,
-"p": 0.953
+"s": 137.9,
+"e": 138.18,
+"p": 0.904
 },
 {
 "w": "Corporation",
-"s": 138.72,
-"e": 139.22,
-"p": 0.992
-},
-{
-"w": "of",
-"s": 139.22,
-"e": 139.5,
-"p": 1.0
-},
-{
-"w": "India,",
-"s": 139.5,
-"e": 139.84,
-"p": 1.0
-},
-{
-"w": "buy",
-"s": 140.16,
-"e": 140.42,
-"p": 0.999
-},
-{
-"w": "wheat",
-"s": 140.42,
-"e": 140.84,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 140.84,
-"e": 141.12,
-"p": 1.0
-},
-{
-"w": "paddy",
-"s": 141.12,
-"e": 141.58,
-"p": 0.999
-},
-{
-"w": "in",
-"s": 141.58,
-"e": 141.86,
-"p": 1.0
-},
-{
-"w": "large",
-"s": 141.86,
-"e": 142.14,
-"p": 1.0
-},
-{
-"w": "amounts.",
-"s": 142.14,
-"e": 142.64,
-"p": 1.0
-},
-{
-"w": "Pulses,",
-"s": 142.96,
-"e": 144.02,
-"p": 0.872
-},
-{
-"w": "oilseeds",
-"s": 144.16,
-"e": 144.68,
+"s": 138.18,
+"e": 138.68,
 "p": 0.967
 },
 {
+"w": "of",
+"s": 138.68,
+"e": 138.98,
+"p": 0.997
+},
+{
+"w": "India,",
+"s": 138.98,
+"e": 139.32,
+"p": 0.999
+},
+{
+"w": "buy",
+"s": 139.7,
+"e": 139.9,
+"p": 0.994
+},
+{
+"w": "wheat",
+"s": 139.9,
+"e": 140.32,
+"p": 0.983
+},
+{
 "w": "and",
-"s": 144.68,
-"e": 144.82,
-"p": 0.919
+"s": 140.32,
+"e": 140.6,
+"p": 0.993
+},
+{
+"w": "paddy",
+"s": 140.6,
+"e": 141.06,
+"p": 0.954
+},
+{
+"w": "in",
+"s": 141.06,
+"e": 141.3,
+"p": 0.997
+},
+{
+"w": "large",
+"s": 141.3,
+"e": 141.6,
+"p": 0.999
+},
+{
+"w": "amounts.",
+"s": 141.6,
+"e": 142.14,
+"p": 0.998
+},
+{
+"w": "Pulses,",
+"s": 142.82,
+"e": 143.5,
+"p": 0.921
+},
+{
+"w": "oilseeds",
+"s": 143.64,
+"e": 144.16,
+"p": 0.962
+},
+{
+"w": "and",
+"s": 144.16,
+"e": 144.3,
+"p": 0.903
 },
 {
 "w": "cotton",
-"s": 144.82,
-"e": 145.16,
-"p": 0.995
+"s": 144.3,
+"e": 144.64,
+"p": 0.996
 },
 {
 "w": "are",
-"s": 145.16,
-"e": 145.46,
-"p": 0.987
+"s": 144.64,
+"e": 144.92,
+"p": 0.981
 },
 {
 "w": "bought",
-"s": 145.46,
-"e": 145.74,
-"p": 0.998
+"s": 144.92,
+"e": 145.22,
+"p": 0.999
 },
 {
 "w": "by",
-"s": 145.74,
-"e": 145.98,
-"p": 0.998
+"s": 145.22,
+"e": 145.46,
+"p": 0.999
 },
 {
 "w": "other",
-"s": 145.98,
-"e": 146.26,
-"p": 0.997
-},
-{
-"w": "agencies,",
-"s": 146.26,
-"e": 146.8,
-"p": 0.996
-},
-{
-"w": "usually",
-"s": 147.12,
-"e": 147.58,
+"s": 145.46,
+"e": 145.72,
 "p": 0.998
 },
 {
+"w": "agencies,",
+"s": 145.72,
+"e": 146.3,
+"p": 0.999
+},
+{
+"w": "usually",
+"s": 146.58,
+"e": 147.06,
+"p": 0.999
+},
+{
 "w": "when",
-"s": 147.58,
-"e": 147.86,
-"p": 0.992
+"s": 147.06,
+"e": 147.34,
+"p": 0.994
 },
 {
 "w": "market",
-"s": 147.86,
-"e": 148.24,
-"p": 0.996
-},
-{
-"w": "prices",
-"s": 148.24,
-"e": 148.64,
+"s": 147.34,
+"e": 147.72,
 "p": 0.997
 },
 {
+"w": "prices",
+"s": 147.72,
+"e": 148.14,
+"p": 0.998
+},
+{
 "w": "fall",
-"s": 148.64,
-"e": 149.06,
-"p": 0.995
+"s": 148.14,
+"e": 148.52,
+"p": 0.997
 },
 {
 "w": "below",
-"s": 149.06,
+"s": 148.52,
+"e": 148.84,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 148.84,
+"e": 149.02,
+"p": 0.995
+},
+{
+"w": "minimum.",
+"s": 149.02,
 "e": 149.36,
 "p": 0.999
 },
 {
-"w": "the",
-"s": 149.36,
-"e": 149.54,
-"p": 0.993
-},
-{
-"w": "minimum.",
-"s": 149.54,
-"e": 149.86,
-"p": 0.998
-},
-{
 "w": "In",
-"s": 150.78,
-"e": 151.14,
-"p": 0.996
+"s": 150.16,
+"e": 150.62,
+"p": 0.994
 },
 {
 "w": "2024",
-"s": 151.14,
-"e": 151.74,
-"p": 0.988
+"s": 150.62,
+"e": 151.22,
+"p": 0.972
 },
 {
 "w": "-25,",
-"s": 151.74,
-"e": 152.6,
-"p": 0.758
+"s": 151.22,
+"e": 152.06,
+"p": 0.831
 },
 {
 "w": "about",
-"s": 153.0,
-"e": 153.36,
-"p": 0.982
+"s": 152.48,
+"e": 152.84,
+"p": 0.99
 },
 {
 "w": "1",
-"s": 153.36,
-"e": 153.66,
-"p": 0.74
+"s": 152.84,
+"e": 153.14,
+"p": 0.805
 },
 {
 "w": "crore",
-"s": 153.66,
-"e": 154.12,
-"p": 0.737
+"s": 153.14,
+"e": 153.62,
+"p": 0.765
 },
 {
 "w": "84",
-"s": 154.12,
-"e": 154.52,
-"p": 0.97
+"s": 153.62,
+"e": 153.98,
+"p": 0.976
 },
 {
 "w": "lakh",
-"s": 154.52,
-"e": 154.9,
-"p": 0.986
+"s": 153.98,
+"e": 154.38,
+"p": 0.978
 },
 {
 "w": "farmers",
-"s": 154.9,
-"e": 155.46,
-"p": 0.986
+"s": 154.38,
+"e": 154.96,
+"p": 0.987
 },
 {
 "w": "sold",
-"s": 155.46,
-"e": 155.94,
+"s": 154.96,
+"e": 155.42,
 "p": 0.995
 },
 {
 "w": "grain",
-"s": 155.94,
-"e": 156.3,
-"p": 0.988
-},
-{
-"w": "to",
-"s": 156.3,
-"e": 156.52,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 156.52,
-"e": 156.64,
+"s": 155.42,
+"e": 155.78,
 "p": 0.992
 },
 {
+"w": "to",
+"s": 155.78,
+"e": 156.0,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 156.0,
+"e": 156.12,
+"p": 0.995
+},
+{
 "w": "government",
-"s": 156.64,
-"e": 156.96,
-"p": 0.987
-},
-{
-"w": "at",
-"s": 156.96,
-"e": 157.28,
-"p": 0.985
-},
-{
-"w": "these",
-"s": 157.28,
-"e": 157.54,
+"s": 156.12,
+"e": 156.44,
 "p": 0.989
 },
 {
+"w": "at",
+"s": 156.44,
+"e": 156.76,
+"p": 0.99
+},
+{
+"w": "these",
+"s": 156.76,
+"e": 157.02,
+"p": 0.995
+},
+{
 "w": "prices.",
-"s": 157.54,
-"e": 157.96,
-"p": 0.996
+"s": 157.02,
+"e": 157.42,
+"p": 0.997
 },
 {
 "w": "In",
-"s": 158.66,
-"e": 159.02,
+"s": 157.78,
+"e": 158.5,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 159.02,
-"e": 159.12,
-"p": 0.991
+"s": 158.5,
+"e": 158.6,
+"p": 0.997
 },
 {
 "w": "2024",
-"s": 159.12,
-"e": 159.74,
-"p": 0.989
+"s": 158.6,
+"e": 159.22,
+"p": 0.986
 },
 {
 "w": "-25",
-"s": 159.74,
-"e": 160.48,
-"p": 0.971
+"s": 159.22,
+"e": 159.96,
+"p": 0.983
 },
 {
 "w": "wheat",
-"s": 160.48,
-"e": 160.9,
-"p": 0.961
+"s": 159.96,
+"e": 160.38,
+"p": 0.982
 },
 {
 "w": "season",
-"s": 160.9,
-"e": 161.3,
-"p": 0.999
+"s": 160.38,
+"e": 160.78,
+"p": 0.997
 },
 {
 "w": "alone,",
-"s": 161.3,
-"e": 161.7,
-"p": 0.996
+"s": 160.78,
+"e": 161.18,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 162.12,
-"e": 162.18,
-"p": 0.973
+"s": 161.46,
+"e": 161.66,
+"p": 0.988
 },
 {
 "w": "Food",
-"s": 162.18,
-"e": 162.4,
-"p": 0.787
+"s": 161.66,
+"e": 161.9,
+"p": 0.948
 },
 {
 "w": "Corporation",
-"s": 162.4,
-"e": 162.92,
-"p": 0.943
+"s": 161.9,
+"e": 162.4,
+"p": 0.986
 },
 {
 "w": "of",
-"s": 162.92,
-"e": 163.24,
-"p": 0.995
+"s": 162.4,
+"e": 162.72,
+"p": 0.999
 },
 {
 "w": "India",
-"s": 163.24,
-"e": 163.56,
+"s": 162.72,
+"e": 163.04,
 "p": 0.998
 },
 {
 "w": "bought",
-"s": 163.56,
-"e": 164.02,
-"p": 0.995
+"s": 163.04,
+"e": 163.5,
+"p": 0.985
 },
 {
 "w": "about",
-"s": 164.02,
-"e": 164.3,
-"p": 0.984
-},
-{
-"w": "266",
-"s": 164.3,
-"e": 165.8,
-"p": 0.989
-},
-{
-"w": "lakh",
-"s": 165.8,
-"e": 166.06,
-"p": 0.989
-},
-{
-"w": "tonnes",
-"s": 166.06,
-"e": 166.38,
-"p": 0.739
-},
-{
-"w": "of",
-"s": 166.38,
-"e": 166.6,
-"p": 0.994
-},
-{
-"w": "wheat",
-"s": 166.6,
-"e": 166.88,
-"p": 0.999
-},
-{
-"w": "from",
-"s": 166.88,
-"e": 167.32,
-"p": 0.807
-},
-{
-"w": "more",
-"s": 167.32,
-"e": 167.54,
-"p": 0.989
-},
-{
-"w": "than",
-"s": 167.54,
-"e": 167.68,
+"s": 163.5,
+"e": 163.78,
 "p": 0.996
 },
 {
-"w": "22",
-"s": 167.68,
-"e": 168.12,
-"p": 0.997
+"w": "266",
+"s": 164.66,
+"e": 165.3,
+"p": 0.952
 },
 {
 "w": "lakh",
-"s": 168.12,
-"e": 168.54,
+"s": 165.3,
+"e": 165.54,
+"p": 0.947
+},
+{
+"w": "tons",
+"s": 165.54,
+"e": 165.84,
+"p": 0.56
+},
+{
+"w": "of",
+"s": 165.84,
+"e": 166.08,
 "p": 0.997
 },
 {
+"w": "wheat",
+"s": 166.08,
+"e": 166.36,
+"p": 0.998
+},
+{
+"w": "from",
+"s": 166.36,
+"e": 166.8,
+"p": 0.817
+},
+{
+"w": "more",
+"s": 166.8,
+"e": 167.02,
+"p": 0.993
+},
+{
+"w": "than",
+"s": 167.02,
+"e": 167.16,
+"p": 0.998
+},
+{
+"w": "22",
+"s": 167.16,
+"e": 167.58,
+"p": 0.996
+},
+{
+"w": "lakh",
+"s": 167.58,
+"e": 168.02,
+"p": 0.995
+},
+{
 "w": "farmers.",
-"s": 168.54,
-"e": 169.1,
-"p": 0.97
+"s": 168.02,
+"e": 168.58,
+"p": 0.987
 },
 {
 "w": "But",
-"s": 169.94,
-"e": 170.26,
-"p": 0.673
+"s": 169.14,
+"e": 169.76,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 170.26,
-"e": 170.42,
-"p": 0.984
+"s": 169.76,
+"e": 169.9,
+"p": 0.992
 },
 {
 "w": "paddle",
-"s": 170.42,
-"e": 170.8,
-"p": 0.979
+"s": 169.9,
+"e": 170.26,
+"p": 0.976
 },
 {
 "w": "is",
-"s": 170.8,
-"e": 170.98,
-"p": 0.99
+"s": 170.26,
+"e": 170.46,
+"p": 0.988
 },
 {
 "w": "not",
-"s": 170.98,
-"e": 171.22,
+"s": 170.46,
+"e": 170.68,
 "p": 0.999
 },
 {
 "w": "raised",
-"s": 171.22,
-"e": 171.7,
+"s": 170.68,
+"e": 171.18,
 "p": 0.997
 },
 {
 "w": "everywhere.",
-"s": 171.7,
-"e": 172.3,
+"s": 171.18,
+"e": 171.76,
 "p": 0.997
 },
 {
 "w": "Buying",
-"s": 173.16,
-"e": 173.8,
-"p": 0.995
+"s": 172.64,
+"e": 173.28,
+"p": 0.998
 },
 {
 "w": "centres",
-"s": 173.8,
-"e": 174.16,
-"p": 0.817
+"s": 173.28,
+"e": 173.64,
+"p": 0.748
 },
 {
 "w": "are",
-"s": 174.16,
-"e": 174.46,
+"s": 173.64,
+"e": 173.94,
 "p": 0.998
 },
 {
 "w": "many",
-"s": 174.46,
-"e": 174.78,
+"s": 173.94,
+"e": 174.26,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 174.78,
-"e": 175.0,
+"s": 174.26,
+"e": 174.48,
 "p": 0.998
 },
 {
 "w": "some",
-"s": 175.0,
-"e": 175.22,
+"s": 174.48,
+"e": 174.68,
 "p": 0.999
 },
 {
 "w": "states",
-"s": 175.22,
-"e": 175.58,
-"p": 0.985
+"s": 174.68,
+"e": 175.06,
+"p": 0.976
 },
 {
 "w": "and",
-"s": 175.58,
-"e": 175.96,
-"p": 0.695
+"s": 175.06,
+"e": 175.44,
+"p": 0.716
 },
 {
 "w": "few",
-"s": 175.96,
-"e": 176.34,
-"p": 0.996
+"s": 175.44,
+"e": 175.82,
+"p": 0.994
 },
 {
 "w": "are",
-"s": 176.34,
-"e": 176.7,
-"p": 0.717
+"s": 175.82,
+"e": 176.18,
+"p": 0.743
 },
 {
 "w": "far",
-"s": 176.7,
-"e": 176.98,
+"s": 176.18,
+"e": 176.44,
 "p": 0.998
 },
 {
 "w": "away",
-"s": 176.98,
-"e": 177.22,
-"p": 0.948
+"s": 176.44,
+"e": 176.7,
+"p": 0.958
 },
 {
 "w": "in",
-"s": 177.22,
-"e": 177.44,
+"s": 176.7,
+"e": 176.92,
 "p": 0.997
 },
 {
 "w": "others.",
-"s": 177.44,
-"e": 177.72,
-"p": 0.992
+"s": 176.92,
+"e": 177.2,
+"p": 0.99
 },
 {
 "w": "Where",
-"s": 178.46,
-"e": 179.06,
+"s": 177.92,
+"e": 178.56,
 "p": 0.994
 },
 {
 "w": "there",
-"s": 179.06,
-"e": 179.24,
+"s": 178.56,
+"e": 178.72,
 "p": 0.997
 },
 {
 "w": "is",
-"s": 179.24,
-"e": 179.4,
-"p": 0.981
+"s": 178.72,
+"e": 178.88,
+"p": 0.974
 },
 {
 "w": "no",
-"s": 179.4,
-"e": 179.58,
+"s": 178.88,
+"e": 179.06,
 "p": 0.998
 },
 {
 "w": "centre",
-"s": 179.58,
-"e": 179.98,
-"p": 0.979
+"s": 179.06,
+"e": 179.46,
+"p": 0.977
 },
 {
 "w": "nearby,",
-"s": 179.98,
-"e": 180.46,
-"p": 0.991
+"s": 179.46,
+"e": 179.96,
+"p": 0.984
 },
 {
 "w": "many",
-"s": 180.84,
-"e": 181.0,
+"s": 180.32,
+"e": 180.48,
 "p": 0.995
 },
 {
 "w": "small",
-"s": 181.0,
-"e": 181.32,
-"p": 0.997
+"s": 180.48,
+"e": 180.78,
+"p": 0.998
 },
 {
 "w": "farmers",
-"s": 181.32,
-"e": 181.82,
-"p": 0.996
+"s": 180.78,
+"e": 181.3,
+"p": 0.995
 },
 {
 "w": "sell",
-"s": 181.82,
-"e": 182.16,
-"p": 0.997
+"s": 181.3,
+"e": 181.64,
+"p": 0.996
 },
 {
 "w": "to",
-"s": 182.16,
-"e": 182.32,
-"p": 0.999
+"s": 181.64,
+"e": 181.82,
+"p": 0.998
 },
 {
 "w": "private",
-"s": 182.32,
-"e": 182.72,
+"s": 181.82,
+"e": 182.18,
 "p": 0.998
 },
 {
 "w": "traders,",
-"s": 182.72,
-"e": 183.2,
+"s": 182.18,
+"e": 182.68,
 "p": 0.998
 },
 {
 "w": "sometimes",
-"s": 183.46,
-"e": 183.86,
+"s": 182.94,
+"e": 183.34,
 "p": 0.996
 },
 {
 "w": "below",
-"s": 183.86,
-"e": 184.28,
+"s": 183.34,
+"e": 183.76,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 184.28,
-"e": 184.48,
-"p": 0.995
+"s": 183.76,
+"e": 183.96,
+"p": 0.993
 },
 {
 "w": "minimum",
-"s": 184.48,
-"e": 184.78,
+"s": 183.96,
+"e": 184.26,
 "p": 0.996
 },
 {
 "w": "price.",
-"s": 184.78,
-"e": 185.24,
-"p": 0.996
+"s": 184.26,
+"e": 184.7,
+"p": 0.995
 },
 {
-"w": "So,",
-"s": 185.86,
-"e": 186.4,
+"w": "So",
+"s": 185.22,
+"e": 185.86,
 "p": 0.99
 },
 {
 "w": "the",
-"s": 186.64,
-"e": 186.66,
-"p": 0.99
+"s": 185.86,
+"e": 186.12,
+"p": 0.614
 },
 {
 "w": "minimum",
-"s": 186.66,
-"e": 186.94,
-"p": 0.995
-},
-{
-"w": "price",
-"s": 186.94,
-"e": 187.3,
+"s": 186.12,
+"e": 186.42,
 "p": 0.997
 },
 {
+"w": "price",
+"s": 186.42,
+"e": 186.76,
+"p": 0.995
+},
+{
 "w": "is",
-"s": 187.3,
-"e": 187.56,
+"s": 186.76,
+"e": 187.02,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 187.56,
-"e": 187.68,
+"s": 187.02,
+"e": 187.16,
 "p": 0.998
 },
 {
 "w": "promise.",
-"s": 187.68,
-"e": 188.1,
-"p": 0.998
+"s": 187.16,
+"e": 187.56,
+"p": 0.999
 },
 {
 "w": "How",
-"s": 188.78,
-"e": 189.3,
-"p": 0.986
+"s": 188.38,
+"e": 188.8,
+"p": 0.995
 },
 {
 "w": "much",
-"s": 189.3,
-"e": 189.52,
+"s": 188.8,
+"e": 188.98,
 "p": 0.999
 },
 {
 "w": "it",
-"s": 189.52,
-"e": 189.68,
-"p": 0.988
+"s": 188.98,
+"e": 189.16,
+"p": 0.989
 },
 {
 "w": "helps",
-"s": 189.68,
-"e": 190.04,
-"p": 0.999
+"s": 189.16,
+"e": 189.5,
+"p": 0.998
 },
 {
 "w": "depends",
-"s": 190.04,
-"e": 190.38,
-"p": 0.944
+"s": 189.5,
+"e": 189.88,
+"p": 0.955
 },
 {
 "w": "on",
-"s": 190.38,
-"e": 190.76,
+"s": 189.88,
+"e": 190.24,
 "p": 0.994
 },
 {
 "w": "whether",
-"s": 190.76,
-"e": 191.0,
+"s": 190.24,
+"e": 190.48,
 "p": 0.995
 },
 {
 "w": "a",
-"s": 191.0,
-"e": 191.18,
-"p": 0.986
+"s": 190.48,
+"e": 190.66,
+"p": 0.992
 },
 {
 "w": "buyer",
-"s": 191.18,
-"e": 191.5,
-"p": 0.998
+"s": 190.66,
+"e": 190.98,
+"p": 0.997
 },
 {
 "w": "is",
-"s": 191.5,
-"e": 191.7,
+"s": 190.98,
+"e": 191.18,
 "p": 0.997
 },
 {
 "w": "close",
-"s": 191.7,
-"e": 191.96,
-"p": 0.975
+"s": 191.18,
+"e": 191.44,
+"p": 0.966
 },
 {
 "w": "by",
-"s": 191.96,
-"e": 192.24,
-"p": 0.948
+"s": 191.44,
+"e": 191.72,
+"p": 0.923
 },
 {
 "w": "on",
-"s": 192.24,
-"e": 192.38,
-"p": 0.98
+"s": 191.72,
+"e": 191.86,
+"p": 0.986
 },
 {
 "w": "the",
-"s": 192.38,
-"e": 192.52,
-"p": 0.993
+"s": 191.86,
+"e": 192.0,
+"p": 0.75
 },
 {
-"w": "day",
-"s": 192.52,
-"e": 192.74,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 192.74,
-"e": 193.2,
-"p": 0.496
-},
-{
-"w": "farmer",
-"s": 193.2,
-"e": 193.44,
-"p": 0.994
-},
-{
-"w": "sells.",
-"s": 193.44,
-"e": 193.9,
-"p": 0.998
-},
-{
-"w": "Third,",
-"s": 194.6,
-"e": 195.22,
-"p": 0.844
-},
-{
-"w": "what",
-"s": 195.5,
-"e": 195.7,
-"p": 0.988
-},
-{
-"w": "it",
-"s": 195.7,
-"e": 195.84,
-"p": 0.98
-},
-{
-"w": "costs",
-"s": 195.84,
-"e": 196.16,
-"p": 0.977
-},
-{
-"w": "the",
-"s": 196.16,
-"e": 196.32,
-"p": 0.997
-},
-{
-"w": "country.",
-"s": 196.32,
-"e": 196.68,
-"p": 0.85
-},
-{
-"w": "The",
-"s": 197.5,
-"e": 198.02,
-"p": 0.992
-},
-{
-"w": "grain",
-"s": 198.02,
-"e": 198.36,
-"p": 0.992
-},
-{
-"w": "the",
-"s": 198.36,
-"e": 198.62,
-"p": 0.937
-},
-{
-"w": "government",
-"s": 198.62,
-"e": 198.96,
-"p": 0.988
-},
-{
-"w": "buys",
-"s": 198.96,
-"e": 199.44,
-"p": 0.998
-},
-{
-"w": "feeds",
-"s": 199.44,
-"e": 199.96,
-"p": 0.885
-},
-{
-"w": "the",
-"s": 199.96,
-"e": 200.18,
-"p": 0.998
-},
-{
-"w": "public",
-"s": 200.18,
-"e": 200.58,
-"p": 0.987
-},
-{
-"w": "distribution",
-"s": 200.58,
-"e": 201.02,
-"p": 0.997
-},
-{
-"w": "system,",
-"s": 201.02,
-"e": 201.74,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 202.0,
-"e": 202.24,
-"p": 0.995
-},
-{
-"w": "ration",
-"s": 202.24,
-"e": 202.54,
-"p": 0.967
-},
-{
-"w": "shops",
-"s": 202.54,
-"e": 202.94,
-"p": 0.995
-},
-{
-"w": "that",
-"s": 202.94,
-"e": 203.18,
-"p": 0.994
-},
-{
-"w": "sell",
-"s": 203.18,
-"e": 203.48,
-"p": 0.996
-},
-{
-"w": "cheap",
-"s": 203.48,
-"e": 203.74,
-"p": 0.996
-},
-{
-"w": "grain",
-"s": 203.74,
-"e": 204.16,
-"p": 0.985
-},
-{
-"w": "to",
-"s": 204.16,
-"e": 204.42,
-"p": 0.993
-},
-{
-"w": "millions",
-"s": 204.42,
-"e": 204.84,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 204.84,
-"e": 205.12,
-"p": 0.999
-},
-{
-"w": "families.",
-"s": 205.12,
-"e": 205.56,
-"p": 0.999
-},
-{
-"w": "Between",
-"s": 206.2,
-"e": 206.92,
-"p": 0.994
-},
-{
-"w": "2014",
-"s": 206.92,
-"e": 207.64,
-"p": 0.992
-},
-{
-"w": "-15",
-"s": 207.64,
-"e": 208.16,
-"p": 0.849
-},
-{
-"w": "and",
-"s": 208.16,
-"e": 208.52,
-"p": 0.982
-},
-{
-"w": "2025",
-"s": 208.52,
-"e": 209.12,
-"p": 0.979
-},
-{
-"w": "-26,",
-"s": 209.12,
-"e": 209.98,
-"p": 0.976
-},
-{
-"w": "the",
-"s": 210.3,
-"e": 210.62,
-"p": 0.998
-},
-{
-"w": "government",
-"s": 210.62,
-"e": 211.02,
-"p": 0.994
-},
-{
-"w": "paid",
-"s": 211.02,
-"e": 211.46,
-"p": 0.998
-},
-{
-"w": "paddy",
-"s": 211.46,
-"e": 211.88,
-"p": 0.864
-},
-{
-"w": "farmers",
-"s": 211.88,
-"e": 212.3,
-"p": 0.997
-},
-{
-"w": "about",
-"s": 212.3,
-"e": 212.64,
-"p": 0.995
-},
-{
-"w": "16",
-"s": 212.64,
-"e": 213.18,
-"p": 0.907
-},
-{
-"w": "lakh",
-"s": 213.18,
-"e": 213.52,
-"p": 0.946
-},
-{
-"w": "crore",
-"s": 213.52,
-"e": 213.96,
-"p": 0.944
-},
-{
-"w": "rupees",
-"s": 213.96,
-"e": 214.2,
-"p": 0.982
-},
-{
-"w": "at",
-"s": 214.2,
-"e": 214.6,
-"p": 0.984
-},
-{
-"w": "minimum",
-"s": 214.6,
-"e": 214.94,
-"p": 0.995
-},
-{
-"w": "prices.",
-"s": 214.94,
-"e": 215.52,
-"p": 0.993
-},
-{
-"w": "Over",
-"s": 216.08,
-"e": 216.8,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 216.8,
-"e": 216.92,
-"p": 1.0
-},
-{
-"w": "same",
-"s": 216.92,
-"e": 217.18,
-"p": 0.999
-},
-{
-"w": "years,",
-"s": 217.18,
-"e": 217.6,
-"p": 0.951
-},
-{
-"w": "it",
-"s": 217.82,
-"e": 217.88,
-"p": 0.998
-},
-{
-"w": "paid",
-"s": 217.88,
-"e": 218.14,
-"p": 0.998
-},
-{
-"w": "wheat",
-"s": 218.14,
-"e": 218.46,
-"p": 0.993
-},
-{
-"w": "farmers",
-"s": 218.46,
-"e": 218.92,
-"p": 0.996
-},
-{
-"w": "about",
-"s": 218.92,
-"e": 219.26,
-"p": 0.997
-},
-{
-"w": "7",
-"s": 219.26,
-"e": 219.68,
-"p": 0.917
-},
-{
-"w": "lakh",
-"s": 219.68,
-"e": 219.98,
-"p": 0.987
-},
-{
-"w": "crore",
-"s": 219.98,
-"e": 220.4,
-"p": 0.997
-},
-{
-"w": "rupees.",
-"s": 220.4,
-"e": 220.66,
-"p": 0.997
-},
-{
-"w": "Buying,",
-"s": 221.48,
-"e": 222.04,
-"p": 0.947
-},
-{
-"w": "storing",
-"s": 222.26,
-"e": 222.6,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 222.6,
-"e": 222.84,
-"p": 0.92
-},
-{
-"w": "moving",
-"s": 222.84,
-"e": 223.2,
-"p": 0.999
-},
-{
-"w": "all",
-"s": 223.2,
-"e": 223.54,
-"p": 0.882
-},
-{
-"w": "this",
-"s": 223.54,
-"e": 223.8,
-"p": 0.982
-},
-{
-"w": "grain",
-"s": 223.8,
-"e": 224.12,
-"p": 0.993
-},
-{
-"w": "costs",
-"s": 224.12,
-"e": 224.54,
-"p": 0.825
-},
-{
-"w": "money",
-"s": 224.54,
-"e": 224.84,
-"p": 0.997
-},
-{
-"w": "too",
-"s": 224.84,
-"e": 225.1,
-"p": 0.959
-},
-{
-"w": "and",
-"s": 225.1,
-"e": 225.56,
-"p": 0.394
-},
-{
-"w": "it",
-"s": 225.56,
-"e": 225.7,
-"p": 0.757
-},
-{
-"w": "is",
-"s": 225.7,
-"e": 225.84,
+"w": "day,",
+"s": 192.0,
+"e": 192.2,
 "p": 0.97
 },
 {
-"w": "paid",
-"s": 225.84,
-"e": 226.1,
-"p": 0.995
-},
-{
-"w": "for",
-"s": 226.1,
-"e": 226.36,
-"p": 0.977
-},
-{
-"w": "through",
-"s": 226.36,
-"e": 226.62,
-"p": 0.988
-},
-{
 "w": "the",
-"s": 226.62,
-"e": 226.82,
-"p": 0.941
+"s": 192.54,
+"e": 192.7,
+"p": 0.445
 },
 {
-"w": "food",
-"s": 226.82,
-"e": 227.08,
-"p": 0.977
-},
-{
-"w": "subsidy",
-"s": 227.08,
-"e": 227.62,
-"p": 0.996
-},
-{
-"w": "in",
-"s": 227.62,
-"e": 227.86,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 227.86,
-"e": 227.98,
-"p": 0.997
-},
-{
-"w": "union",
-"s": 227.98,
-"e": 228.28,
-"p": 0.812
-},
-{
-"w": "budget.",
-"s": 228.28,
-"e": 228.68,
-"p": 0.994
-},
-{
-"w": "That",
-"s": 229.4,
-"e": 229.96,
-"p": 0.991
-},
-{
-"w": "money",
-"s": 229.96,
-"e": 230.2,
-"p": 0.997
-},
-{
-"w": "also",
-"s": 230.2,
-"e": 230.56,
-"p": 0.997
-},
-{
-"w": "buys",
-"s": 230.56,
-"e": 230.86,
-"p": 0.971
-},
-{
-"w": "something",
-"s": 230.86,
-"e": 231.28,
-"p": 0.999
-},
-{
-"w": "useful,",
-"s": 231.28,
-"e": 231.74,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 232.0,
-"e": 232.2,
-"p": 0.997
-},
-{
-"w": "store",
-"s": 232.2,
-"e": 232.52,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 232.52,
-"e": 232.7,
-"p": 0.997
-},
-{
-"w": "grain",
-"s": 232.7,
-"e": 233.02,
-"p": 0.991
-},
-{
-"w": "for",
-"s": 233.02,
-"e": 233.32,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 233.32,
-"e": 233.46,
-"p": 0.991
-},
-{
-"w": "ration",
-"s": 233.46,
-"e": 233.76,
-"p": 0.974
-},
-{
-"w": "shops",
-"s": 233.76,
-"e": 234.2,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 234.2,
-"e": 234.54,
-"p": 0.956
-},
-{
-"w": "for",
-"s": 234.54,
-"e": 234.76,
-"p": 0.995
-},
-{
-"w": "years",
-"s": 234.76,
-"e": 235.1,
-"p": 0.995
-},
-{
-"w": "when",
-"s": 235.1,
-"e": 235.3,
-"p": 0.988
-},
-{
-"w": "the",
-"s": 235.3,
-"e": 235.42,
-"p": 0.988
-},
-{
-"w": "harvest",
-"s": 235.42,
-"e": 235.8,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 235.8,
-"e": 236.04,
-"p": 0.999
-},
-{
-"w": "poor.",
-"s": 236.04,
-"e": 236.4,
-"p": 0.998
-},
-{
-"w": "There",
-"s": 237.02,
-"e": 237.58,
-"p": 0.976
-},
-{
-"w": "is",
-"s": 237.58,
-"e": 237.7,
-"p": 0.829
-},
-{
-"w": "also",
-"s": 237.7,
-"e": 237.94,
-"p": 0.992
-},
-{
-"w": "a",
-"s": 237.94,
-"e": 238.12,
-"p": 0.992
-},
-{
-"w": "side",
-"s": 238.12,
-"e": 238.38,
-"p": 0.997
-},
-{
-"w": "effect.",
-"s": 238.38,
-"e": 238.76,
-"p": 0.874
-},
-{
-"w": "When",
-"s": 239.72,
-"e": 240.28,
-"p": 0.994
-},
-{
-"w": "wheat",
-"s": 240.28,
-"e": 240.54,
-"p": 0.954
-},
-{
-"w": "and",
-"s": 240.54,
-"e": 240.72,
-"p": 0.989
-},
-{
-"w": "rice",
-"s": 240.72,
-"e": 240.98,
-"p": 0.999
-},
-{
-"w": "have",
-"s": 240.98,
-"e": 241.22,
-"p": 0.993
-},
-{
-"w": "a",
-"s": 241.22,
-"e": 241.34,
-"p": 0.997
-},
-{
-"w": "sure",
-"s": 241.34,
-"e": 241.6,
-"p": 0.856
-},
-{
-"w": "buyer,",
-"s": 241.6,
-"e": 242.02,
-"p": 0.996
-},
-{
-"w": "farmers",
-"s": 242.32,
-"e": 242.74,
-"p": 0.995
-},
-{
-"w": "grow",
-"s": 242.74,
-"e": 243.02,
-"p": 0.997
-},
-{
-"w": "more",
-"s": 243.02,
-"e": 243.3,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 243.3,
-"e": 243.46,
-"p": 0.984
-},
-{
-"w": "them",
-"s": 243.46,
-"e": 243.68,
-"p": 0.997
-},
-{
-"w": "because",
-"s": 243.68,
-"e": 244.18,
-"p": 0.795
-},
-{
-"w": "the",
-"s": 244.18,
-"e": 244.38,
-"p": 0.995
-},
-{
-"w": "risk",
-"s": 244.38,
-"e": 244.66,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 244.66,
-"e": 244.86,
-"p": 0.998
-},
-{
-"w": "lower",
-"s": 244.86,
-"e": 245.22,
-"p": 0.996
-},
-{
-"w": "even",
-"s": 245.22,
-"e": 245.82,
-"p": 0.774
-},
-{
-"w": "in",
-"s": 245.82,
-"e": 246.0,
-"p": 0.996
-},
-{
-"w": "places",
-"s": 246.0,
-"e": 246.34,
+"w": "farmer",
+"s": 192.7,
+"e": 192.9,
 "p": 0.986
 },
 {
-"w": "that",
-"s": 246.34,
-"e": 246.62,
-"p": 0.988
-},
-{
-"w": "are",
-"s": 246.62,
-"e": 246.76,
-"p": 0.997
-},
-{
-"w": "short",
-"s": 246.76,
-"e": 247.06,
-"p": 0.91
-},
-{
-"w": "of",
-"s": 247.06,
-"e": 247.26,
-"p": 0.997
-},
-{
-"w": "water.",
-"s": 247.26,
-"e": 247.62,
-"p": 0.994
-},
-{
-"w": "Meanwhile,",
-"s": 248.32,
-"e": 249.04,
-"p": 0.994
-},
-{
-"w": "India",
-"s": 249.34,
-"e": 249.82,
-"p": 0.997
-},
-{
-"w": "still",
-"s": 249.82,
-"e": 250.14,
-"p": 0.996
-},
-{
-"w": "imports",
-"s": 250.14,
-"e": 250.7,
-"p": 0.993
-},
-{
-"w": "pulses",
-"s": 250.7,
-"e": 251.14,
-"p": 0.992
-},
-{
-"w": "and",
-"s": 251.14,
-"e": 251.56,
-"p": 0.996
-},
-{
-"w": "cooking",
-"s": 251.56,
-"e": 251.9,
-"p": 0.998
-},
-{
-"w": "oil.",
-"s": 251.9,
-"e": 252.3,
-"p": 0.998
-},
-{
-"w": "In",
-"s": 252.66,
-"e": 253.38,
-"p": 0.993
-},
-{
-"w": "recent",
-"s": 253.38,
-"e": 253.72,
-"p": 0.999
-},
-{
-"w": "years,",
-"s": 253.72,
-"e": 254.16,
-"p": 0.999
-},
-{
-"w": "minimum",
-"s": 254.38,
-"e": 254.74,
-"p": 0.986
-},
-{
-"w": "prices",
-"s": 254.74,
-"e": 255.28,
-"p": 0.996
-},
-{
-"w": "for",
-"s": 255.28,
-"e": 255.64,
-"p": 0.996
-},
-{
-"w": "some",
-"s": 255.64,
-"e": 255.88,
-"p": 0.997
-},
-{
-"w": "pulses",
-"s": 255.88,
-"e": 256.3,
-"p": 0.996
-},
-{
-"w": "and",
-"s": 256.3,
-"e": 256.54,
-"p": 0.996
-},
-{
-"w": "oilseeds",
-"s": 256.54,
-"e": 257.18,
-"p": 0.849
-},
-{
-"w": "have",
-"s": 257.18,
-"e": 257.46,
+"w": "sells.",
+"s": 192.9,
+"e": 193.38,
 "p": 0.995
 },
 {
-"w": "risen",
-"s": 257.46,
-"e": 257.78,
-"p": 0.997
+"w": "Third,",
+"s": 194.12,
+"e": 194.7,
+"p": 0.87
 },
 {
-"w": "faster,",
-"s": 257.78,
-"e": 258.36,
-"p": 0.998
+"w": "what",
+"s": 194.98,
+"e": 195.2,
+"p": 0.966
 },
 {
-"w": "which",
-"s": 258.56,
-"e": 258.92,
-"p": 0.999
+"w": "it",
+"s": 195.2,
+"e": 195.32,
+"p": 0.946
 },
 {
-"w": "can",
-"s": 258.92,
-"e": 259.12,
-"p": 0.997
-},
-{
-"w": "encourage",
-"s": 259.12,
-"e": 259.58,
-"p": 0.997
-},
-{
-"w": "farmers",
-"s": 259.58,
-"e": 260.06,
-"p": 0.997
-},
-{
-"w": "to",
-"s": 260.06,
-"e": 260.28,
-"p": 0.999
-},
-{
-"w": "grow",
-"s": 260.28,
-"e": 260.5,
-"p": 0.999
-},
-{
-"w": "more",
-"s": 260.5,
-"e": 260.78,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 260.78,
-"e": 260.96,
-"p": 0.98
-},
-{
-"w": "them.",
-"s": 260.96,
-"e": 261.12,
-"p": 0.995
-},
-{
-"w": "For",
-"s": 261.44,
-"e": 262.16,
-"p": 0.997
-},
-{
-"w": "mustard,",
-"s": 262.16,
-"e": 262.6,
+"w": "costs",
+"s": 195.32,
+"e": 195.62,
 "p": 0.928
 },
 {
 "w": "the",
-"s": 262.88,
-"e": 263.04,
-"p": 0.997
-},
-{
-"w": "increase",
-"s": 263.04,
-"e": 263.5,
-"p": 0.998
-},
-{
-"w": "for",
-"s": 263.5,
-"e": 263.72,
-"p": 0.992
-},
-{
-"w": "2027",
-"s": 263.72,
-"e": 264.62,
-"p": 0.979
-},
-{
-"w": "-28",
-"s": 264.62,
-"e": 265.16,
-"p": 0.847
-},
-{
-"w": "is",
-"s": 265.16,
-"e": 265.6,
-"p": 0.986
-},
-{
-"w": "Rs",
-"s": 265.6,
-"e": 265.88,
-"p": 0.608
-},
-{
-"w": "413",
-"s": 265.88,
-"e": 266.98,
-"p": 0.801
-},
-{
-"w": "a",
-"s": 266.98,
-"e": 267.64,
-"p": 0.533
-},
-{
-"w": "quintile.",
-"s": 267.64,
-"e": 268.12,
-"p": 0.807
-},
-{
-"w": "For",
-"s": 268.44,
-"e": 268.94,
-"p": 0.996
-},
-{
-"w": "wheat,",
-"s": 268.94,
-"e": 269.24,
-"p": 0.993
-},
-{
-"w": "it",
-"s": 269.62,
-"e": 269.7,
-"p": 0.988
-},
-{
-"w": "is",
-"s": 269.7,
-"e": 269.86,
-"p": 0.967
-},
-{
-"w": "25.",
-"s": 269.86,
-"e": 270.32,
-"p": 0.776
-},
-{
-"w": "Economists",
-"s": 271.44,
-"e": 272.16,
+"s": 195.62,
+"e": 195.8,
 "p": 0.994
 },
 {
-"w": "still",
-"s": 272.16,
-"e": 272.46,
-"p": 0.44
+"w": "country.",
+"s": 195.8,
+"e": 196.16,
+"p": 0.995
 },
 {
-"w": "debate",
-"s": 272.46,
-"e": 272.82,
+"w": "The",
+"s": 196.84,
+"e": 197.52,
+"p": 0.993
+},
+{
+"w": "grain",
+"s": 197.52,
+"e": 197.82,
+"p": 0.991
+},
+{
+"w": "the",
+"s": 197.82,
+"e": 198.08,
+"p": 0.968
+},
+{
+"w": "government",
+"s": 198.08,
+"e": 198.44,
+"p": 0.991
+},
+{
+"w": "buys",
+"s": 198.44,
+"e": 198.92,
+"p": 0.998
+},
+{
+"w": "feeds",
+"s": 198.92,
+"e": 199.44,
+"p": 0.899
+},
+{
+"w": "the",
+"s": 199.44,
+"e": 199.66,
+"p": 0.998
+},
+{
+"w": "public",
+"s": 199.66,
+"e": 200.06,
+"p": 0.989
+},
+{
+"w": "distribution",
+"s": 200.06,
+"e": 200.52,
+"p": 0.996
+},
+{
+"w": "system,",
+"s": 200.52,
+"e": 201.22,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 272.82,
-"e": 273.02,
-"p": 0.998
+"s": 201.48,
+"e": 201.7,
+"p": 0.995
 },
 {
-"w": "right",
-"s": 273.02,
-"e": 273.26,
-"p": 0.992
+"w": "ration",
+"s": 201.7,
+"e": 202.02,
+"p": 0.957
 },
 {
-"w": "balance",
-"s": 273.26,
-"e": 273.68,
+"w": "shops",
+"s": 202.02,
+"e": 202.42,
+"p": 0.996
+},
+{
+"w": "that",
+"s": 202.42,
+"e": 202.66,
+"p": 0.996
+},
+{
+"w": "sell",
+"s": 202.66,
+"e": 202.96,
+"p": 0.995
+},
+{
+"w": "cheap",
+"s": 202.96,
+"e": 203.22,
+"p": 0.996
+},
+{
+"w": "grain",
+"s": 203.22,
+"e": 203.66,
+"p": 0.989
+},
+{
+"w": "to",
+"s": 203.66,
+"e": 203.9,
+"p": 0.995
+},
+{
+"w": "millions",
+"s": 203.9,
+"e": 204.36,
+"p": 0.997
+},
+{
+"w": "of",
+"s": 204.36,
+"e": 204.6,
 "p": 0.999
 },
 {
-"w": "between",
-"s": 273.68,
-"e": 274.0,
+"w": "families.",
+"s": 204.6,
+"e": 205.06,
 "p": 0.998
 },
 {
-"w": "a",
-"s": 274.0,
-"e": 274.28,
-"p": 0.976
+"w": "Between",
+"s": 205.72,
+"e": 206.4,
+"p": 0.996
 },
 {
-"w": "sure",
-"s": 274.28,
-"e": 274.5,
-"p": 0.794
+"w": "2014",
+"s": 206.4,
+"e": 207.12,
+"p": 0.995
 },
 {
-"w": "income",
-"s": 274.5,
-"e": 274.88,
+"w": "-15",
+"s": 207.12,
+"e": 207.64,
+"p": 0.835
+},
+{
+"w": "and",
+"s": 207.64,
+"e": 208.0,
+"p": 0.985
+},
+{
+"w": "2025",
+"s": 208.0,
+"e": 208.6,
+"p": 0.982
+},
+{
+"w": "-26,",
+"s": 208.6,
+"e": 209.42,
+"p": 0.978
+},
+{
+"w": "the",
+"s": 209.78,
+"e": 210.1,
+"p": 0.998
+},
+{
+"w": "government",
+"s": 210.1,
+"e": 210.5,
+"p": 0.995
+},
+{
+"w": "paid",
+"s": 210.5,
+"e": 210.94,
+"p": 0.998
+},
+{
+"w": "paddy",
+"s": 210.94,
+"e": 211.36,
+"p": 0.831
+},
+{
+"w": "farmers",
+"s": 211.36,
+"e": 211.78,
+"p": 0.997
+},
+{
+"w": "about",
+"s": 211.78,
+"e": 212.1,
+"p": 0.995
+},
+{
+"w": "16",
+"s": 212.1,
+"e": 212.64,
+"p": 0.872
+},
+{
+"w": "lakh",
+"s": 212.64,
+"e": 212.98,
+"p": 0.958
+},
+{
+"w": "crore",
+"s": 212.98,
+"e": 213.44,
+"p": 0.962
+},
+{
+"w": "rupees",
+"s": 213.44,
+"e": 213.68,
+"p": 0.98
+},
+{
+"w": "at",
+"s": 213.68,
+"e": 214.08,
+"p": 0.978
+},
+{
+"w": "minimum",
+"s": 214.08,
+"e": 214.42,
+"p": 0.995
+},
+{
+"w": "prices.",
+"s": 214.42,
+"e": 215.0,
+"p": 0.989
+},
+{
+"w": "Over",
+"s": 215.6,
+"e": 216.28,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 216.28,
+"e": 216.4,
+"p": 1.0
+},
+{
+"w": "same",
+"s": 216.4,
+"e": 216.66,
+"p": 0.999
+},
+{
+"w": "years,",
+"s": 216.66,
+"e": 217.08,
+"p": 0.947
+},
+{
+"w": "it",
+"s": 217.28,
+"e": 217.36,
+"p": 0.998
+},
+{
+"w": "paid",
+"s": 217.36,
+"e": 217.62,
+"p": 0.997
+},
+{
+"w": "wheat",
+"s": 217.62,
+"e": 217.94,
+"p": 0.994
+},
+{
+"w": "farmers",
+"s": 217.94,
+"e": 218.4,
+"p": 0.993
+},
+{
+"w": "about",
+"s": 218.4,
+"e": 218.72,
+"p": 0.998
+},
+{
+"w": "7",
+"s": 218.72,
+"e": 219.16,
+"p": 0.935
+},
+{
+"w": "lakh",
+"s": 219.16,
+"e": 219.46,
+"p": 0.992
+},
+{
+"w": "crore",
+"s": 219.46,
+"e": 219.88,
+"p": 0.997
+},
+{
+"w": "rupees.",
+"s": 219.88,
+"e": 220.2,
+"p": 0.997
+},
+{
+"w": "Buying,",
+"s": 220.96,
+"e": 221.52,
+"p": 0.926
+},
+{
+"w": "storing",
+"s": 221.74,
+"e": 222.08,
+"p": 0.997
+},
+{
+"w": "and",
+"s": 222.08,
+"e": 222.32,
+"p": 0.903
+},
+{
+"w": "moving",
+"s": 222.32,
+"e": 222.68,
+"p": 0.999
+},
+{
+"w": "all",
+"s": 222.68,
+"e": 223.04,
+"p": 0.914
+},
+{
+"w": "this",
+"s": 223.04,
+"e": 223.28,
+"p": 0.981
+},
+{
+"w": "grain",
+"s": 223.28,
+"e": 223.6,
+"p": 0.994
+},
+{
+"w": "costs",
+"s": 223.6,
+"e": 224.04,
+"p": 0.854
+},
+{
+"w": "money",
+"s": 224.04,
+"e": 224.32,
+"p": 0.997
+},
+{
+"w": "too,",
+"s": 224.32,
+"e": 224.58,
+"p": 0.961
+},
+{
+"w": "and",
+"s": 224.74,
+"e": 225.06,
+"p": 0.988
+},
+{
+"w": "it",
+"s": 225.06,
+"e": 225.18,
+"p": 0.922
+},
+{
+"w": "is",
+"s": 225.18,
+"e": 225.34,
+"p": 0.975
+},
+{
+"w": "paid",
+"s": 225.34,
+"e": 225.58,
 "p": 0.996
 },
 {
 "w": "for",
-"s": 274.88,
-"e": 275.16,
-"p": 0.996
+"s": 225.58,
+"e": 225.86,
+"p": 0.973
 },
 {
-"w": "farmers,",
-"s": 275.16,
-"e": 275.58,
+"w": "through",
+"s": 225.86,
+"e": 226.1,
 "p": 0.989
 },
 {
 "w": "the",
-"s": 275.92,
-"e": 276.16,
-"p": 0.998
+"s": 226.1,
+"e": 226.28,
+"p": 0.943
 },
 {
-"w": "cost",
-"s": 276.16,
-"e": 276.5,
-"p": 0.855
+"w": "food",
+"s": 226.28,
+"e": 226.56,
+"p": 0.985
 },
 {
-"w": "to",
-"s": 276.5,
-"e": 276.68,
+"w": "subsidy",
+"s": 226.56,
+"e": 227.1,
 "p": 0.996
 },
 {
+"w": "in",
+"s": 227.1,
+"e": 227.34,
+"p": 0.995
+},
+{
 "w": "the",
-"s": 276.68,
-"e": 276.8,
+"s": 227.34,
+"e": 227.46,
+"p": 0.997
+},
+{
+"w": "union",
+"s": 227.46,
+"e": 227.76,
+"p": 0.818
+},
+{
+"w": "budget.",
+"s": 227.76,
+"e": 228.16,
+"p": 0.996
+},
+{
+"w": "That",
+"s": 228.88,
+"e": 229.44,
 "p": 0.991
 },
 {
-"w": "budget",
-"s": 276.8,
-"e": 277.18,
+"w": "money",
+"s": 229.44,
+"e": 229.68,
+"p": 0.997
+},
+{
+"w": "also",
+"s": 229.68,
+"e": 230.04,
+"p": 0.997
+},
+{
+"w": "buys",
+"s": 230.04,
+"e": 230.34,
+"p": 0.968
+},
+{
+"w": "something",
+"s": 230.34,
+"e": 230.76,
+"p": 0.999
+},
+{
+"w": "useful,",
+"s": 230.76,
+"e": 231.24,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 231.46,
+"e": 231.68,
+"p": 0.996
+},
+{
+"w": "store",
+"s": 231.68,
+"e": 232.0,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 232.0,
+"e": 232.18,
+"p": 0.997
+},
+{
+"w": "grain",
+"s": 232.18,
+"e": 232.52,
+"p": 0.992
+},
+{
+"w": "for",
+"s": 232.52,
+"e": 232.8,
+"p": 0.993
+},
+{
+"w": "the",
+"s": 232.8,
+"e": 232.94,
+"p": 0.987
+},
+{
+"w": "ration",
+"s": 232.94,
+"e": 233.24,
+"p": 0.977
+},
+{
+"w": "shops",
+"s": 233.24,
+"e": 233.68,
 "p": 0.995
 },
 {
 "w": "and",
-"s": 277.18,
-"e": 277.74,
-"p": 0.58
+"s": 233.68,
+"e": 234.02,
+"p": 0.856
+},
+{
+"w": "for",
+"s": 234.02,
+"e": 234.24,
+"p": 0.994
+},
+{
+"w": "years",
+"s": 234.24,
+"e": 234.58,
+"p": 0.995
+},
+{
+"w": "when",
+"s": 234.58,
+"e": 234.78,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 277.74,
-"e": 277.9,
-"p": 0.995
+"s": 234.78,
+"e": 234.9,
+"p": 0.987
 },
 {
-"w": "crops",
-"s": 277.9,
-"e": 278.32,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 278.32,
-"e": 278.54,
-"p": 0.991
-},
-{
-"w": "country",
-"s": 278.54,
-"e": 278.88,
-"p": 0.995
-},
-{
-"w": "needs",
-"s": 278.88,
-"e": 279.24,
+"w": "harvest",
+"s": 234.9,
+"e": 235.28,
 "p": 0.998
-},
-{
-"w": "most.",
-"s": 279.24,
-"e": 279.7,
-"p": 0.986
-},
-{
-"w": "Let",
-"s": 280.3,
-"e": 280.9,
-"p": 0.991
-},
-{
-"w": "us",
-"s": 280.9,
-"e": 281.06,
-"p": 0.981
-},
-{
-"w": "put",
-"s": 281.06,
-"e": 281.24,
-"p": 0.998
-},
-{
-"w": "it",
-"s": 281.24,
-"e": 281.4,
-"p": 0.997
-},
-{
-"w": "together.",
-"s": 281.4,
-"e": 281.76,
-"p": 0.999
-},
-{
-"w": "The",
-"s": 282.48,
-"e": 283.08,
-"p": 0.991
-},
-{
-"w": "minimum",
-"s": 283.08,
-"e": 283.38,
-"p": 0.969
-},
-{
-"w": "support",
-"s": 283.38,
-"e": 283.88,
-"p": 0.995
-},
-{
-"w": "price",
-"s": 283.88,
-"e": 284.26,
-"p": 0.995
 },
 {
 "w": "is",
-"s": 284.26,
-"e": 284.52,
+"s": 235.28,
+"e": 235.52,
+"p": 0.999
+},
+{
+"w": "poor.",
+"s": 235.52,
+"e": 235.88,
 "p": 0.998
 },
 {
-"w": "like",
-"s": 284.52,
-"e": 284.74,
-"p": 0.999
+"w": "There",
+"s": 236.54,
+"e": 237.06,
+"p": 0.978
+},
+{
+"w": "is",
+"s": 237.06,
+"e": 237.18,
+"p": 0.827
+},
+{
+"w": "also",
+"s": 237.18,
+"e": 237.44,
+"p": 0.995
 },
 {
 "w": "a",
-"s": 284.74,
-"e": 284.9,
-"p": 0.985
-},
-{
-"w": "base",
-"s": 284.9,
-"e": 285.18,
-"p": 0.996
-},
-{
-"w": "price",
-"s": 285.18,
-"e": 285.52,
-"p": 0.992
-},
-{
-"w": "in",
-"s": 285.52,
-"e": 285.76,
-"p": 0.997
-},
-{
-"w": "an",
-"s": 285.76,
-"e": 285.88,
-"p": 0.994
-},
-{
-"w": "auction",
-"s": 285.88,
-"e": 286.34,
-"p": 0.996
-},
-{
-"w": "worked",
-"s": 286.34,
-"e": 286.84,
-"p": 0.623
-},
-{
-"w": "out",
-"s": 286.84,
-"e": 287.06,
+"s": 237.44,
+"e": 237.6,
 "p": 0.993
 },
 {
-"w": "from",
-"s": 287.06,
-"e": 287.3,
+"w": "side",
+"s": 237.6,
+"e": 237.88,
+"p": 0.998
+},
+{
+"w": "effect.",
+"s": 237.88,
+"e": 238.24,
+"p": 0.876
+},
+{
+"w": "When",
+"s": 239.2,
+"e": 239.76,
 "p": 0.994
 },
 {
-"w": "what",
-"s": 287.3,
-"e": 287.5,
-"p": 0.993
+"w": "wheat",
+"s": 239.76,
+"e": 240.02,
+"p": 0.967
 },
 {
-"w": "farming",
-"s": 287.5,
-"e": 287.84,
+"w": "and",
+"s": 240.02,
+"e": 240.2,
+"p": 0.99
+},
+{
+"w": "rice",
+"s": 240.2,
+"e": 240.46,
 "p": 0.999
 },
 {
-"w": "costs.",
-"s": 287.84,
-"e": 288.26,
+"w": "have",
+"s": 240.46,
+"e": 240.7,
+"p": 0.993
+},
+{
+"w": "a",
+"s": 240.7,
+"e": 240.82,
+"p": 0.998
+},
+{
+"w": "sure",
+"s": 240.82,
+"e": 241.08,
+"p": 0.808
+},
+{
+"w": "buyer,",
+"s": 241.08,
+"e": 241.5,
+"p": 0.997
+},
+{
+"w": "farmers",
+"s": 241.76,
+"e": 242.22,
 "p": 0.996
 },
 {
-"w": "It",
-"s": 288.84,
-"e": 289.34,
+"w": "grow",
+"s": 242.22,
+"e": 242.48,
+"p": 0.997
+},
+{
+"w": "more",
+"s": 242.48,
+"e": 242.78,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 242.78,
+"e": 242.94,
+"p": 0.988
+},
+{
+"w": "them",
+"s": 242.94,
+"e": 243.16,
+"p": 0.997
+},
+{
+"w": "because",
+"s": 243.16,
+"e": 243.66,
+"p": 0.533
+},
+{
+"w": "the",
+"s": 243.66,
+"e": 243.88,
 "p": 0.996
+},
+{
+"w": "risk",
+"s": 243.88,
+"e": 244.16,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 289.34,
-"e": 289.46,
+"s": 244.16,
+"e": 244.34,
+"p": 0.998
+},
+{
+"w": "lower",
+"s": 244.34,
+"e": 244.72,
+"p": 0.995
+},
+{
+"w": "even",
+"s": 244.72,
+"e": 245.3,
+"p": 0.722
+},
+{
+"w": "in",
+"s": 245.3,
+"e": 245.48,
+"p": 0.997
+},
+{
+"w": "places",
+"s": 245.48,
+"e": 245.82,
+"p": 0.991
+},
+{
+"w": "that",
+"s": 245.82,
+"e": 246.1,
+"p": 0.941
+},
+{
+"w": "are",
+"s": 246.1,
+"e": 246.24,
+"p": 0.998
+},
+{
+"w": "short",
+"s": 246.24,
+"e": 246.56,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 246.56,
+"e": 246.74,
+"p": 0.999
+},
+{
+"w": "water.",
+"s": 246.74,
+"e": 247.1,
+"p": 0.999
+},
+{
+"w": "Meanwhile,",
+"s": 247.86,
+"e": 248.52,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 249.04,
+"e": 249.3,
+"p": 0.998
+},
+{
+"w": "still",
+"s": 249.3,
+"e": 249.64,
+"p": 0.999
+},
+{
+"w": "imports",
+"s": 249.64,
+"e": 250.18,
+"p": 0.997
+},
+{
+"w": "pulses",
+"s": 250.18,
+"e": 250.62,
+"p": 0.996
+},
+{
+"w": "and",
+"s": 250.62,
+"e": 251.06,
+"p": 0.999
+},
+{
+"w": "cooking",
+"s": 251.06,
+"e": 251.4,
+"p": 0.999
+},
+{
+"w": "oil.",
+"s": 251.4,
+"e": 251.76,
+"p": 1.0
+},
+{
+"w": "In",
+"s": 252.18,
+"e": 252.86,
+"p": 0.996
+},
+{
+"w": "recent",
+"s": 252.86,
+"e": 253.2,
+"p": 0.999
+},
+{
+"w": "years,",
+"s": 253.2,
+"e": 253.66,
+"p": 1.0
+},
+{
+"w": "minimum",
+"s": 253.96,
+"e": 254.22,
+"p": 0.995
+},
+{
+"w": "prices",
+"s": 254.22,
+"e": 254.78,
+"p": 1.0
+},
+{
+"w": "for",
+"s": 254.78,
+"e": 255.12,
+"p": 0.999
+},
+{
+"w": "some",
+"s": 255.12,
+"e": 255.36,
+"p": 0.999
+},
+{
+"w": "pulses",
+"s": 255.36,
+"e": 255.78,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 255.78,
+"e": 256.04,
+"p": 0.999
+},
+{
+"w": "oilseeds",
+"s": 256.04,
+"e": 256.66,
+"p": 0.853
+},
+{
+"w": "have",
+"s": 256.66,
+"e": 256.94,
+"p": 0.999
+},
+{
+"w": "risen",
+"s": 256.94,
+"e": 257.26,
+"p": 0.999
+},
+{
+"w": "faster,",
+"s": 257.26,
+"e": 257.84,
+"p": 0.999
+},
+{
+"w": "which",
+"s": 258.1,
+"e": 258.42,
+"p": 1.0
+},
+{
+"w": "can",
+"s": 258.42,
+"e": 258.6,
+"p": 0.999
+},
+{
+"w": "encourage",
+"s": 258.6,
+"e": 259.08,
+"p": 0.999
+},
+{
+"w": "farmers",
+"s": 259.08,
+"e": 259.54,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 259.54,
+"e": 259.76,
+"p": 1.0
+},
+{
+"w": "grow",
+"s": 259.76,
+"e": 259.98,
+"p": 0.999
+},
+{
+"w": "more",
+"s": 259.98,
+"e": 260.26,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 260.26,
+"e": 260.44,
 "p": 0.994
 },
 {
-"w": "announced",
-"s": 289.46,
-"e": 289.86,
+"w": "them.",
+"s": 260.44,
+"e": 260.6,
+"p": 0.998
+},
+{
+"w": "For",
+"s": 261.24,
+"e": 261.6,
+"p": 0.999
+},
+{
+"w": "mustard,",
+"s": 261.6,
+"e": 262.0,
+"p": 0.99
+},
+{
+"w": "the",
+"s": 262.26,
+"e": 262.46,
+"p": 0.999
+},
+{
+"w": "increase",
+"s": 262.46,
+"e": 262.9,
+"p": 1.0
+},
+{
+"w": "for",
+"s": 262.9,
+"e": 263.12,
+"p": 0.998
+},
+{
+"w": "2027",
+"s": 263.12,
+"e": 264.04,
+"p": 0.991
+},
+{
+"w": "-28",
+"s": 264.04,
+"e": 264.7,
+"p": 0.977
+},
+{
+"w": "is",
+"s": 264.7,
+"e": 265.24,
+"p": 0.997
+},
+{
+"w": "413",
+"s": 265.24,
+"e": 266.34,
+"p": 0.674
+},
+{
+"w": "rupees",
+"s": 266.34,
+"e": 266.72,
+"p": 0.937
+},
+{
+"w": "a",
+"s": 266.72,
+"e": 266.98,
+"p": 0.987
+},
+{
+"w": "quintal.",
+"s": 266.98,
+"e": 267.38,
+"p": 0.806
+},
+{
+"w": "For",
+"s": 267.66,
+"e": 268.24,
+"p": 0.999
+},
+{
+"w": "wheat,",
+"s": 268.24,
+"e": 268.54,
+"p": 1.0
+},
+{
+"w": "it",
+"s": 268.76,
+"e": 268.8,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 268.8,
+"e": 268.96,
+"p": 0.996
+},
+{
+"w": "25.",
+"s": 268.96,
+"e": 269.44,
+"p": 0.998
+},
+{
+"w": "Economists",
+"s": 270.64,
+"e": 271.32,
+"p": 0.998
+},
+{
+"w": "still",
+"s": 271.32,
+"e": 271.62,
+"p": 0.999
+},
+{
+"w": "debate",
+"s": 271.62,
+"e": 271.98,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 271.98,
+"e": 272.18,
+"p": 1.0
+},
+{
+"w": "right",
+"s": 272.18,
+"e": 272.42,
+"p": 0.999
+},
+{
+"w": "balance",
+"s": 272.42,
+"e": 272.84,
+"p": 0.999
+},
+{
+"w": "between",
+"s": 272.84,
+"e": 273.16,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 273.16,
+"e": 273.44,
+"p": 0.993
+},
+{
+"w": "sure",
+"s": 273.44,
+"e": 273.66,
+"p": 0.96
+},
+{
+"w": "income",
+"s": 273.66,
+"e": 274.04,
 "p": 0.997
 },
 {
 "w": "for",
-"s": 289.86,
-"e": 290.08,
+"s": 274.04,
+"e": 274.32,
 "p": 0.999
 },
 {
-"w": "22",
-"s": 290.08,
-"e": 290.5,
-"p": 0.985
-},
-{
-"w": "crops,",
-"s": 290.5,
-"e": 291.06,
-"p": 0.998
-},
-{
-"w": "but",
-"s": 291.24,
-"e": 291.54,
-"p": 0.999
-},
-{
-"w": "most",
-"s": 291.54,
-"e": 291.82,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 291.82,
-"e": 291.98,
-"p": 0.999
+"w": "farmers,",
+"s": 274.32,
+"e": 274.78,
+"p": 0.994
 },
 {
 "w": "the",
-"s": 291.98,
-"e": 292.1,
+"s": 274.78,
+"e": 275.3,
+"p": 0.945
+},
+{
+"w": "cost",
+"s": 275.3,
+"e": 275.64,
+"p": 0.852
+},
+{
+"w": "to",
+"s": 275.64,
+"e": 275.84,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 275.84,
+"e": 275.96,
 "p": 0.998
 },
 {
-"w": "buying",
-"s": 292.1,
-"e": 292.42,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 292.42,
-"e": 292.74,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 292.74,
-"e": 292.92,
-"p": 0.991
-},
-{
-"w": "wheat",
-"s": 292.92,
-"e": 293.24,
-"p": 0.978
+"w": "budget,",
+"s": 275.96,
+"e": 276.3,
+"p": 1.0
 },
 {
 "w": "and",
-"s": 293.24,
-"e": 293.54,
-"p": 0.997
-},
-{
-"w": "paddy.",
-"s": 293.54,
-"e": 293.96,
-"p": 0.972
-},
-{
-"w": "Where",
-"s": 294.42,
-"e": 295.02,
-"p": 0.997
-},
-{
-"w": "a",
-"s": 295.02,
-"e": 295.16,
-"p": 0.997
-},
-{
-"w": "buying",
-"s": 295.16,
-"e": 295.44,
-"p": 0.992
-},
-{
-"w": "centre",
-"s": 295.44,
-"e": 295.8,
-"p": 0.683
-},
-{
-"w": "is",
-"s": 295.8,
-"e": 295.98,
+"s": 276.5,
+"e": 276.92,
 "p": 0.999
-},
-{
-"w": "close,",
-"s": 295.98,
-"e": 296.36,
-"p": 0.515
-},
-{
-"w": "farmers",
-"s": 296.6,
-"e": 297.18,
-"p": 0.996
-},
-{
-"w": "have",
-"s": 297.18,
-"e": 297.38,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 297.38,
-"e": 297.5,
-"p": 0.999
-},
-{
-"w": "floor",
-"s": 297.5,
-"e": 297.84,
-"p": 0.946
-},
-{
-"w": "under",
-"s": 297.84,
-"e": 298.14,
-"p": 0.999
-},
-{
-"w": "their",
-"s": 298.14,
-"e": 298.34,
-"p": 0.993
-},
-{
-"w": "income.",
-"s": 298.34,
-"e": 298.74,
-"p": 0.85
-},
-{
-"w": "Where",
-"s": 299.06,
-"e": 299.58,
-"p": 0.958
-},
-{
-"w": "it",
-"s": 299.58,
-"e": 299.72,
-"p": 0.994
-},
-{
-"w": "is",
-"s": 299.72,
-"e": 299.86,
-"p": 0.978
-},
-{
-"w": "not,",
-"s": 299.86,
-"e": 300.18,
-"p": 0.994
 },
 {
 "w": "the",
-"s": 300.54,
-"e": 300.62,
-"p": 0.982
+"s": 276.92,
+"e": 277.06,
+"p": 1.0
+},
+{
+"w": "crops",
+"s": 277.06,
+"e": 277.48,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 277.48,
+"e": 277.7,
+"p": 1.0
+},
+{
+"w": "country",
+"s": 277.7,
+"e": 278.02,
+"p": 0.999
+},
+{
+"w": "needs",
+"s": 278.02,
+"e": 278.4,
+"p": 1.0
+},
+{
+"w": "most.",
+"s": 278.4,
+"e": 278.84,
+"p": 1.0
+},
+{
+"w": "Let",
+"s": 279.44,
+"e": 280.04,
+"p": 0.999
+},
+{
+"w": "us",
+"s": 280.04,
+"e": 280.22,
+"p": 0.998
+},
+{
+"w": "put",
+"s": 280.22,
+"e": 280.42,
+"p": 1.0
+},
+{
+"w": "it",
+"s": 280.42,
+"e": 280.56,
+"p": 1.0
+},
+{
+"w": "together.",
+"s": 280.56,
+"e": 280.94,
+"p": 1.0
+},
+{
+"w": "The",
+"s": 281.62,
+"e": 282.22,
+"p": 0.998
+},
+{
+"w": "minimum",
+"s": 282.22,
+"e": 282.52,
+"p": 0.997
+},
+{
+"w": "support",
+"s": 282.52,
+"e": 283.02,
+"p": 1.0
 },
 {
 "w": "price",
-"s": 300.62,
-"e": 300.96,
-"p": 0.995
-},
-{
-"w": "can",
-"s": 300.96,
-"e": 301.22,
-"p": 0.995
-},
-{
-"w": "stay",
-"s": 301.22,
-"e": 301.48,
-"p": 0.987
-},
-{
-"w": "a",
-"s": 301.48,
-"e": 301.7,
-"p": 0.992
-},
-{
-"w": "number",
-"s": 301.7,
-"e": 302.0,
-"p": 0.993
-},
-{
-"w": "on",
-"s": 302.0,
-"e": 302.26,
-"p": 0.988
-},
-{
-"w": "paper.",
-"s": 302.26,
-"e": 302.64,
-"p": 0.994
-},
-{
-"w": "So",
-"s": 303.44,
-"e": 303.96,
-"p": 0.946
-},
-{
-"w": "here",
-"s": 303.96,
-"e": 304.28,
-"p": 0.772
+"s": 283.02,
+"e": 283.44,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 304.28,
-"e": 304.42,
-"p": 0.911
+"s": 283.44,
+"e": 283.68,
+"p": 1.0
+},
+{
+"w": "like",
+"s": 283.68,
+"e": 283.9,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 283.9,
+"e": 284.04,
+"p": 0.999
+},
+{
+"w": "base",
+"s": 284.04,
+"e": 284.32,
+"p": 1.0
+},
+{
+"w": "price",
+"s": 284.32,
+"e": 284.66,
+"p": 1.0
+},
+{
+"w": "in",
+"s": 284.66,
+"e": 284.92,
+"p": 1.0
+},
+{
+"w": "an",
+"s": 284.92,
+"e": 285.04,
+"p": 1.0
+},
+{
+"w": "auction",
+"s": 285.04,
+"e": 285.48,
+"p": 1.0
+},
+{
+"w": "worked",
+"s": 285.48,
+"e": 286.0,
+"p": 0.591
+},
+{
+"w": "out",
+"s": 286.0,
+"e": 286.2,
+"p": 1.0
+},
+{
+"w": "from",
+"s": 286.2,
+"e": 286.44,
+"p": 1.0
+},
+{
+"w": "what",
+"s": 286.44,
+"e": 286.66,
+"p": 0.999
+},
+{
+"w": "farming",
+"s": 286.66,
+"e": 287.0,
+"p": 1.0
+},
+{
+"w": "costs.",
+"s": 287.0,
+"e": 287.4,
+"p": 1.0
+},
+{
+"w": "It",
+"s": 287.88,
+"e": 288.48,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 288.48,
+"e": 288.62,
+"p": 1.0
+},
+{
+"w": "announced",
+"s": 288.62,
+"e": 289.02,
+"p": 1.0
+},
+{
+"w": "for",
+"s": 289.02,
+"e": 289.24,
+"p": 1.0
+},
+{
+"w": "22",
+"s": 289.24,
+"e": 289.64,
+"p": 1.0
+},
+{
+"w": "crops,",
+"s": 289.64,
+"e": 290.2,
+"p": 1.0
+},
+{
+"w": "but",
+"s": 290.36,
+"e": 290.68,
+"p": 1.0
+},
+{
+"w": "most",
+"s": 290.68,
+"e": 290.96,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 290.96,
+"e": 291.12,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 291.12,
+"e": 291.24,
+"p": 1.0
+},
+{
+"w": "buying",
+"s": 291.24,
+"e": 291.58,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 291.58,
+"e": 291.88,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 291.88,
+"e": 292.08,
+"p": 0.999
+},
+{
+"w": "wheat",
+"s": 292.08,
+"e": 292.42,
+"p": 0.995
+},
+{
+"w": "and",
+"s": 292.42,
+"e": 292.68,
+"p": 1.0
+},
+{
+"w": "paddy.",
+"s": 292.68,
+"e": 293.1,
+"p": 0.989
+},
+{
+"w": "Where",
+"s": 293.58,
+"e": 294.18,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 294.18,
+"e": 294.3,
+"p": 1.0
+},
+{
+"w": "buying",
+"s": 294.3,
+"e": 294.6,
+"p": 0.999
+},
+{
+"w": "center",
+"s": 294.6,
+"e": 294.96,
+"p": 0.508
+},
+{
+"w": "is",
+"s": 294.96,
+"e": 295.12,
+"p": 1.0
+},
+{
+"w": "closed,",
+"s": 295.12,
+"e": 295.44,
+"p": 0.396
+},
+{
+"w": "farmers",
+"s": 295.78,
+"e": 296.3,
+"p": 1.0
+},
+{
+"w": "have",
+"s": 296.3,
+"e": 296.54,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 296.54,
+"e": 296.68,
+"p": 1.0
+},
+{
+"w": "floor",
+"s": 296.68,
+"e": 297.0,
+"p": 0.973
+},
+{
+"w": "under",
+"s": 297.0,
+"e": 297.3,
+"p": 1.0
+},
+{
+"w": "their",
+"s": 297.3,
+"e": 297.5,
+"p": 1.0
+},
+{
+"w": "income.",
+"s": 297.5,
+"e": 297.88,
+"p": 1.0
+},
+{
+"w": "Where",
+"s": 298.24,
+"e": 298.74,
+"p": 1.0
+},
+{
+"w": "it",
+"s": 298.74,
+"e": 298.88,
+"p": 1.0
+},
+{
+"w": "is",
+"s": 298.88,
+"e": 299.02,
+"p": 1.0
+},
+{
+"w": "not,",
+"s": 299.02,
+"e": 299.34,
+"p": 1.0
+},
+{
+"w": "the",
+"s": 299.56,
+"e": 299.78,
+"p": 1.0
+},
+{
+"w": "price",
+"s": 299.78,
+"e": 300.1,
+"p": 1.0
+},
+{
+"w": "can",
+"s": 300.1,
+"e": 300.34,
+"p": 1.0
+},
+{
+"w": "stay",
+"s": 300.34,
+"e": 300.64,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 300.64,
+"e": 300.86,
+"p": 0.746
+},
+{
+"w": "number",
+"s": 300.86,
+"e": 301.14,
+"p": 0.967
+},
+{
+"w": "on",
+"s": 301.14,
+"e": 301.42,
+"p": 0.984
+},
+{
+"w": "paper.",
+"s": 301.42,
+"e": 301.8,
+"p": 0.993
+},
+{
+"w": "So",
+"s": 302.64,
+"e": 303.12,
+"p": 0.91
+},
+{
+"w": "here",
+"s": 303.12,
+"e": 303.44,
+"p": 0.802
+},
+{
+"w": "is",
+"s": 303.44,
+"e": 303.58,
+"p": 0.89
 },
 {
 "w": "one",
-"s": 304.42,
-"e": 304.62,
-"p": 0.987
+"s": 303.58,
+"e": 303.78,
+"p": 0.986
 },
 {
 "w": "thing",
-"s": 304.62,
-"e": 304.78,
+"s": 303.78,
+"e": 303.94,
 "p": 0.994
 },
 {
 "w": "to",
-"s": 304.78,
-"e": 304.94,
+"s": 303.94,
+"e": 304.1,
 "p": 0.996
 },
 {
 "w": "take",
-"s": 304.94,
-"e": 305.16,
-"p": 0.992
+"s": 304.1,
+"e": 304.3,
+"p": 0.995
 },
 {
 "w": "with",
-"s": 305.16,
-"e": 305.3,
-"p": 0.997
+"s": 304.3,
+"e": 304.46,
+"p": 0.994
 },
 {
 "w": "you.",
-"s": 305.3,
-"e": 305.52,
+"s": 304.46,
+"e": 304.68,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 306.0,
-"e": 306.52,
-"p": 0.975
+"s": 305.2,
+"e": 305.68,
+"p": 0.976
 },
 {
 "w": "next",
-"s": 306.52,
-"e": 306.72,
+"s": 305.68,
+"e": 305.88,
 "p": 0.999
 },
 {
 "w": "time",
-"s": 306.72,
-"e": 306.92,
+"s": 305.88,
+"e": 306.08,
 "p": 0.997
 },
 {
 "w": "you",
-"s": 306.92,
-"e": 307.08,
+"s": 306.08,
+"e": 306.22,
 "p": 0.996
 },
 {
 "w": "read",
-"s": 307.08,
-"e": 307.3,
-"p": 0.998
+"s": 306.22,
+"e": 306.46,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 307.3,
-"e": 307.56,
-"p": 0.993
+"s": 306.46,
+"e": 306.72,
+"p": 0.992
 },
 {
 "w": "a",
-"s": 307.56,
-"e": 307.82,
-"p": 0.775
+"s": 306.72,
+"e": 306.96,
+"p": 0.647
 },
 {
 "w": "minimum",
-"s": 307.82,
-"e": 308.12,
-"p": 0.99
+"s": 306.96,
+"e": 307.28,
+"p": 0.992
 },
 {
 "w": "price",
-"s": 308.12,
-"e": 308.52,
+"s": 307.28,
+"e": 307.68,
 "p": 0.997
 },
 {
 "w": "has",
-"s": 308.52,
-"e": 308.78,
+"s": 307.68,
+"e": 307.92,
 "p": 0.996
 },
 {
 "w": "gone",
-"s": 308.78,
-"e": 309.0,
+"s": 307.92,
+"e": 308.14,
 "p": 0.997
 },
 {
 "w": "up,",
-"s": 309.0,
-"e": 309.36,
+"s": 308.14,
+"e": 308.52,
 "p": 0.999
 },
 {
 "w": "ask",
-"s": 309.58,
-"e": 309.98,
-"p": 0.995
+"s": 308.76,
+"e": 309.14,
+"p": 0.996
 },
 {
 "w": "one",
-"s": 309.98,
-"e": 310.18,
-"p": 0.987
+"s": 309.14,
+"e": 309.34,
+"p": 0.992
 },
 {
 "w": "more",
-"s": 310.18,
-"e": 310.38,
-"p": 0.997
+"s": 309.34,
+"e": 309.52,
+"p": 0.998
 },
 {
 "w": "question.",
-"s": 310.38,
-"e": 310.86,
+"s": 309.52,
+"e": 309.98,
 "p": 0.998
 },
 {
 "w": "Is",
-"s": 311.18,
-"e": 311.7,
-"p": 0.938
+"s": 310.38,
+"e": 310.86,
+"p": 0.967
 },
 {
 "w": "there",
-"s": 311.7,
-"e": 311.88,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 311.88,
-"e": 312.06,
-"p": 0.998
-},
-{
-"w": "buyer",
-"s": 312.06,
-"e": 312.42,
-"p": 0.995
-},
-{
-"w": "near",
-"s": 312.42,
-"e": 312.68,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 312.68,
-"e": 312.86,
-"p": 0.995
-},
-{
-"w": "farmer",
-"s": 312.86,
-"e": 313.28,
-"p": 0.99
-},
-{
-"w": "ready",
-"s": 313.28,
-"e": 313.74,
-"p": 0.57
-},
-{
-"w": "to",
-"s": 313.74,
-"e": 313.9,
+"s": 310.86,
+"e": 311.02,
 "p": 0.999
 },
 {
+"w": "a",
+"s": 311.02,
+"e": 311.2,
+"p": 0.999
+},
+{
+"w": "buyer",
+"s": 311.2,
+"e": 311.56,
+"p": 0.996
+},
+{
+"w": "near",
+"s": 311.56,
+"e": 311.84,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 311.84,
+"e": 312.02,
+"p": 0.996
+},
+{
+"w": "farmer",
+"s": 312.02,
+"e": 312.44,
+"p": 0.994
+},
+{
+"w": "ready",
+"s": 312.44,
+"e": 312.88,
+"p": 0.675
+},
+{
+"w": "to",
+"s": 312.88,
+"e": 313.06,
+"p": 1.0
+},
+{
 "w": "pay",
-"s": 313.9,
-"e": 314.1,
+"s": 313.06,
+"e": 313.26,
 "p": 0.999
 },
 {
 "w": "it?",
-"s": 314.1,
-"e": 314.32,
-"p": 0.992
+"s": 313.26,
+"e": 313.46,
+"p": 0.995
 }
 ]
 }
