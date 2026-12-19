@@ -75,6 +75,7 @@ jobs:
           path: /tmp/parts
       - name: Install
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1 soundfile
           git clone -q --depth 1 https://github.com/OpenBMB/VoxCPM.git /tmp/VoxCPM
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e /tmp/VoxCPM torch==2.15.0 torchaudio==2.11.1
