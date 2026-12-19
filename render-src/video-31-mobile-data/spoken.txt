@@ -1,0 +1,52 @@
+In twenty fourteen, one gigabyte of mobile data in India cost about two hundred and sixty nine rupees.
+By twenty twenty six, the same gigabyte earned telecom companies less than seven rupees.
+That is a fall of about ninety seven percent, in just twelve years.
+So how did data get so cheap, why did it happen, and what did it change for India?
+Picture a city bus on its morning route.
+The bus costs almost the same to run whether five people ride it or fifty.
+The driver, the diesel and the bus itself must be paid for either way.
+With five riders, each ticket must be expensive. With fifty riders, each ticket can be cheap.
+Mobile data works a lot like that bus.
+So, three questions.
+How cheap did data get, why did the price fall, and what did cheap data change?
+First, how cheap did data get.
+The Economic Survey says the average revenue for one gigabyte of wireless data was about two hundred and sixty nine rupees in twenty fourteen.
+The Telecom Regulatory Authority of India, called TRAI, says that from July to September twenty twenty six, it was about six rupees and ninety five paise.
+So the money that bought one gigabyte in twenty fourteen would now buy almost forty gigabytes.
+At the same time, people began to use far more data.
+In March twenty fourteen, the average user used about sixty two megabytes a month, according to the Department of Telecommunications.
+In the July to September quarter of twenty twenty six, TRAI says the average was about twenty nine gigabytes a month.
+That is close to five hundred times more data for each person, every month.
+India now has about one hundred and thirteen crore internet subscriptions, and about one hundred and thirty seven crore telephone subscriptions, as of September twenty twenty six.
+Second, why the price fell.
+Go back to the bus.
+A mobile network has huge fixed costs. Towers, cables, radio spectrum bought from the government, and engineers to run it all.
+Once that network is built, carrying one more gigabyte costs very little.
+The big costs stay the same whether the towers are busy or empty.
+So the more people use the network, the more riders share the cost of the same bus, and the lower the price of each seat can go.
+Three things helped fill the bus.
+One, fourth generation networks, called 4G, could carry much more data on the same towers than older networks.
+Two, cheap smartphones put a screen in millions of new pockets.
+Three, strong competition between companies, especially after a new operator entered with very low prices in twenty sixteen, pushed every company to cut rates.
+These are explanations given by experts and the industry. The official reports mainly record the fall in price and the rise in use.
+The newest bus on the route is fifth generation, or 5G.
+By June twenty twenty six, the government said India had about five lakh sixty three thousand 5G base stations, covering almost every district.
+TRAI says 5G already carried about forty five percent of all wireless data in the July to September quarter of twenty twenty six.
+Third, what cheap data changed.
+When data is cheap, people find new uses for it.
+Paying a shopkeeper with a phone, watching a farming video, attending an online class, or talking to family by video, all use data.
+Each new use brings more riders to the bus, which helps keep the price of each seat low.
+But there are two things to keep in mind.
+One, a cheap ticket does not mean the bus reaches everyone.
+TRAI says that in September twenty twenty six, there were about one hundred and fifty six telephone connections for every hundred people in cities, but only about sixty one for every hundred people in villages.
+Two, the companies still need money to buy spectrum and build new towers.
+That is why they now sell bigger monthly packs instead of single gigabytes.
+TRAI says the average monthly revenue from each wireless user was about one hundred and ninety rupees in the July to September quarter of twenty twenty six.
+The price of a gigabyte fell, but the monthly bill did not fall in the same way, because people use so much more.
+Let us put it together.
+In twenty fourteen, a gigabyte cost about two hundred and sixty nine rupees. In twenty twenty six, less than seven.
+The network is like a bus with large fixed costs. More riders mean a lower price for each seat.
+Better technology, cheap phones and competition brought hundreds of millions of riders on board.
+And villages still have fewer connections than cities.
+So here is one thing to take with you.
+When something costs a lot to build but very little to share, the price falls fastest when the most people use it.

@@ -1,0 +1,61 @@
+name: Render re-voiced videos
+# Renders every video named in the pushed render/batch-*.txt with its voiceovers-v3 voice.
+# Each finished MP4 goes to its own temporary branch render-out/<name> (deleted after it is copied).
+on:
+  push:
+    paths: ["render/batch-*.txt"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.s.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout: render
+      - id: s
+        run: |
+          L=$(git diff --name-only HEAD~1 HEAD -- 'render/batch-*.txt' | head -1); test -f "$L"
+          echo "names=$(grep -v '^#' "$L" | awk 'NF{print $1}' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin]))')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        name: ${{ fromJSON(needs.plan.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            render-src
+            voiceovers-v3
+            tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig
+          pip install -q numpy==2.5.3 scipy==1.18.1 soundfile pycairo
+          mkdir -p ~/.fonts && cp render-src/assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+          sudo mkdir -p /mnt/project-files/yt-test && sudo ln -s "$PWD/render-src/assets" /mnt/project-files/yt-test/assets
+          nproc
+      - name: Render
+        run: bash tools/render_one.sh "${{ matrix.name }}" /tmp/out
+      - name: Save to a temporary branch
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          cd /tmp/out && git init -q && git checkout -q -b "render-out/$NAME"
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add . && git commit -qm "Render $NAME [skip ci]"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3 4 5; do git push -q -f origin "render-out/$NAME" && exit 0; sleep 10; done; exit 1

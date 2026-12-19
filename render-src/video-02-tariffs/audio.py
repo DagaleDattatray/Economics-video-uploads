@@ -1,0 +1,241 @@
+# Music + SFX made in code, voice ducking, mix.  usage: python3 audio.py voice.mp3 out.wav
+import sys, numpy as np, soundfile as sf, subprocess
+from scipy.signal import butter, sosfilt, fftconvolve, lfilter
+from timeline import L, LE, wt, DUR
+from render import TABLE
+import scenes as S
+
+SR = 48000
+N = int((DUR + 0.5) * SR)
+t = (np.arange(N) / SR).astype(np.float32)
+rng = np.random.default_rng(11)
+f32 = np.float32
+
+def env(keys):
+    ks = np.array(sorted(keys), float); return np.interp(t, ks[:, 0], ks[:, 1]).astype(f32)
+def note(n): return 440.0 * 2 ** ((n - 69) / 12)
+def lp(x, f, o=2): return sosfilt(butter(o, f, "low", fs=SR, output="sos"), x).astype(f32)
+def hp(x, f, o=2): return sosfilt(butter(o, f, "high", fs=SR, output="sos"), x).astype(f32)
+def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], "band", fs=SR, output="sos"), x).astype(f32)
+
+# ---------------- music: three moods by section ----------------
+BAR = 2.4; SEG = 2 * BAR
+PROG_A = ([[50, 53, 57, 62], [46, 50, 53, 58], [53, 57, 60, 65], [48, 52, 55, 60]], [38, 34, 41, 36])   # Dm Bb F C
+PROG_B = ([[43, 50, 55, 58], [50, 53, 57, 62], [46, 50, 53, 58], [48, 52, 55, 60]], [31, 38, 34, 36])   # Gm Dm Bb C (reflective, rules part)
+PROG_C = ([[53, 57, 60, 65], [48, 52, 55, 60], [50, 53, 57, 62], [46, 50, 53, 58]], [41, 36, 38, 34])   # F C Dm Bb (warmer, ending)
+def prog_at(sec):
+    if L(26) - 1 <= sec < L(45) - 1: return PROG_B
+    if sec >= L(63) - 1: return PROG_C
+    return PROG_A
+
+pad = np.zeros((N, 2), f32); bass = np.zeros(N, f32); arp = np.zeros((N, 2), f32)
+for k in range(int(np.ceil(N / SR / SEG)) + 1):
+    chords, roots = prog_at(k * SEG); notes, root = chords[k % 4], roots[k % 4]
+    s0 = int(max(0, k * SEG - 0.6) * SR); s1 = min(N, int(((k + 1) * SEG + 0.9) * SR))
+    if s0 >= N: break
+    tt = t[s0:s1] - k * SEG
+    e = np.clip((tt + 0.6) / 1.2, 0, 1) * np.clip(((SEG + 0.9) - tt) / 1.4, 0, 1)
+    for n in notes:
+        for side, det in ((0, -5), (1, 5)):
+            f = note(n) * 2 ** (det / 1200)
+            sig = sum(np.sin(2 * np.pi * f * h * tt + h) / h ** 1.6 for h in range(1, 7))
+            pad[s0:s1, side] += 0.05 * sig * e
+    fb = note(root)
+    bass[s0:s1] += 0.12 * (np.sin(2 * np.pi * fb * tt) + 0.25 * np.sin(4 * np.pi * fb * tt)) * e
+pad[:, 0] = lp(pad[:, 0], 3000); pad[:, 1] = lp(pad[:, 1], 3000)
+
+step = BAR / 8
+PAT = [[0, 1, 2, 3, 2, 1, 3, 2], [0, 2, 1, 3, 0, 2, 3, 1]]
+for j in range(int(N / SR / step)):
+    st = j * step; k = int(st // SEG)
+    chords, _ = prog_at(st); notes = chords[k % 4]
+    n = notes[PAT[(k // 8) % 2][j % 8]] + 12
+    s0 = int(st * SR); s1 = min(N, s0 + int(0.6 * SR)); tt = t[s0:s1] - st; f = note(n)
+    sig = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt) + 0.1 * np.sin(6 * np.pi * f * tt)) * np.exp(-tt * 7)
+    pan = 0.5 + 0.3 * np.sin(j * 0.9)
+    arp[s0:s1, 0] += 0.06 * sig * (1 - pan); arp[s0:s1, 1] += 0.06 * sig * pan
+
+# sections with a light beat
+BEAT_ON = [(L(4) + 0.4, L(7) - 0.6), (L(9) + 0.5, L(13) - 0.8), (L(20), L(26) - 1.0), (L(40), L(45) - 1.0), (L(46), L(51) - 0.8), (L(55), L(59) - 0.6)]
+def beat_on(x): return any(a <= x < b for a, b in BEAT_ON)
+def kick(at, amp):
+    s0 = int(at * SR); s1 = min(N, s0 + int(0.45 * SR)); tt = np.arange(s1 - s0) / SR
+    f = 45 + 90 * np.exp(-tt * 28)
+    return s0, s1, amp * 0.5 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 7)
+drums = np.zeros(N, f32); hats = np.zeros(N, f32); pump = np.ones(N, f32)
+beat = BAR / 4
+for j in range(int(N / SR / beat)):
+    bt = j * beat
+    if not beat_on(bt): continue
+    if j % 2 == 0:
+        s0, s1, k_ = kick(bt, 0.85 if j % 4 == 0 else 0.55); drums[s0:s1] += k_
+        tt = np.arange(s1 - s0) / SR; pump[s0:s1] = np.minimum(pump[s0:s1], 1 - 0.4 * np.exp(-tt * 9))
+    s0 = int((bt + beat / 2) * SR); s1 = min(N, s0 + int(0.06 * SR))
+    if s1 > s0: hats[s0:s1] += 0.045 * rng.standard_normal(s1 - s0) * np.exp(-np.arange(s1 - s0) / SR * 70)
+hats = hp(hats, 7000)
+
+def onoff(sections, lvl=1.0, ramp=0.8):
+    keys = [(0, 0)]
+    for a, b in sections: keys += [(a - ramp, 0), (a, lvl), (b, lvl), (b + ramp, 0)]
+    keys += [(DUR + 1, 0)]; keys.sort(); return env(keys)
+e_pad = env([(0, 0), (0.5, 0.8), (L(2), 1.0), (L(3) - 1.3, 1.0), (L(3) - 0.9, 0.12), (L(3) + 0.35, 0.12), (L(3) + 0.45, 1.0),
+              (L(63) - 1.6, 1.0), (L(63) - 1.1, 0.15), (L(63) - 0.05, 0.15), (L(63) + 0.1, 0.9), (DUR - 2.5, 0.9), (DUR, 0)])
+e_bass = np.clip(onoff([(L(3) + 0.4, L(63) - 1.2), (L(63) + 0.1, DUR - 1.5)], 0.8, 0.6) + onoff(BEAT_ON, 0.2), 0, 1)
+e_arp = np.clip(onoff([(L(3) + 0.4, L(26) - 0.6), (L(27), L(40) - 0.6), (L(45), L(63) - 1.2), (LE(67) + 0.5, DUR - 0.5)], 0.85), 0, 1)
+
+music = pad * (e_pad * pump)[:, None] + arp * e_arp[:, None]
+dry = (bass * e_bass * pump)[:, None] + (drums * 0.9)[:, None] + hats[:, None]
+Lr = int(2.4 * SR)
+ir = rng.standard_normal((Lr, 2)).astype(f32) * np.exp(-np.arange(Lr) / SR * 2.6).astype(f32)[:, None]
+ir[:, 0] = lp(ir[:, 0], 6000); ir[:, 1] = lp(ir[:, 1], 6000); ir /= np.sqrt((ir ** 2).sum(axis=0))
+wet = np.stack([hp(fftconvolve(music[:, c], ir[:, c])[:N], 220) for c in range(2)], axis=1)
+music = music * 0.8 + wet * 0.5 + dry
+music = np.stack([hp(music[:, c], 40, 4) for c in range(2)], axis=1)
+del wet, pad, arp
+
+# ---------------- sfx ----------------
+sfx = np.zeros((N, 2), f32)
+def add(at, sig, gain=1.0, pan=0.5):
+    s0 = int(at * SR)
+    if s0 < 0: sig = sig[-s0:]; s0 = 0
+    s1 = min(N, s0 + len(sig))
+    if s1 <= s0: return
+    sfx[s0:s1, 0] += gain * sig[: s1 - s0] * (1 - pan) * 1.414
+    sfx[s0:s1, 1] += gain * sig[: s1 - s0] * pan * 1.414
+def nz(n): return rng.standard_normal(n).astype(f32)
+def tt_(dur): return np.arange(int(dur * SR)) / SR
+def whoosh(dur=0.7, up=True, lo=300, hi=3500):
+    n = int(dur * SR); tt = np.arange(n) / SR; x = rng.standard_normal(n + 2048)
+    out = np.zeros(n); blk = 1024
+    for i in range(0, n, blk):
+        p = i / n; fc = lo + hi * (p if up else 1 - p) ** 1.5
+        sos = butter(2, [fc * 0.6, min(fc * 1.6, 20000)], "band", fs=SR, output="sos")
+        seg = sosfilt(sos, x[i:i + blk + 2048])[2048:]; out[i:i + len(seg)] = seg[: n - i]
+    return out * np.sin(np.pi * tt / dur) ** 2 * 0.9
+def pop(f0=700, f1=1150, dur=0.16):
+    tt = tt_(dur); f = f0 + (f1 - f0) * (1 - np.exp(-tt * 60))
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 28) * 0.5
+def boom(dur=1.6, f=48):
+    tt = tt_(dur); n = len(tt); fr = f + 40 * np.exp(-tt * 12)
+    return (np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-tt * 2.6) + lp(nz(n), 900) * np.exp(-tt * 9) * 0.5) * 0.8
+def riser(dur=1.3):
+    tt = tt_(dur); n = len(tt)
+    return hp(nz(n), 1500) * (tt / dur) ** 2.2 * 0.35 + np.sin(2 * np.pi * np.cumsum(200 + 900 * (tt / dur) ** 2) / SR) * (tt / dur) ** 2 * 0.25
+def chime(notes=(74, 77, 81, 86), gap=0.09):
+    n = int(2.5 * SR); out = np.zeros(n)
+    for i, m in enumerate(notes):
+        s0 = int(i * gap * SR); tt = np.arange(n - s0) / SR; f = note(m)
+        out[s0:] += (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2.01 * f * tt)) * np.exp(-tt * 2.2) * 0.22
+    return out
+def tick(f=2400):
+    tt = tt_(0.05); return np.sin(2 * np.pi * f * tt) * np.exp(-tt * 90) * 0.4
+def click(f=3000):
+    tt = tt_(0.03); return (hp(nz(len(tt)), f) * np.exp(-tt * 160) * 0.6)
+def thud(f=70, dur=0.5):
+    tt = tt_(dur); fr = f + 60 * np.exp(-tt * 25)
+    return np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-tt * 9) * 0.8 + lp(nz(len(tt)), 400) * np.exp(-tt * 30) * 0.4
+def stamp_():
+    tt = tt_(0.45); n = len(tt)
+    return thud(90, 0.45) * 0.8 + bp(nz(n), 300, 2500) * np.exp(-tt * 35) * 0.7
+def metal(f=420, dur=0.9):
+    tt = tt_(dur); out = np.zeros(len(tt))
+    for h, a in ((1, 1), (2.76, 0.6), (5.4, 0.35), (8.9, 0.2)):
+        out += a * np.sin(2 * np.pi * f * h * tt) * np.exp(-tt * (5 + h))
+    return out * 0.25
+def clank():
+    x = metal(380, 0.8); c = click(1500); x[:len(c)] += c; return x
+def coins():
+    out = np.zeros(int(0.9 * SR))
+    for k in range(7):
+        s0 = int((k * 0.07 + rng.random() * 0.03) * SR); m = metal(2400 + rng.random() * 1500, 0.3) * 0.6
+        out[s0:s0 + len(m)] += m[: len(out) - s0]
+    return out
+def ding(): return chime((84, 91), 0.05)[: int(1.2 * SR)] * 1.2
+def err():
+    tt = tt_(0.32); sq = np.sign(np.sin(2 * np.pi * 180 * tt)) * 0.18 + np.sign(np.sin(2 * np.pi * 186 * tt)) * 0.18
+    return lp(sq, 2500) * np.where(tt < 0.12, 1, np.where(tt < 0.16, 0, 1)) * np.exp(-tt * 4)
+def horn():
+    tt = tt_(1.6); f = 82
+    x = sum(np.sin(2 * np.pi * f * h * tt) / h for h in range(1, 8)); e = np.clip(tt / 0.15, 0, 1) * np.clip((1.6 - tt) / 0.5, 0, 1)
+    return lp(x * e, 900) * 0.35
+def crane_():
+    tt = tt_(1.8); n = len(tt); hum = np.sin(2 * np.pi * (90 + 30 * tt) * tt) * 0.2 + bp(nz(n), 600, 1400) * 0.15 * (0.6 + 0.4 * np.sin(tt * 40))
+    return hum * np.clip(tt / 0.2, 0, 1) * np.clip((1.8 - tt) / 0.4, 0, 1)
+def doorbell(): return chime((76, 72), 0.35)[: int(1.6 * SR)] * 1.2
+def draw_():
+    tt = tt_(1.4); n = len(tt); return bp(nz(n), 2500, 7000) * 0.18 * (0.5 + 0.5 * np.abs(np.sin(tt * 14))) * np.clip((1.4 - tt) / 0.3, 0, 1)
+def roll(dur=1.0):
+    out = np.zeros(int((dur + 0.1) * SR)); k = 0; at = 0.0
+    while at < dur:
+        s0 = int(at * SR); c = tick(2200 + 300 * (k % 3)); out[s0:s0 + len(c)] += c * 0.7
+        at += 0.035 + 0.09 * (at / dur) ** 2; k += 1
+    return out
+def creak():
+    tt = tt_(0.9); f = 140 + 40 * np.sin(tt * 9); ph = np.cumsum(f) / SR
+    return lp(np.sign(np.sin(2 * np.pi * ph)) * 0.12 * (0.5 + 0.5 * np.sin(tt * 60)), 1800) * np.sin(np.pi * tt / 0.9)
+def scratch():
+    tt = tt_(0.35); n = len(tt); return bp(nz(n), 1200, 5000) * 0.6 * np.exp(-tt * 5) * (0.5 + 0.5 * np.sin(tt * 90))
+def paper():
+    tt = tt_(0.5); n = len(tt); return hp(nz(n), 2500) * 0.25 * np.exp(-tt * 7) * (0.4 + 0.6 * np.abs(np.sin(tt * 37)))
+def fill_(dur=1.0):
+    tt = tt_(dur); return np.sin(2 * np.pi * np.cumsum(300 + 500 * tt / dur) / SR) * 0.12 * np.clip(tt / 0.05, 0, 1) * np.clip((dur - tt) / 0.2, 0, 1)
+def drop_():
+    tt = tt_(0.9); return np.sin(2 * np.pi * np.cumsum(700 - 550 * tt / 0.9) / SR) * 0.18 * np.exp(-tt * 2.5)
+def cascade():
+    out = np.zeros(int(1.4 * SR))
+    for k in range(12):
+        s0 = int(k * 0.07 * SR); p = pop(500 + 60 * k, 900 + 70 * k, 0.12) * 0.5; out[s0:s0 + len(p)] += p
+    return out
+def boomer(): return whoosh(2.2, True, 400, 2000) * (0.6 + 0.4 * np.sin(np.arange(int(2.2 * SR)) / SR * 2 * np.pi * 6))
+def explode_(): return whoosh(0.5, True, 800, 5000) * 0.8
+def fall_(): return whoosh(0.5, False, 600, 3000)
+def split_(): return whoosh(0.6, True, 500, 3500) * 0.7
+
+GEN = {"swish": lambda: whoosh(0.35, True, 800, 6000), "scratch": scratch, "slide": lambda: whoosh(0.5, False, 500, 2500),
+       "impact": lambda: boom(1.6, 46), "stamp": stamp_, "riser": lambda: riser(1.0), "horn": horn, "crane": crane_,
+       "clank": clank, "pop": lambda: pop(), "coins": coins, "whooshup": lambda: whoosh(0.7, True), "error": err, "ding": ding,
+       "doorbell": doorbell, "draw": draw_, "roll": lambda: roll(0.9), "fall": fall_, "split": split_, "hit": lambda: thud(60, 0.6) * 0.9 + boom(0.8, 55)[: int(0.6 * SR)] * 0.4,
+       "creak": creak, "thud": lambda: thud(55, 0.5), "rise": lambda: fill_(0.9), "paper": paper, "fill": lambda: fill_(1.1),
+       "cascade": cascade, "drop": drop_, "boomer": boomer, "whoosh": lambda: whoosh(0.6, True), "explode": explode_,
+       "chime": lambda: chime((74, 79, 83), 0.08)}
+
+add(0.05, boom(2.2, 40), 0.5)
+# transition sounds matched to the cut type
+for i, (ts, _, kind, dur) in enumerate(TABLE[1:], 1):
+    pan = 0.35 + 0.3 * (i % 2)
+    if kind == "whip": add(ts - 0.12, whoosh(0.45, True, 900, 7000), 0.55, pan)
+    elif kind == "zoom": add(ts - 0.6, riser(0.6), 0.3, 0.5); add(ts + dur * 0.5, thud(50, 0.5), 0.45)
+    elif kind == "cut": add(ts, click(2500), 0.6); add(ts, thud(70, 0.3), 0.35)
+    elif kind == "wipe": add(ts - 0.05, whoosh(0.6, False, 400, 3000), 0.5, pan)
+    elif kind == "fade": add(ts - 0.2, whoosh(1.0, True, 200, 1500), 0.3, 0.5)
+last = {}
+for at, kind, g in sorted(S.EV):
+    if at - last.get(kind, -9) < 0.12: continue
+    last[kind] = at
+    add(at, GEN[kind](), 0.55 * g, 0.3 + 0.4 * ((int(at * 7)) % 10) / 10)
+# counter ticks under the big numbers
+for t0, t1 in [(S.wt(46, "sixteen") - 0.3, S.wt(46, "sixteen") + 0.5), (S.wt(57, "two") - 0.1, S.wt(57, "two") + 1.3), (S.wt(43, "more") - 0.1, S.wt(43, "more") + 1.1)]:
+    k = 0; x = t0
+    while x < t1: add(x, tick(2600 + 200 * (k % 2)), 0.25); x += 0.05 + 0.1 * ((x - t0) / (t1 - t0)) ** 2; k += 1
+add(L(67) + 0.2, chime((74, 77, 81, 86), 0.09), 0.4)
+add(LE(67) + 0.9, chime((74, 77, 81, 86, 89), 0.1), 0.5)
+
+# ---------------- voice + ducking ----------------
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sys.argv[1], "-ac", "1", "-ar", str(SR), "/tmp/voice48.wav"], check=True)
+v, _ = sf.read("/tmp/voice48.wav", dtype="float32")
+voice = np.zeros(N, f32); voice[: min(N, len(v))] = v[:N]
+voice = hp(voice, 70)
+voice = voice + 0.2 * sosfilt(butter(2, [2500, 6000], "band", fs=SR, output="sos"), voice).astype(f32)
+win = int(0.03 * SR)
+rms = np.sqrt(np.convolve(voice ** 2, np.ones(win, f32) / win, mode="same"))
+target = 1 - 0.66 * np.clip(rms / 0.04, 0, 1)
+a_att, a_rel = np.exp(-1 / (0.02 * SR)), np.exp(-1 / (0.4 * SR))
+duck = np.minimum(lfilter([1 - a_rel], [1, -a_rel], target), lfilter([1 - a_att], [1, -a_att], target)).astype(f32)
+mix = voice[:, None] * 1.0 + music * duck[:, None] * 0.32 + sfx * 0.6
+mix = mix[: int(DUR * SR)]
+fade = int(1.0 * SR); mix[-fade:] *= np.linspace(1, 0, fade, dtype=f32)[:, None]
+mix /= np.max(np.abs(mix)) / 0.89
+sf.write(sys.argv[2], mix, SR, subtype="PCM_24")
+vm = rms > 0.02; mm = (music * duck[:, None] * 0.32)[:, 0]
+db = lambda x: 20 * np.log10(np.sqrt((x.astype(np.float64) ** 2).mean()) + 1e-9)
+print("ok %.1fs  voice dB %.1f  music under voice %.1f  music in gaps %.1f" % (mix.shape[0] / SR, db(voice[vm]), db(mm[vm]), db(mm[~vm])))

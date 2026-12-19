@@ -1,0 +1,10 @@
+def qchips(ctx, t, items, y, a=1.0):
+    """chips that pop in at given times: items = [(text, t0)]"""
+    font(ctx, 30, "Bold"); ws = [rw(ctx, s) + 30 * 1.4 for s, _ in items]; gap = 30
+    x = W / 2 - (sum(ws) + gap * (len(ws) - 1)) / 2
+    for (s, t0), w in zip(items, ws):
+        p = P(t, t0 - 0.1, t0 + 0.35, eback)
+        if p > 0:
+            ctx.save(); ctx.translate(x + w / 2, y); SC(ctx, clamp(p, 0, 1.15)); ctx.translate(-(x + w / 2), -y)
+            chip(ctx, s, x, y, a, size=30, fill=0.2, align="left"); ctx.restore()
+        x += w + gap
