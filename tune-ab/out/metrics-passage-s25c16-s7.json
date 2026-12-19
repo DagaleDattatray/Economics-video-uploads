@@ -1,0 +1,173 @@
+{
+ "passage-s25c16-calm-s7.mp3": {
+  "seconds": 56.2,
+  "wpm_overall": 140,
+  "wpm_while_talking": 158,
+  "readback_match": 0.794,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ],
+   [
+    "one point nine",
+    "1 9"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "two thousand to two thousand one",
+    "2000 2001"
+   ],
+   [
+    "thirty point five",
+    "30 5"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "twenty twenty four to twenty five",
+    "2024 25"
+   ],
+   [
+    "one hundred ninety one",
+    "191"
+   ],
+   [
+    "eighteen thousand six hundred jan aushadhi",
+    "18 600 juneau shadi"
+   ]
+  ],
+  "voice_match": 0.949
+ },
+ "passage-s25c16-calmpolish-s7.mp3": {
+  "seconds": 56.1,
+  "wpm_overall": 140,
+  "wpm_while_talking": 162,
+  "readback_match": 0.794,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ],
+   [
+    "one point nine",
+    "1 9"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "two thousand to two thousand one",
+    "2000 2001"
+   ],
+   [
+    "thirty point five",
+    "30 5"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "twenty twenty four to twenty five",
+    "2024 25"
+   ],
+   [
+    "one hundred ninety one",
+    "191"
+   ],
+   [
+    "eighteen thousand six hundred jan aushadhi",
+    "18 600 juneau shadi"
+   ]
+  ],
+  "voice_match": 0.933
+ },
+ "passage-s25c16-plain-s7.mp3": {
+  "seconds": 52.8,
+  "wpm_overall": 149,
+  "wpm_while_talking": 170,
+  "readback_match": 0.794,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ],
+   [
+    "one point nine",
+    "1 9"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "two thousand to two thousand one",
+    "2000 2001"
+   ],
+   [
+    "thirty point five",
+    "30 5"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "twenty twenty four to twenty five",
+    "2024 25"
+   ],
+   [
+    "one hundred ninety one",
+    "191"
+   ],
+   [
+    "eighteen thousand six hundred jan aushadhi",
+    "18 600 juneau shadi"
+   ]
+  ],
+  "voice_match": 0.948
+ }
+}

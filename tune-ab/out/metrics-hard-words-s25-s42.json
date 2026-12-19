@@ -1,0 +1,63 @@
+{
+ "hard-words-s25-calm-s42.mp3": {
+  "seconds": 60.4,
+  "wpm_overall": 137,
+  "wpm_while_talking": 182,
+  "readback_match": 0.874,
+  "differences": [
+   [
+    "aayog",
+    "ayog"
+   ],
+   [
+    "almirah",
+    "amira"
+   ],
+   [
+    "surya ghar bhadla",
+    "sorya go budla"
+   ],
+   [
+    "antyodaya",
+    "antai daya"
+   ],
+   [
+    "one hundred",
+    "100"
+   ],
+   [
+    "rupay",
+    "rupee"
+   ],
+   [
+    "shram",
+    "shroom"
+   ],
+   [
+    "jan aushadhi",
+    "junoshadi"
+   ],
+   [
+    "chappals",
+    "chupals"
+   ],
+   [
+    "reais",
+    "ray ice"
+   ],
+   [
+    "trai",
+    "try"
+   ],
+   [
+    "apeda",
+    "apyda"
+   ],
+   [
+    "dirhams",
+    "deer hums"
+   ]
+  ],
+  "voice_match": 0.944
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "passage-current-live-s7.mp3": {
+  "seconds": 52.6,
+  "wpm_overall": 148,
+  "wpm_while_talking": 167,
+  "readback_match": 0.797,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ],
+   [
+    "one point nine",
+    "1 9"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "two thousand to two thousand one",
+    "2000 2001"
+   ],
+   [
+    "thirty point five",
+    "30 5"
+   ],
+   [
+    "dollars",
+    ""
+   ],
+   [
+    "twenty twenty four to twenty five",
+    "2024 25"
+   ],
+   [
+    "one hundred ninety one",
+    "191"
+   ],
+   [
+    "eighteen thousand six hundred jan aushadhi",
+    "18 600 janashadi"
+   ]
+  ],
+  "voice_match": 0.936
+ }
+}
