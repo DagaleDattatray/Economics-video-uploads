@@ -1,0 +1,97 @@
+name: Voice A/B test
+# Test only: voices tune-ab/passage.txt with the live settings and with new ones, plus a hard-words clip.
+# Private voice files are handled exactly as in my-voice.yml: fetched with VOICE_REPO_TOKEN into private/,
+# never printed, never cached, deleted at the end of the job.
+on:
+  push:
+    paths: ["tune-ab/run.txt"]
+permissions:
+  contents: read
+env:
+  MODEL: openbmb/VoxCPM1.5
+  LORA: private/lora/voxcpm15
+  REF: private/voice-ref/clean/ref-sent.wav
+jobs:
+  speak:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {variant: current, script: passage, seed: 42, chains: live}
+          - {variant: current, script: passage, seed: 7, chains: live}
+          - {variant: s25, script: passage, seed: 42, chains: "plain calm calmpolish"}
+          - {variant: s25, script: passage, seed: 7, chains: "plain calm calmpolish"}
+          - {variant: s25c16, script: passage, seed: 42, chains: "plain calm calmpolish"}
+          - {variant: s25c16, script: passage, seed: 7, chains: "plain calm calmpolish"}
+          - {variant: s25, script: hard-words, seed: 42, chains: "calm"}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch private voice files
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            lora/voxcpm15/lora_weights.safetensors
+            lora/voxcpm15/lora_config.json
+            voice-ref/clean/ref-sent.wav
+            voice-ref/clean/ref-sent.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4   # public base model only
+        with:
+          path: ~/.cache/huggingface
+          key: hf-vox-voxcpm15
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu faster-whisper soundfile librosa webrtcvad-wheels
+          pip install -q --no-deps resemblyzer
+          git clone -q --depth 1 https://github.com/OpenBMB/VoxCPM.git /tmp/VoxCPM
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e /tmp/VoxCPM torch==2.15.0 torchaudio==2.11.1
+      - name: Speak
+        run: |
+          mkdir -p /tmp/out
+          python tools/voice_ab.py $MODEL tune-ab/${{ matrix.script }}.txt $REF ${{ matrix.variant }} ${{ matrix.seed }} /tmp/raw.wav
+          for c in ${{ matrix.chains }}; do
+            python tools/voice_post.py /tmp/raw.wav $c "/tmp/out/${{ matrix.script }}-${{ matrix.variant }}-$c-s${{ matrix.seed }}.mp3"
+          done
+      - name: Check clips
+        run: python tools/voice_eval.py /tmp/out tune-ab/passage.txt tune-ab/hard-words.txt $REF
+      - name: Delete private voice files
+        if: always()
+        run: rm -rf private
+      - run: mv /tmp/out/metrics.json "/tmp/out/metrics-${{ matrix.script }}-${{ matrix.variant }}-s${{ matrix.seed }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ab-${{ matrix.script }}-${{ matrix.variant }}-${{ matrix.seed }}
+          path: /tmp/out
+          retention-days: 1
+  save:
+    needs: speak
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ab-*
+          merge-multiple: true
+          path: tune-ab/out
+      - name: Save clips to the branch (test only, deleted after review)
+        run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add tune-ab/out && git commit -qm "Test clips: voice A/B [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1
