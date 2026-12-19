@@ -1,470 +1,414 @@
 {
 "model": "large-v3-turbo",
-"duration": 311.771875,
+"duration": 311.73225,
 "segments": [
 {
 "s": 0.0,
 "e": 5.2,
-"text": " India makes about 1 in every 5 generic medicines supplied anywhere in the world.",
-"lp": -0.131,
+"text": " India makes about one in every five generic medicines supplied anywhere in the world.",
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
 "s": 6.08,
 "e": 11.54,
 "text": " It also makes about 60% of the vaccines bought by UNICEF, the United Nations Children's",
-"lp": -0.131,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
 "s": 11.54,
 "e": 12.02,
 "text": " Agency.",
-"lp": -0.131,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
-"s": 12.66,
+"s": 13.06,
 "e": 17.84,
 "text": " So what is a generic medicine, how did India become so good at making them, and what are",
-"lp": -0.131,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
 "s": 17.84,
 "e": 20.12,
 "text": " the risks of the world depending on one country?",
-"lp": -0.131,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
 "s": 21.38,
 "e": 25.76,
 "text": " Picture a famous masala blend sold by one shop, from a tin with a lock on it.",
-"lp": -0.131,
+"lp": -0.128,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.54
 },
 {
 "s": 25.76,
 "e": 31.82,
 "text": " The shop spent years getting the recipe right, so for a fixed number of years, only that",
-"lp": -0.137,
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
 "s": 31.82,
 "e": 35.02,
-"text": " shop is allowed to sell it and it charges a high price.",
-"lp": -0.137,
+"text": " shop is allowed to sell it, and it charges a high price.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
-"s": 35.6,
+"s": 35.58,
 "e": 38.34,
-"text": " Then a timer runs out and the lock opens.",
-"lp": -0.137,
+"text": " Then a timer runs out, and the lock opens.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
-"s": 39.24,
+"s": 38.98,
 "e": 43.56,
-"text": " The recipe is now public and every kitchen in town may make the same masala.",
-"lp": -0.137,
+"text": " The recipe is now public, and every kitchen in town may make the same masala.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
 "s": 44.32,
 "e": 46.92,
-"text": " Soon there are many sellers and the price falls.",
-"lp": -0.137,
+"text": " Soon there are many sellers, and the price falls.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
-"s": 48.38,
-"e": 51.7,
-"text": " Medicines work in a very similar way and the lock has a name.",
-"lp": -0.137,
+"s": 47.84,
+"e": 51.68,
+"text": " Medicines work in a very similar way, and the lock has a name.",
+"lp": -0.132,
 "nsp": 0.0,
-"cr": 1.63
+"cr": 1.65
 },
 {
 "s": 52.18,
-"e": 53.68,
+"e": 53.66,
 "text": " It is called a patent.",
-"lp": -0.137,
+"lp": -0.132,
+"nsp": 0.0,
+"cr": 1.65
+},
+{
+"s": 56.12,
+"e": 61.62,
+"text": " What is a generic medicine? How did India become so good at making them? And what are",
+"lp": -0.147,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 61.62,
+"e": 68.84,
+"text": " the risks? First, what a generic medicine is. When a company invents a new medicine, it",
+"lp": -0.147,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 68.84,
+"e": 75.1,
+"text": " can get a patent, which in India lasts 20 years from the day it is filed. During that",
+"lp": -0.147,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 75.1,
+"e": 80.32,
+"text": " time, no one else may sell the same medicine without permission. The high price helps",
+"lp": -0.147,
+"nsp": 0.0,
+"cr": 1.57
+},
+{
+"s": 80.32,
+"e": 86.48,
+"text": " pay back years of research and failed trials. When the patent ends, other companies may",
+"lp": -0.112,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 56.12,
-"e": 62.06,
-"text": " What is a generic medicine, how did India become so good at making them, and what are the risks?",
-"lp": -0.106,
+"s": 86.48,
+"e": 92.18,
+"text": " make the same medicine, with the same active ingredient, at the same strength. This copy",
+"lp": -0.112,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.63
 },
 {
-"s": 62.92,
-"e": 65.2,
-"text": " First, what a generic medicine is.",
-"lp": -0.106,
+"s": 92.18,
+"e": 98.62,
+"text": " is called a generic. It must work in the same way, but it is usually sold for far less because",
+"lp": -0.112,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.63
 },
 {
-"s": 65.96,
-"e": 73.46,
-"text": " When a company invents a new medicine, it can get a patent, which in India lasts 20 years from the day it is filed.",
-"lp": -0.106,
+"s": 98.62,
+"e": 104.52,
+"text": " the research has already been paid for. Many companies can now compete to sell it, and",
+"lp": -0.112,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.63
 },
 {
-"s": 74.22,
-"e": 78.62,
-"text": " During that time, no one else may sell the same medicine without permission.",
-"lp": -0.106,
+"s": 104.52,
+"e": 109.12,
+"text": " competition pushes the price down, just like the masala after the lock opened.",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.52
 },
 {
-"s": 79.06,
-"e": 83.16,
-"text": " The high price helps pay back years of research and failed trials.",
-"lp": -0.106,
+"s": 109.7,
+"e": 117.62,
+"text": " Second, how India became so good at it. Under India's Patents Act of 1970, a medicine itself",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.62
+"cr": 1.52
 },
 {
-"s": 83.82,
-"e": 89.56,
-"text": " When the patent ends, other companies may make the same medicine, with the same active ingredient,",
-"lp": -0.092,
+"s": 117.62,
+"e": 122.92,
+"text": " could not be patented, only the method of making it. So Indian companies learned to",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.66
+"cr": 1.52
 },
 {
-"s": 89.8,
-"e": 95.48,
-"text": " at the same strength. This copy is called a generic. It must work in the same way,",
-"lp": -0.092,
+"s": 122.92,
+"e": 129.98,
+"text": " make the same medicines by different methods, and to sell them cheaply. In 2005, India changed",
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.66
+"cr": 1.52
 },
 {
-"s": 95.68,
-"e": 100.76,
-"text": " but it is usually sold for far less because the research has already been paid for.",
-"lp": -0.092,
+"s": 129.98,
+"e": 136.26,
+"text": " its law to allow patents on medicines again, to meet world trade rules. By then, Indian",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.66
+"cr": 1.63
 },
 {
-"s": 101.54,
-"e": 106.28,
-"text": " Many companies can now compete to sell it, and competition pushes the price down,",
-"lp": -0.092,
+"s": 136.26,
+"e": 142.88,
+"text": " firms had decades of practice in making medicines at low cost, and at very large scale. Today,",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.66
+"cr": 1.63
 },
 {
-"s": 106.54,
-"e": 112.56,
-"text": " just like the masala after the lock opened. Second, how India became so good at it.",
-"lp": -0.092,
-"nsp": 0.0,
-"cr": 1.66
-},
-{
-"s": 113.16,
-"e": 119.94,
-"text": " Under India's Patents Act of 1970, a medicine itself could not be patented, only the method",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 119.94,
-"e": 120.66,
-"text": " of making it.",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 121.1,
-"e": 126.1,
-"text": " So Indian companies learned to make the same medicines by different methods, and to sell",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 126.1,
-"e": 126.94,
-"text": " them cheaply.",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 127.6,
-"e": 134.4,
-"text": " In 2005, India changed its law to allow patents on medicines again, to meet world trade rules.",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 135.54,
-"e": 140.96,
-"text": " By then, Indian firms had decades of practice in making medicines at low cost, and at very",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 140.96,
-"e": 141.58,
-"text": " large scale.",
-"lp": -0.133,
-"nsp": 0.0,
-"cr": 1.62
-},
-{
-"s": 142.24,
+"s": 143.08,
 "e": 147.66,
-"text": " Today, the government says India is the world's third biggest maker of medicines by volume,",
-"lp": -0.071,
+"text": " the government says India is the world's third biggest maker of medicines by volume,",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.63
 },
 {
-"s": 147.92,
-"e": 154.3,
-"text": " but only 11th by value. That gap tells a story. India makes a lot of medicine,",
-"lp": -0.071,
+"s": 147.9,
+"e": 154.94,
+"text": " but only 11th by value. That gap tells the story. India makes a lot of medicine, and most",
+"lp": -0.105,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.63
 },
 {
-"s": 154.5,
-"e": 161.36,
-"text": " and most of it is cheap medicine. The government also says India supplies about 90% of the measles",
-"lp": -0.071,
+"s": 154.94,
+"e": 161.88,
+"text": " of it is cheap medicine. The government also says India supplies about 90% of the measles vaccine",
+"lp": -0.113,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.39
 },
 {
-"s": 161.36,
-"e": 167.58,
-"text": " vaccine bought by the World Health Organization. The country has more than 3,000 drug companies",
-"lp": -0.071,
+"s": 161.88,
+"e": 167.54,
+"text": " bought by the World Health Organization. The country has more than 3,000 drug companies",
+"lp": -0.113,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.39
 },
 {
-"s": 167.58,
-"e": 176.74,
+"s": 167.54,
+"e": 176.72,
 "text": " and about 10,500 factories. Medicine exports grew from about $1.9 billion in 2000 to 2001",
-"lp": -0.077,
+"lp": -0.113,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.39
 },
 {
-"s": 176.74,
-"e": 186.22,
-"text": " to about $30.5 billion in 2024 to 2025. They were sold to 191 countries, and about half of them",
-"lp": -0.077,
+"s": 176.72,
+"e": 186.16,
+"text": " to about $30.5 billion in 2024-25. They were sold to 191 countries, and about half of them",
+"lp": -0.14,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.47
 },
 {
-"s": 186.22,
-"e": 192.48,
-"text": " went to strict markets such as the United States and Europe. At home, the government runs more",
-"lp": -0.077,
+"s": 186.16,
+"e": 192.62,
+"text": " went to strict markets such as the United States and Europe. At home, the government runs more than",
+"lp": -0.14,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.47
 },
 {
-"s": 192.48,
-"e": 198.56,
-"text": " than 18,600 Junashadi stores, which sell generic medicines at low prices.",
-"lp": -0.201,
+"s": 192.62,
+"e": 198.52,
+"text": " 18,600 Juno Shadi stores, which sell generic medicines at low prices.",
+"lp": -0.14,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.47
 },
 {
-"s": 199.14,
-"e": 200.88,
-"text": " Third, what the risks are.",
-"lp": -0.201,
+"s": 199.18,
+"e": 206.38,
+"text": " Third, what the risks are. The first risk is quality. When one factory supplies many countries,",
+"lp": -0.14,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.47
 },
 {
-"s": 201.56,
-"e": 203.46,
-"text": " The first risk is quality.",
-"lp": -0.201,
+"s": 206.38,
+"e": 213.88,
+"text": " one mistake can travel very far. Regulators in India and abroad inspect factories and a plant",
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.68
 },
 {
-"s": 204.4,
-"e": 208.8,
-"text": " When one factory supplies many countries, one mistake can travel very far.",
-"lp": -0.201,
+"s": 213.88,
+"e": 221.22,
+"text": " that fails can be warned or stopped from selling. The second risk is supply. Indian factories buy",
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.68
 },
 {
-"s": 209.54,
-"e": 216.24,
-"text": " Regulators in India and abroad inspect factories and a plant that fails can be warned or stopped",
-"lp": -0.201,
+"s": 221.22,
+"e": 227.62,
+"text": " many of the raw ingredients for medicines from abroad. Think of a masala maker who buys all the",
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.68
 },
 {
-"s": 216.24,
-"e": 216.86,
-"text": " from selling.",
-"lp": -0.201,
+"s": 227.62,
+"e": 234.72,
+"text": " raw spices from one supplier. If that supplier stops, the whole kitchen stops. To reduce this,",
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.68
 },
 {
-"s": 217.64,
-"e": 219.38,
-"text": " The second risk is supply.",
-"lp": -0.201,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 220.02,
-"e": 224.34,
-"text": " Indian factories buy many of the raw ingredients for medicines from abroad.",
-"lp": -0.079,
+"s": 234.72,
+"e": 241.02,
+"text": " the government pays incentives to firms that make these ingredients in India. It says these plants",
+"lp": -0.1,
 "nsp": 0.0,
 "cr": 1.61
 },
 {
-"s": 224.9,
-"e": 229.4,
-"text": " Think of a masala maker who buys all the raw spices from one supplier.",
-"lp": -0.079,
+"s": 241.02,
+"e": 249.72,
+"text": " can now make about 55,100 tons a year of 26 key ingredients. The third risk is that cheap medicine",
+"lp": -0.1,
 "nsp": 0.0,
 "cr": 1.61
 },
 {
-"s": 229.96,
-"e": 236.48,
-"text": " If that supplier stops, the whole kitchen stops. To reduce this, the government pays incentives",
-"lp": -0.079,
+"s": 249.72,
+"e": 256.58,
+"text": " earns less. A policy report by the government's think tank, Niti Ayog, has urged Indian firms to",
+"lp": -0.1,
 "nsp": 0.0,
 "cr": 1.61
 },
 {
-"s": 236.48,
-"e": 243.94,
-"text": " to firms that make these ingredients in India. It says these plants can now make about 55,100",
-"lp": -0.079,
+"s": 256.58,
+"e": 264.64,
+"text": " go beyond copies and invent new medicines too, as reported. Inventing is slow and costly. Most new",
+"lp": -0.1,
 "nsp": 0.0,
 "cr": 1.61
 },
 {
-"s": 243.94,
-"e": 251.92,
-"text": " tons a year of 26 key ingredients. The third risk is that cheap medicine earns less. A policy",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 251.92,
-"e": 258.04,
-"text": " report by the government's think tank, Niti Aiyog, has urged Indian firms to go beyond copies and",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 258.04,
-"e": 265.98,
-"text": " invent new medicines too, as reported. Inventing is slow and costly. Most new medicines fail before",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 265.98,
-"e": 272.68,
-"text": " they ever reach a patient. None of this is medical advice. For any medicine, please follow your",
-"lp": -0.086,
-"nsp": 0.0,
-"cr": 1.56
-},
-{
-"s": 272.68,
-"e": 279.3,
-"text": " a doctor. Let us put it together. A generic is a copy of a medicine whose patent has ended,",
-"lp": -0.118,
+"s": 264.64,
+"e": 271.64,
+"text": " medicines fail before they ever reach a patient. None of this is medical advice. For any medicine,",
+"lp": -0.057,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 279.6,
-"e": 286.4,
-"text": " so it can be sold for much less. India learned to make generics at huge scale and now supplies",
-"lp": -0.118,
+"s": 271.9,
+"e": 278.9,
+"text": " please follow your doctor. Let us put it together. A generic is a copy of a medicine whose patent has",
+"lp": -0.057,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 286.4,
-"e": 293.94,
-"text": " about 1 in 5 generics in the world, to 191 countries. The risks are quality, dependence",
-"lp": -0.118,
+"s": 278.9,
+"e": 285.92,
+"text": " ended, so it can be sold for much less. India learned to make generics at huge scale and now",
+"lp": -0.057,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 293.94,
-"e": 300.38,
-"text": " on imported ingredients and low value, and India is working on all three. So here is",
-"lp": -0.118,
+"s": 285.92,
+"e": 293.32,
+"text": " supplies about 1 in 5 generics in the world to 191 countries. The risks are quality,",
+"lp": -0.057,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 300.38,
-"e": 305.34,
-"text": " one thing to take with you. When the lock comes off a medicine, the price can fall for",
-"lp": -0.137,
+"s": 293.32,
+"e": 299.96,
+"text": " dependence on imported ingredients and low value and India is working on all three. So",
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.32
+"cr": 1.47
 },
 {
-"s": 305.34,
-"e": 310.98,
-"text": " everyone. A cheap pill is often an old idea, made well at a very large scale.",
-"lp": -0.137,
+"s": 299.96,
+"e": 305.06,
+"text": " here is one thing to take with you. When the lock comes off a medicine, the price can fall",
+"lp": -0.149,
 "nsp": 0.0,
-"cr": 1.32
+"cr": 1.47
+},
+{
+"s": 305.06,
+"e": 310.96,
+"text": " for everyone. A cheap pill is often an old idea, made well at a very large scale.",
+"lp": -0.149,
+"nsp": 0.0,
+"cr": 1.47
 }
 ],
 "words": [
@@ -484,31 +428,31 @@
 "w": "about",
 "s": 0.68,
 "e": 0.92,
-"p": 0.975
+"p": 0.976
 },
 {
-"w": "1",
+"w": "one",
 "s": 0.92,
 "e": 1.32,
-"p": 0.563
+"p": 0.457
 },
 {
 "w": "in",
 "s": 1.32,
 "e": 1.76,
-"p": 0.976
+"p": 0.964
 },
 {
 "w": "every",
 "s": 1.76,
-"e": 2.08,
-"p": 0.982
+"e": 2.1,
+"p": 0.986
 },
 {
-"w": "5",
-"s": 2.08,
+"w": "five",
+"s": 2.1,
 "e": 2.44,
-"p": 0.937
+"p": 0.858
 },
 {
 "w": "generic",
@@ -520,25 +464,25 @@
 "w": "medicines",
 "s": 2.96,
 "e": 3.44,
-"p": 0.987
+"p": 0.976
 },
 {
 "w": "supplied",
 "s": 3.44,
 "e": 3.96,
-"p": 0.99
+"p": 0.987
 },
 {
 "w": "anywhere",
 "s": 3.96,
 "e": 4.48,
-"p": 0.985
+"p": 0.989
 },
 {
 "w": "in",
 "s": 4.48,
 "e": 4.76,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "the",
@@ -550,13 +494,13 @@
 "w": "world.",
 "s": 4.88,
 "e": 5.2,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "It",
 "s": 5.84,
 "e": 6.12,
-"p": 0.982
+"p": 0.985
 },
 {
 "w": "also",
@@ -568,25 +512,25 @@
 "w": "makes",
 "s": 6.4,
 "e": 6.72,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "about",
 "s": 6.72,
 "e": 6.96,
-"p": 0.983
+"p": 0.988
 },
 {
 "w": "60",
 "s": 6.96,
 "e": 7.4,
-"p": 0.996
+"p": 0.978
 },
 {
 "w": "%",
 "s": 7.4,
 "e": 7.72,
-"p": 0.958
+"p": 0.918
 },
 {
 "w": "of",
@@ -598,23 +542,23 @@
 "w": "the",
 "s": 7.98,
 "e": 8.1,
-"p": 0.969
+"p": 0.981
 },
 {
 "w": "vaccines",
 "s": 8.1,
 "e": 8.6,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "bought",
 "s": 8.6,
-"e": 8.96,
-"p": 0.987
+"e": 8.98,
+"p": 0.986
 },
 {
 "w": "by",
-"s": 8.96,
+"s": 8.98,
 "e": 9.22,
 "p": 0.999
 },
@@ -622,83 +566,83 @@
 "w": "UNICEF,",
 "s": 9.22,
 "e": 9.88,
-"p": 0.981
+"p": 0.98
 },
 {
 "w": "the",
 "s": 9.96,
 "e": 10.14,
-"p": 0.979
+"p": 0.98
 },
 {
 "w": "United",
 "s": 10.14,
 "e": 10.44,
-"p": 0.963
+"p": 0.962
 },
 {
 "w": "Nations",
 "s": 10.44,
 "e": 10.94,
-"p": 0.972
+"p": 0.975
 },
 {
 "w": "Children's",
 "s": 10.94,
 "e": 11.54,
-"p": 0.817
+"p": 0.801
 },
 {
 "w": "Agency.",
 "s": 11.54,
 "e": 12.02,
-"p": 0.973
+"p": 0.976
 },
 {
 "w": "So",
-"s": 12.66,
+"s": 12.82,
 "e": 13.1,
-"p": 0.988
+"p": 0.99
 },
 {
 "w": "what",
 "s": 13.1,
 "e": 13.36,
-"p": 0.724
+"p": 0.786
 },
 {
 "w": "is",
 "s": 13.36,
 "e": 13.48,
-"p": 0.987
+"p": 0.989
 },
 {
 "w": "a",
 "s": 13.48,
 "e": 13.6,
-"p": 0.98
+"p": 0.985
 },
 {
 "w": "generic",
 "s": 13.6,
 "e": 14.0,
-"p": 0.967
+"p": 0.97
 },
 {
 "w": "medicine,",
 "s": 14.0,
 "e": 14.48,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "how",
 "s": 14.68,
-"e": 14.88,
-"p": 0.995
+"e": 14.9,
+"p": 0.996
 },
 {
 "w": "did",
-"s": 14.88,
+"s": 14.9,
 "e": 15.08,
 "p": 0.997
 },
@@ -706,23 +650,23 @@
 "w": "India",
 "s": 15.08,
 "e": 15.46,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "become",
 "s": 15.46,
 "e": 15.78,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "so",
 "s": 15.78,
-"e": 16.08,
+"e": 16.06,
 "p": 0.998
 },
 {
 "w": "good",
-"s": 16.08,
+"s": 16.06,
 "e": 16.34,
 "p": 0.999
 },
@@ -730,37 +674,37 @@
 "w": "at",
 "s": 16.34,
 "e": 16.46,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "making",
 "s": 16.46,
-"e": 16.8,
+"e": 16.78,
 "p": 0.999
 },
 {
 "w": "them,",
-"s": 16.8,
+"s": 16.78,
 "e": 17.04,
-"p": 0.986
+"p": 0.987
 },
 {
 "w": "and",
 "s": 17.22,
 "e": 17.5,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "what",
 "s": 17.5,
-"e": 17.68,
-"p": 0.998
+"e": 17.7,
+"p": 0.999
 },
 {
 "w": "are",
-"s": 17.68,
+"s": 17.7,
 "e": 17.84,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "the",
@@ -772,23 +716,23 @@
 "w": "risks",
 "s": 17.96,
 "e": 18.28,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "of",
 "s": 18.28,
 "e": 18.48,
-"p": 0.994
+"p": 0.996
 },
 {
 "w": "the",
 "s": 18.48,
-"e": 18.58,
+"e": 18.6,
 "p": 0.996
 },
 {
 "w": "world",
-"s": 18.58,
+"s": 18.6,
 "e": 18.88,
 "p": 0.998
 },
@@ -796,7 +740,7 @@
 "w": "depending",
 "s": 18.88,
 "e": 19.16,
-"p": 0.896
+"p": 0.912
 },
 {
 "w": "on",
@@ -808,7 +752,7 @@
 "w": "one",
 "s": 19.5,
 "e": 19.72,
-"p": 0.985
+"p": 0.991
 },
 {
 "w": "country?",
@@ -838,19 +782,19 @@
 "w": "masala",
 "s": 22.06,
 "e": 22.52,
-"p": 0.904
+"p": 0.894
 },
 {
 "w": "blend",
 "s": 22.52,
 "e": 22.92,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "sold",
 "s": 22.92,
 "e": 23.34,
-"p": 0.869
+"p": 0.861
 },
 {
 "w": "by",
@@ -862,29 +806,29 @@
 "w": "one",
 "s": 23.54,
 "e": 23.8,
-"p": 0.968
+"p": 0.977
 },
 {
 "w": "shop,",
 "s": 23.8,
-"e": 24.16,
-"p": 0.997
+"e": 24.14,
+"p": 0.996
 },
 {
 "w": "from",
 "s": 24.3,
 "e": 24.52,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "a",
 "s": 24.52,
-"e": 24.62,
+"e": 24.64,
 "p": 0.997
 },
 {
 "w": "tin",
-"s": 24.62,
+"s": 24.64,
 "e": 24.82,
 "p": 0.997
 },
@@ -892,25 +836,25 @@
 "w": "with",
 "s": 24.82,
 "e": 25.04,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "a",
 "s": 25.04,
 "e": 25.16,
-"p": 0.989
+"p": 0.988
 },
 {
 "w": "lock",
 "s": 25.16,
 "e": 25.4,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "on",
 "s": 25.4,
 "e": 25.58,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "it.",
@@ -922,43 +866,43 @@
 "w": "The",
 "s": 25.76,
 "e": 26.72,
-"p": 0.604
+"p": 0.63
 },
 {
 "w": "shop",
 "s": 26.72,
 "e": 27.04,
-"p": 0.979
+"p": 0.982
 },
 {
 "w": "spent",
 "s": 27.04,
 "e": 27.42,
-"p": 0.984
+"p": 0.985
 },
 {
 "w": "years",
 "s": 27.42,
 "e": 27.74,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "getting",
 "s": 27.74,
 "e": 28.08,
-"p": 0.998
+"p": 0.993
 },
 {
 "w": "the",
 "s": 28.08,
-"e": 28.3,
+"e": 28.32,
 "p": 0.994
 },
 {
 "w": "recipe",
-"s": 28.3,
+"s": 28.32,
 "e": 28.68,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "right,",
@@ -970,19 +914,19 @@
 "w": "so",
 "s": 29.16,
 "e": 29.38,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "for",
 "s": 29.38,
 "e": 29.6,
-"p": 0.981
+"p": 0.975
 },
 {
 "w": "a",
 "s": 29.6,
 "e": 29.7,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "fixed",
@@ -994,37 +938,37 @@
 "w": "number",
 "s": 29.98,
 "e": 30.28,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "of",
 "s": 30.28,
 "e": 30.48,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "years,",
 "s": 30.48,
-"e": 30.8,
+"e": 30.82,
 "p": 0.997
 },
 {
 "w": "only",
-"s": 31.24,
-"e": 31.56,
-"p": 0.996
+"s": 31.06,
+"e": 31.54,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 31.56,
+"s": 31.54,
 "e": 31.82,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "shop",
 "s": 31.82,
 "e": 32.1,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "is",
@@ -1036,7 +980,7 @@
 "w": "allowed",
 "s": 32.3,
 "e": 32.58,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "to",
@@ -1051,34 +995,34 @@
 "p": 0.997
 },
 {
-"w": "it",
+"w": "it,",
 "s": 33.02,
 "e": 33.2,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "and",
-"s": 33.2,
-"e": 33.56,
-"p": 0.504
+"s": 33.34,
+"e": 33.58,
+"p": 0.996
 },
 {
 "w": "it",
-"s": 33.56,
+"s": 33.58,
 "e": 33.7,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "charges",
 "s": 33.7,
-"e": 34.06,
+"e": 34.08,
 "p": 0.996
 },
 {
 "w": "a",
-"s": 34.06,
+"s": 34.08,
 "e": 34.3,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "high",
@@ -1094,51 +1038,51 @@
 },
 {
 "w": "Then",
-"s": 35.6,
+"s": 35.58,
 "e": 36.14,
-"p": 0.99
+"p": 0.985
 },
 {
 "w": "a",
 "s": 36.14,
 "e": 36.28,
-"p": 0.953
+"p": 0.931
 },
 {
 "w": "timer",
 "s": 36.28,
-"e": 36.58,
+"e": 36.56,
 "p": 0.996
 },
 {
 "w": "runs",
-"s": 36.58,
+"s": 36.56,
 "e": 36.88,
 "p": 0.996
 },
 {
-"w": "out",
+"w": "out,",
 "s": 36.88,
 "e": 37.18,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "and",
-"s": 37.18,
-"e": 37.52,
-"p": 0.881
+"s": 37.3,
+"e": 37.54,
+"p": 0.986
 },
 {
 "w": "the",
-"s": 37.52,
+"s": 37.54,
 "e": 37.66,
-"p": 0.991
+"p": 0.989
 },
 {
 "w": "lock",
 "s": 37.66,
 "e": 37.9,
-"p": 0.966
+"p": 0.967
 },
 {
 "w": "opens.",
@@ -1148,7 +1092,7 @@
 },
 {
 "w": "The",
-"s": 39.0,
+"s": 38.98,
 "e": 39.3,
 "p": 0.997
 },
@@ -1156,13 +1100,13 @@
 "w": "recipe",
 "s": 39.3,
 "e": 39.68,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "is",
 "s": 39.68,
 "e": 39.98,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "now",
@@ -1171,20 +1115,20 @@
 "p": 0.997
 },
 {
-"w": "public",
+"w": "public,",
 "s": 40.2,
 "e": 40.66,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "and",
-"s": 40.66,
-"e": 41.08,
-"p": 0.935
+"s": 40.84,
+"e": 41.1,
+"p": 0.999
 },
 {
 "w": "every",
-"s": 41.08,
+"s": 41.1,
 "e": 41.42,
 "p": 0.999
 },
@@ -1192,25 +1136,25 @@
 "w": "kitchen",
 "s": 41.42,
 "e": 41.74,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "in",
 "s": 41.74,
 "e": 42.0,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "town",
 "s": 42.0,
-"e": 42.26,
-"p": 0.995
+"e": 42.24,
+"p": 0.994
 },
 {
 "w": "may",
-"s": 42.26,
+"s": 42.24,
 "e": 42.52,
-"p": 0.988
+"p": 0.986
 },
 {
 "w": "make",
@@ -1234,53 +1178,53 @@
 "w": "masala.",
 "s": 43.14,
 "e": 43.56,
-"p": 0.862
+"p": 0.845
 },
 {
 "w": "Soon",
 "s": 44.32,
 "e": 44.78,
-"p": 0.995
+"p": 0.992
 },
 {
 "w": "there",
 "s": 44.78,
 "e": 44.96,
-"p": 0.91
+"p": 0.867
 },
 {
 "w": "are",
 "s": 44.96,
 "e": 45.08,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "many",
 "s": 45.08,
-"e": 45.3,
-"p": 0.999
+"e": 45.32,
+"p": 0.998
 },
 {
-"w": "sellers",
-"s": 45.3,
-"e": 45.7,
+"w": "sellers,",
+"s": 45.32,
+"e": 45.72,
 "p": 0.995
 },
 {
 "w": "and",
-"s": 45.7,
-"e": 46.1,
-"p": 0.955
+"s": 45.94,
+"e": 46.12,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 46.1,
-"e": 46.24,
-"p": 0.986
+"s": 46.12,
+"e": 46.22,
+"p": 0.993
 },
 {
 "w": "price",
-"s": 46.24,
+"s": 46.22,
 "e": 46.52,
 "p": 0.998
 },
@@ -1292,33 +1236,33 @@
 },
 {
 "w": "Medicines",
-"s": 48.1,
+"s": 47.84,
 "e": 48.4,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "work",
 "s": 48.4,
 "e": 48.74,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "in",
 "s": 48.74,
 "e": 48.92,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "a",
 "s": 48.92,
 "e": 49.02,
-"p": 0.991
+"p": 0.989
 },
 {
 "w": "very",
 "s": 49.02,
 "e": 49.3,
-"p": 0.993
+"p": 0.988
 },
 {
 "w": "similar",
@@ -1327,28 +1271,28 @@
 "p": 0.999
 },
 {
-"w": "way",
+"w": "way,",
 "s": 49.72,
-"e": 50.04,
+"e": 50.02,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 50.04,
-"e": 50.46,
-"p": 0.953
+"s": 50.2,
+"e": 50.48,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 50.46,
+"s": 50.48,
 "e": 50.62,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "lock",
 "s": 50.62,
 "e": 50.9,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "has",
@@ -1359,102 +1303,102 @@
 {
 "w": "a",
 "s": 51.24,
-"e": 51.38,
+"e": 51.4,
 "p": 0.998
 },
 {
 "w": "name.",
-"s": 51.38,
-"e": 51.7,
-"p": 0.999
+"s": 51.4,
+"e": 51.68,
+"p": 0.998
 },
 {
 "w": "It",
 "s": 52.18,
 "e": 52.46,
-"p": 0.997
+"p": 0.994
 },
 {
 "w": "is",
 "s": 52.46,
 "e": 52.62,
-"p": 0.954
+"p": 0.947
 },
 {
 "w": "called",
 "s": 52.62,
 "e": 52.98,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "a",
 "s": 52.98,
 "e": 53.28,
-"p": 0.989
+"p": 0.961
 },
 {
 "w": "patent.",
 "s": 53.28,
-"e": 53.68,
-"p": 0.888
+"e": 53.66,
+"p": 0.778
 },
 {
 "w": "What",
 "s": 56.12,
 "e": 56.72,
-"p": 0.593
+"p": 0.634
 },
 {
 "w": "is",
 "s": 56.72,
-"e": 56.84,
-"p": 0.957
+"e": 56.86,
+"p": 0.964
 },
 {
 "w": "a",
-"s": 56.84,
+"s": 56.86,
 "e": 56.98,
-"p": 0.967
+"p": 0.975
 },
 {
 "w": "generic",
 "s": 56.98,
 "e": 57.34,
-"p": 0.936
+"p": 0.944
 },
 {
-"w": "medicine,",
+"w": "medicine?",
 "s": 57.34,
 "e": 57.84,
-"p": 0.996
+"p": 0.997
 },
 {
-"w": "how",
+"w": "How",
 "s": 58.14,
 "e": 58.44,
-"p": 0.981
+"p": 0.988
 },
 {
 "w": "did",
 "s": 58.44,
-"e": 58.64,
-"p": 0.996
+"e": 58.62,
+"p": 0.997
 },
 {
 "w": "India",
-"s": 58.64,
-"e": 59.0,
-"p": 0.996
+"s": 58.62,
+"e": 59.02,
+"p": 0.998
 },
 {
 "w": "become",
-"s": 59.0,
-"e": 59.38,
-"p": 0.97
+"s": 59.02,
+"e": 59.4,
+"p": 0.982
 },
 {
 "w": "so",
-"s": 59.38,
+"s": 59.4,
 "e": 59.7,
 "p": 0.996
 },
@@ -1462,13 +1406,13 @@
 "w": "good",
 "s": 59.7,
 "e": 60.0,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "at",
 "s": 60.0,
 "e": 60.14,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "making",
@@ -1477,28 +1421,28 @@
 "p": 0.999
 },
 {
-"w": "them,",
+"w": "them?",
 "s": 60.44,
 "e": 60.68,
-"p": 0.978
+"p": 0.986
 },
 {
-"w": "and",
-"s": 60.92,
+"w": "And",
+"s": 60.94,
 "e": 61.3,
-"p": 0.984
+"p": 0.914
 },
 {
 "w": "what",
 "s": 61.3,
 "e": 61.48,
-"p": 0.994
+"p": 0.978
 },
 {
 "w": "are",
 "s": 61.48,
 "e": 61.62,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
@@ -1510,25 +1454,25 @@
 "w": "risks?",
 "s": 61.72,
 "e": 62.06,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "First,",
 "s": 62.92,
 "e": 63.52,
-"p": 0.922
+"p": 0.944
 },
 {
 "w": "what",
 "s": 63.74,
 "e": 63.84,
-"p": 0.955
+"p": 0.965
 },
 {
 "w": "a",
 "s": 63.84,
 "e": 63.96,
-"p": 0.984
+"p": 0.987
 },
 {
 "w": "generic",
@@ -1545,32 +1489,32 @@
 {
 "w": "is.",
 "s": 64.76,
-"e": 65.2,
-"p": 0.998
+"e": 65.18,
+"p": 0.999
 },
 {
 "w": "When",
 "s": 65.96,
 "e": 66.56,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "a",
 "s": 66.56,
 "e": 66.68,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "company",
 "s": 66.68,
 "e": 67.02,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "invents",
 "s": 67.02,
 "e": 67.6,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "a",
@@ -1588,13 +1532,13 @@
 "w": "medicine,",
 "s": 67.92,
 "e": 68.36,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "it",
 "s": 68.62,
 "e": 68.84,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "can",
@@ -1617,8 +1561,8 @@
 {
 "w": "patent,",
 "s": 69.36,
-"e": 69.76,
-"p": 0.994
+"e": 69.74,
+"p": 0.995
 },
 {
 "w": "which",
@@ -1630,37 +1574,37 @@
 "w": "in",
 "s": 70.32,
 "e": 70.48,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "India",
 "s": 70.48,
-"e": 70.86,
+"e": 70.84,
 "p": 0.999
 },
 {
 "w": "lasts",
-"s": 70.86,
-"e": 71.32,
-"p": 0.915
+"s": 70.84,
+"e": 71.3,
+"p": 0.909
 },
 {
 "w": "20",
-"s": 71.32,
-"e": 71.7,
-"p": 0.95
+"s": 71.3,
+"e": 71.68,
+"p": 0.955
 },
 {
 "w": "years",
-"s": 71.7,
-"e": 72.08,
+"s": 71.68,
+"e": 72.1,
 "p": 0.995
 },
 {
 "w": "from",
-"s": 72.08,
+"s": 72.1,
 "e": 72.36,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
@@ -1672,23 +1616,23 @@
 "w": "day",
 "s": 72.52,
 "e": 72.74,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "it",
 "s": 72.74,
 "e": 72.96,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "is",
 "s": 72.96,
-"e": 73.1,
-"p": 0.989
+"e": 73.12,
+"p": 0.988
 },
 {
 "w": "filed.",
-"s": 73.1,
+"s": 73.12,
 "e": 73.46,
 "p": 0.998
 },
@@ -1701,12 +1645,12 @@
 {
 "w": "that",
 "s": 74.82,
-"e": 75.08,
-"p": 0.997
+"e": 75.1,
+"p": 0.998
 },
 {
 "w": "time,",
-"s": 75.08,
+"s": 75.1,
 "e": 75.4,
 "p": 0.999
 },
@@ -1714,19 +1658,19 @@
 "w": "no",
 "s": 75.62,
 "e": 75.9,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "one",
 "s": 75.9,
 "e": 76.08,
-"p": 0.895
+"p": 0.928
 },
 {
 "w": "else",
 "s": 76.08,
 "e": 76.36,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "may",
@@ -1738,17 +1682,17 @@
 "w": "sell",
 "s": 76.58,
 "e": 76.88,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
 "s": 76.88,
-"e": 77.02,
-"p": 0.997
+"e": 77.04,
+"p": 0.998
 },
 {
 "w": "same",
-"s": 77.02,
+"s": 77.04,
 "e": 77.3,
 "p": 0.998
 },
@@ -1756,7 +1700,7 @@
 "w": "medicine",
 "s": 77.3,
 "e": 77.76,
-"p": 0.989
+"p": 0.993
 },
 {
 "w": "without",
@@ -1767,26 +1711,26 @@
 {
 "w": "permission.",
 "s": 78.04,
-"e": 78.62,
-"p": 0.985
+"e": 78.6,
+"p": 0.993
 },
 {
 "w": "The",
-"s": 79.06,
+"s": 78.98,
 "e": 79.4,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "high",
 "s": 79.4,
 "e": 79.6,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "price",
 "s": 79.6,
 "e": 79.96,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "helps",
@@ -1798,103 +1742,103 @@
 "w": "pay",
 "s": 80.32,
 "e": 80.58,
-"p": 0.995
+"p": 0.969
 },
 {
 "w": "back",
 "s": 80.58,
-"e": 80.8,
-"p": 0.944
+"e": 80.82,
+"p": 0.968
 },
 {
 "w": "years",
-"s": 80.8,
+"s": 80.82,
 "e": 81.2,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "of",
 "s": 81.2,
 "e": 81.42,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "research",
 "s": 81.42,
-"e": 81.9,
+"e": 81.98,
 "p": 0.998
 },
 {
 "w": "and",
-"s": 81.9,
+"s": 81.98,
 "e": 82.34,
-"p": 0.911
+"p": 0.943
 },
 {
 "w": "failed",
 "s": 82.34,
 "e": 82.74,
-"p": 0.984
+"p": 0.967
 },
 {
 "w": "trials.",
 "s": 82.74,
-"e": 83.16,
-"p": 0.992
+"e": 83.2,
+"p": 0.995
 },
 {
 "w": "When",
-"s": 83.82,
+"s": 83.78,
 "e": 84.38,
-"p": 0.899
+"p": 0.976
 },
 {
 "w": "the",
 "s": 84.38,
-"e": 84.5,
-"p": 0.991
+"e": 84.52,
+"p": 0.994
 },
 {
 "w": "patent",
-"s": 84.5,
+"s": 84.52,
 "e": 84.76,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "ends,",
 "s": 84.76,
 "e": 85.24,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "other",
-"s": 85.52,
+"s": 85.48,
 "e": 85.76,
-"p": 0.986
+"p": 0.991
 },
 {
 "w": "companies",
 "s": 85.76,
 "e": 86.22,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "may",
 "s": 86.22,
 "e": 86.48,
-"p": 0.964
+"p": 0.972
 },
 {
 "w": "make",
 "s": 86.48,
 "e": 86.72,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
 "s": 86.72,
 "e": 86.88,
-"p": 0.992
+"p": 0.995
 },
 {
 "w": "same",
@@ -1906,23 +1850,23 @@
 "w": "medicine,",
 "s": 87.2,
 "e": 87.68,
-"p": 0.986
+"p": 0.991
 },
 {
 "w": "with",
 "s": 87.9,
 "e": 88.14,
-"p": 0.987
+"p": 0.993
 },
 {
 "w": "the",
 "s": 88.14,
-"e": 88.26,
-"p": 0.984
+"e": 88.28,
+"p": 0.989
 },
 {
 "w": "same",
-"s": 88.26,
+"s": 88.28,
 "e": 88.58,
 "p": 0.999
 },
@@ -1930,25 +1874,25 @@
 "w": "active",
 "s": 88.58,
 "e": 88.96,
-"p": 0.977
+"p": 0.982
 },
 {
 "w": "ingredient,",
 "s": 88.96,
 "e": 89.56,
-"p": 0.969
+"p": 0.98
 },
 {
 "w": "at",
-"s": 89.8,
+"s": 89.88,
 "e": 90.12,
-"p": 0.984
+"p": 0.983
 },
 {
 "w": "the",
 "s": 90.12,
 "e": 90.24,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "same",
@@ -1960,19 +1904,19 @@
 "w": "strength.",
 "s": 90.58,
 "e": 90.94,
-"p": 0.978
+"p": 0.982
 },
 {
 "w": "This",
 "s": 91.28,
 "e": 91.84,
-"p": 0.955
+"p": 0.927
 },
 {
 "w": "copy",
 "s": 91.84,
 "e": 92.18,
-"p": 0.991
+"p": 0.986
 },
 {
 "w": "is",
@@ -1984,49 +1928,49 @@
 "w": "called",
 "s": 92.4,
 "e": 92.64,
-"p": 0.989
+"p": 0.992
 },
 {
 "w": "a",
 "s": 92.64,
 "e": 92.84,
-"p": 0.971
+"p": 0.977
 },
 {
 "w": "generic.",
 "s": 92.84,
-"e": 93.3,
-"p": 0.813
+"e": 93.32,
+"p": 0.781
 },
 {
 "w": "It",
-"s": 93.54,
+"s": 93.52,
 "e": 94.1,
-"p": 0.957
+"p": 0.977
 },
 {
 "w": "must",
 "s": 94.1,
 "e": 94.3,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "work",
 "s": 94.3,
-"e": 94.64,
+"e": 94.66,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 94.64,
+"s": 94.66,
 "e": 94.82,
-"p": 0.986
+"p": 0.988
 },
 {
 "w": "the",
 "s": 94.82,
 "e": 94.92,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "same",
@@ -2038,35 +1982,35 @@
 "w": "way,",
 "s": 95.16,
 "e": 95.48,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "but",
 "s": 95.68,
 "e": 96.06,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "it",
 "s": 96.06,
 "e": 96.2,
-"p": 0.931
+"p": 0.942
 },
 {
 "w": "is",
 "s": 96.2,
-"e": 96.36,
-"p": 0.967
+"e": 96.34,
+"p": 0.97
 },
 {
 "w": "usually",
-"s": 96.36,
-"e": 96.72,
+"s": 96.34,
+"e": 96.7,
 "p": 0.994
 },
 {
 "w": "sold",
-"s": 96.72,
+"s": 96.7,
 "e": 97.1,
 "p": 0.998
 },
@@ -2074,41 +2018,41 @@
 "w": "for",
 "s": 97.1,
 "e": 97.32,
-"p": 0.991
+"p": 0.981
 },
 {
 "w": "far",
 "s": 97.32,
 "e": 97.7,
-"p": 0.98
+"p": 0.983
 },
 {
 "w": "less",
 "s": 97.7,
-"e": 98.1,
+"e": 98.12,
 "p": 0.999
 },
 {
 "w": "because",
-"s": 98.1,
+"s": 98.12,
 "e": 98.62,
-"p": 0.563
+"p": 0.635
 },
 {
 "w": "the",
 "s": 98.62,
 "e": 98.86,
-"p": 0.986
+"p": 0.982
 },
 {
 "w": "research",
 "s": 98.86,
-"e": 99.24,
+"e": 99.26,
 "p": 0.997
 },
 {
 "w": "has",
-"s": 99.24,
+"s": 99.26,
 "e": 99.56,
 "p": 0.996
 },
@@ -2116,7 +2060,7 @@
 "w": "already",
 "s": 99.56,
 "e": 99.96,
-"p": 0.973
+"p": 0.974
 },
 {
 "w": "been",
@@ -2134,31 +2078,31 @@
 "w": "for.",
 "s": 100.46,
 "e": 100.76,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "Many",
-"s": 101.54,
+"s": 101.5,
 "e": 102.1,
 "p": 0.996
 },
 {
 "w": "companies",
 "s": 102.1,
-"e": 102.56,
+"e": 102.58,
 "p": 0.996
 },
 {
 "w": "can",
-"s": 102.56,
+"s": 102.58,
 "e": 102.82,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "now",
 "s": 102.82,
 "e": 103.06,
-"p": 0.987
+"p": 0.98
 },
 {
 "w": "compete",
@@ -2169,12 +2113,12 @@
 {
 "w": "to",
 "s": 103.46,
-"e": 103.66,
+"e": 103.64,
 "p": 0.998
 },
 {
 "w": "sell",
-"s": 103.66,
+"s": 103.64,
 "e": 103.94,
 "p": 0.999
 },
@@ -2182,203 +2126,203 @@
 "w": "it,",
 "s": 103.94,
 "e": 104.12,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "and",
-"s": 104.26,
+"s": 104.24,
 "e": 104.52,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "competition",
 "s": 104.52,
 "e": 105.02,
-"p": 0.988
+"p": 0.665
 },
 {
 "w": "pushes",
 "s": 105.02,
 "e": 105.44,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "the",
 "s": 105.44,
 "e": 105.64,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "price",
 "s": 105.64,
 "e": 105.94,
-"p": 0.998
+"p": 0.991
 },
 {
 "w": "down,",
 "s": 105.94,
 "e": 106.28,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "just",
-"s": 106.54,
+"s": 106.6,
 "e": 106.94,
-"p": 0.995
+"p": 0.992
 },
 {
 "w": "like",
 "s": 106.94,
-"e": 107.16,
-"p": 0.999
+"e": 107.18,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 107.16,
+"s": 107.18,
 "e": 107.32,
-"p": 0.996
+"p": 0.992
 },
 {
 "w": "masala",
 "s": 107.32,
 "e": 107.76,
-"p": 0.924
+"p": 0.92
 },
 {
 "w": "after",
 "s": 107.76,
-"e": 108.22,
-"p": 0.992
+"e": 108.24,
+"p": 0.985
 },
 {
 "w": "the",
-"s": 108.22,
-"e": 108.42,
-"p": 0.992
+"s": 108.24,
+"e": 108.4,
+"p": 0.989
 },
 {
 "w": "lock",
-"s": 108.42,
+"s": 108.4,
 "e": 108.66,
-"p": 0.99
+"p": 0.983
 },
 {
 "w": "opened.",
 "s": 108.66,
-"e": 109.08,
-"p": 0.999
+"e": 109.12,
+"p": 0.998
 },
 {
 "w": "Second,",
-"s": 109.82,
-"e": 110.38,
-"p": 0.896
+"s": 109.7,
+"e": 110.34,
+"p": 0.812
 },
 {
 "w": "how",
-"s": 110.66,
-"e": 110.94,
-"p": 0.976
+"s": 110.76,
+"e": 110.9,
+"p": 0.944
 },
 {
 "w": "India",
-"s": 110.94,
-"e": 111.22,
+"s": 110.9,
+"e": 111.24,
 "p": 0.997
 },
 {
 "w": "became",
-"s": 111.22,
+"s": 111.24,
 "e": 111.58,
-"p": 0.995
+"p": 0.986
 },
 {
 "w": "so",
 "s": 111.58,
 "e": 111.92,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "good",
 "s": 111.92,
-"e": 112.2,
-"p": 1.0
+"e": 112.18,
+"p": 0.999
 },
 {
 "w": "at",
-"s": 112.2,
-"e": 112.34,
-"p": 0.999
+"s": 112.18,
+"e": 112.36,
+"p": 0.998
 },
 {
 "w": "it.",
-"s": 112.34,
-"e": 112.56,
-"p": 0.999
+"s": 112.36,
+"e": 112.58,
+"p": 0.995
 },
 {
 "w": "Under",
-"s": 113.16,
+"s": 113.06,
 "e": 113.7,
-"p": 0.824
+"p": 0.993
 },
 {
 "w": "India's",
 "s": 113.7,
 "e": 114.18,
-"p": 0.985
+"p": 0.99
 },
 {
 "w": "Patents",
 "s": 114.18,
 "e": 114.6,
-"p": 0.945
+"p": 0.946
 },
 {
 "w": "Act",
 "s": 114.6,
-"e": 114.92,
-"p": 0.967
+"e": 114.9,
+"p": 0.968
 },
 {
 "w": "of",
-"s": 114.92,
+"s": 114.9,
 "e": 115.12,
-"p": 0.979
+"p": 0.98
 },
 {
 "w": "1970,",
 "s": 115.12,
-"e": 115.92,
-"p": 0.995
+"e": 115.94,
+"p": 0.996
 },
 {
 "w": "a",
-"s": 116.4,
+"s": 116.6,
 "e": 116.76,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "medicine",
 "s": 116.76,
-"e": 117.14,
+"e": 117.12,
 "p": 0.997
 },
 {
 "w": "itself",
-"s": 117.14,
+"s": 117.12,
 "e": 117.62,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "could",
 "s": 117.62,
-"e": 117.94,
+"e": 117.92,
 "p": 0.967
 },
 {
 "w": "not",
-"s": 117.94,
+"s": 117.92,
 "e": 118.1,
 "p": 0.998
 },
@@ -2386,7 +2330,7 @@
 "w": "be",
 "s": 118.1,
 "e": 118.3,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "patented,",
@@ -2396,15 +2340,15 @@
 },
 {
 "w": "only",
-"s": 119.1,
+"s": 119.12,
 "e": 119.44,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "the",
 "s": 119.44,
 "e": 119.62,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "method",
@@ -2422,55 +2366,55 @@
 "w": "making",
 "s": 120.1,
 "e": 120.4,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "it.",
 "s": 120.4,
 "e": 120.66,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "So",
-"s": 121.1,
+"s": 121.18,
 "e": 121.62,
-"p": 0.981
+"p": 0.991
 },
 {
 "w": "Indian",
 "s": 121.62,
-"e": 121.9,
-"p": 0.73
+"e": 121.92,
+"p": 0.759
 },
 {
 "w": "companies",
-"s": 121.9,
+"s": 121.92,
 "e": 122.44,
-"p": 0.989
+"p": 0.985
 },
 {
 "w": "learned",
 "s": 122.44,
 "e": 122.76,
-"p": 0.781
+"p": 0.653
 },
 {
 "w": "to",
 "s": 122.76,
 "e": 122.92,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "make",
 "s": 122.92,
 "e": 123.1,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
 "s": 123.1,
 "e": 123.24,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "same",
@@ -2481,12 +2425,12 @@
 {
 "w": "medicines",
 "s": 123.56,
-"e": 124.04,
+"e": 124.06,
 "p": 0.995
 },
 {
 "w": "by",
-"s": 124.04,
+"s": 124.06,
 "e": 124.34,
 "p": 0.994
 },
@@ -2494,31 +2438,31 @@
 "w": "different",
 "s": 124.34,
 "e": 124.66,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "methods,",
 "s": 124.66,
-"e": 125.24,
+"e": 125.22,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 125.4,
+"s": 125.38,
 "e": 125.64,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "to",
 "s": 125.64,
-"e": 125.78,
+"e": 125.8,
 "p": 0.979
 },
 {
 "w": "sell",
-"s": 125.78,
+"s": 125.8,
 "e": 126.1,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "them",
@@ -2529,19 +2473,19 @@
 {
 "w": "cheaply.",
 "s": 126.3,
-"e": 126.94,
-"p": 0.996
+"e": 126.92,
+"p": 0.998
 },
 {
 "w": "In",
-"s": 127.6,
+"s": 127.54,
 "e": 127.98,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "2005,",
 "s": 127.98,
-"e": 128.74,
+"e": 128.76,
 "p": 0.998
 },
 {
@@ -2554,77 +2498,77 @@
 "w": "changed",
 "s": 129.52,
 "e": 129.98,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "its",
 "s": 129.98,
 "e": 130.18,
-"p": 0.992
+"p": 0.977
 },
 {
 "w": "law",
 "s": 130.18,
-"e": 130.48,
-"p": 0.99
+"e": 130.5,
+"p": 0.979
 },
 {
 "w": "to",
-"s": 130.48,
+"s": 130.5,
 "e": 130.72,
-"p": 0.996
+"p": 0.993
 },
 {
 "w": "allow",
 "s": 130.72,
-"e": 131.02,
+"e": 131.04,
 "p": 0.997
 },
 {
 "w": "patents",
-"s": 131.02,
-"e": 131.42,
-"p": 0.961
+"s": 131.04,
+"e": 131.44,
+"p": 0.732
 },
 {
 "w": "on",
-"s": 131.42,
+"s": 131.44,
 "e": 131.76,
-"p": 0.995
+"p": 0.993
 },
 {
 "w": "medicines",
 "s": 131.76,
 "e": 132.14,
-"p": 0.994
+"p": 0.989
 },
 {
 "w": "again,",
 "s": 132.14,
 "e": 132.6,
-"p": 0.984
+"p": 0.987
 },
 {
 "w": "to",
-"s": 132.8,
-"e": 133.12,
-"p": 0.998
+"s": 132.86,
+"e": 133.14,
+"p": 0.997
 },
 {
 "w": "meet",
-"s": 133.12,
-"e": 133.36,
+"s": 133.14,
+"e": 133.38,
 "p": 0.999
 },
 {
 "w": "world",
-"s": 133.36,
-"e": 133.72,
-"p": 0.909
+"s": 133.38,
+"e": 133.74,
+"p": 0.913
 },
 {
 "w": "trade",
-"s": 133.72,
+"s": 133.74,
 "e": 134.02,
 "p": 0.923
 },
@@ -2632,13 +2576,13 @@
 "w": "rules.",
 "s": 134.02,
 "e": 134.4,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "By",
-"s": 135.3,
+"s": 135.02,
 "e": 135.62,
-"p": 0.995
+"p": 0.992
 },
 {
 "w": "then,",
@@ -2650,13 +2594,13 @@
 "w": "Indian",
 "s": 136.06,
 "e": 136.26,
-"p": 0.991
+"p": 0.987
 },
 {
 "w": "firms",
 "s": 136.26,
 "e": 136.7,
-"p": 0.996
+"p": 0.992
 },
 {
 "w": "had",
@@ -2668,113 +2612,113 @@
 "w": "decades",
 "s": 136.94,
 "e": 137.4,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "of",
 "s": 137.4,
-"e": 137.62,
-"p": 0.999
+"e": 137.64,
+"p": 0.998
 },
 {
 "w": "practice",
-"s": 137.62,
+"s": 137.64,
 "e": 138.0,
-"p": 0.987
+"p": 0.981
 },
 {
 "w": "in",
 "s": 138.0,
-"e": 138.3,
-"p": 0.996
+"e": 138.32,
+"p": 0.997
 },
 {
 "w": "making",
-"s": 138.3,
+"s": 138.32,
 "e": 138.6,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "medicines",
 "s": 138.6,
 "e": 139.12,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "at",
 "s": 139.12,
-"e": 139.38,
+"e": 139.4,
 "p": 0.997
 },
 {
 "w": "low",
-"s": 139.38,
+"s": 139.4,
 "e": 139.64,
-"p": 0.974
+"p": 0.973
 },
 {
 "w": "cost,",
 "s": 139.64,
 "e": 140.04,
-"p": 0.868
+"p": 0.85
 },
 {
 "w": "and",
-"s": 140.22,
+"s": 140.18,
 "e": 140.54,
-"p": 0.986
+"p": 0.977
 },
 {
 "w": "at",
 "s": 140.54,
 "e": 140.68,
-"p": 0.972
+"p": 0.962
 },
 {
 "w": "very",
 "s": 140.68,
 "e": 140.96,
-"p": 0.942
+"p": 0.936
 },
 {
 "w": "large",
 "s": 140.96,
 "e": 141.22,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "scale.",
 "s": 141.22,
-"e": 141.58,
-"p": 0.94
+"e": 141.6,
+"p": 0.944
 },
 {
 "w": "Today,",
-"s": 142.24,
+"s": 142.28,
 "e": 142.88,
-"p": 0.946
+"p": 0.986
 },
 {
 "w": "the",
-"s": 143.12,
+"s": 143.08,
 "e": 143.14,
-"p": 0.988
+"p": 0.991
 },
 {
 "w": "government",
 "s": 143.14,
 "e": 143.42,
-"p": 0.985
+"p": 0.973
 },
 {
 "w": "says",
 "s": 143.42,
-"e": 143.78,
-"p": 0.994
+"e": 143.8,
+"p": 0.995
 },
 {
 "w": "India",
-"s": 143.78,
+"s": 143.8,
 "e": 144.22,
 "p": 0.981
 },
@@ -2782,67 +2726,67 @@
 "w": "is",
 "s": 144.22,
 "e": 144.48,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "the",
 "s": 144.48,
 "e": 144.62,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "world's",
 "s": 144.62,
 "e": 145.1,
-"p": 0.988
+"p": 0.984
 },
 {
 "w": "third",
 "s": 145.1,
 "e": 145.42,
-"p": 0.843
+"p": 0.91
 },
 {
 "w": "biggest",
 "s": 145.42,
 "e": 145.84,
-"p": 0.806
+"p": 0.811
 },
 {
 "w": "maker",
 "s": 145.84,
-"e": 146.26,
+"e": 146.28,
 "p": 0.989
 },
 {
 "w": "of",
-"s": 146.26,
+"s": 146.28,
 "e": 146.48,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "medicines",
 "s": 146.48,
-"e": 146.9,
-"p": 0.993
+"e": 146.92,
+"p": 0.996
 },
 {
 "w": "by",
-"s": 146.9,
-"e": 147.22,
-"p": 0.976
+"s": 146.92,
+"e": 147.2,
+"p": 0.95
 },
 {
 "w": "volume,",
-"s": 147.22,
+"s": 147.2,
 "e": 147.66,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "but",
-"s": 147.92,
+"s": 147.9,
 "e": 148.14,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "only",
@@ -2854,7 +2798,7 @@
 "w": "11th",
 "s": 148.44,
 "e": 149.02,
-"p": 0.903
+"p": 0.812
 },
 {
 "w": "by",
@@ -2866,2340 +2810,2334 @@
 "w": "value.",
 "s": 149.26,
 "e": 149.68,
-"p": 0.991
+"p": 0.994
 },
 {
 "w": "That",
-"s": 150.24,
-"e": 150.76,
-"p": 0.987
+"s": 150.22,
+"e": 150.72,
+"p": 0.983
 },
 {
 "w": "gap",
-"s": 150.76,
-"e": 151.06,
-"p": 0.989
+"s": 150.72,
+"e": 151.0,
+"p": 0.982
 },
 {
 "w": "tells",
-"s": 151.06,
-"e": 151.38,
+"s": 151.0,
+"e": 151.34,
 "p": 0.997
 },
 {
-"w": "a",
-"s": 151.38,
-"e": 151.58,
-"p": 0.904
+"w": "the",
+"s": 151.34,
+"e": 151.56,
+"p": 0.995
 },
 {
 "w": "story.",
-"s": 151.58,
-"e": 151.92,
+"s": 151.56,
+"e": 151.94,
 "p": 0.999
 },
 {
 "w": "India",
-"s": 152.46,
-"e": 153.02,
-"p": 0.996
+"s": 152.4,
+"e": 153.0,
+"p": 0.995
 },
 {
 "w": "makes",
-"s": 153.02,
-"e": 153.34,
-"p": 0.994
+"s": 153.0,
+"e": 153.3,
+"p": 0.995
 },
 {
 "w": "a",
-"s": 153.34,
-"e": 153.46,
-"p": 0.998
+"s": 153.3,
+"e": 153.44,
+"p": 0.997
 },
 {
 "w": "lot",
-"s": 153.46,
-"e": 153.62,
-"p": 0.999
+"s": 153.44,
+"e": 153.68,
+"p": 0.997
 },
 {
 "w": "of",
-"s": 153.62,
-"e": 153.78,
-"p": 0.999
+"s": 153.68,
+"e": 153.88,
+"p": 0.997
 },
 {
 "w": "medicine,",
-"s": 153.78,
-"e": 154.3,
-"p": 0.987
+"s": 153.88,
+"e": 154.32,
+"p": 0.972
 },
 {
 "w": "and",
-"s": 154.5,
-"e": 154.76,
+"s": 154.56,
+"e": 154.68,
 "p": 0.991
 },
 {
 "w": "most",
-"s": 154.76,
-"e": 155.02,
+"s": 154.68,
+"e": 154.94,
 "p": 0.998
 },
 {
 "w": "of",
-"s": 155.02,
-"e": 155.18,
-"p": 0.998
+"s": 154.94,
+"e": 155.08,
+"p": 0.753
 },
 {
 "w": "it",
-"s": 155.18,
-"e": 155.34,
-"p": 0.998
+"s": 155.08,
+"e": 155.28,
+"p": 0.994
 },
 {
 "w": "is",
-"s": 155.34,
-"e": 155.58,
-"p": 0.998
+"s": 155.28,
+"e": 155.52,
+"p": 0.987
 },
 {
 "w": "cheap",
-"s": 155.58,
-"e": 155.92,
-"p": 0.991
+"s": 155.52,
+"e": 155.8,
+"p": 0.98
 },
 {
 "w": "medicine.",
-"s": 155.92,
-"e": 156.42,
+"s": 155.8,
+"e": 156.26,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 157.0,
-"e": 157.44,
-"p": 0.995
+"s": 156.98,
+"e": 157.42,
+"p": 0.994
 },
 {
 "w": "government",
-"s": 157.44,
-"e": 157.74,
-"p": 0.995
+"s": 157.42,
+"e": 157.7,
+"p": 0.979
 },
 {
 "w": "also",
-"s": 157.74,
-"e": 158.16,
-"p": 0.997
+"s": 157.7,
+"e": 158.12,
+"p": 0.996
 },
 {
 "w": "says",
-"s": 158.16,
-"e": 158.5,
-"p": 0.998
-},
-{
-"w": "India",
-"s": 158.5,
-"e": 158.9,
-"p": 0.989
-},
-{
-"w": "supplies",
-"s": 158.9,
-"e": 159.46,
-"p": 0.991
-},
-{
-"w": "about",
-"s": 159.46,
-"e": 159.78,
-"p": 0.995
-},
-{
-"w": "90",
-"s": 159.78,
-"e": 160.28,
+"s": 158.12,
+"e": 158.46,
 "p": 0.997
 },
 {
+"w": "India",
+"s": 158.46,
+"e": 158.86,
+"p": 0.978
+},
+{
+"w": "supplies",
+"s": 158.86,
+"e": 159.4,
+"p": 0.99
+},
+{
+"w": "about",
+"s": 159.4,
+"e": 159.74,
+"p": 0.986
+},
+{
+"w": "90",
+"s": 159.74,
+"e": 160.24,
+"p": 0.993
+},
+{
 "w": "%",
-"s": 160.28,
-"e": 160.58,
-"p": 0.965
+"s": 160.24,
+"e": 160.54,
+"p": 0.92
 },
 {
 "w": "of",
-"s": 160.58,
-"e": 160.88,
+"s": 160.54,
+"e": 160.84,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 160.88,
-"e": 161.0,
-"p": 0.999
+"s": 160.84,
+"e": 160.96,
+"p": 0.998
 },
 {
 "w": "measles",
-"s": 161.0,
-"e": 161.36,
-"p": 0.988
+"s": 160.96,
+"e": 161.32,
+"p": 0.971
 },
 {
 "w": "vaccine",
-"s": 161.36,
-"e": 161.92,
-"p": 0.989
+"s": 161.32,
+"e": 161.88,
+"p": 0.991
 },
 {
 "w": "bought",
-"s": 161.92,
-"e": 162.42,
-"p": 0.97
+"s": 161.88,
+"e": 162.36,
+"p": 0.957
 },
 {
 "w": "by",
-"s": 162.42,
-"e": 162.66,
-"p": 0.999
+"s": 162.36,
+"e": 162.6,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 162.66,
-"e": 162.78,
+"s": 162.6,
+"e": 162.72,
 "p": 0.993
 },
 {
 "w": "World",
-"s": 162.78,
-"e": 163.0,
-"p": 0.945
+"s": 162.72,
+"e": 162.94,
+"p": 0.931
 },
 {
 "w": "Health",
-"s": 163.0,
-"e": 163.3,
-"p": 0.997
+"s": 162.94,
+"e": 163.26,
+"p": 0.994
 },
 {
 "w": "Organization.",
-"s": 163.3,
-"e": 164.02,
-"p": 0.891
+"s": 163.26,
+"e": 163.98,
+"p": 0.668
 },
 {
 "w": "The",
-"s": 164.48,
-"e": 165.1,
-"p": 0.993
+"s": 164.38,
+"e": 165.06,
+"p": 0.99
 },
 {
 "w": "country",
-"s": 165.1,
-"e": 165.4,
-"p": 0.997
+"s": 165.06,
+"e": 165.36,
+"p": 0.998
 },
 {
 "w": "has",
-"s": 165.4,
-"e": 165.7,
-"p": 0.999
+"s": 165.36,
+"e": 165.66,
+"p": 0.998
 },
 {
 "w": "more",
-"s": 165.7,
-"e": 165.92,
+"s": 165.66,
+"e": 165.88,
 "p": 0.998
 },
 {
 "w": "than",
-"s": 165.92,
-"e": 166.12,
-"p": 0.999
+"s": 165.88,
+"e": 166.08,
+"p": 0.998
 },
 {
 "w": "3",
-"s": 166.12,
-"e": 166.38,
-"p": 0.719
+"s": 166.08,
+"e": 166.34,
+"p": 0.453
 },
 {
 "w": ",000",
-"s": 166.38,
-"e": 166.86,
-"p": 0.987
+"s": 166.34,
+"e": 166.84,
+"p": 0.974
 },
 {
 "w": "drug",
-"s": 166.86,
-"e": 167.08,
-"p": 0.997
+"s": 166.84,
+"e": 167.04,
+"p": 0.993
 },
 {
 "w": "companies",
-"s": 167.08,
-"e": 167.58,
+"s": 167.04,
+"e": 167.54,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 167.58,
-"e": 167.96,
-"p": 0.68
+"s": 167.54,
+"e": 167.94,
+"p": 0.908
 },
 {
 "w": "about",
-"s": 167.96,
-"e": 168.22,
-"p": 0.96
+"s": 167.94,
+"e": 168.16,
+"p": 0.955
 },
 {
 "w": "10",
-"s": 168.22,
-"e": 168.54,
-"p": 0.994
+"s": 168.16,
+"e": 168.48,
+"p": 0.995
 },
 {
 "w": ",500",
-"s": 168.54,
-"e": 169.36,
-"p": 0.993
+"s": 168.48,
+"e": 169.32,
+"p": 0.99
 },
 {
 "w": "factories.",
-"s": 169.36,
-"e": 170.12,
-"p": 0.996
+"s": 169.32,
+"e": 170.08,
+"p": 0.995
 },
 {
 "w": "Medicine",
-"s": 170.88,
-"e": 171.56,
-"p": 0.987
-},
-{
-"w": "exports",
-"s": 171.56,
-"e": 172.06,
-"p": 0.998
-},
-{
-"w": "grew",
-"s": 172.06,
-"e": 172.36,
-"p": 0.998
-},
-{
-"w": "from",
-"s": 172.36,
-"e": 172.6,
-"p": 1.0
-},
-{
-"w": "about",
-"s": 172.6,
-"e": 172.88,
-"p": 0.989
-},
-{
-"w": "$1",
-"s": 172.88,
-"e": 173.24,
-"p": 0.954
-},
-{
-"w": ".9",
-"s": 173.24,
-"e": 174.04,
-"p": 0.998
-},
-{
-"w": "billion",
-"s": 174.04,
-"e": 174.44,
+"s": 170.86,
+"e": 171.54,
 "p": 0.981
 },
 {
-"w": "in",
-"s": 174.44,
-"e": 175.08,
-"p": 0.986
-},
-{
-"w": "2000",
-"s": 175.08,
-"e": 175.66,
-"p": 0.998
-},
-{
-"w": "to",
-"s": 175.66,
-"e": 175.9,
-"p": 0.471
-},
-{
-"w": "2001",
-"s": 175.9,
-"e": 176.74,
-"p": 0.999
-},
-{
-"w": "to",
-"s": 176.74,
-"e": 177.34,
-"p": 0.717
-},
-{
-"w": "about",
-"s": 177.34,
-"e": 177.6,
-"p": 0.998
-},
-{
-"w": "$30",
-"s": 177.6,
-"e": 178.0,
+"w": "exports",
+"s": 171.54,
+"e": 172.02,
 "p": 0.996
 },
 {
-"w": ".5",
-"s": 178.0,
-"e": 178.66,
-"p": 1.0
+"w": "grew",
+"s": 172.02,
+"e": 172.32,
+"p": 0.989
 },
 {
-"w": "billion",
-"s": 178.66,
-"e": 179.0,
-"p": 1.0
-},
-{
-"w": "in",
-"s": 179.0,
-"e": 179.58,
+"w": "from",
+"s": 172.32,
+"e": 172.56,
 "p": 0.998
 },
 {
-"w": "2024",
-"s": 179.58,
-"e": 180.18,
-"p": 0.984
+"w": "about",
+"s": 172.56,
+"e": 172.86,
+"p": 0.96
+},
+{
+"w": "$1",
+"s": 172.86,
+"e": 173.2,
+"p": 0.915
+},
+{
+"w": ".9",
+"s": 173.2,
+"e": 174.0,
+"p": 0.995
+},
+{
+"w": "billion",
+"s": 174.0,
+"e": 174.4,
+"p": 0.952
+},
+{
+"w": "in",
+"s": 174.4,
+"e": 175.06,
+"p": 0.922
+},
+{
+"w": "2000",
+"s": 175.06,
+"e": 175.62,
+"p": 0.992
 },
 {
 "w": "to",
-"s": 180.18,
-"e": 180.78,
+"s": 175.62,
+"e": 175.86,
+"p": 0.539
+},
+{
+"w": "2001",
+"s": 175.86,
+"e": 176.72,
+"p": 0.993
+},
+{
+"w": "to",
+"s": 176.72,
+"e": 177.3,
+"p": 0.889
+},
+{
+"w": "about",
+"s": 177.3,
+"e": 177.56,
 "p": 0.982
 },
 {
-"w": "2025.",
-"s": 180.78,
-"e": 181.28,
-"p": 0.831
+"w": "$30",
+"s": 177.56,
+"e": 177.96,
+"p": 0.816
+},
+{
+"w": ".5",
+"s": 177.96,
+"e": 178.62,
+"p": 0.997
+},
+{
+"w": "billion",
+"s": 178.62,
+"e": 178.94,
+"p": 0.903
+},
+{
+"w": "in",
+"s": 178.94,
+"e": 179.54,
+"p": 0.966
+},
+{
+"w": "2024",
+"s": 179.54,
+"e": 180.22,
+"p": 0.986
+},
+{
+"w": "-25.",
+"s": 180.22,
+"e": 181.22,
+"p": 0.821
 },
 {
 "w": "They",
 "s": 181.78,
-"e": 182.46,
-"p": 0.997
+"e": 182.42,
+"p": 0.988
 },
 {
 "w": "were",
-"s": 182.46,
-"e": 182.6,
+"s": 182.42,
+"e": 182.58,
 "p": 1.0
 },
 {
 "w": "sold",
-"s": 182.6,
-"e": 182.9,
+"s": 182.58,
+"e": 182.88,
 "p": 1.0
 },
 {
 "w": "to",
-"s": 182.9,
-"e": 183.1,
-"p": 1.0
+"s": 182.88,
+"e": 183.06,
+"p": 0.999
 },
 {
 "w": "191",
-"s": 183.1,
-"e": 184.28,
+"s": 183.06,
+"e": 184.24,
 "p": 0.999
 },
 {
 "w": "countries,",
-"s": 184.28,
-"e": 184.8,
-"p": 1.0
+"s": 184.24,
+"e": 184.76,
+"p": 0.999
 },
 {
 "w": "and",
-"s": 185.04,
-"e": 185.28,
+"s": 184.98,
+"e": 185.24,
 "p": 0.999
 },
 {
 "w": "about",
-"s": 185.28,
-"e": 185.46,
-"p": 1.0
-},
-{
-"w": "half",
-"s": 185.46,
-"e": 185.8,
-"p": 1.0
-},
-{
-"w": "of",
-"s": 185.8,
-"e": 185.98,
+"s": 185.24,
+"e": 185.42,
 "p": 0.999
 },
 {
+"w": "half",
+"s": 185.42,
+"e": 185.74,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 185.74,
+"e": 185.94,
+"p": 0.997
+},
+{
 "w": "them",
-"s": 185.98,
-"e": 186.22,
+"s": 185.94,
+"e": 186.16,
 "p": 0.999
 },
 {
 "w": "went",
-"s": 186.22,
-"e": 186.52,
-"p": 1.0
+"s": 186.16,
+"e": 186.48,
+"p": 0.999
 },
 {
 "w": "to",
-"s": 186.52,
-"e": 186.68,
-"p": 1.0
+"s": 186.48,
+"e": 186.64,
+"p": 0.999
 },
 {
 "w": "strict",
-"s": 186.68,
-"e": 187.06,
-"p": 0.997
+"s": 186.64,
+"e": 187.02,
+"p": 0.996
 },
 {
 "w": "markets",
-"s": 187.06,
-"e": 187.66,
+"s": 187.02,
+"e": 187.62,
 "p": 1.0
 },
 {
 "w": "such",
-"s": 187.66,
-"e": 187.96,
-"p": 0.952
+"s": 187.62,
+"e": 187.92,
+"p": 0.949
 },
 {
 "w": "as",
-"s": 187.96,
-"e": 188.18,
+"s": 187.92,
+"e": 188.14,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 188.18,
-"e": 188.3,
-"p": 0.999
+"s": 188.14,
+"e": 188.26,
+"p": 0.997
 },
 {
 "w": "United",
-"s": 188.3,
-"e": 188.6,
-"p": 0.994
+"s": 188.26,
+"e": 188.56,
+"p": 0.956
 },
 {
 "w": "States",
-"s": 188.6,
-"e": 189.14,
+"s": 188.56,
+"e": 189.08,
 "p": 1.0
 },
 {
 "w": "and",
-"s": 189.14,
-"e": 189.4,
-"p": 0.999
+"s": 189.08,
+"e": 189.36,
+"p": 0.998
 },
 {
 "w": "Europe.",
-"s": 189.4,
-"e": 189.76,
+"s": 189.36,
+"e": 189.74,
 "p": 1.0
 },
 {
 "w": "At",
-"s": 190.46,
-"e": 190.88,
+"s": 190.2,
+"e": 190.84,
 "p": 1.0
 },
 {
 "w": "home,",
-"s": 190.88,
-"e": 191.18,
-"p": 1.0
+"s": 190.84,
+"e": 191.14,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 191.38,
-"e": 191.46,
+"s": 191.34,
+"e": 191.42,
 "p": 1.0
 },
 {
 "w": "government",
-"s": 191.46,
-"e": 191.78,
-"p": 0.997
+"s": 191.42,
+"e": 191.74,
+"p": 0.991
 },
 {
 "w": "runs",
-"s": 191.78,
-"e": 192.22,
+"s": 191.74,
+"e": 192.2,
 "p": 0.999
 },
 {
 "w": "more",
-"s": 192.22,
-"e": 192.48,
+"s": 192.2,
+"e": 192.44,
 "p": 0.999
 },
 {
 "w": "than",
-"s": 192.48,
-"e": 192.68,
-"p": 0.867
+"s": 192.44,
+"e": 192.62,
+"p": 1.0
 },
 {
 "w": "18",
-"s": 192.68,
-"e": 193.16,
-"p": 0.97
+"s": 192.62,
+"e": 193.1,
+"p": 0.998
 },
 {
 "w": ",600",
-"s": 193.16,
-"e": 194.34,
-"p": 0.918
+"s": 193.1,
+"e": 194.3,
+"p": 0.982
 },
 {
-"w": "Junashadi",
-"s": 194.34,
-"e": 195.08,
-"p": 0.633
+"w": "Juno",
+"s": 194.3,
+"e": 194.76,
+"p": 0.592
+},
+{
+"w": "Shadi",
+"s": 194.76,
+"e": 195.02,
+"p": 0.67
 },
 {
 "w": "stores,",
-"s": 195.08,
-"e": 195.52,
-"p": 0.972
+"s": 195.02,
+"e": 195.5,
+"p": 0.997
 },
 {
 "w": "which",
-"s": 195.68,
-"e": 196.08,
-"p": 0.997
+"s": 195.66,
+"e": 196.04,
+"p": 0.999
 },
 {
 "w": "sell",
-"s": 196.08,
-"e": 196.38,
-"p": 0.989
+"s": 196.04,
+"e": 196.34,
+"p": 0.995
 },
 {
 "w": "generic",
-"s": 196.38,
-"e": 196.82,
-"p": 0.985
+"s": 196.34,
+"e": 196.78,
+"p": 0.997
 },
 {
 "w": "medicines",
-"s": 196.82,
-"e": 197.34,
-"p": 0.995
+"s": 196.78,
+"e": 197.3,
+"p": 1.0
 },
 {
 "w": "at",
-"s": 197.34,
-"e": 197.74,
-"p": 0.995
+"s": 197.3,
+"e": 197.7,
+"p": 1.0
 },
 {
 "w": "low",
-"s": 197.74,
-"e": 198.02,
-"p": 0.987
+"s": 197.7,
+"e": 197.98,
+"p": 0.998
 },
 {
 "w": "prices.",
-"s": 198.02,
-"e": 198.56,
-"p": 0.996
+"s": 197.98,
+"e": 198.52,
+"p": 1.0
 },
 {
 "w": "Third,",
-"s": 199.14,
-"e": 199.86,
-"p": 0.823
+"s": 199.18,
+"e": 199.82,
+"p": 0.896
 },
 {
 "w": "what",
-"s": 200.1,
-"e": 200.18,
-"p": 0.956
+"s": 200.04,
+"e": 200.14,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 200.18,
-"e": 200.3,
-"p": 0.961
-},
-{
-"w": "risks",
-"s": 200.3,
-"e": 200.56,
-"p": 0.988
-},
-{
-"w": "are.",
-"s": 200.56,
-"e": 200.88,
-"p": 0.998
-},
-{
-"w": "The",
-"s": 201.56,
-"e": 202.0,
-"p": 0.974
-},
-{
-"w": "first",
-"s": 202.0,
-"e": 202.28,
-"p": 0.99
-},
-{
-"w": "risk",
-"s": 202.28,
-"e": 202.68,
-"p": 0.993
-},
-{
-"w": "is",
-"s": 202.68,
-"e": 202.96,
-"p": 0.993
-},
-{
-"w": "quality.",
-"s": 202.96,
-"e": 203.46,
-"p": 0.947
-},
-{
-"w": "When",
-"s": 204.08,
-"e": 204.44,
-"p": 0.997
-},
-{
-"w": "one",
-"s": 204.44,
-"e": 204.66,
-"p": 0.997
-},
-{
-"w": "factory",
-"s": 204.66,
-"e": 205.06,
+"s": 200.14,
+"e": 200.28,
 "p": 0.994
 },
 {
-"w": "supplies",
-"s": 205.06,
-"e": 205.56,
-"p": 0.992
+"w": "risks",
+"s": 200.28,
+"e": 200.52,
+"p": 0.999
 },
 {
-"w": "many",
-"s": 205.56,
-"e": 205.9,
+"w": "are.",
+"s": 200.52,
+"e": 200.84,
+"p": 1.0
+},
+{
+"w": "The",
+"s": 201.58,
+"e": 201.96,
 "p": 0.998
 },
 {
-"w": "countries,",
-"s": 205.9,
-"e": 206.46,
-"p": 0.998
+"w": "first",
+"s": 201.96,
+"e": 202.24,
+"p": 0.999
+},
+{
+"w": "risk",
+"s": 202.24,
+"e": 202.64,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 202.64,
+"e": 202.9,
+"p": 1.0
+},
+{
+"w": "quality.",
+"s": 202.9,
+"e": 203.42,
+"p": 0.999
+},
+{
+"w": "When",
+"s": 203.76,
+"e": 204.4,
+"p": 0.999
 },
 {
 "w": "one",
-"s": 206.84,
-"e": 206.98,
+"s": 204.4,
+"e": 204.62,
+"p": 1.0
+},
+{
+"w": "factory",
+"s": 204.62,
+"e": 205.02,
+"p": 0.999
+},
+{
+"w": "supplies",
+"s": 205.02,
+"e": 205.44,
 "p": 0.998
 },
 {
+"w": "many",
+"s": 205.44,
+"e": 205.86,
+"p": 1.0
+},
+{
+"w": "countries,",
+"s": 205.86,
+"e": 206.38,
+"p": 0.999
+},
+{
+"w": "one",
+"s": 206.38,
+"e": 206.9,
+"p": 0.564
+},
+{
 "w": "mistake",
-"s": 206.98,
-"e": 207.42,
+"s": 206.9,
+"e": 207.36,
 "p": 0.995
 },
 {
 "w": "can",
-"s": 207.42,
-"e": 207.8,
-"p": 0.992
+"s": 207.36,
+"e": 207.74,
+"p": 0.754
 },
 {
 "w": "travel",
-"s": 207.8,
-"e": 208.14,
+"s": 207.74,
+"e": 208.1,
 "p": 0.999
 },
 {
 "w": "very",
-"s": 208.14,
-"e": 208.48,
-"p": 0.996
+"s": 208.1,
+"e": 208.44,
+"p": 0.994
 },
 {
 "w": "far.",
-"s": 208.48,
-"e": 208.8,
+"s": 208.44,
+"e": 208.78,
 "p": 0.999
 },
 {
 "w": "Regulators",
-"s": 209.54,
-"e": 210.26,
-"p": 0.999
+"s": 209.5,
+"e": 210.22,
+"p": 0.989
 },
 {
 "w": "in",
-"s": 210.26,
-"e": 210.48,
-"p": 0.998
+"s": 210.22,
+"e": 210.44,
+"p": 0.997
 },
 {
 "w": "India",
-"s": 210.48,
-"e": 210.88,
-"p": 0.998
+"s": 210.44,
+"e": 210.82,
+"p": 0.997
 },
 {
 "w": "and",
-"s": 210.88,
-"e": 211.14,
-"p": 0.996
+"s": 210.82,
+"e": 211.1,
+"p": 0.994
 },
 {
 "w": "abroad",
-"s": 211.14,
-"e": 211.64,
-"p": 0.998
+"s": 211.1,
+"e": 211.58,
+"p": 0.997
 },
 {
 "w": "inspect",
-"s": 211.64,
-"e": 212.16,
-"p": 0.994
+"s": 211.58,
+"e": 212.12,
+"p": 0.996
 },
 {
 "w": "factories",
-"s": 212.16,
-"e": 212.92,
-"p": 0.977
+"s": 212.12,
+"e": 212.88,
+"p": 0.979
 },
 {
 "w": "and",
-"s": 212.92,
-"e": 213.46,
-"p": 0.534
+"s": 212.88,
+"e": 213.42,
+"p": 0.762
 },
 {
 "w": "a",
-"s": 213.46,
-"e": 213.6,
-"p": 0.994
+"s": 213.42,
+"e": 213.56,
+"p": 0.99
 },
 {
 "w": "plant",
-"s": 213.6,
-"e": 213.92,
+"s": 213.56,
+"e": 213.88,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 213.92,
-"e": 214.16,
-"p": 0.998
+"s": 213.88,
+"e": 214.12,
+"p": 0.999
 },
 {
 "w": "fails",
-"s": 214.16,
-"e": 214.64,
+"s": 214.12,
+"e": 214.6,
 "p": 0.998
 },
 {
 "w": "can",
-"s": 214.64,
-"e": 214.86,
-"p": 0.991
+"s": 214.6,
+"e": 214.82,
+"p": 0.993
 },
 {
 "w": "be",
-"s": 214.86,
-"e": 215.04,
+"s": 214.82,
+"e": 215.0,
 "p": 0.998
 },
 {
 "w": "warned",
-"s": 215.04,
-"e": 215.4,
-"p": 0.702
+"s": 215.0,
+"e": 215.36,
+"p": 0.856
 },
 {
 "w": "or",
-"s": 215.4,
-"e": 215.88,
-"p": 0.916
+"s": 215.36,
+"e": 215.84,
+"p": 0.94
 },
 {
 "w": "stopped",
-"s": 215.88,
-"e": 216.24,
-"p": 0.93
+"s": 215.84,
+"e": 216.2,
+"p": 0.921
 },
 {
 "w": "from",
-"s": 216.24,
-"e": 216.52,
-"p": 0.996
-},
-{
-"w": "selling.",
-"s": 216.52,
-"e": 216.86,
-"p": 0.999
-},
-{
-"w": "The",
-"s": 217.64,
-"e": 218.0,
-"p": 0.993
-},
-{
-"w": "second",
-"s": 218.0,
-"e": 218.3,
-"p": 0.995
-},
-{
-"w": "risk",
-"s": 218.3,
-"e": 218.66,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 218.66,
-"e": 218.96,
-"p": 0.998
-},
-{
-"w": "supply.",
-"s": 218.96,
-"e": 219.38,
+"s": 216.2,
+"e": 216.46,
 "p": 0.997
 },
 {
+"w": "selling.",
+"s": 216.46,
+"e": 216.84,
+"p": 0.998
+},
+{
+"w": "The",
+"s": 217.24,
+"e": 217.96,
+"p": 0.969
+},
+{
+"w": "second",
+"s": 217.96,
+"e": 218.26,
+"p": 0.977
+},
+{
+"w": "risk",
+"s": 218.26,
+"e": 218.62,
+"p": 0.996
+},
+{
+"w": "is",
+"s": 218.62,
+"e": 218.92,
+"p": 0.997
+},
+{
+"w": "supply.",
+"s": 218.92,
+"e": 219.34,
+"p": 0.962
+},
+{
 "w": "Indian",
-"s": 220.02,
+"s": 219.94,
 "e": 220.4,
-"p": 0.668
+"p": 0.994
 },
 {
 "w": "factories",
 "s": 220.4,
-"e": 220.96,
-"p": 0.98
+"e": 220.92,
+"p": 0.991
 },
 {
 "w": "buy",
-"s": 220.96,
-"e": 221.28,
-"p": 0.966
+"s": 220.92,
+"e": 221.22,
+"p": 0.976
 },
 {
 "w": "many",
-"s": 221.28,
-"e": 221.6,
-"p": 0.991
+"s": 221.22,
+"e": 221.56,
+"p": 0.997
 },
 {
 "w": "of",
-"s": 221.6,
-"e": 221.78,
-"p": 0.989
+"s": 221.56,
+"e": 221.74,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 221.78,
-"e": 221.94,
+"s": 221.74,
+"e": 221.9,
 "p": 0.993
 },
 {
 "w": "raw",
-"s": 221.94,
-"e": 222.18,
-"p": 0.998
+"s": 221.9,
+"e": 222.12,
+"p": 0.999
 },
 {
 "w": "ingredients",
-"s": 222.18,
-"e": 222.78,
-"p": 0.997
+"s": 222.12,
+"e": 222.74,
+"p": 0.999
 },
 {
 "w": "for",
-"s": 222.78,
-"e": 223.06,
-"p": 0.96
+"s": 222.74,
+"e": 223.02,
+"p": 0.98
 },
 {
 "w": "medicines",
-"s": 223.06,
-"e": 223.46,
-"p": 0.995
-},
-{
-"w": "from",
-"s": 223.46,
-"e": 223.82,
-"p": 0.993
-},
-{
-"w": "abroad.",
-"s": 223.82,
-"e": 224.34,
-"p": 0.995
-},
-{
-"w": "Think",
-"s": 224.9,
-"e": 225.48,
-"p": 0.984
-},
-{
-"w": "of",
-"s": 225.48,
-"e": 225.66,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 225.66,
-"e": 225.74,
-"p": 0.995
-},
-{
-"w": "masala",
-"s": 225.74,
-"e": 226.16,
-"p": 0.948
-},
-{
-"w": "maker",
-"s": 226.16,
-"e": 226.5,
-"p": 0.966
-},
-{
-"w": "who",
-"s": 226.5,
-"e": 226.82,
-"p": 0.97
-},
-{
-"w": "buys",
-"s": 226.82,
-"e": 227.18,
-"p": 0.997
-},
-{
-"w": "all",
-"s": 227.18,
-"e": 227.46,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 227.46,
-"e": 227.66,
-"p": 0.991
-},
-{
-"w": "raw",
-"s": 227.66,
-"e": 227.86,
+"s": 223.02,
+"e": 223.44,
 "p": 0.996
 },
 {
+"w": "from",
+"s": 223.44,
+"e": 223.78,
+"p": 0.997
+},
+{
+"w": "abroad.",
+"s": 223.78,
+"e": 224.34,
+"p": 0.999
+},
+{
+"w": "Think",
+"s": 224.94,
+"e": 225.44,
+"p": 0.991
+},
+{
+"w": "of",
+"s": 225.44,
+"e": 225.62,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 225.62,
+"e": 225.72,
+"p": 0.997
+},
+{
+"w": "masala",
+"s": 225.72,
+"e": 226.08,
+"p": 0.926
+},
+{
+"w": "maker",
+"s": 226.08,
+"e": 226.46,
+"p": 0.972
+},
+{
+"w": "who",
+"s": 226.46,
+"e": 226.76,
+"p": 0.989
+},
+{
+"w": "buys",
+"s": 226.76,
+"e": 227.12,
+"p": 0.998
+},
+{
+"w": "all",
+"s": 227.12,
+"e": 227.42,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 227.42,
+"e": 227.62,
+"p": 0.996
+},
+{
+"w": "raw",
+"s": 227.62,
+"e": 227.8,
+"p": 0.998
+},
+{
 "w": "spices",
-"s": 227.86,
-"e": 228.34,
+"s": 227.8,
+"e": 228.3,
 "p": 0.998
 },
 {
 "w": "from",
-"s": 228.34,
-"e": 228.64,
-"p": 0.997
+"s": 228.3,
+"e": 228.6,
+"p": 0.999
 },
 {
 "w": "one",
-"s": 228.64,
-"e": 228.9,
-"p": 0.988
+"s": 228.6,
+"e": 228.86,
+"p": 0.995
 },
 {
 "w": "supplier.",
-"s": 228.9,
-"e": 229.4,
+"s": 228.86,
+"e": 229.36,
 "p": 0.998
 },
 {
 "w": "If",
-"s": 229.96,
-"e": 230.3,
-"p": 0.987
-},
-{
-"w": "that",
-"s": 230.3,
-"e": 230.52,
-"p": 0.987
-},
-{
-"w": "supplier",
-"s": 230.52,
-"e": 230.98,
-"p": 0.995
-},
-{
-"w": "stops,",
-"s": 230.98,
-"e": 231.46,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 231.88,
-"e": 231.96,
+"s": 229.64,
+"e": 230.26,
 "p": 0.992
 },
 {
-"w": "whole",
-"s": 231.96,
-"e": 232.14,
-"p": 0.99
+"w": "that",
+"s": 230.26,
+"e": 230.48,
+"p": 0.992
 },
 {
-"w": "kitchen",
-"s": 232.14,
-"e": 232.54,
-"p": 0.997
+"w": "supplier",
+"s": 230.48,
+"e": 230.94,
+"p": 0.996
 },
 {
-"w": "stops.",
-"s": 232.54,
-"e": 233.04,
-"p": 0.993
-},
-{
-"w": "To",
-"s": 233.66,
-"e": 234.1,
-"p": 0.997
-},
-{
-"w": "reduce",
-"s": 234.1,
-"e": 234.44,
-"p": 0.999
-},
-{
-"w": "this,",
-"s": 234.44,
-"e": 234.76,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 235.04,
-"e": 235.18,
+"w": "stops,",
+"s": 230.94,
+"e": 231.44,
 "p": 0.994
 },
 {
-"w": "government",
-"s": 235.18,
-"e": 235.5,
+"w": "the",
+"s": 231.84,
+"e": 231.92,
+"p": 0.996
+},
+{
+"w": "whole",
+"s": 231.92,
+"e": 232.1,
+"p": 0.991
+},
+{
+"w": "kitchen",
+"s": 232.1,
+"e": 232.5,
+"p": 0.996
+},
+{
+"w": "stops.",
+"s": 232.5,
+"e": 232.96,
 "p": 0.989
 },
 {
-"w": "pays",
-"s": 235.5,
-"e": 235.9,
+"w": "To",
+"s": 233.68,
+"e": 234.06,
+"p": 0.996
+},
+{
+"w": "reduce",
+"s": 234.06,
+"e": 234.38,
 "p": 0.998
 },
 {
+"w": "this,",
+"s": 234.38,
+"e": 234.72,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 234.72,
+"e": 235.1,
+"p": 0.336
+},
+{
+"w": "government",
+"s": 235.1,
+"e": 235.46,
+"p": 0.977
+},
+{
+"w": "pays",
+"s": 235.46,
+"e": 235.86,
+"p": 0.996
+},
+{
 "w": "incentives",
-"s": 235.9,
-"e": 236.48,
-"p": 0.989
+"s": 235.86,
+"e": 236.46,
+"p": 0.992
 },
 {
 "w": "to",
-"s": 236.48,
-"e": 236.72,
+"s": 236.46,
+"e": 236.68,
 "p": 0.998
 },
 {
 "w": "firms",
-"s": 236.72,
-"e": 237.1,
-"p": 0.995
+"s": 236.68,
+"e": 237.06,
+"p": 0.994
 },
 {
 "w": "that",
-"s": 237.1,
-"e": 237.34,
+"s": 237.06,
+"e": 237.3,
 "p": 0.998
 },
 {
 "w": "make",
-"s": 237.34,
-"e": 237.68,
-"p": 0.994
+"s": 237.3,
+"e": 237.64,
+"p": 0.992
 },
 {
 "w": "these",
-"s": 237.68,
-"e": 237.88,
-"p": 0.991
+"s": 237.64,
+"e": 237.84,
+"p": 0.992
 },
 {
 "w": "ingredients",
-"s": 237.88,
-"e": 238.42,
-"p": 0.998
+"s": 237.84,
+"e": 238.38,
+"p": 0.999
 },
 {
 "w": "in",
-"s": 238.42,
-"e": 238.64,
-"p": 0.991
+"s": 238.38,
+"e": 238.6,
+"p": 0.987
 },
 {
 "w": "India.",
-"s": 238.64,
-"e": 238.94,
-"p": 0.996
+"s": 238.6,
+"e": 238.9,
+"p": 0.997
 },
 {
 "w": "It",
-"s": 239.42,
-"e": 240.1,
-"p": 0.981
+"s": 239.34,
+"e": 240.04,
+"p": 0.962
 },
 {
 "w": "says",
-"s": 240.1,
-"e": 240.36,
+"s": 240.04,
+"e": 240.32,
 "p": 0.997
 },
 {
 "w": "these",
-"s": 240.36,
-"e": 240.68,
-"p": 0.941
+"s": 240.32,
+"e": 240.64,
+"p": 0.924
 },
 {
 "w": "plants",
-"s": 240.68,
-"e": 241.06,
-"p": 0.997
+"s": 240.64,
+"e": 241.02,
+"p": 0.995
 },
 {
 "w": "can",
-"s": 241.06,
-"e": 241.3,
-"p": 0.996
+"s": 241.02,
+"e": 241.26,
+"p": 0.994
 },
 {
 "w": "now",
-"s": 241.3,
-"e": 241.56,
-"p": 0.994
+"s": 241.26,
+"e": 241.5,
+"p": 0.995
 },
 {
 "w": "make",
-"s": 241.56,
-"e": 241.9,
-"p": 0.994
+"s": 241.5,
+"e": 241.86,
+"p": 0.991
 },
 {
 "w": "about",
-"s": 241.9,
-"e": 242.14,
-"p": 0.964
+"s": 241.86,
+"e": 242.08,
+"p": 0.974
 },
 {
 "w": "55",
-"s": 242.14,
-"e": 242.78,
-"p": 0.989
+"s": 242.08,
+"e": 242.74,
+"p": 0.99
 },
 {
 "w": ",100",
-"s": 242.78,
-"e": 243.94,
-"p": 0.952
+"s": 242.74,
+"e": 243.76,
+"p": 0.968
 },
 {
 "w": "tons",
-"s": 243.94,
-"e": 244.26,
-"p": 0.536
+"s": 243.76,
+"e": 244.2,
+"p": 0.665
 },
 {
 "w": "a",
-"s": 244.26,
-"e": 244.54,
-"p": 0.991
+"s": 244.2,
+"e": 244.5,
+"p": 0.987
 },
 {
 "w": "year",
-"s": 244.54,
-"e": 244.86,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 244.86,
-"e": 245.08,
-"p": 0.991
-},
-{
-"w": "26",
-"s": 245.08,
-"e": 245.54,
+"s": 244.5,
+"e": 244.8,
 "p": 0.998
 },
 {
-"w": "key",
-"s": 245.54,
-"e": 245.96,
+"w": "of",
+"s": 244.8,
+"e": 245.04,
+"p": 0.989
+},
+{
+"w": "26",
+"s": 245.04,
+"e": 245.5,
 "p": 0.997
 },
 {
+"w": "key",
+"s": 245.5,
+"e": 245.92,
+"p": 0.996
+},
+{
 "w": "ingredients.",
-"s": 245.96,
-"e": 246.62,
+"s": 245.92,
+"e": 246.58,
 "p": 0.999
 },
 {
 "w": "The",
-"s": 247.08,
-"e": 247.78,
-"p": 0.979
+"s": 247.04,
+"e": 247.74,
+"p": 0.978
 },
 {
 "w": "third",
-"s": 247.78,
-"e": 248.04,
-"p": 0.992
+"s": 247.74,
+"e": 247.98,
+"p": 0.986
 },
 {
 "w": "risk",
-"s": 248.04,
-"e": 248.46,
-"p": 0.999
+"s": 247.98,
+"e": 248.42,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 248.46,
-"e": 248.74,
-"p": 0.998
+"s": 248.42,
+"e": 248.7,
+"p": 0.994
 },
 {
 "w": "that",
-"s": 248.74,
-"e": 248.96,
-"p": 0.998
+"s": 248.7,
+"e": 248.92,
+"p": 0.997
 },
 {
 "w": "cheap",
-"s": 248.96,
-"e": 249.3,
-"p": 0.992
+"s": 248.92,
+"e": 249.26,
+"p": 0.981
 },
 {
 "w": "medicine",
-"s": 249.3,
-"e": 249.78,
-"p": 0.999
+"s": 249.26,
+"e": 249.72,
+"p": 0.986
 },
 {
 "w": "earns",
-"s": 249.78,
-"e": 250.24,
-"p": 0.999
+"s": 249.72,
+"e": 250.2,
+"p": 0.997
 },
 {
 "w": "less.",
-"s": 250.24,
-"e": 250.6,
+"s": 250.2,
+"e": 250.54,
 "p": 0.999
 },
 {
 "w": "A",
-"s": 250.98,
-"e": 251.5,
-"p": 0.999
+"s": 251.08,
+"e": 251.48,
+"p": 0.998
 },
 {
 "w": "policy",
-"s": 251.5,
-"e": 251.92,
-"p": 1.0
+"s": 251.48,
+"e": 251.88,
+"p": 0.999
 },
 {
 "w": "report",
-"s": 251.92,
-"e": 252.34,
+"s": 251.88,
+"e": 252.3,
 "p": 0.999
 },
 {
 "w": "by",
-"s": 252.34,
-"e": 252.58,
-"p": 0.999
+"s": 252.3,
+"e": 252.54,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 252.58,
-"e": 252.72,
-"p": 0.994
+"s": 252.54,
+"e": 252.68,
+"p": 0.991
 },
 {
 "w": "government's",
-"s": 252.72,
-"e": 253.32,
-"p": 0.996
+"s": 252.68,
+"e": 253.24,
+"p": 0.991
 },
 {
 "w": "think",
-"s": 253.32,
-"e": 253.52,
-"p": 0.992
+"s": 253.24,
+"e": 253.46,
+"p": 0.983
 },
 {
 "w": "tank,",
-"s": 253.52,
-"e": 253.88,
-"p": 0.97
+"s": 253.46,
+"e": 253.84,
+"p": 0.914
 },
 {
 "w": "Niti",
-"s": 254.14,
-"e": 254.38,
-"p": 0.517
+"s": 254.1,
+"e": 254.34,
+"p": 0.474
 },
 {
-"w": "Aiyog,",
-"s": 254.38,
-"e": 254.8,
-"p": 0.636
+"w": "Ayog,",
+"s": 254.34,
+"e": 254.76,
+"p": 0.511
 },
 {
 "w": "has",
-"s": 254.94,
-"e": 255.16,
-"p": 0.999
+"s": 254.88,
+"e": 255.12,
+"p": 0.998
 },
 {
 "w": "urged",
-"s": 255.16,
-"e": 255.6,
-"p": 1.0
+"s": 255.12,
+"e": 255.58,
+"p": 0.998
 },
 {
 "w": "Indian",
-"s": 255.6,
-"e": 255.96,
-"p": 0.999
+"s": 255.58,
+"e": 255.9,
+"p": 0.994
 },
 {
 "w": "firms",
-"s": 255.96,
-"e": 256.44,
-"p": 0.999
+"s": 255.9,
+"e": 256.4,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 256.44,
-"e": 256.62,
+"s": 256.4,
+"e": 256.58,
 "p": 0.999
 },
 {
 "w": "go",
-"s": 256.62,
-"e": 256.82,
-"p": 0.988
+"s": 256.58,
+"e": 256.78,
+"p": 0.98
 },
 {
 "w": "beyond",
-"s": 256.82,
-"e": 257.24,
-"p": 0.992
+"s": 256.78,
+"e": 257.18,
+"p": 0.988
 },
 {
 "w": "copies",
-"s": 257.24,
-"e": 257.72,
-"p": 0.999
+"s": 257.18,
+"e": 257.68,
+"p": 0.995
 },
 {
 "w": "and",
-"s": 257.72,
-"e": 258.04,
-"p": 0.998
+"s": 257.68,
+"e": 258.0,
+"p": 0.986
 },
 {
 "w": "invent",
-"s": 258.04,
-"e": 258.44,
-"p": 0.996
+"s": 258.0,
+"e": 258.38,
+"p": 0.985
 },
 {
 "w": "new",
-"s": 258.44,
-"e": 258.72,
-"p": 1.0
-},
-{
-"w": "medicines",
-"s": 258.72,
-"e": 259.22,
-"p": 0.999
-},
-{
-"w": "too,",
-"s": 259.22,
-"e": 259.52,
-"p": 0.972
-},
-{
-"w": "as",
-"s": 259.68,
-"e": 259.94,
-"p": 1.0
-},
-{
-"w": "reported.",
-"s": 259.94,
-"e": 260.4,
-"p": 1.0
-},
-{
-"w": "Inventing",
-"s": 261.32,
-"e": 262.02,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 262.02,
-"e": 262.24,
-"p": 1.0
-},
-{
-"w": "slow",
-"s": 262.24,
-"e": 262.64,
+"s": 258.38,
+"e": 258.68,
 "p": 0.998
 },
 {
+"w": "medicines",
+"s": 258.68,
+"e": 259.16,
+"p": 0.998
+},
+{
+"w": "too,",
+"s": 259.16,
+"e": 259.48,
+"p": 0.919
+},
+{
+"w": "as",
+"s": 259.66,
+"e": 259.9,
+"p": 0.999
+},
+{
+"w": "reported.",
+"s": 259.9,
+"e": 260.36,
+"p": 0.998
+},
+{
+"w": "Inventing",
+"s": 261.28,
+"e": 261.98,
+"p": 0.997
+},
+{
+"w": "is",
+"s": 261.98,
+"e": 262.2,
+"p": 0.999
+},
+{
+"w": "slow",
+"s": 262.2,
+"e": 262.6,
+"p": 0.992
+},
+{
 "w": "and",
-"s": 262.64,
-"e": 262.94,
-"p": 1.0
+"s": 262.6,
+"e": 262.9,
+"p": 0.998
 },
 {
 "w": "costly.",
-"s": 262.94,
-"e": 263.44,
+"s": 262.9,
+"e": 263.38,
 "p": 1.0
 },
 {
 "w": "Most",
-"s": 263.8,
-"e": 264.5,
-"p": 0.999
-},
-{
-"w": "new",
-"s": 264.5,
-"e": 264.7,
-"p": 0.999
-},
-{
-"w": "medicines",
-"s": 264.7,
-"e": 265.16,
-"p": 0.999
-},
-{
-"w": "fail",
-"s": 265.16,
-"e": 265.6,
-"p": 0.999
-},
-{
-"w": "before",
-"s": 265.6,
-"e": 265.98,
-"p": 0.996
-},
-{
-"w": "they",
-"s": 265.98,
-"e": 266.22,
-"p": 0.999
-},
-{
-"w": "ever",
-"s": 266.22,
-"e": 266.48,
-"p": 0.997
-},
-{
-"w": "reach",
-"s": 266.48,
-"e": 266.8,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 266.8,
-"e": 266.92,
-"p": 0.999
-},
-{
-"w": "patient.",
-"s": 266.92,
-"e": 267.3,
-"p": 1.0
-},
-{
-"w": "None",
-"s": 268.02,
-"e": 268.56,
-"p": 0.998
-},
-{
-"w": "of",
-"s": 268.56,
-"e": 268.74,
-"p": 1.0
-},
-{
-"w": "this",
-"s": 268.74,
-"e": 268.98,
-"p": 0.999
-},
-{
-"w": "is",
-"s": 268.98,
-"e": 269.18,
-"p": 1.0
-},
-{
-"w": "medical",
-"s": 269.18,
-"e": 269.54,
-"p": 0.999
-},
-{
-"w": "advice.",
-"s": 269.54,
-"e": 269.94,
-"p": 1.0
-},
-{
-"w": "For",
-"s": 270.3,
-"e": 271.0,
-"p": 0.999
-},
-{
-"w": "any",
-"s": 271.0,
-"e": 271.24,
-"p": 1.0
-},
-{
-"w": "medicine,",
-"s": 271.24,
-"e": 271.66,
-"p": 0.999
-},
-{
-"w": "please",
-"s": 271.88,
-"e": 272.18,
-"p": 0.998
-},
-{
-"w": "follow",
-"s": 272.18,
-"e": 272.5,
-"p": 0.999
-},
-{
-"w": "your",
-"s": 272.5,
-"e": 272.68,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 272.68,
-"e": 272.8,
-"p": 0.133
-},
-{
-"w": "doctor.",
-"s": 272.8,
-"e": 272.96,
-"p": 0.862
-},
-{
-"w": "Let",
-"s": 273.58,
-"e": 274.06,
-"p": 0.885
-},
-{
-"w": "us",
-"s": 274.06,
-"e": 274.22,
-"p": 0.816
-},
-{
-"w": "put",
-"s": 274.22,
-"e": 274.4,
+"s": 263.78,
+"e": 264.48,
 "p": 0.994
 },
 {
-"w": "it",
-"s": 274.4,
-"e": 274.52,
-"p": 0.978
-},
-{
-"w": "together.",
-"s": 274.52,
-"e": 274.86,
-"p": 0.997
-},
-{
-"w": "A",
-"s": 275.48,
-"e": 276.12,
-"p": 0.934
-},
-{
-"w": "generic",
-"s": 276.12,
-"e": 276.52,
-"p": 0.97
-},
-{
-"w": "is",
-"s": 276.52,
-"e": 276.86,
-"p": 0.991
-},
-{
-"w": "a",
-"s": 276.86,
-"e": 276.98,
-"p": 0.992
-},
-{
-"w": "copy",
-"s": 276.98,
-"e": 277.3,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 277.3,
-"e": 277.5,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 277.5,
-"e": 277.6,
-"p": 0.973
-},
-{
-"w": "medicine",
-"s": 277.6,
-"e": 277.98,
+"w": "new",
+"s": 264.48,
+"e": 264.64,
 "p": 0.993
 },
 {
-"w": "whose",
-"s": 277.98,
-"e": 278.32,
-"p": 0.956
+"w": "medicines",
+"s": 264.64,
+"e": 265.08,
+"p": 0.761
 },
 {
-"w": "patent",
-"s": 278.32,
-"e": 278.68,
+"w": "fail",
+"s": 265.08,
+"e": 265.56,
+"p": 0.991
+},
+{
+"w": "before",
+"s": 265.56,
+"e": 265.94,
+"p": 0.978
+},
+{
+"w": "they",
+"s": 265.94,
+"e": 266.18,
+"p": 0.996
+},
+{
+"w": "ever",
+"s": 266.18,
+"e": 266.44,
+"p": 0.984
+},
+{
+"w": "reach",
+"s": 266.44,
+"e": 266.76,
+"p": 0.996
+},
+{
+"w": "a",
+"s": 266.76,
+"e": 266.88,
 "p": 0.992
 },
 {
+"w": "patient.",
+"s": 266.88,
+"e": 267.26,
+"p": 0.999
+},
+{
+"w": "None",
+"s": 267.82,
+"e": 268.5,
+"p": 0.96
+},
+{
+"w": "of",
+"s": 268.5,
+"e": 268.68,
+"p": 0.999
+},
+{
+"w": "this",
+"s": 268.68,
+"e": 268.94,
+"p": 0.996
+},
+{
+"w": "is",
+"s": 268.94,
+"e": 269.14,
+"p": 0.998
+},
+{
+"w": "medical",
+"s": 269.14,
+"e": 269.5,
+"p": 0.994
+},
+{
+"w": "advice.",
+"s": 269.5,
+"e": 269.92,
+"p": 0.998
+},
+{
+"w": "For",
+"s": 270.4,
+"e": 270.96,
+"p": 0.989
+},
+{
+"w": "any",
+"s": 270.96,
+"e": 271.2,
+"p": 0.999
+},
+{
+"w": "medicine,",
+"s": 271.2,
+"e": 271.64,
+"p": 0.994
+},
+{
+"w": "please",
+"s": 271.9,
+"e": 272.14,
+"p": 0.98
+},
+{
+"w": "follow",
+"s": 272.14,
+"e": 272.44,
+"p": 0.996
+},
+{
+"w": "your",
+"s": 272.44,
+"e": 272.64,
+"p": 0.997
+},
+{
+"w": "doctor.",
+"s": 272.64,
+"e": 272.98,
+"p": 0.994
+},
+{
+"w": "Let",
+"s": 273.48,
+"e": 274.02,
+"p": 0.967
+},
+{
+"w": "us",
+"s": 274.02,
+"e": 274.16,
+"p": 0.955
+},
+{
+"w": "put",
+"s": 274.16,
+"e": 274.34,
+"p": 0.997
+},
+{
+"w": "it",
+"s": 274.34,
+"e": 274.48,
+"p": 0.987
+},
+{
+"w": "together.",
+"s": 274.48,
+"e": 274.84,
+"p": 0.999
+},
+{
+"w": "A",
+"s": 275.4,
+"e": 276.08,
+"p": 0.977
+},
+{
+"w": "generic",
+"s": 276.08,
+"e": 276.48,
+"p": 0.976
+},
+{
+"w": "is",
+"s": 276.48,
+"e": 276.82,
+"p": 0.993
+},
+{
+"w": "a",
+"s": 276.82,
+"e": 276.94,
+"p": 0.996
+},
+{
+"w": "copy",
+"s": 276.94,
+"e": 277.26,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 277.26,
+"e": 277.46,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 277.46,
+"e": 277.56,
+"p": 0.984
+},
+{
+"w": "medicine",
+"s": 277.56,
+"e": 277.96,
+"p": 0.992
+},
+{
+"w": "whose",
+"s": 277.96,
+"e": 278.26,
+"p": 0.97
+},
+{
+"w": "patent",
+"s": 278.26,
+"e": 278.64,
+"p": 0.993
+},
+{
 "w": "has",
-"s": 278.68,
-"e": 278.94,
-"p": 0.988
+"s": 278.64,
+"e": 278.9,
+"p": 0.995
 },
 {
 "w": "ended,",
-"s": 278.94,
-"e": 279.3,
+"s": 278.9,
+"e": 279.26,
 "p": 0.998
 },
 {
 "w": "so",
-"s": 279.6,
-"e": 279.94,
-"p": 0.995
-},
-{
-"w": "it",
-"s": 279.94,
-"e": 280.08,
-"p": 0.986
-},
-{
-"w": "can",
-"s": 280.08,
-"e": 280.24,
-"p": 0.997
-},
-{
-"w": "be",
-"s": 280.24,
-"e": 280.44,
-"p": 0.994
-},
-{
-"w": "sold",
-"s": 280.44,
-"e": 280.74,
+"s": 279.52,
+"e": 279.9,
 "p": 0.998
 },
 {
+"w": "it",
+"s": 279.9,
+"e": 280.02,
+"p": 0.992
+},
+{
+"w": "can",
+"s": 280.02,
+"e": 280.2,
+"p": 0.998
+},
+{
+"w": "be",
+"s": 280.2,
+"e": 280.4,
+"p": 0.998
+},
+{
+"w": "sold",
+"s": 280.4,
+"e": 280.7,
+"p": 0.999
+},
+{
 "w": "for",
-"s": 280.74,
-"e": 280.94,
-"p": 0.997
+"s": 280.7,
+"e": 280.9,
+"p": 0.998
 },
 {
 "w": "much",
-"s": 280.94,
-"e": 281.16,
-"p": 0.988
+"s": 280.9,
+"e": 281.12,
+"p": 0.992
 },
 {
 "w": "less.",
-"s": 281.16,
+"s": 281.12,
 "e": 281.48,
 "p": 0.999
 },
 {
 "w": "India",
-"s": 282.18,
-"e": 282.82,
-"p": 0.996
+"s": 282.12,
+"e": 282.78,
+"p": 0.994
 },
 {
 "w": "learned",
-"s": 282.82,
-"e": 283.18,
-"p": 0.768
+"s": 282.78,
+"e": 283.12,
+"p": 0.836
 },
 {
 "w": "to",
-"s": 283.18,
-"e": 283.32,
-"p": 0.996
-},
-{
-"w": "make",
-"s": 283.32,
-"e": 283.54,
-"p": 0.997
-},
-{
-"w": "generics",
-"s": 283.54,
-"e": 284.08,
-"p": 0.978
-},
-{
-"w": "at",
-"s": 284.08,
-"e": 284.3,
-"p": 0.99
-},
-{
-"w": "huge",
-"s": 284.3,
-"e": 284.7,
-"p": 0.924
-},
-{
-"w": "scale",
-"s": 284.7,
-"e": 285.24,
-"p": 0.987
-},
-{
-"w": "and",
-"s": 285.24,
-"e": 285.76,
-"p": 0.719
-},
-{
-"w": "now",
-"s": 285.76,
-"e": 285.96,
-"p": 0.995
-},
-{
-"w": "supplies",
-"s": 285.96,
-"e": 286.4,
-"p": 0.979
-},
-{
-"w": "about",
-"s": 286.4,
-"e": 286.74,
-"p": 0.979
-},
-{
-"w": "1",
-"s": 286.74,
-"e": 287.12,
-"p": 0.809
-},
-{
-"w": "in",
-"s": 287.12,
-"e": 287.28,
-"p": 0.931
-},
-{
-"w": "5",
-"s": 287.28,
-"e": 287.68,
-"p": 0.994
-},
-{
-"w": "generics",
-"s": 287.68,
-"e": 288.32,
-"p": 0.987
-},
-{
-"w": "in",
-"s": 288.32,
-"e": 288.5,
-"p": 0.989
-},
-{
-"w": "the",
-"s": 288.5,
-"e": 288.62,
+"s": 283.12,
+"e": 283.28,
 "p": 0.998
 },
 {
-"w": "world,",
-"s": 288.62,
-"e": 288.96,
-"p": 0.994
+"w": "make",
+"s": 283.28,
+"e": 283.5,
+"p": 0.998
 },
 {
-"w": "to",
-"s": 289.08,
-"e": 289.3,
+"w": "generics",
+"s": 283.5,
+"e": 284.04,
+"p": 0.987
+},
+{
+"w": "at",
+"s": 284.04,
+"e": 284.26,
+"p": 0.992
+},
+{
+"w": "huge",
+"s": 284.26,
+"e": 284.66,
+"p": 0.912
+},
+{
+"w": "scale",
+"s": 284.66,
+"e": 285.2,
+"p": 0.983
+},
+{
+"w": "and",
+"s": 285.2,
+"e": 285.72,
+"p": 0.721
+},
+{
+"w": "now",
+"s": 285.72,
+"e": 285.92,
 "p": 0.997
 },
 {
+"w": "supplies",
+"s": 285.92,
+"e": 286.36,
+"p": 0.976
+},
+{
+"w": "about",
+"s": 286.36,
+"e": 286.7,
+"p": 0.988
+},
+{
+"w": "1",
+"s": 286.7,
+"e": 287.08,
+"p": 0.681
+},
+{
+"w": "in",
+"s": 287.08,
+"e": 287.24,
+"p": 0.914
+},
+{
+"w": "5",
+"s": 287.24,
+"e": 287.64,
+"p": 0.993
+},
+{
+"w": "generics",
+"s": 287.64,
+"e": 288.28,
+"p": 0.985
+},
+{
+"w": "in",
+"s": 288.28,
+"e": 288.44,
+"p": 0.993
+},
+{
+"w": "the",
+"s": 288.44,
+"e": 288.58,
+"p": 0.999
+},
+{
+"w": "world",
+"s": 288.58,
+"e": 288.92,
+"p": 0.995
+},
+{
+"w": "to",
+"s": 288.92,
+"e": 289.26,
+"p": 0.586
+},
+{
 "w": "191",
-"s": 289.3,
-"e": 290.46,
-"p": 0.996
+"s": 289.26,
+"e": 290.4,
+"p": 0.995
 },
 {
 "w": "countries.",
-"s": 290.46,
-"e": 290.9,
+"s": 290.4,
+"e": 290.86,
 "p": 0.996
 },
 {
 "w": "The",
-"s": 291.6,
-"e": 292.1,
+"s": 291.76,
+"e": 292.06,
 "p": 0.991
 },
 {
 "w": "risks",
-"s": 292.1,
-"e": 292.5,
-"p": 0.975
-},
-{
-"w": "are",
-"s": 292.5,
-"e": 292.8,
-"p": 0.997
-},
-{
-"w": "quality,",
-"s": 292.8,
-"e": 293.36,
-"p": 0.953
-},
-{
-"w": "dependence",
-"s": 293.52,
-"e": 293.94,
-"p": 0.974
-},
-{
-"w": "on",
-"s": 293.94,
-"e": 294.28,
-"p": 0.992
-},
-{
-"w": "imported",
-"s": 294.28,
-"e": 294.82,
+"s": 292.06,
+"e": 292.46,
 "p": 0.988
 },
 {
+"w": "are",
+"s": 292.46,
+"e": 292.74,
+"p": 0.996
+},
+{
+"w": "quality,",
+"s": 292.74,
+"e": 293.32,
+"p": 0.954
+},
+{
+"w": "dependence",
+"s": 293.32,
+"e": 294.0,
+"p": 0.629
+},
+{
+"w": "on",
+"s": 294.0,
+"e": 294.24,
+"p": 0.997
+},
+{
+"w": "imported",
+"s": 294.24,
+"e": 294.78,
+"p": 0.964
+},
+{
 "w": "ingredients",
-"s": 294.82,
-"e": 295.5,
-"p": 0.995
+"s": 294.78,
+"e": 295.44,
+"p": 0.993
 },
 {
 "w": "and",
-"s": 295.5,
+"s": 295.44,
 "e": 295.9,
-"p": 0.752
+"p": 0.958
 },
 {
 "w": "low",
 "s": 295.9,
-"e": 296.2,
-"p": 0.994
+"e": 296.18,
+"p": 0.985
 },
 {
-"w": "value,",
-"s": 296.2,
-"e": 296.66,
-"p": 0.894
+"w": "value",
+"s": 296.18,
+"e": 296.62,
+"p": 0.881
 },
 {
 "w": "and",
-"s": 296.86,
-"e": 297.14,
-"p": 0.996
+"s": 296.62,
+"e": 297.06,
+"p": 0.373
 },
 {
 "w": "India",
-"s": 297.14,
-"e": 297.54,
-"p": 0.997
+"s": 297.06,
+"e": 297.48,
+"p": 0.989
 },
 {
 "w": "is",
-"s": 297.54,
-"e": 297.76,
-"p": 0.998
+"s": 297.48,
+"e": 297.72,
+"p": 0.997
 },
 {
 "w": "working",
-"s": 297.76,
-"e": 298.08,
-"p": 0.999
+"s": 297.72,
+"e": 298.04,
+"p": 0.998
 },
 {
 "w": "on",
-"s": 298.08,
-"e": 298.32,
-"p": 0.999
+"s": 298.04,
+"e": 298.28,
+"p": 0.997
 },
 {
 "w": "all",
-"s": 298.32,
-"e": 298.56,
-"p": 0.997
+"s": 298.28,
+"e": 298.54,
+"p": 0.996
 },
 {
 "w": "three.",
-"s": 298.56,
-"e": 298.88,
-"p": 0.737
+"s": 298.54,
+"e": 298.86,
+"p": 0.777
 },
 {
 "w": "So",
-"s": 299.36,
-"e": 300.0,
-"p": 0.975
+"s": 299.44,
+"e": 299.96,
+"p": 0.978
 },
 {
 "w": "here",
-"s": 300.0,
-"e": 300.24,
-"p": 0.894
+"s": 299.96,
+"e": 300.2,
+"p": 0.845
 },
 {
 "w": "is",
-"s": 300.24,
-"e": 300.38,
-"p": 0.775
+"s": 300.2,
+"e": 300.34,
+"p": 0.908
 },
 {
 "w": "one",
-"s": 300.38,
-"e": 300.6,
-"p": 0.875
+"s": 300.34,
+"e": 300.52,
+"p": 0.992
 },
 {
 "w": "thing",
-"s": 300.6,
-"e": 300.76,
-"p": 0.993
+"s": 300.52,
+"e": 300.7,
+"p": 0.996
 },
 {
 "w": "to",
-"s": 300.76,
-"e": 300.92,
-"p": 0.995
+"s": 300.7,
+"e": 300.88,
+"p": 0.996
 },
 {
 "w": "take",
-"s": 300.92,
-"e": 301.1,
-"p": 0.994
+"s": 300.88,
+"e": 301.04,
+"p": 0.996
 },
 {
 "w": "with",
-"s": 301.1,
-"e": 301.26,
-"p": 0.994
+"s": 301.04,
+"e": 301.22,
+"p": 0.995
 },
 {
 "w": "you.",
-"s": 301.26,
-"e": 301.52,
-"p": 0.997
+"s": 301.22,
+"e": 301.48,
+"p": 0.998
 },
 {
 "w": "When",
-"s": 302.08,
-"e": 302.58,
+"s": 302.02,
+"e": 302.54,
 "p": 0.99
 },
 {
 "w": "the",
-"s": 302.58,
-"e": 302.68,
-"p": 0.989
+"s": 302.54,
+"e": 302.64,
+"p": 0.991
 },
 {
 "w": "lock",
-"s": 302.68,
-"e": 302.9,
-"p": 0.87
+"s": 302.64,
+"e": 302.86,
+"p": 0.76
 },
 {
 "w": "comes",
-"s": 302.9,
-"e": 303.14,
-"p": 0.995
+"s": 302.86,
+"e": 303.1,
+"p": 0.996
 },
 {
 "w": "off",
-"s": 303.14,
-"e": 303.34,
-"p": 0.96
+"s": 303.1,
+"e": 303.3,
+"p": 0.955
 },
 {
 "w": "a",
-"s": 303.34,
-"e": 303.5,
-"p": 0.728
+"s": 303.3,
+"e": 303.46,
+"p": 0.734
 },
 {
 "w": "medicine,",
-"s": 303.5,
-"e": 303.86,
-"p": 0.986
+"s": 303.46,
+"e": 303.82,
+"p": 0.989
 },
 {
 "w": "the",
-"s": 304.2,
-"e": 304.34,
-"p": 0.993
+"s": 304.14,
+"e": 304.3,
+"p": 0.991
 },
 {
 "w": "price",
-"s": 304.34,
-"e": 304.62,
-"p": 0.997
+"s": 304.3,
+"e": 304.58,
+"p": 0.998
 },
 {
 "w": "can",
-"s": 304.62,
-"e": 304.82,
-"p": 0.993
+"s": 304.58,
+"e": 304.78,
+"p": 0.995
 },
 {
 "w": "fall",
-"s": 304.82,
-"e": 305.1,
+"s": 304.78,
+"e": 305.06,
 "p": 0.997
 },
 {
 "w": "for",
-"s": 305.1,
-"e": 305.34,
-"p": 0.997
+"s": 305.06,
+"e": 305.3,
+"p": 0.998
 },
 {
 "w": "everyone.",
-"s": 305.34,
-"e": 305.82,
-"p": 0.994
+"s": 305.3,
+"e": 305.78,
+"p": 0.995
 },
 {
 "w": "A",
-"s": 306.18,
-"e": 306.68,
-"p": 0.991
+"s": 306.12,
+"e": 306.64,
+"p": 0.994
 },
 {
 "w": "cheap",
-"s": 306.68,
-"e": 306.92,
-"p": 0.984
+"s": 306.64,
+"e": 306.88,
+"p": 0.988
 },
 {
 "w": "pill",
-"s": 306.92,
-"e": 307.28,
-"p": 0.991
+"s": 306.88,
+"e": 307.24,
+"p": 0.99
 },
 {
 "w": "is",
-"s": 307.28,
-"e": 307.48,
+"s": 307.24,
+"e": 307.44,
 "p": 0.992
 },
 {
 "w": "often",
-"s": 307.48,
-"e": 307.84,
+"s": 307.44,
+"e": 307.8,
 "p": 0.998
 },
 {
 "w": "an",
-"s": 307.84,
-"e": 308.06,
-"p": 0.993
-},
-{
-"w": "old",
-"s": 308.06,
-"e": 308.34,
+"s": 307.8,
+"e": 308.02,
 "p": 0.992
 },
 {
+"w": "old",
+"s": 308.02,
+"e": 308.28,
+"p": 0.993
+},
+{
 "w": "idea,",
-"s": 308.34,
-"e": 308.74,
-"p": 0.997
+"s": 308.28,
+"e": 308.7,
+"p": 0.996
 },
 {
 "w": "made",
-"s": 308.96,
-"e": 309.28,
+"s": 308.92,
+"e": 309.24,
 "p": 0.994
 },
 {
 "w": "well",
-"s": 309.28,
-"e": 309.62,
+"s": 309.24,
+"e": 309.58,
 "p": 0.995
 },
 {
 "w": "at",
-"s": 309.62,
-"e": 309.92,
-"p": 0.773
+"s": 309.58,
+"e": 309.88,
+"p": 0.771
 },
 {
 "w": "a",
-"s": 309.92,
-"e": 310.04,
-"p": 0.986
+"s": 309.88,
+"e": 310.0,
+"p": 0.984
 },
 {
 "w": "very",
-"s": 310.04,
-"e": 310.28,
-"p": 0.974
+"s": 310.0,
+"e": 310.24,
+"p": 0.983
 },
 {
 "w": "large",
-"s": 310.28,
-"e": 310.62,
-"p": 0.998
+"s": 310.24,
+"e": 310.58,
+"p": 0.999
 },
 {
 "w": "scale.",
-"s": 310.62,
-"e": 310.98,
+"s": 310.58,
+"e": 310.96,
 "p": 0.995
 }
 ]
