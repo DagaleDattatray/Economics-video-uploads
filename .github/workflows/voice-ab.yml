@@ -20,13 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {variant: current, script: passage, seed: 42, chains: live}
-          - {variant: current, script: passage, seed: 7, chains: live}
-          - {variant: s25, script: passage, seed: 42, chains: "plain calm calmpolish"}
-          - {variant: s25, script: passage, seed: 7, chains: "plain calm calmpolish"}
-          - {variant: s25c16, script: passage, seed: 42, chains: "plain calm calmpolish"}
-          - {variant: s25c16, script: passage, seed: 7, chains: "plain calm calmpolish"}
-          - {variant: s25, script: hard-words, seed: 42, chains: "calm"}
+          - {variant: s25c16, script: hard-words, seed: 42, chains: "calm"}
     steps:
       - uses: actions/checkout@v4
         with:
