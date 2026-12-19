@@ -9,7 +9,7 @@ import os, re, sys, json, time, numpy as np, soundfile as sf, torch
 from voxcpm import VoxCPM
 
 model_id, part, ref, out = sys.argv[1:5]
-CFG, STEPS, SEED = 1.6, 25, 42
+CFG, STEPS, SEED = 1.6, 25, int(os.environ.get("SEED", "42"))
 prompt_text = open(ref.rsplit(".", 1)[0] + ".txt").read().strip()
 rows = [l.rstrip("\n").split("\t", 1) for l in open(part, encoding="utf-8") if l.strip()]
 table = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "revoice", "respell.json")))

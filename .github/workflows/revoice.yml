@@ -91,7 +91,7 @@ jobs:
           retention-days: 2
   join:
     needs: [plan, speak]
-    if: always() && needs.plan.result == 'success'
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
