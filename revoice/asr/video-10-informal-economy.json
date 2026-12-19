@@ -1,20 +1,20 @@
 {
 "model": "large-v3-turbo",
-"duration": 318.2619375,
+"duration": 318.0768125,
 "segments": [
 {
 "s": 0.0,
 "e": 2.48,
 "text": " Picture 100 people who work in India.",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 3.24,
+"s": 3.26,
 "e": 7.16,
 "text": " Only about 24 of them get a regular wage or salary.",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
@@ -22,47 +22,47 @@
 "s": 8.32,
 "e": 13.16,
 "text": " And even among those salaried workers, more than half have no written job contract.",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 13.72,
+"s": 13.68,
 "e": 18.28,
 "text": " This is the informal economy and it is where most Indians earn their living.",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
 "s": 18.82,
-"e": 20.84,
+"e": 20.82,
 "text": " So let us answer three questions.",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 21.62,
+"s": 21.58,
 "e": 24.18,
 "text": " What exactly is the informal economy?",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
-"s": 24.66,
+"s": 24.68,
 "e": 26.36,
 "text": " How big is it in India?",
-"lp": -0.185,
+"lp": -0.19,
 "nsp": 0.0,
 "cr": 1.52
 },
 {
 "s": 26.36,
-"e": 30.54,
+"e": 30.56,
 "text": " And why does it matter for workers and for the whole country?",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
@@ -70,15 +70,15 @@
 "s": 31.38,
 "e": 33.04,
 "text": " Start with a simple picture.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
 {
 "s": 33.98,
-"e": 37.46,
+"e": 37.48,
 "text": " Imagine a circus with performers walking on a high wire.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
@@ -86,15 +86,15 @@
 "s": 37.96,
 "e": 40.76,
 "text": " Some performers have a safety net under them.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
 {
-"s": 41.2,
+"s": 41.18,
 "e": 43.72,
 "text": " If they slip, the net catches them.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
@@ -102,7 +102,7 @@
 "s": 44.42,
 "e": 47.34,
 "text": " Others walk the same wire with nothing underneath.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
@@ -110,7 +110,7 @@
 "s": 48.0,
 "e": 51.8,
 "text": " They may be just as skilled and they may work just as hard.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
@@ -118,111 +118,111 @@
 "s": 52.32,
 "e": 55.54,
 "text": " The difference is what happens when something goes wrong.",
-"lp": -0.186,
+"lp": -0.187,
 "nsp": 0.0,
 "cr": 1.66
 },
 {
 "s": 56.36,
 "e": 62.82,
-"text": " In the economy, that safety net is made of three strands \u2013 a written contract, so the",
-"lp": -0.196,
+"text": " In the economy, that safety net is made of three strands \u2013 a written contract so the",
+"lp": -0.203,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 62.82,
-"e": 68.8,
-"text": " job cannot vanish overnight, paid leave, so a sick day does not mean a lost day's",
-"lp": -0.196,
+"e": 69.12,
+"text": " job cannot vanish overnight, paid leave so a sick day does not mean a lost day's pay,",
+"lp": -0.203,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
-"s": 68.8,
-"e": 73.3,
-"text": " pay, and social security, like a pension fund or health cover.",
-"lp": -0.196,
+"s": 70.1,
+"e": 73.32,
+"text": " and social security like a pension fund or health cover.",
+"lp": -0.203,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 74.4,
 "e": 77.28,
 "text": " Work without these protections is called informal work.",
-"lp": -0.196,
+"lp": -0.203,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 78.7,
-"e": 80.02,
+"e": 80.04,
 "text": " Informal does not mean illegal.",
-"lp": -0.196,
+"lp": -0.203,
 "nsp": 0.0,
-"cr": 1.52
+"cr": 1.51
 },
 {
 "s": 80.88,
 "e": 87.24,
 "text": " A tea stall, a tailor, a farm worker or a delivery rider can all be doing honest legal",
-"lp": -0.119,
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
 "s": 87.24,
 "e": 93.66,
 "text": " work. It simply means the work happens outside the system of contracts, records and benefits.",
-"lp": -0.119,
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 94.58,
+"s": 94.78,
 "e": 101.3,
 "text": " Now how big is this in India? The government's labour survey for 2025 gives us the shape.",
-"lp": -0.119,
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 101.58,
-"e": 108.4,
-"text": " Out of every 100 workers, about 56 are self-employed. They run a farm, a shop or a small",
-"lp": -0.119,
+"s": 101.74,
+"e": 108.86,
+"text": " Out of every 100 workers, about 56 are self-employed. They run a farm, a shop or a small business",
+"lp": -0.136,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 108.4,
-"e": 115.38,
-"text": " business or help in a family one. About 20 are casual workers, paid by the day or by the task.",
-"lp": -0.09,
+"s": 108.86,
+"e": 116.64,
+"text": " or help in a family one. About 20 are casual workers paid by the day or by the task. Only",
+"lp": -0.078,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.5
 },
 {
-"s": 115.96,
-"e": 123.52,
-"text": " Only about 24 have a regular wage or salary. And 43 of every 100 workers are in farming.",
-"lp": -0.09,
+"s": 116.64,
+"e": 124.56,
+"text": " about 24 have a regular wage or salary. And 43 of every 100 workers are in farming. But",
+"lp": -0.078,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.5
 },
 {
-"s": 123.88,
+"s": 124.56,
 "e": 132.86,
-"text": " But a salary alone is not a safety net. In the 2023-24 survey, about 58 in every 100 salaried",
-"lp": -0.09,
+"text": " a salary alone is not a safety net. In the 2023-24 survey, about 58 in every 100 salaried",
+"lp": -0.078,
 "nsp": 0.0,
-"cr": 1.51
+"cr": 1.5
 },
 {
 "s": 132.86,
 "e": 139.56,
 "text": " workers had no written job contract. About 53 had no social security benefit at all.",
-"lp": -0.069,
+"lp": -0.07,
 "nsp": 0.0,
 "cr": 1.47
 },
@@ -230,265 +230,233 @@
 "s": 139.88,
 "e": 143.92,
 "text": " So many people with a monthly salary are still walking without a net.",
-"lp": -0.069,
+"lp": -0.07,
 "nsp": 0.0,
 "cr": 1.47
 },
 {
-"s": 144.36,
+"s": 144.3,
 "e": 150.92,
 "text": " Now look at the small businesses. A separate government survey counts the small unregistered",
-"lp": -0.069,
+"lp": -0.07,
 "nsp": 0.0,
 "cr": 1.47
 },
 {
 "s": 150.92,
-"e": 159.8,
+"e": 159.78,
 "text": " businesses outside farming. In 2025, it found about 7.9 crore of them. Together, they gave work",
-"lp": -0.069,
+"lp": -0.07,
 "nsp": 0.0,
 "cr": 1.47
 },
 {
-"s": 159.8,
-"e": 167.6,
+"s": 159.78,
+"e": 167.58,
 "text": " to about 12.8 crore people. These are the shops, workshops and stalls on almost every street in",
-"lp": -0.079,
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 167.6,
-"e": 173.4,
-"text": " India. And the government's own portal for unorganised workers, called Ashroom, has",
-"lp": -0.079,
+"s": 167.58,
+"e": 173.64,
+"text": " India. And the government's own portal for unorganised workers called Aisham has registered",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 173.4,
-"e": 180.26,
-"text": " registered more than 31 crore people. India is not alone in this. The International Labour",
-"lp": -0.079,
+"s": 173.64,
+"e": 180.78,
+"text": " more than 31 crore people. India is not alone in this. The International Labour Organization",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 180.26,
-"e": 186.6,
-"text": " Organisation estimates that around 58 out of every 100 workers in the world are in informal",
-"lp": -0.079,
+"s": 180.78,
+"e": 187.12,
+"text": " estimates that around 58 out of every 100 workers in the world are in informal employment.",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 186.6,
-"e": 192.54,
-"text": " employment. But the share is much higher in poorer countries and lower in richer",
-"lp": -0.118,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 192.54,
-"e": 199.74,
-"text": " ones. So why does it matter? Think about the worker first. A daily wage worker who",
-"lp": -0.118,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 199.74,
-"e": 205.52,
-"text": " falls sick for a week loses a week of income. There is no paid leave and often",
-"lp": -0.118,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 205.52,
-"e": 211.92,
-"text": " no savings to fall back on. In old age, there may be no pension at all. Now think",
-"lp": -0.118,
-"nsp": 0.0,
-"cr": 1.53
-},
-{
-"s": 211.92,
-"e": 213.3,
-"text": " Think about the small business.",
-"lp": -0.119,
+"s": 187.92,
+"e": 192.64,
+"text": " But the share is much higher in poorer countries and lower in richer ones.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 214.12,
-"e": 217.74,
-"text": " Without records, it is hard to show a bank how much you earn.",
-"lp": -0.119,
+"s": 193.3,
+"e": 196.92,
+"text": " So why does it matter? Think about the worker first.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 218.16,
-"e": 222.58,
-"text": " So many small firms borrow from money lenders at much higher interest.",
-"lp": -0.119,
+"s": 197.86,
+"e": 202.28,
+"text": " A daily wage worker who falls sick for a week loses a week of income.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 223.7,
-"e": 227.02,
-"text": " That makes it harder to buy a new machine or hire one more person.",
-"lp": -0.119,
+"s": 202.88,
+"e": 206.94,
+"text": " There is no paid leave and often no savings to fall back on.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 227.68,
-"e": 229.02,
-"text": " Here is an example.",
-"lp": -0.119,
+"s": 207.52,
+"e": 210.34,
+"text": " In old age, there may be no pension at all.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 230.18,
-"e": 233.72,
-"text": " Imagine Mina runs a small tailoring shop with two helpers.",
-"lp": -0.119,
+"s": 210.8,
+"e": 213.08,
+"text": " Now think about the small business.",
+"lp": -0.101,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 234.22,
-"e": 238.84,
-"text": " Her sales are good, but most are in cash with no written accounts.",
-"lp": -0.119,
+"s": 213.9,
+"e": 220.08,
+"text": " Without records, it is hard to show a bank how much you earn. So many small firms borrow from",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 239.5,
-"e": 246.14,
-"text": " When she asks a bank for a loan, she has no record to show. So she stays small even though",
-"lp": -0.061,
+"s": 220.08,
+"e": 226.4,
+"text": " moneylenders at much higher interest. That makes it harder to buy a new machine or hire one more",
+"lp": -0.088,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.57
 },
 {
-"s": 246.14,
-"e": 253.8,
-"text": " her shop could grow. And for the country, informal work is harder to see and harder to tax. When a",
-"lp": -0.061,
+"s": 226.4,
+"e": 234.94,
+"text": " person. Here is an example. Imagine Mina runs a small tailoring shop with two helpers. Her sales",
+"lp": -0.088,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.57
 },
 {
-"s": 253.8,
-"e": 259.68,
-"text": " large part of the economy is outside the records, it is harder to plan and harder to reach people",
-"lp": -0.061,
+"s": 234.94,
+"e": 241.52,
+"text": " are good, but most are in cash with no written accounts. When she asks a bank for a loan,",
+"lp": -0.088,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.57
 },
 {
-"s": 259.68,
-"e": 265.54,
-"text": " in a crisis. Economists point to a few things that can bring more work into the formal net.",
-"lp": -0.061,
+"s": 241.52,
+"e": 248.36,
+"text": " she has no record to show. So she stays small even though her shop could grow. And for the",
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.68
+"cr": 1.69
 },
 {
-"s": 265.54,
-"e": 272.36,
-"text": " Simple registration for small businesses, digital payments that build a record, easier access to",
-"lp": -0.078,
+"s": 248.36,
+"e": 254.84,
+"text": " country, informal work is harder to see and harder to tax. When a large part of the economy",
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.69
 },
 {
-"s": 272.36,
-"e": 278.96,
-"text": " credit and social security that follows the worker. None of this happens overnight and each country",
-"lp": -0.078,
+"s": 254.84,
+"e": 261.78,
+"text": " is outside the records, it is harder to plan and harder to reach people in a crisis. Economists",
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.69
 },
 {
-"s": 278.96,
-"e": 286.04,
-"text": " finds its own path. Let us put it together. Informal work means work without a contract,",
-"lp": -0.078,
+"s": 261.78,
+"e": 267.8,
+"text": " point to a few things that can bring more work into the formal net. Simple registration for small",
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.69
 },
 {
-"s": 286.26,
-"e": 292.56,
-"text": " paid leave or social security. In India, only about a quarter of workers have a regular salary",
-"lp": -0.078,
+"s": 267.8,
+"e": 274.28,
+"text": " businesses, digital payments that build a record, easier access to credit and social security that",
+"lp": -0.072,
 "nsp": 0.0,
-"cr": 1.59
+"cr": 1.61
 },
 {
-"s": 292.56,
-"e": 295.28,
-"text": " and many of them still have no written contract.",
-"lp": -0.158,
+"s": 274.28,
+"e": 281.52,
+"text": " follows the worker. None of this happens overnight and each country finds its own path. Let us put",
+"lp": -0.072,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 296.08,
-"e": 300.56,
-"text": " Millions of small businesses and their workers sit outside the formal system.",
-"lp": -0.158,
+"s": 281.52,
+"e": 287.78,
+"text": " it together. Informal work means work without a contract, paid leave or social security.",
+"lp": -0.072,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 300.9,
-"e": 303.8,
-"text": " And the cost shows up when something goes wrong,",
-"lp": -0.158,
+"s": 288.24,
+"e": 294.32,
+"text": " In India, only about a quarter of workers have a regular salary and many of them still have no",
+"lp": -0.072,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.61
 },
 {
-"s": 304.0,
-"e": 306.62,
-"text": " like illness, old age or a bad year.",
-"lp": -0.158,
+"s": 294.32,
+"e": 300.38,
+"text": " written contract. Millions of small businesses and their workers sit outside the formal system.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.52
 },
 {
-"s": 307.1,
-"e": 309.52,
-"text": " Here is one useful thing to take with you.",
-"lp": -0.158,
+"s": 300.76,
+"e": 306.44,
+"text": " And the cost shows up when something goes wrong, like illness, old age or a bad year.",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.52
 },
 {
-"s": 309.92,
-"e": 314.14,
-"text": " When you hear that India has created new jobs, ask one more question.",
-"lp": -0.158,
+"s": 306.92,
+"e": 312.62,
+"text": " Here is one useful thing to take with you. When you hear that India has created new jobs,",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.52
 },
 {
-"s": 314.6,
-"e": 317.36,
-"text": " How many of those jobs come with a safety net?",
-"lp": -0.158,
+"s": 312.84,
+"e": 317.18,
+"text": " ask one more question. How many of those jobs come with a safety net?",
+"lp": -0.09,
 "nsp": 0.0,
-"cr": 1.56
+"cr": 1.52
 }
 ],
 "words": [
@@ -496,19 +464,19 @@
 "w": "Picture",
 "s": 0.0,
 "e": 0.32,
-"p": 0.876
+"p": 0.885
 },
 {
 "w": "100",
 "s": 0.32,
 "e": 0.8,
-"p": 0.941
+"p": 0.943
 },
 {
 "w": "people",
 "s": 0.8,
 "e": 1.4,
-"p": 0.989
+"p": 0.99
 },
 {
 "w": "who",
@@ -536,7 +504,7 @@
 },
 {
 "w": "Only",
-"s": 3.24,
+"s": 3.26,
 "e": 3.92,
 "p": 0.994
 },
@@ -544,7 +512,7 @@
 "w": "about",
 "s": 3.92,
 "e": 4.18,
-"p": 0.973
+"p": 0.977
 },
 {
 "w": "24",
@@ -556,7 +524,7 @@
 "w": "of",
 "s": 4.6,
 "e": 4.94,
-"p": 0.981
+"p": 0.98
 },
 {
 "w": "them",
@@ -568,13 +536,13 @@
 "w": "get",
 "s": 5.2,
 "e": 5.46,
-"p": 0.987
+"p": 0.988
 },
 {
 "w": "a",
 "s": 5.46,
 "e": 5.62,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "regular",
@@ -586,25 +554,25 @@
 "w": "wage",
 "s": 5.98,
 "e": 6.44,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "or",
 "s": 6.44,
 "e": 6.68,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "salary.",
 "s": 6.68,
 "e": 7.16,
-"p": 0.988
+"p": 0.992
 },
 {
 "w": "And",
-"s": 8.12,
+"s": 8.13,
 "e": 8.46,
-"p": 0.979
+"p": 0.982
 },
 {
 "w": "even",
@@ -616,25 +584,25 @@
 "w": "among",
 "s": 8.76,
 "e": 9.06,
-"p": 0.99
+"p": 0.992
 },
 {
 "w": "those",
 "s": 9.06,
 "e": 9.34,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "salaried",
 "s": 9.34,
 "e": 9.9,
-"p": 0.994
+"p": 0.996
 },
 {
 "w": "workers,",
 "s": 9.9,
 "e": 10.32,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "more",
@@ -658,7 +626,7 @@
 "w": "have",
 "s": 11.42,
 "e": 11.7,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "no",
@@ -670,7 +638,7 @@
 "w": "written",
 "s": 11.98,
 "e": 12.32,
-"p": 0.988
+"p": 0.987
 },
 {
 "w": "job",
@@ -682,11 +650,11 @@
 "w": "contract.",
 "s": 12.66,
 "e": 13.16,
-"p": 0.989
+"p": 0.992
 },
 {
 "w": "This",
-"s": 13.72,
+"s": 13.68,
 "e": 14.34,
 "p": 0.996
 },
@@ -694,43 +662,43 @@
 "w": "is",
 "s": 14.34,
 "e": 14.48,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "the",
 "s": 14.48,
 "e": 14.6,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "informal",
 "s": 14.6,
 "e": 15.08,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "economy",
 "s": 15.08,
 "e": 15.66,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "and",
 "s": 15.66,
 "e": 16.14,
-"p": 0.622
+"p": 0.63
 },
 {
 "w": "it",
 "s": 16.14,
 "e": 16.28,
-"p": 0.981
+"p": 0.98
 },
 {
 "w": "is",
 "s": 16.28,
 "e": 16.42,
-"p": 0.97
+"p": 0.973
 },
 {
 "w": "where",
@@ -747,14 +715,14 @@
 {
 "w": "Indians",
 "s": 16.96,
-"e": 17.36,
-"p": 0.989
+"e": 17.34,
+"p": 0.99
 },
 {
 "w": "earn",
-"s": 17.36,
+"s": 17.34,
 "e": 17.76,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "their",
@@ -772,19 +740,19 @@
 "w": "So",
 "s": 18.82,
 "e": 19.4,
-"p": 0.979
+"p": 0.977
 },
 {
 "w": "let",
 "s": 19.4,
 "e": 19.56,
-"p": 0.855
+"p": 0.821
 },
 {
 "w": "us",
 "s": 19.56,
 "e": 19.72,
-"p": 0.972
+"p": 0.969
 },
 {
 "w": "answer",
@@ -796,19 +764,19 @@
 "w": "three",
 "s": 20.06,
 "e": 20.34,
-"p": 0.801
+"p": 0.787
 },
 {
 "w": "questions.",
 "s": 20.34,
-"e": 20.84,
+"e": 20.82,
 "p": 0.996
 },
 {
 "w": "What",
-"s": 21.62,
+"s": 21.58,
 "e": 22.24,
-"p": 0.922
+"p": 0.92
 },
 {
 "w": "exactly",
@@ -832,7 +800,7 @@
 "w": "informal",
 "s": 23.16,
 "e": 23.62,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "economy?",
@@ -842,19 +810,19 @@
 },
 {
 "w": "How",
-"s": 24.66,
+"s": 24.68,
 "e": 25.34,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "big",
 "s": 25.34,
-"e": 25.6,
+"e": 25.62,
 "p": 0.998
 },
 {
 "w": "is",
-"s": 25.6,
+"s": 25.62,
 "e": 25.8,
 "p": 0.996
 },
@@ -945,7 +913,7 @@
 {
 "w": "country?",
 "s": 30.12,
-"e": 30.54,
+"e": 30.56,
 "p": 1.0
 },
 {
@@ -964,7 +932,7 @@
 "w": "a",
 "s": 32.24,
 "e": 32.38,
-"p": 0.966
+"p": 0.979
 },
 {
 "w": "simple",
@@ -1000,7 +968,7 @@
 "w": "with",
 "s": 35.2,
 "e": 35.66,
-"p": 0.977
+"p": 0.985
 },
 {
 "w": "performers",
@@ -1023,19 +991,19 @@
 {
 "w": "a",
 "s": 36.78,
-"e": 36.9,
+"e": 36.88,
 "p": 1.0
 },
 {
 "w": "high",
-"s": 36.9,
+"s": 36.88,
 "e": 37.14,
 "p": 1.0
 },
 {
 "w": "wire.",
 "s": 37.14,
-"e": 37.46,
+"e": 37.48,
 "p": 1.0
 },
 {
@@ -1088,7 +1056,7 @@
 },
 {
 "w": "If",
-"s": 41.2,
+"s": 41.18,
 "e": 41.78,
 "p": 1.0
 },
@@ -1167,12 +1135,12 @@
 {
 "w": "nothing",
 "s": 46.54,
-"e": 46.9,
+"e": 46.92,
 "p": 1.0
 },
 {
 "w": "underneath.",
-"s": 46.9,
+"s": 46.92,
 "e": 47.34,
 "p": 1.0
 },
@@ -1216,7 +1184,7 @@
 "w": "and",
 "s": 49.82,
 "e": 50.18,
-"p": 0.945
+"p": 0.936
 },
 {
 "w": "they",
@@ -1293,12 +1261,12 @@
 {
 "w": "something",
 "s": 54.48,
-"e": 54.88,
+"e": 54.9,
 "p": 1.0
 },
 {
 "w": "goes",
-"s": 54.88,
+"s": 54.9,
 "e": 55.22,
 "p": 1.0
 },
@@ -1312,7 +1280,7 @@
 "w": "In",
 "s": 56.36,
 "e": 56.56,
-"p": 0.969
+"p": 0.966
 },
 {
 "w": "the",
@@ -1324,13 +1292,13 @@
 "w": "economy,",
 "s": 56.68,
 "e": 57.2,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "that",
 "s": 57.6,
 "e": 57.72,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "safety",
@@ -1342,13 +1310,13 @@
 "w": "net",
 "s": 58.1,
 "e": 58.38,
-"p": 0.982
+"p": 0.983
 },
 {
 "w": "is",
 "s": 58.38,
 "e": 58.6,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "made",
@@ -1366,25 +1334,25 @@
 "w": "three",
 "s": 59.06,
 "e": 59.38,
-"p": 0.828
+"p": 0.826
 },
 {
 "w": "strands",
 "s": 59.38,
 "e": 59.94,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "\u2013",
 "s": 59.94,
 "e": 60.28,
-"p": 0.059
+"p": 0.064
 },
 {
 "w": "a",
 "s": 60.28,
 "e": 61.2,
-"p": 0.897
+"p": 0.891
 },
 {
 "w": "written",
@@ -1393,76 +1361,76 @@
 "p": 0.997
 },
 {
-"w": "contract,",
+"w": "contract",
 "s": 61.42,
 "e": 62.02,
 "p": 0.997
 },
 {
 "w": "so",
-"s": 62.06,
+"s": 62.02,
 "e": 62.64,
-"p": 0.993
+"p": 0.238
 },
 {
 "w": "the",
 "s": 62.64,
 "e": 62.82,
-"p": 0.974
+"p": 0.943
 },
 {
 "w": "job",
 "s": 62.82,
 "e": 63.14,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "cannot",
 "s": 63.14,
-"e": 63.48,
-"p": 0.971
+"e": 63.46,
+"p": 0.968
 },
 {
 "w": "vanish",
-"s": 63.48,
+"s": 63.46,
 "e": 63.98,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "overnight,",
 "s": 63.98,
 "e": 64.52,
-"p": 0.985
+"p": 0.987
 },
 {
 "w": "paid",
 "s": 64.68,
 "e": 65.72,
-"p": 0.979
+"p": 0.972
 },
 {
-"w": "leave,",
+"w": "leave",
 "s": 65.72,
 "e": 66.16,
-"p": 0.985
+"p": 0.986
 },
 {
 "w": "so",
-"s": 66.2,
+"s": 66.16,
 "e": 66.48,
-"p": 0.988
+"p": 0.724
 },
 {
 "w": "a",
 "s": 66.48,
 "e": 66.66,
-"p": 0.978
+"p": 0.963
 },
 {
 "w": "sick",
 "s": 66.66,
 "e": 66.9,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "day",
@@ -1474,37 +1442,37 @@
 "w": "does",
 "s": 67.16,
 "e": 67.38,
-"p": 0.857
+"p": 0.864
 },
 {
 "w": "not",
 "s": 67.38,
-"e": 67.6,
-"p": 0.999
+"e": 67.58,
+"p": 0.998
 },
 {
 "w": "mean",
-"s": 67.6,
+"s": 67.58,
 "e": 67.88,
-"p": 0.997
+"p": 0.994
 },
 {
 "w": "a",
 "s": 67.88,
 "e": 68.12,
-"p": 0.99
+"p": 0.985
 },
 {
 "w": "lost",
 "s": 68.12,
 "e": 68.44,
-"p": 0.964
+"p": 0.963
 },
 {
 "w": "day's",
 "s": 68.44,
 "e": 68.8,
-"p": 0.971
+"p": 0.948
 },
 {
 "w": "pay,",
@@ -1514,9 +1482,9 @@
 },
 {
 "w": "and",
-"s": 69.42,
+"s": 69.8,
 "e": 70.12,
-"p": 0.99
+"p": 0.983
 },
 {
 "w": "social",
@@ -1525,94 +1493,94 @@
 "p": 0.846
 },
 {
-"w": "security,",
+"w": "security",
 "s": 70.42,
 "e": 71.1,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "like",
 "s": 71.1,
 "e": 71.46,
-"p": 0.995
+"p": 0.756
 },
 {
 "w": "a",
 "s": 71.46,
 "e": 71.56,
-"p": 0.994
+"p": 0.987
 },
 {
 "w": "pension",
 "s": 71.56,
 "e": 71.9,
-"p": 0.995
+"p": 0.991
 },
 {
 "w": "fund",
 "s": 71.9,
-"e": 72.3,
-"p": 0.997
+"e": 72.32,
+"p": 0.993
 },
 {
 "w": "or",
-"s": 72.3,
+"s": 72.32,
 "e": 72.56,
-"p": 0.948
+"p": 0.971
 },
 {
 "w": "health",
 "s": 72.56,
 "e": 72.92,
-"p": 0.95
+"p": 0.936
 },
 {
 "w": "cover.",
 "s": 72.92,
-"e": 73.3,
-"p": 0.996
+"e": 73.32,
+"p": 0.995
 },
 {
 "w": "Work",
 "s": 74.14,
 "e": 74.46,
-"p": 0.987
+"p": 0.985
 },
 {
 "w": "without",
 "s": 74.46,
 "e": 74.7,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "these",
 "s": 74.7,
-"e": 75.02,
-"p": 0.996
+"e": 75.04,
+"p": 0.994
 },
 {
 "w": "protections",
-"s": 75.02,
+"s": 75.04,
 "e": 75.54,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "is",
 "s": 75.54,
-"e": 75.92,
-"p": 0.994
+"e": 75.94,
+"p": 0.996
 },
 {
 "w": "called",
-"s": 75.92,
-"e": 76.24,
-"p": 0.994
+"s": 75.94,
+"e": 76.22,
+"p": 0.991
 },
 {
 "w": "informal",
-"s": 76.24,
+"s": 76.22,
 "e": 76.84,
-"p": 0.954
+"p": 0.947
 },
 {
 "w": "work.",
@@ -1624,91 +1592,91 @@
 "w": "Informal",
 "s": 78.46,
 "e": 78.78,
-"p": 0.966
+"p": 0.959
 },
 {
 "w": "does",
 "s": 78.78,
 "e": 78.96,
-"p": 0.963
+"p": 0.953
 },
 {
 "w": "not",
 "s": 78.96,
-"e": 79.2,
+"e": 79.22,
 "p": 0.999
 },
 {
 "w": "mean",
-"s": 79.2,
+"s": 79.22,
 "e": 79.5,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "illegal.",
 "s": 79.5,
-"e": 80.02,
+"e": 80.04,
 "p": 0.983
 },
 {
 "w": "A",
 "s": 80.88,
-"e": 81.48,
-"p": 0.592
+"e": 81.5,
+"p": 0.658
 },
 {
 "w": "tea",
-"s": 81.48,
+"s": 81.5,
 "e": 81.68,
-"p": 0.741
+"p": 0.744
 },
 {
 "w": "stall,",
 "s": 81.68,
 "e": 82.08,
-"p": 0.929
+"p": 0.939
 },
 {
 "w": "a",
-"s": 82.3,
+"s": 82.32,
 "e": 82.58,
-"p": 0.99
+"p": 0.989
 },
 {
 "w": "tailor,",
 "s": 82.58,
 "e": 82.86,
-"p": 0.98
+"p": 0.981
 },
 {
 "w": "a",
 "s": 83.14,
 "e": 83.2,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "farm",
 "s": 83.2,
 "e": 83.5,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "worker",
 "s": 83.5,
-"e": 83.82,
-"p": 0.806
+"e": 83.84,
+"p": 0.818
 },
 {
 "w": "or",
-"s": 83.82,
+"s": 83.84,
 "e": 84.08,
-"p": 0.718
+"p": 0.704
 },
 {
 "w": "a",
 "s": 84.08,
 "e": 84.24,
-"p": 0.972
+"p": 0.963
 },
 {
 "w": "delivery",
@@ -1719,20 +1687,20 @@
 {
 "w": "rider",
 "s": 84.56,
-"e": 84.98,
+"e": 84.96,
 "p": 0.992
 },
 {
 "w": "can",
-"s": 84.98,
+"s": 84.96,
 "e": 85.72,
-"p": 0.815
+"p": 0.829
 },
 {
 "w": "all",
 "s": 85.72,
 "e": 86.02,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "be",
@@ -1750,13 +1718,13 @@
 "w": "honest",
 "s": 86.5,
 "e": 86.96,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "legal",
 "s": 86.96,
 "e": 87.24,
-"p": 0.949
+"p": 0.944
 },
 {
 "w": "work.",
@@ -1766,27 +1734,27 @@
 },
 {
 "w": "It",
-"s": 88.04,
+"s": 88.02,
 "e": 88.64,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "simply",
 "s": 88.64,
 "e": 88.98,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "means",
 "s": 88.98,
 "e": 89.3,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
 "s": 89.3,
 "e": 89.48,
-"p": 0.95
+"p": 0.953
 },
 {
 "w": "work",
@@ -1810,13 +1778,13 @@
 "w": "the",
 "s": 90.68,
 "e": 91.0,
-"p": 0.98
+"p": 0.982
 },
 {
 "w": "system",
 "s": 91.0,
 "e": 91.36,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "of",
@@ -1828,7 +1796,7 @@
 "w": "contracts,",
 "s": 91.54,
 "e": 92.1,
-"p": 0.987
+"p": 0.99
 },
 {
 "w": "records",
@@ -1850,15 +1818,15 @@
 },
 {
 "w": "Now",
-"s": 94.58,
+"s": 94.53,
 "e": 94.84,
-"p": 0.891
+"p": 0.874
 },
 {
 "w": "how",
 "s": 94.84,
 "e": 95.14,
-"p": 0.76
+"p": 0.699
 },
 {
 "w": "big",
@@ -1870,29 +1838,29 @@
 "w": "is",
 "s": 95.5,
 "e": 95.78,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "this",
 "s": 95.78,
 "e": 96.04,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "in",
 "s": 96.04,
 "e": 96.28,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "India?",
 "s": 96.28,
 "e": 96.64,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "The",
-"s": 97.14,
+"s": 97.12,
 "e": 97.74,
 "p": 0.985
 },
@@ -1900,49 +1868,49 @@
 "w": "government's",
 "s": 97.74,
 "e": 98.3,
-"p": 0.819
+"p": 0.82
 },
 {
 "w": "labour",
 "s": 98.3,
 "e": 98.5,
-"p": 0.735
+"p": 0.78
 },
 {
 "w": "survey",
 "s": 98.5,
-"e": 98.92,
-"p": 0.997
+"e": 98.94,
+"p": 0.998
 },
 {
 "w": "for",
-"s": 98.92,
+"s": 98.94,
 "e": 99.16,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "2025",
 "s": 99.16,
 "e": 99.8,
-"p": 0.968
+"p": 0.974
 },
 {
 "w": "gives",
 "s": 99.8,
 "e": 100.58,
-"p": 0.977
+"p": 0.981
 },
 {
 "w": "us",
 "s": 100.58,
-"e": 100.78,
+"e": 100.8,
 "p": 0.994
 },
 {
 "w": "the",
-"s": 100.78,
+"s": 100.8,
 "e": 100.96,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "shape.",
@@ -1952,27 +1920,27 @@
 },
 {
 "w": "Out",
-"s": 101.58,
+"s": 101.74,
 "e": 102.18,
-"p": 0.982
+"p": 0.985
 },
 {
 "w": "of",
 "s": 102.18,
 "e": 102.34,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "every",
 "s": 102.34,
 "e": 102.62,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "100",
 "s": 102.62,
 "e": 102.88,
-"p": 0.786
+"p": 0.835
 },
 {
 "w": "workers,",
@@ -1984,7 +1952,7 @@
 "w": "about",
 "s": 103.72,
 "e": 103.88,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "56",
@@ -1996,7 +1964,7 @@
 "w": "are",
 "s": 104.46,
 "e": 104.9,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "self",
@@ -2012,9 +1980,9 @@
 },
 {
 "w": "They",
-"s": 106.48,
+"s": 106.16,
 "e": 106.78,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "run",
@@ -2038,61 +2006,61 @@
 "w": "a",
 "s": 107.56,
 "e": 107.62,
-"p": 0.984
+"p": 0.985
 },
 {
 "w": "shop",
 "s": 107.62,
 "e": 107.9,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "or",
 "s": 107.9,
 "e": 108.08,
-"p": 0.865
+"p": 0.86
 },
 {
 "w": "a",
 "s": 108.08,
 "e": 108.18,
-"p": 0.968
+"p": 0.965
 },
 {
 "w": "small",
 "s": 108.18,
-"e": 108.4,
+"e": 108.38,
 "p": 0.999
 },
 {
 "w": "business",
-"s": 108.4,
-"e": 108.84,
-"p": 0.888
+"s": 108.38,
+"e": 108.86,
+"p": 0.998
 },
 {
 "w": "or",
-"s": 108.84,
-"e": 109.24,
-"p": 0.86
+"s": 108.86,
+"e": 109.22,
+"p": 0.489
 },
 {
 "w": "help",
-"s": 109.24,
-"e": 109.54,
-"p": 0.98
+"s": 109.22,
+"e": 109.52,
+"p": 0.973
 },
 {
 "w": "in",
-"s": 109.54,
+"s": 109.52,
 "e": 109.68,
-"p": 0.981
+"p": 0.965
 },
 {
 "w": "a",
 "s": 109.68,
 "e": 109.76,
-"p": 0.978
+"p": 0.985
 },
 {
 "w": "family",
@@ -2104,223 +2072,223 @@
 "w": "one.",
 "s": 110.1,
 "e": 110.38,
-"p": 0.975
+"p": 0.963
 },
 {
 "w": "About",
 "s": 110.88,
 "e": 111.56,
-"p": 0.976
+"p": 0.986
 },
 {
 "w": "20",
 "s": 111.56,
-"e": 112.04,
-"p": 0.971
+"e": 112.06,
+"p": 0.978
 },
 {
 "w": "are",
-"s": 112.04,
+"s": 112.06,
 "e": 112.28,
-"p": 0.983
+"p": 0.974
 },
 {
 "w": "casual",
 "s": 112.28,
 "e": 112.72,
-"p": 0.956
+"p": 0.97
 },
 {
-"w": "workers,",
+"w": "workers",
 "s": 112.72,
 "e": 113.28,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "paid",
-"s": 113.52,
-"e": 113.76,
-"p": 0.996
+"s": 113.28,
+"e": 113.74,
+"p": 0.745
 },
 {
 "w": "by",
-"s": 113.76,
+"s": 113.74,
 "e": 113.94,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "the",
 "s": 113.94,
-"e": 114.08,
-"p": 0.985
+"e": 114.1,
+"p": 0.993
 },
 {
 "w": "day",
-"s": 114.08,
+"s": 114.1,
 "e": 114.36,
 "p": 0.998
 },
 {
 "w": "or",
 "s": 114.36,
-"e": 114.68,
-"p": 0.918
+"e": 114.7,
+"p": 0.938
 },
 {
 "w": "by",
-"s": 114.68,
+"s": 114.7,
 "e": 114.84,
-"p": 0.918
+"p": 0.973
 },
 {
 "w": "the",
 "s": 114.84,
 "e": 115.0,
-"p": 0.983
+"p": 0.995
 },
 {
 "w": "task.",
 "s": 115.0,
 "e": 115.38,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "Only",
 "s": 115.96,
 "e": 116.64,
-"p": 0.992
+"p": 0.998
 },
 {
 "w": "about",
 "s": 116.64,
-"e": 116.88,
-"p": 0.979
+"e": 116.9,
+"p": 0.993
 },
 {
 "w": "24",
-"s": 116.88,
+"s": 116.9,
 "e": 117.38,
-"p": 0.99
+"p": 0.995
 },
 {
 "w": "have",
 "s": 117.38,
 "e": 117.86,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "a",
 "s": 117.86,
 "e": 117.98,
-"p": 0.99
+"p": 0.994
 },
 {
 "w": "regular",
 "s": 117.98,
 "e": 118.34,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "wage",
 "s": 118.34,
 "e": 118.76,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "or",
 "s": 118.76,
 "e": 119.0,
-"p": 0.975
+"p": 0.99
 },
 {
 "w": "salary.",
 "s": 119.0,
-"e": 119.5,
-"p": 0.996
+"e": 119.52,
+"p": 0.999
 },
 {
 "w": "And",
 "s": 119.86,
 "e": 120.54,
-"p": 0.978
+"p": 0.995
 },
 {
 "w": "43",
 "s": 120.54,
 "e": 121.04,
-"p": 0.989
+"p": 0.994
 },
 {
 "w": "of",
 "s": 121.04,
 "e": 121.38,
-"p": 0.985
+"p": 0.993
 },
 {
 "w": "every",
 "s": 121.38,
 "e": 121.76,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "100",
 "s": 121.76,
-"e": 122.08,
-"p": 0.916
+"e": 122.1,
+"p": 0.906
 },
 {
 "w": "workers",
-"s": 122.08,
-"e": 122.62,
-"p": 0.989
-},
-{
-"w": "are",
-"s": 122.62,
-"e": 122.94,
+"s": 122.1,
+"e": 122.66,
 "p": 0.996
 },
 {
+"w": "are",
+"s": 122.66,
+"e": 122.96,
+"p": 0.998
+},
+{
 "w": "in",
-"s": 122.94,
+"s": 122.96,
 "e": 123.16,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "farming.",
 "s": 123.16,
 "e": 123.52,
-"p": 0.99
+"p": 0.996
 },
 {
 "w": "But",
 "s": 123.88,
 "e": 124.56,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "a",
 "s": 124.56,
 "e": 124.68,
-"p": 0.989
+"p": 0.993
 },
 {
 "w": "salary",
 "s": 124.68,
 "e": 125.1,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "alone",
 "s": 125.1,
 "e": 125.4,
-"p": 0.991
+"p": 0.995
 },
 {
 "w": "is",
 "s": 125.4,
 "e": 125.64,
-"p": 0.976
+"p": 0.993
 },
 {
 "w": "not",
@@ -2332,143 +2300,143 @@
 "w": "a",
 "s": 125.8,
 "e": 125.96,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "safety",
 "s": 125.96,
 "e": 126.3,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "net.",
 "s": 126.3,
-"e": 126.6,
-"p": 0.995
+"e": 126.62,
+"p": 0.999
 },
 {
 "w": "In",
-"s": 126.94,
+"s": 127.06,
 "e": 127.62,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "the",
 "s": 127.62,
 "e": 127.72,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "2023",
 "s": 127.72,
-"e": 128.28,
-"p": 0.986
+"e": 128.3,
+"p": 0.989
 },
 {
 "w": "-24",
-"s": 128.28,
+"s": 128.3,
 "e": 129.32,
-"p": 0.729
+"p": 0.693
 },
 {
 "w": "survey,",
 "s": 129.32,
-"e": 129.8,
-"p": 0.949
+"e": 129.82,
+"p": 0.963
 },
 {
 "w": "about",
-"s": 130.24,
+"s": 130.12,
 "e": 130.4,
-"p": 0.995
+"p": 0.998
 },
 {
 "w": "58",
 "s": 130.4,
 "e": 131.0,
-"p": 0.996
+"p": 0.998
 },
 {
 "w": "in",
 "s": 131.0,
 "e": 131.5,
-"p": 0.972
+"p": 0.99
 },
 {
 "w": "every",
 "s": 131.5,
 "e": 131.88,
-"p": 0.993
+"p": 0.998
 },
 {
 "w": "100",
 "s": 131.88,
-"e": 132.26,
-"p": 0.966
+"e": 132.28,
+"p": 0.973
 },
 {
 "w": "salaried",
-"s": 132.26,
+"s": 132.28,
 "e": 132.86,
-"p": 0.991
+"p": 0.996
 },
 {
 "w": "workers",
 "s": 132.86,
 "e": 133.28,
-"p": 0.985
+"p": 0.983
 },
 {
 "w": "had",
 "s": 133.28,
 "e": 133.72,
-"p": 0.84
+"p": 0.881
 },
 {
 "w": "no",
 "s": 133.72,
 "e": 134.02,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "written",
 "s": 134.02,
 "e": 134.34,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "job",
 "s": 134.34,
 "e": 134.66,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "contract.",
 "s": 134.66,
 "e": 135.14,
-"p": 0.99
+"p": 0.991
 },
 {
 "w": "About",
-"s": 135.72,
+"s": 135.78,
 "e": 136.44,
-"p": 0.984
+"p": 0.979
 },
 {
 "w": "53",
 "s": 136.44,
 "e": 136.9,
-"p": 0.992
+"p": 0.993
 },
 {
 "w": "had",
 "s": 136.9,
-"e": 137.32,
+"e": 137.34,
 "p": 0.979
 },
 {
 "w": "no",
-"s": 137.32,
+"s": 137.34,
 "e": 137.64,
 "p": 0.999
 },
@@ -2476,25 +2444,25 @@
 "w": "social",
 "s": 137.64,
 "e": 137.94,
-"p": 0.812
+"p": 0.811
 },
 {
 "w": "security",
 "s": 137.94,
-"e": 138.46,
-"p": 0.996
+"e": 138.48,
+"p": 0.995
 },
 {
 "w": "benefit",
-"s": 138.46,
+"s": 138.48,
 "e": 138.88,
-"p": 0.972
+"p": 0.976
 },
 {
 "w": "at",
 "s": 138.88,
 "e": 139.26,
-"p": 0.99
+"p": 0.986
 },
 {
 "w": "all.",
@@ -2506,43 +2474,43 @@
 "w": "So",
 "s": 139.88,
 "e": 140.56,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "many",
 "s": 140.56,
 "e": 140.8,
-"p": 0.856
+"p": 0.837
 },
 {
 "w": "people",
 "s": 140.8,
 "e": 141.1,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "with",
 "s": 141.1,
-"e": 141.3,
-"p": 0.998
+"e": 141.28,
+"p": 0.997
 },
 {
 "w": "a",
-"s": 141.3,
+"s": 141.28,
 "e": 141.38,
-"p": 0.987
+"p": 0.986
 },
 {
 "w": "monthly",
 "s": 141.38,
-"e": 141.66,
+"e": 141.68,
 "p": 0.999
 },
 {
 "w": "salary",
-"s": 141.66,
+"s": 141.68,
 "e": 142.12,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "are",
@@ -2560,7 +2528,7 @@
 "w": "walking",
 "s": 142.64,
 "e": 143.08,
-"p": 0.95
+"p": 0.952
 },
 {
 "w": "without",
@@ -2572,37 +2540,37 @@
 "w": "a",
 "s": 143.4,
 "e": 143.66,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "net.",
 "s": 143.66,
 "e": 143.92,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "Now",
-"s": 144.36,
+"s": 144.3,
 "e": 144.98,
-"p": 0.99
+"p": 0.989
 },
 {
 "w": "look",
 "s": 144.98,
 "e": 145.2,
-"p": 0.928
+"p": 0.937
 },
 {
 "w": "at",
 "s": 145.2,
 "e": 145.34,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "the",
 "s": 145.34,
 "e": 145.46,
-"p": 0.985
+"p": 0.98
 },
 {
 "w": "small",
@@ -2613,26 +2581,26 @@
 {
 "w": "businesses.",
 "s": 145.72,
-"e": 146.26,
-"p": 0.99
+"e": 146.24,
+"p": 0.989
 },
 {
 "w": "A",
-"s": 146.98,
-"e": 147.7,
+"s": 147.04,
+"e": 147.72,
 "p": 0.996
 },
 {
 "w": "separate",
-"s": 147.7,
-"e": 148.04,
-"p": 0.995
+"s": 147.72,
+"e": 148.06,
+"p": 0.996
 },
 {
 "w": "government",
-"s": 148.04,
+"s": 148.06,
 "e": 148.48,
-"p": 0.981
+"p": 0.98
 },
 {
 "w": "survey",
@@ -2644,7 +2612,7 @@
 "w": "counts",
 "s": 148.96,
 "e": 149.42,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "the",
@@ -2662,25 +2630,25 @@
 "w": "unregistered",
 "s": 150.02,
 "e": 150.92,
-"p": 0.976
+"p": 0.977
 },
 {
 "w": "businesses",
 "s": 150.92,
-"e": 151.4,
-"p": 0.987
+"e": 151.42,
+"p": 0.988
 },
 {
 "w": "outside",
-"s": 151.4,
+"s": 151.42,
 "e": 151.96,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "farming.",
 "s": 151.96,
-"e": 152.56,
-"p": 0.989
+"e": 152.54,
+"p": 0.99
 },
 {
 "w": "In",
@@ -2692,13 +2660,13 @@
 "w": "2025,",
 "s": 153.6,
 "e": 154.22,
-"p": 0.974
+"p": 0.978
 },
 {
 "w": "it",
 "s": 154.88,
 "e": 154.98,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "found",
@@ -2710,25 +2678,25 @@
 "w": "about",
 "s": 155.28,
 "e": 155.58,
-"p": 0.981
+"p": 0.977
 },
 {
 "w": "7",
 "s": 155.58,
 "e": 156.02,
-"p": 0.975
+"p": 0.973
 },
 {
 "w": ".9",
 "s": 156.02,
-"e": 156.72,
+"e": 156.7,
 "p": 0.997
 },
 {
 "w": "crore",
-"s": 156.72,
+"s": 156.7,
 "e": 157.12,
-"p": 0.953
+"p": 0.956
 },
 {
 "w": "of",
@@ -2744,7 +2712,7 @@
 },
 {
 "w": "Together,",
-"s": 158.02,
+"s": 158.06,
 "e": 158.74,
 "p": 0.996
 },
@@ -2758,37 +2726,37 @@
 "w": "gave",
 "s": 159.18,
 "e": 159.46,
-"p": 0.983
+"p": 0.987
 },
 {
 "w": "work",
 "s": 159.46,
-"e": 159.8,
+"e": 159.78,
 "p": 0.996
 },
 {
 "w": "to",
-"s": 159.8,
+"s": 159.78,
 "e": 159.98,
-"p": 0.833
+"p": 0.89
 },
 {
 "w": "about",
 "s": 159.98,
-"e": 160.26,
-"p": 0.954
+"e": 160.22,
+"p": 0.916
 },
 {
 "w": "12",
-"s": 160.26,
+"s": 160.22,
 "e": 160.7,
-"p": 0.991
+"p": 0.987
 },
 {
 "w": ".8",
 "s": 160.7,
 "e": 161.44,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "crore",
@@ -2800,2413 +2768,2401 @@
 "w": "people.",
 "s": 161.84,
 "e": 162.18,
-"p": 0.997
+"p": 0.993
 },
 {
 "w": "These",
-"s": 162.78,
+"s": 162.74,
 "e": 163.46,
-"p": 0.996
+"p": 0.993
 },
 {
 "w": "are",
 "s": 163.46,
 "e": 163.62,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
 "s": 163.62,
 "e": 163.74,
-"p": 0.997
+"p": 0.994
 },
 {
 "w": "shops,",
 "s": 163.74,
 "e": 164.14,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "workshops",
-"s": 164.42,
+"s": 164.4,
 "e": 165.02,
-"p": 0.998
+"p": 0.995
 },
 {
 "w": "and",
 "s": 165.02,
 "e": 165.3,
-"p": 0.845
+"p": 0.9
 },
 {
 "w": "stalls",
 "s": 165.3,
 "e": 165.74,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "on",
 "s": 165.74,
 "e": 166.04,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "almost",
 "s": 166.04,
 "e": 166.54,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "every",
 "s": 166.54,
 "e": 166.94,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "street",
 "s": 166.94,
 "e": 167.34,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "in",
 "s": 167.34,
-"e": 167.6,
-"p": 0.998
-},
-{
-"w": "India.",
-"s": 167.6,
-"e": 167.92,
-"p": 0.999
-},
-{
-"w": "And",
-"s": 168.26,
-"e": 168.94,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 168.94,
-"e": 169.06,
-"p": 0.997
-},
-{
-"w": "government's",
-"s": 169.06,
-"e": 169.62,
-"p": 0.99
-},
-{
-"w": "own",
-"s": 169.62,
-"e": 169.86,
-"p": 0.992
-},
-{
-"w": "portal",
-"s": 169.86,
-"e": 170.26,
-"p": 0.977
-},
-{
-"w": "for",
-"s": 170.26,
-"e": 170.52,
-"p": 0.998
-},
-{
-"w": "unorganised",
-"s": 170.52,
-"e": 171.28,
-"p": 0.926
-},
-{
-"w": "workers,",
-"s": 171.28,
-"e": 171.72,
-"p": 0.999
-},
-{
-"w": "called",
-"s": 172.04,
-"e": 172.22,
-"p": 0.995
-},
-{
-"w": "Ashroom,",
-"s": 172.22,
-"e": 172.84,
-"p": 0.505
-},
-{
-"w": "has",
-"s": 173.06,
-"e": 173.4,
-"p": 0.999
-},
-{
-"w": "registered",
-"s": 173.4,
-"e": 173.92,
-"p": 0.999
-},
-{
-"w": "more",
-"s": 173.92,
-"e": 174.22,
-"p": 0.998
-},
-{
-"w": "than",
-"s": 174.22,
-"e": 174.38,
-"p": 0.999
-},
-{
-"w": "31",
-"s": 174.38,
-"e": 174.88,
-"p": 0.995
-},
-{
-"w": "crore",
-"s": 174.88,
-"e": 175.36,
+"e": 167.58,
 "p": 0.996
 },
 {
-"w": "people.",
-"s": 175.36,
-"e": 175.68,
+"w": "India.",
+"s": 167.58,
+"e": 167.92,
+"p": 0.998
+},
+{
+"w": "And",
+"s": 168.24,
+"e": 168.96,
+"p": 0.989
+},
+{
+"w": "the",
+"s": 168.96,
+"e": 169.12,
+"p": 0.992
+},
+{
+"w": "government's",
+"s": 169.12,
+"e": 169.64,
+"p": 0.979
+},
+{
+"w": "own",
+"s": 169.64,
+"e": 169.92,
+"p": 0.989
+},
+{
+"w": "portal",
+"s": 169.92,
+"e": 170.32,
+"p": 0.887
+},
+{
+"w": "for",
+"s": 170.32,
+"e": 170.58,
 "p": 0.997
 },
 {
-"w": "India",
-"s": 176.32,
-"e": 177.0,
+"w": "unorganised",
+"s": 170.58,
+"e": 171.32,
+"p": 0.93
+},
+{
+"w": "workers",
+"s": 171.32,
+"e": 171.74,
 "p": 0.998
+},
+{
+"w": "called",
+"s": 171.74,
+"e": 172.1,
+"p": 0.659
+},
+{
+"w": "Aisham",
+"s": 172.1,
+"e": 172.66,
+"p": 0.615
+},
+{
+"w": "has",
+"s": 172.66,
+"e": 173.04,
+"p": 0.959
+},
+{
+"w": "registered",
+"s": 173.04,
+"e": 173.64,
+"p": 0.998
+},
+{
+"w": "more",
+"s": 173.64,
+"e": 173.94,
+"p": 0.995
+},
+{
+"w": "than",
+"s": 173.94,
+"e": 174.12,
+"p": 0.998
+},
+{
+"w": "31",
+"s": 174.12,
+"e": 174.68,
+"p": 0.991
+},
+{
+"w": "crore",
+"s": 174.68,
+"e": 175.24,
+"p": 0.995
+},
+{
+"w": "people.",
+"s": 175.24,
+"e": 175.58,
+"p": 0.995
+},
+{
+"w": "India",
+"s": 176.1,
+"e": 176.82,
+"p": 0.996
 },
 {
 "w": "is",
-"s": 177.0,
-"e": 177.2,
-"p": 0.998
+"s": 176.82,
+"e": 177.02,
+"p": 0.996
 },
 {
 "w": "not",
-"s": 177.2,
-"e": 177.42,
+"s": 177.02,
+"e": 177.22,
 "p": 0.999
 },
 {
 "w": "alone",
-"s": 177.42,
-"e": 177.74,
+"s": 177.22,
+"e": 177.54,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 177.74,
-"e": 177.9,
-"p": 0.998
+"s": 177.54,
+"e": 177.72,
+"p": 0.997
 },
 {
 "w": "this.",
-"s": 177.9,
-"e": 178.18,
-"p": 1.0
+"s": 177.72,
+"e": 178.0,
+"p": 0.999
 },
 {
 "w": "The",
-"s": 178.68,
-"e": 179.36,
-"p": 0.998
+"s": 178.66,
+"e": 179.18,
+"p": 0.995
 },
 {
 "w": "International",
-"s": 179.36,
-"e": 179.8,
-"p": 0.859
+"s": 179.18,
+"e": 179.58,
+"p": 0.761
 },
 {
 "w": "Labour",
-"s": 179.8,
-"e": 180.26,
-"p": 0.971
+"s": 179.58,
+"e": 180.08,
+"p": 0.956
 },
 {
-"w": "Organisation",
-"s": 180.26,
-"e": 180.98,
-"p": 0.36
+"w": "Organization",
+"s": 180.08,
+"e": 180.78,
+"p": 0.604
 },
 {
 "w": "estimates",
-"s": 180.98,
-"e": 181.7,
-"p": 0.999
+"s": 180.78,
+"e": 181.46,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 181.7,
-"e": 181.98,
-"p": 0.998
+"s": 181.46,
+"e": 181.8,
+"p": 0.997
 },
 {
 "w": "around",
-"s": 181.98,
-"e": 182.28,
-"p": 0.967
+"s": 181.8,
+"e": 182.1,
+"p": 0.951
 },
 {
 "w": "58",
-"s": 182.28,
-"e": 182.94,
-"p": 0.998
+"s": 182.1,
+"e": 182.6,
+"p": 0.996
 },
 {
 "w": "out",
-"s": 182.94,
-"e": 183.36,
-"p": 0.994
+"s": 182.6,
+"e": 183.16,
+"p": 0.986
 },
 {
 "w": "of",
-"s": 183.36,
-"e": 183.52,
-"p": 0.992
+"s": 183.16,
+"e": 183.34,
+"p": 0.989
 },
 {
 "w": "every",
-"s": 183.52,
-"e": 183.88,
-"p": 0.993
+"s": 183.34,
+"e": 183.7,
+"p": 0.988
 },
 {
 "w": "100",
-"s": 183.88,
-"e": 184.28,
-"p": 0.92
+"s": 183.7,
+"e": 184.1,
+"p": 0.887
 },
 {
 "w": "workers",
-"s": 184.28,
-"e": 184.86,
-"p": 0.998
+"s": 184.1,
+"e": 184.7,
+"p": 0.994
 },
 {
 "w": "in",
-"s": 184.86,
-"e": 185.16,
-"p": 0.999
+"s": 184.7,
+"e": 184.98,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 185.16,
-"e": 185.3,
-"p": 1.0
-},
-{
-"w": "world",
-"s": 185.3,
-"e": 185.62,
+"s": 184.98,
+"e": 185.1,
 "p": 0.999
 },
 {
+"w": "world",
+"s": 185.1,
+"e": 185.44,
+"p": 0.998
+},
+{
 "w": "are",
-"s": 185.62,
-"e": 185.9,
+"s": 185.44,
+"e": 185.72,
 "p": 0.998
 },
 {
 "w": "in",
-"s": 185.9,
-"e": 186.06,
+"s": 185.72,
+"e": 185.88,
 "p": 0.998
 },
 {
 "w": "informal",
-"s": 186.06,
-"e": 186.6,
-"p": 0.995
-},
-{
-"w": "employment.",
-"s": 186.6,
-"e": 187.14,
-"p": 0.38
-},
-{
-"w": "But",
-"s": 187.78,
-"e": 188.38,
-"p": 0.965
-},
-{
-"w": "the",
-"s": 188.38,
-"e": 188.54,
-"p": 0.983
-},
-{
-"w": "share",
-"s": 188.54,
-"e": 188.9,
-"p": 0.995
-},
-{
-"w": "is",
-"s": 188.9,
-"e": 189.18,
+"s": 185.88,
+"e": 186.42,
 "p": 0.994
 },
 {
-"w": "much",
-"s": 189.18,
-"e": 189.4,
-"p": 0.981
+"w": "employment.",
+"s": 186.42,
+"e": 187.12,
+"p": 0.997
 },
 {
-"w": "higher",
-"s": 189.4,
-"e": 189.82,
-"p": 0.998
+"w": "But",
+"s": 187.88,
+"e": 188.18,
+"p": 0.616
 },
 {
-"w": "in",
-"s": 189.82,
-"e": 190.1,
-"p": 0.998
+"w": "the",
+"s": 188.18,
+"e": 188.36,
+"p": 0.96
 },
 {
-"w": "poorer",
-"s": 190.1,
-"e": 190.48,
-"p": 0.982
-},
-{
-"w": "countries",
-"s": 190.48,
-"e": 191.02,
-"p": 0.995
-},
-{
-"w": "and",
-"s": 191.02,
-"e": 191.6,
-"p": 0.863
-},
-{
-"w": "lower",
-"s": 191.6,
-"e": 191.98,
+"w": "share",
+"s": 188.36,
+"e": 188.7,
 "p": 0.991
 },
 {
+"w": "is",
+"s": 188.7,
+"e": 188.98,
+"p": 0.99
+},
+{
+"w": "much",
+"s": 188.98,
+"e": 189.22,
+"p": 0.973
+},
+{
+"w": "higher",
+"s": 189.22,
+"e": 189.66,
+"p": 0.997
+},
+{
 "w": "in",
-"s": 191.98,
-"e": 192.26,
+"s": 189.66,
+"e": 189.92,
+"p": 0.997
+},
+{
+"w": "poorer",
+"s": 189.92,
+"e": 190.3,
+"p": 0.976
+},
+{
+"w": "countries",
+"s": 190.3,
+"e": 190.88,
+"p": 0.996
+},
+{
+"w": "and",
+"s": 190.88,
+"e": 191.42,
+"p": 0.831
+},
+{
+"w": "lower",
+"s": 191.42,
+"e": 191.82,
+"p": 0.989
+},
+{
+"w": "in",
+"s": 191.82,
+"e": 192.06,
 "p": 0.997
 },
 {
 "w": "richer",
-"s": 192.26,
-"e": 192.54,
-"p": 0.987
+"s": 192.06,
+"e": 192.36,
+"p": 0.977
 },
 {
 "w": "ones.",
-"s": 192.54,
-"e": 192.8,
-"p": 0.956
+"s": 192.36,
+"e": 192.64,
+"p": 0.924
 },
 {
 "w": "So",
-"s": 193.38,
-"e": 193.92,
-"p": 0.915
+"s": 193.3,
+"e": 193.74,
+"p": 0.911
 },
 {
 "w": "why",
-"s": 193.92,
-"e": 194.08,
-"p": 0.69
+"s": 193.74,
+"e": 193.9,
+"p": 0.502
 },
 {
 "w": "does",
-"s": 194.08,
-"e": 194.2,
-"p": 0.994
+"s": 193.9,
+"e": 194.0,
+"p": 0.993
 },
 {
 "w": "it",
-"s": 194.2,
-"e": 194.3,
+"s": 194.0,
+"e": 194.12,
 "p": 0.99
 },
 {
 "w": "matter?",
-"s": 194.3,
-"e": 194.54,
-"p": 0.992
+"s": 194.12,
+"e": 194.36,
+"p": 0.993
 },
 {
 "w": "Think",
-"s": 195.14,
-"e": 195.74,
-"p": 0.943
+"s": 194.96,
+"e": 195.56,
+"p": 0.954
 },
 {
 "w": "about",
-"s": 195.74,
-"e": 196.02,
+"s": 195.56,
+"e": 195.84,
 "p": 0.996
 },
 {
 "w": "the",
-"s": 196.02,
-"e": 196.22,
+"s": 195.84,
+"e": 196.04,
 "p": 0.993
 },
 {
 "w": "worker",
-"s": 196.22,
-"e": 196.62,
-"p": 0.972
+"s": 196.04,
+"e": 196.46,
+"p": 0.978
 },
 {
 "w": "first.",
-"s": 196.62,
-"e": 197.12,
-"p": 0.953
+"s": 196.46,
+"e": 196.92,
+"p": 0.957
 },
 {
 "w": "A",
-"s": 198.04,
-"e": 198.56,
-"p": 0.984
+"s": 197.86,
+"e": 198.38,
+"p": 0.981
 },
 {
 "w": "daily",
-"s": 198.56,
-"e": 198.9,
-"p": 0.992
+"s": 198.38,
+"e": 198.72,
+"p": 0.995
 },
 {
 "w": "wage",
-"s": 198.9,
-"e": 199.2,
-"p": 0.93
+"s": 198.72,
+"e": 199.0,
+"p": 0.937
 },
 {
 "w": "worker",
-"s": 199.2,
-"e": 199.54,
+"s": 199.0,
+"e": 199.36,
 "p": 0.999
 },
 {
 "w": "who",
-"s": 199.54,
-"e": 199.74,
-"p": 0.989
+"s": 199.36,
+"e": 199.56,
+"p": 0.991
 },
 {
 "w": "falls",
-"s": 199.74,
-"e": 200.08,
-"p": 0.979
+"s": 199.56,
+"e": 199.9,
+"p": 0.987
 },
 {
 "w": "sick",
-"s": 200.08,
-"e": 200.34,
-"p": 0.997
+"s": 199.9,
+"e": 200.16,
+"p": 0.998
 },
 {
 "w": "for",
-"s": 200.34,
-"e": 200.54,
+"s": 200.16,
+"e": 200.34,
 "p": 0.995
 },
 {
 "w": "a",
-"s": 200.54,
-"e": 200.66,
+"s": 200.34,
+"e": 200.48,
 "p": 0.996
 },
 {
 "w": "week",
-"s": 200.66,
-"e": 200.98,
+"s": 200.48,
+"e": 200.8,
 "p": 0.999
 },
 {
 "w": "loses",
-"s": 200.98,
-"e": 201.52,
-"p": 0.757
+"s": 200.8,
+"e": 201.34,
+"p": 0.815
 },
 {
 "w": "a",
-"s": 201.52,
-"e": 201.74,
+"s": 201.34,
+"e": 201.54,
 "p": 0.998
 },
 {
 "w": "week",
-"s": 201.74,
-"e": 201.94,
-"p": 0.998
+"s": 201.54,
+"e": 201.74,
+"p": 0.999
 },
 {
 "w": "of",
-"s": 201.94,
-"e": 202.08,
-"p": 0.996
+"s": 201.74,
+"e": 201.9,
+"p": 0.995
 },
 {
 "w": "income.",
-"s": 202.08,
-"e": 202.46,
+"s": 201.9,
+"e": 202.28,
 "p": 0.998
 },
 {
 "w": "There",
-"s": 203.16,
-"e": 203.66,
-"p": 0.997
+"s": 202.88,
+"e": 203.48,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 203.66,
-"e": 203.8,
-"p": 0.971
+"s": 203.48,
+"e": 203.6,
+"p": 0.97
 },
 {
 "w": "no",
-"s": 203.8,
-"e": 204.02,
+"s": 203.6,
+"e": 203.84,
 "p": 0.999
 },
 {
 "w": "paid",
-"s": 204.02,
-"e": 204.32,
-"p": 0.996
+"s": 203.84,
+"e": 204.14,
+"p": 0.997
 },
 {
 "w": "leave",
-"s": 204.32,
-"e": 204.78,
+"s": 204.14,
+"e": 204.62,
 "p": 0.996
 },
 {
 "w": "and",
-"s": 204.78,
-"e": 205.2,
-"p": 0.897
+"s": 204.62,
+"e": 205.02,
+"p": 0.926
 },
 {
 "w": "often",
-"s": 205.2,
-"e": 205.52,
-"p": 0.995
+"s": 205.02,
+"e": 205.34,
+"p": 0.993
 },
 {
 "w": "no",
-"s": 205.52,
-"e": 205.8,
+"s": 205.34,
+"e": 205.6,
 "p": 0.984
 },
 {
 "w": "savings",
-"s": 205.8,
-"e": 206.22,
+"s": 205.6,
+"e": 206.02,
 "p": 0.996
 },
 {
 "w": "to",
-"s": 206.22,
-"e": 206.44,
+"s": 206.02,
+"e": 206.26,
 "p": 0.998
 },
 {
 "w": "fall",
-"s": 206.44,
-"e": 206.68,
+"s": 206.26,
+"e": 206.5,
 "p": 0.999
 },
 {
 "w": "back",
-"s": 206.68,
-"e": 206.86,
-"p": 0.995
+"s": 206.5,
+"e": 206.68,
+"p": 0.996
 },
 {
 "w": "on.",
-"s": 206.86,
-"e": 207.14,
+"s": 206.68,
+"e": 206.94,
 "p": 0.998
 },
 {
 "w": "In",
-"s": 207.64,
-"e": 208.14,
-"p": 0.996
+"s": 207.52,
+"e": 207.96,
+"p": 0.997
 },
 {
 "w": "old",
-"s": 208.14,
-"e": 208.42,
-"p": 0.994
+"s": 207.96,
+"e": 208.22,
+"p": 0.995
 },
 {
 "w": "age,",
-"s": 208.42,
-"e": 208.78,
-"p": 0.995
+"s": 208.22,
+"e": 208.6,
+"p": 0.997
 },
 {
 "w": "there",
-"s": 208.94,
-"e": 209.0,
-"p": 0.998
-},
-{
-"w": "may",
-"s": 209.0,
-"e": 209.16,
-"p": 0.993
-},
-{
-"w": "be",
-"s": 209.16,
-"e": 209.32,
-"p": 0.997
-},
-{
-"w": "no",
-"s": 209.32,
-"e": 209.58,
-"p": 0.998
-},
-{
-"w": "pension",
-"s": 209.58,
-"e": 210.02,
-"p": 0.995
-},
-{
-"w": "at",
-"s": 210.02,
-"e": 210.3,
-"p": 0.995
-},
-{
-"w": "all.",
-"s": 210.3,
-"e": 210.52,
+"s": 208.74,
+"e": 208.82,
 "p": 0.999
 },
 {
-"w": "Now",
-"s": 211.08,
-"e": 211.54,
-"p": 0.982
+"w": "may",
+"s": 208.82,
+"e": 208.98,
+"p": 0.995
 },
 {
-"w": "think",
-"s": 211.54,
-"e": 211.92,
-"p": 0.551
+"w": "be",
+"s": 208.98,
+"e": 209.14,
+"p": 0.998
 },
 {
-"w": "Think",
-"s": 211.92,
-"e": 212.02,
-"p": 0.893
+"w": "no",
+"s": 209.14,
+"e": 209.4,
+"p": 0.999
 },
 {
-"w": "about",
-"s": 212.02,
-"e": 212.2,
+"w": "pension",
+"s": 209.4,
+"e": 209.82,
 "p": 0.996
 },
 {
-"w": "the",
-"s": 212.2,
-"e": 212.4,
-"p": 0.985
-},
-{
-"w": "small",
-"s": 212.4,
-"e": 212.76,
-"p": 0.964
-},
-{
-"w": "business.",
-"s": 212.76,
-"e": 213.3,
-"p": 0.996
-},
-{
-"w": "Without",
-"s": 214.12,
-"e": 214.68,
-"p": 0.99
-},
-{
-"w": "records,",
-"s": 214.68,
-"e": 215.24,
+"w": "at",
+"s": 209.82,
+"e": 210.12,
 "p": 0.997
 },
 {
+"w": "all.",
+"s": 210.12,
+"e": 210.34,
+"p": 1.0
+},
+{
+"w": "Now",
+"s": 210.8,
+"e": 211.34,
+"p": 0.965
+},
+{
+"w": "think",
+"s": 211.34,
+"e": 211.74,
+"p": 0.57
+},
+{
+"w": "about",
+"s": 211.74,
+"e": 212.02,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 212.02,
+"e": 212.22,
+"p": 0.99
+},
+{
+"w": "small",
+"s": 212.22,
+"e": 212.56,
+"p": 0.997
+},
+{
+"w": "business.",
+"s": 212.56,
+"e": 213.08,
+"p": 0.997
+},
+{
+"w": "Without",
+"s": 213.9,
+"e": 214.5,
+"p": 0.941
+},
+{
+"w": "records,",
+"s": 214.5,
+"e": 215.06,
+"p": 0.995
+},
+{
 "w": "it",
-"s": 215.52,
-"e": 215.56,
+"s": 215.34,
+"e": 215.38,
 "p": 0.996
 },
 {
 "w": "is",
-"s": 215.56,
-"e": 215.7,
-"p": 0.945
+"s": 215.38,
+"e": 215.52,
+"p": 0.951
 },
 {
 "w": "hard",
-"s": 215.7,
-"e": 216.0,
-"p": 0.997
+"s": 215.52,
+"e": 215.8,
+"p": 0.996
 },
 {
 "w": "to",
-"s": 216.0,
-"e": 216.16,
-"p": 0.999
+"s": 215.8,
+"e": 215.98,
+"p": 1.0
 },
 {
 "w": "show",
-"s": 216.16,
-"e": 216.36,
+"s": 215.98,
+"e": 216.18,
 "p": 0.999
 },
 {
 "w": "a",
-"s": 216.36,
-"e": 216.54,
-"p": 0.994
+"s": 216.18,
+"e": 216.36,
+"p": 0.993
 },
 {
 "w": "bank",
-"s": 216.54,
-"e": 216.8,
+"s": 216.36,
+"e": 216.62,
 "p": 0.997
 },
 {
 "w": "how",
-"s": 216.8,
-"e": 217.04,
+"s": 216.62,
+"e": 216.86,
 "p": 0.993
 },
 {
 "w": "much",
-"s": 217.04,
+"s": 216.86,
+"e": 217.1,
+"p": 0.999
+},
+{
+"w": "you",
+"s": 217.1,
 "e": 217.28,
 "p": 0.999
 },
 {
-"w": "you",
-"s": 217.28,
-"e": 217.46,
-"p": 0.999
-},
-{
 "w": "earn.",
-"s": 217.46,
-"e": 217.74,
+"s": 217.28,
+"e": 217.56,
 "p": 0.996
 },
 {
 "w": "So",
-"s": 218.16,
-"e": 218.66,
-"p": 0.995
+"s": 217.92,
+"e": 218.48,
+"p": 0.993
 },
 {
 "w": "many",
-"s": 218.66,
-"e": 218.88,
-"p": 0.828
+"s": 218.48,
+"e": 218.7,
+"p": 0.835
 },
 {
 "w": "small",
-"s": 218.88,
-"e": 219.16,
+"s": 218.7,
+"e": 219.0,
 "p": 0.997
 },
 {
 "w": "firms",
-"s": 219.16,
-"e": 219.62,
-"p": 0.997
-},
-{
-"w": "borrow",
-"s": 219.62,
-"e": 219.98,
-"p": 0.996
-},
-{
-"w": "from",
-"s": 219.98,
-"e": 220.26,
+"s": 219.0,
+"e": 219.42,
 "p": 0.998
 },
 {
-"w": "money",
-"s": 220.26,
-"e": 220.56,
-"p": 0.995
+"w": "borrow",
+"s": 219.42,
+"e": 219.8,
+"p": 0.997
 },
 {
-"w": "lenders",
-"s": 220.56,
-"e": 221.0,
+"w": "from",
+"s": 219.8,
+"e": 220.08,
+"p": 0.998
+},
+{
+"w": "moneylenders",
+"s": 220.08,
+"e": 220.8,
 "p": 0.828
 },
 {
 "w": "at",
-"s": 221.0,
-"e": 221.38,
+"s": 220.8,
+"e": 221.22,
 "p": 0.854
 },
 {
 "w": "much",
-"s": 221.38,
-"e": 221.66,
-"p": 0.951
+"s": 221.22,
+"e": 221.48,
+"p": 0.969
 },
 {
 "w": "higher",
-"s": 221.66,
-"e": 222.04,
+"s": 221.48,
+"e": 221.86,
 "p": 0.999
 },
 {
 "w": "interest.",
-"s": 222.04,
-"e": 222.58,
-"p": 0.993
+"s": 221.86,
+"e": 222.38,
+"p": 0.996
 },
 {
 "w": "That",
-"s": 223.48,
-"e": 223.76,
+"s": 222.98,
+"e": 223.58,
 "p": 0.982
 },
 {
 "w": "makes",
-"s": 223.76,
-"e": 223.96,
+"s": 223.58,
+"e": 223.78,
 "p": 0.997
 },
 {
 "w": "it",
-"s": 223.96,
-"e": 224.12,
+"s": 223.78,
+"e": 223.92,
 "p": 0.999
 },
 {
 "w": "harder",
-"s": 224.12,
-"e": 224.4,
+"s": 223.92,
+"e": 224.22,
 "p": 0.994
 },
 {
 "w": "to",
-"s": 224.4,
-"e": 224.58,
+"s": 224.22,
+"e": 224.4,
 "p": 0.999
 },
 {
 "w": "buy",
-"s": 224.58,
-"e": 224.74,
+"s": 224.4,
+"e": 224.58,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 224.74,
-"e": 224.88,
-"p": 0.993
+"s": 224.58,
+"e": 224.7,
+"p": 0.996
 },
 {
 "w": "new",
-"s": 224.88,
-"e": 225.04,
-"p": 0.998
+"s": 224.7,
+"e": 224.84,
+"p": 0.999
 },
 {
 "w": "machine",
-"s": 225.04,
-"e": 225.48,
+"s": 224.84,
+"e": 225.28,
 "p": 0.999
 },
 {
 "w": "or",
-"s": 225.48,
-"e": 225.78,
-"p": 0.896
+"s": 225.28,
+"e": 225.6,
+"p": 0.908
 },
 {
 "w": "hire",
-"s": 225.78,
-"e": 226.08,
-"p": 0.994
+"s": 225.6,
+"e": 225.9,
+"p": 0.996
 },
 {
 "w": "one",
-"s": 226.08,
-"e": 226.34,
+"s": 225.9,
+"e": 226.16,
 "p": 0.993
 },
 {
 "w": "more",
-"s": 226.34,
-"e": 226.58,
+"s": 226.16,
+"e": 226.4,
 "p": 0.998
 },
 {
 "w": "person.",
-"s": 226.58,
-"e": 227.02,
+"s": 226.4,
+"e": 226.84,
 "p": 0.999
 },
 {
 "w": "Here",
-"s": 227.68,
-"e": 228.24,
-"p": 0.997
+"s": 227.46,
+"e": 228.06,
+"p": 0.994
 },
 {
 "w": "is",
-"s": 228.24,
-"e": 228.4,
-"p": 0.972
+"s": 228.06,
+"e": 228.22,
+"p": 0.975
 },
 {
 "w": "an",
-"s": 228.4,
-"e": 228.54,
-"p": 0.997
+"s": 228.22,
+"e": 228.36,
+"p": 0.999
 },
 {
 "w": "example.",
-"s": 228.54,
-"e": 229.02,
+"s": 228.36,
+"e": 228.86,
 "p": 0.999
 },
 {
 "w": "Imagine",
-"s": 230.18,
-"e": 230.74,
-"p": 0.986
+"s": 229.94,
+"e": 230.54,
+"p": 0.97
 },
 {
 "w": "Mina",
-"s": 230.74,
-"e": 230.96,
-"p": 0.611
+"s": 230.54,
+"e": 230.78,
+"p": 0.672
 },
 {
 "w": "runs",
-"s": 230.96,
-"e": 231.34,
+"s": 230.78,
+"e": 231.14,
 "p": 0.997
 },
 {
 "w": "a",
-"s": 231.34,
-"e": 231.48,
+"s": 231.14,
+"e": 231.3,
 "p": 0.998
 },
 {
 "w": "small",
-"s": 231.48,
-"e": 231.82,
+"s": 231.3,
+"e": 231.64,
 "p": 0.998
 },
 {
 "w": "tailoring",
-"s": 231.82,
-"e": 232.38,
+"s": 231.64,
+"e": 232.2,
 "p": 0.998
 },
 {
 "w": "shop",
-"s": 232.38,
-"e": 232.7,
+"s": 232.2,
+"e": 232.52,
 "p": 0.998
 },
 {
 "w": "with",
-"s": 232.7,
-"e": 232.96,
-"p": 0.993
+"s": 232.52,
+"e": 232.78,
+"p": 0.995
 },
 {
 "w": "two",
-"s": 232.96,
-"e": 233.18,
-"p": 0.923
+"s": 232.78,
+"e": 232.98,
+"p": 0.879
 },
 {
 "w": "helpers.",
-"s": 233.18,
-"e": 233.72,
-"p": 0.998
+"s": 232.98,
+"e": 233.54,
+"p": 0.999
 },
 {
 "w": "Her",
-"s": 234.22,
-"e": 234.78,
+"s": 234.0,
+"e": 234.58,
 "p": 0.998
 },
 {
 "w": "sales",
-"s": 234.78,
-"e": 235.14,
+"s": 234.58,
+"e": 234.94,
 "p": 0.997
 },
 {
 "w": "are",
-"s": 235.14,
-"e": 235.28,
+"s": 234.94,
+"e": 235.1,
 "p": 0.999
 },
 {
 "w": "good,",
-"s": 235.28,
-"e": 235.6,
+"s": 235.1,
+"e": 235.42,
 "p": 0.999
 },
 {
 "w": "but",
-"s": 235.74,
-"e": 236.12,
-"p": 0.999
-},
-{
-"w": "most",
-"s": 236.12,
-"e": 236.5,
+"s": 235.62,
+"e": 235.94,
 "p": 0.998
 },
 {
+"w": "most",
+"s": 235.94,
+"e": 236.32,
+"p": 0.999
+},
+{
 "w": "are",
-"s": 236.5,
-"e": 236.76,
-"p": 0.997
+"s": 236.32,
+"e": 236.6,
+"p": 0.998
 },
 {
 "w": "in",
-"s": 236.76,
-"e": 236.92,
+"s": 236.6,
+"e": 236.74,
 "p": 0.998
 },
 {
 "w": "cash",
-"s": 236.92,
-"e": 237.38,
+"s": 236.74,
+"e": 237.18,
 "p": 0.996
 },
 {
 "w": "with",
-"s": 237.38,
-"e": 237.74,
-"p": 0.651
+"s": 237.18,
+"e": 237.56,
+"p": 0.649
 },
 {
 "w": "no",
-"s": 237.74,
-"e": 238.06,
+"s": 237.56,
+"e": 237.86,
 "p": 0.999
 },
 {
 "w": "written",
-"s": 238.06,
-"e": 238.36,
+"s": 237.86,
+"e": 238.16,
 "p": 0.998
 },
 {
 "w": "accounts.",
-"s": 238.36,
-"e": 238.84,
-"p": 0.991
+"s": 238.16,
+"e": 238.68,
+"p": 0.993
 },
 {
 "w": "When",
-"s": 239.5,
-"e": 240.1,
-"p": 0.91
+"s": 239.32,
+"e": 239.92,
+"p": 0.994
 },
 {
 "w": "she",
-"s": 240.1,
-"e": 240.28,
-"p": 1.0
+"s": 239.92,
+"e": 240.1,
+"p": 0.998
 },
 {
 "w": "asks",
-"s": 240.28,
-"e": 240.64,
-"p": 0.99
+"s": 240.1,
+"e": 240.44,
+"p": 0.98
 },
 {
 "w": "a",
-"s": 240.64,
-"e": 240.8,
-"p": 0.934
+"s": 240.44,
+"e": 240.62,
+"p": 0.936
 },
 {
 "w": "bank",
-"s": 240.8,
-"e": 241.06,
-"p": 1.0
-},
-{
-"w": "for",
-"s": 241.06,
-"e": 241.28,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 241.28,
-"e": 241.4,
+"s": 240.62,
+"e": 240.88,
 "p": 0.999
 },
 {
+"w": "for",
+"s": 240.88,
+"e": 241.12,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 241.12,
+"e": 241.22,
+"p": 0.997
+},
+{
 "w": "loan,",
-"s": 241.4,
-"e": 241.72,
-"p": 1.0
+"s": 241.22,
+"e": 241.52,
+"p": 0.998
 },
 {
 "w": "she",
-"s": 241.98,
-"e": 242.14,
-"p": 1.0
+"s": 241.52,
+"e": 241.92,
+"p": 0.521
 },
 {
 "w": "has",
-"s": 242.14,
-"e": 242.36,
-"p": 1.0
+"s": 241.92,
+"e": 242.18,
+"p": 0.992
 },
 {
 "w": "no",
-"s": 242.36,
-"e": 242.66,
-"p": 1.0
+"s": 242.18,
+"e": 242.46,
+"p": 0.995
 },
 {
 "w": "record",
-"s": 242.66,
+"s": 242.46,
+"e": 242.86,
+"p": 0.991
+},
+{
+"w": "to",
+"s": 242.86,
 "e": 243.06,
 "p": 0.998
 },
 {
-"w": "to",
-"s": 243.06,
-"e": 243.24,
-"p": 1.0
-},
-{
 "w": "show.",
-"s": 243.24,
-"e": 243.5,
-"p": 1.0
+"s": 243.06,
+"e": 243.3,
+"p": 0.999
 },
 {
 "w": "So",
-"s": 243.96,
-"e": 244.56,
-"p": 0.998
+"s": 243.78,
+"e": 244.38,
+"p": 0.991
 },
 {
 "w": "she",
-"s": 244.56,
-"e": 244.78,
-"p": 0.894
+"s": 244.38,
+"e": 244.6,
+"p": 0.806
 },
 {
 "w": "stays",
-"s": 244.78,
-"e": 245.12,
-"p": 0.999
+"s": 244.6,
+"e": 244.9,
+"p": 0.992
 },
 {
 "w": "small",
-"s": 245.12,
-"e": 245.54,
-"p": 1.0
+"s": 244.9,
+"e": 245.32,
+"p": 0.999
 },
 {
 "w": "even",
-"s": 245.54,
-"e": 245.94,
-"p": 0.738
+"s": 245.32,
+"e": 245.74,
+"p": 0.792
 },
 {
 "w": "though",
-"s": 245.94,
-"e": 246.14,
-"p": 0.999
+"s": 245.74,
+"e": 245.94,
+"p": 0.996
 },
 {
 "w": "her",
-"s": 246.14,
-"e": 246.32,
-"p": 1.0
+"s": 245.94,
+"e": 246.14,
+"p": 0.997
 },
 {
 "w": "shop",
-"s": 246.32,
-"e": 246.62,
-"p": 1.0
-},
-{
-"w": "could",
-"s": 246.62,
-"e": 246.9,
-"p": 0.999
-},
-{
-"w": "grow.",
-"s": 246.9,
-"e": 247.2,
-"p": 1.0
-},
-{
-"w": "And",
-"s": 247.76,
-"e": 248.26,
+"s": 246.14,
+"e": 246.42,
 "p": 0.998
 },
 {
-"w": "for",
-"s": 248.26,
-"e": 248.42,
-"p": 1.0
+"w": "could",
+"s": 246.42,
+"e": 246.72,
+"p": 0.994
 },
 {
-"w": "the",
-"s": 248.42,
-"e": 248.54,
-"p": 1.0
-},
-{
-"w": "country,",
-"s": 248.54,
-"e": 248.94,
-"p": 1.0
-},
-{
-"w": "informal",
-"s": 249.16,
-"e": 249.62,
-"p": 1.0
-},
-{
-"w": "work",
-"s": 249.62,
-"e": 250.02,
-"p": 1.0
-},
-{
-"w": "is",
-"s": 250.02,
-"e": 250.24,
-"p": 1.0
-},
-{
-"w": "harder",
-"s": 250.24,
-"e": 250.58,
-"p": 1.0
-},
-{
-"w": "to",
-"s": 250.58,
-"e": 250.78,
-"p": 1.0
-},
-{
-"w": "see",
-"s": 250.78,
-"e": 251.08,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 251.08,
-"e": 251.56,
-"p": 0.983
-},
-{
-"w": "harder",
-"s": 251.56,
-"e": 251.9,
-"p": 1.0
-},
-{
-"w": "to",
-"s": 251.9,
-"e": 252.08,
-"p": 1.0
-},
-{
-"w": "tax.",
-"s": 252.08,
-"e": 252.4,
-"p": 1.0
-},
-{
-"w": "When",
-"s": 253.08,
-"e": 253.68,
+"w": "grow.",
+"s": 246.72,
+"e": 247.0,
 "p": 0.999
 },
 {
+"w": "And",
+"s": 247.48,
+"e": 248.08,
+"p": 0.989
+},
+{
+"w": "for",
+"s": 248.08,
+"e": 248.24,
+"p": 0.991
+},
+{
+"w": "the",
+"s": 248.24,
+"e": 248.36,
+"p": 0.997
+},
+{
+"w": "country,",
+"s": 248.36,
+"e": 248.76,
+"p": 0.994
+},
+{
+"w": "informal",
+"s": 248.98,
+"e": 249.44,
+"p": 0.993
+},
+{
+"w": "work",
+"s": 249.44,
+"e": 249.84,
+"p": 0.999
+},
+{
+"w": "is",
+"s": 249.84,
+"e": 250.04,
+"p": 0.999
+},
+{
+"w": "harder",
+"s": 250.04,
+"e": 250.4,
+"p": 0.997
+},
+{
+"w": "to",
+"s": 250.4,
+"e": 250.6,
+"p": 0.999
+},
+{
+"w": "see",
+"s": 250.6,
+"e": 250.88,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 250.88,
+"e": 251.38,
+"p": 0.948
+},
+{
+"w": "harder",
+"s": 251.38,
+"e": 251.7,
+"p": 0.998
+},
+{
+"w": "to",
+"s": 251.7,
+"e": 251.9,
+"p": 0.999
+},
+{
+"w": "tax.",
+"s": 251.9,
+"e": 252.22,
+"p": 0.998
+},
+{
+"w": "When",
+"s": 252.9,
+"e": 253.5,
+"p": 0.998
+},
+{
 "w": "a",
-"s": 253.68,
-"e": 253.8,
-"p": 1.0
+"s": 253.5,
+"e": 253.6,
+"p": 0.998
 },
 {
 "w": "large",
-"s": 253.8,
-"e": 254.08,
-"p": 1.0
+"s": 253.6,
+"e": 253.88,
+"p": 0.999
 },
 {
 "w": "part",
-"s": 254.08,
-"e": 254.34,
+"s": 253.88,
+"e": 254.18,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 254.34,
-"e": 254.5,
+"s": 254.18,
+"e": 254.3,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 254.5,
-"e": 254.62,
-"p": 1.0
+"s": 254.3,
+"e": 254.44,
+"p": 0.998
 },
 {
 "w": "economy",
-"s": 254.62,
-"e": 255.02,
-"p": 1.0
+"s": 254.44,
+"e": 254.84,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 255.02,
-"e": 255.3,
-"p": 1.0
+"s": 254.84,
+"e": 255.1,
+"p": 0.999
 },
 {
 "w": "outside",
-"s": 255.3,
-"e": 255.7,
-"p": 1.0
+"s": 255.1,
+"e": 255.5,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 255.7,
-"e": 255.92,
-"p": 0.999
+"s": 255.5,
+"e": 255.72,
+"p": 0.993
 },
 {
 "w": "records,",
-"s": 255.92,
-"e": 256.36,
-"p": 0.999
+"s": 255.72,
+"e": 256.18,
+"p": 0.992
 },
 {
 "w": "it",
-"s": 256.76,
-"e": 256.84,
-"p": 1.0
+"s": 256.58,
+"e": 256.66,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 256.84,
-"e": 256.98,
-"p": 0.999
+"s": 256.66,
+"e": 256.8,
+"p": 0.99
 },
 {
 "w": "harder",
-"s": 256.98,
+"s": 256.8,
+"e": 257.18,
+"p": 0.998
+},
+{
+"w": "to",
+"s": 257.18,
 "e": 257.36,
 "p": 1.0
 },
 {
-"w": "to",
-"s": 257.36,
-"e": 257.56,
-"p": 1.0
-},
-{
 "w": "plan",
-"s": 257.56,
-"e": 257.94,
-"p": 1.0
+"s": 257.36,
+"e": 257.76,
+"p": 0.999
 },
 {
 "w": "and",
-"s": 257.94,
-"e": 258.38,
-"p": 0.998
+"s": 257.76,
+"e": 258.2,
+"p": 0.981
 },
 {
 "w": "harder",
-"s": 258.38,
-"e": 258.78,
-"p": 1.0
+"s": 258.2,
+"e": 258.6,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 258.78,
-"e": 259.0,
-"p": 1.0
+"s": 258.6,
+"e": 258.82,
+"p": 0.999
 },
 {
 "w": "reach",
-"s": 259.0,
-"e": 259.3,
+"s": 258.82,
+"e": 259.12,
 "p": 1.0
 },
 {
 "w": "people",
-"s": 259.3,
-"e": 259.68,
-"p": 1.0
+"s": 259.12,
+"e": 259.5,
+"p": 0.999
 },
 {
 "w": "in",
-"s": 259.68,
-"e": 259.88,
-"p": 1.0
+"s": 259.5,
+"e": 259.7,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 259.88,
-"e": 259.98,
-"p": 1.0
-},
-{
-"w": "crisis.",
-"s": 259.98,
-"e": 260.38,
-"p": 1.0
-},
-{
-"w": "Economists",
-"s": 261.36,
-"e": 261.96,
+"s": 259.7,
+"e": 259.78,
 "p": 0.994
 },
 {
+"w": "crisis.",
+"s": 259.78,
+"e": 260.18,
+"p": 0.998
+},
+{
+"w": "Economists",
+"s": 261.18,
+"e": 261.78,
+"p": 0.983
+},
+{
 "w": "point",
-"s": 261.96,
-"e": 262.26,
-"p": 1.0
+"s": 261.78,
+"e": 262.06,
+"p": 0.999
 },
 {
 "w": "to",
-"s": 262.26,
-"e": 262.44,
-"p": 1.0
+"s": 262.06,
+"e": 262.26,
+"p": 0.998
 },
 {
 "w": "a",
-"s": 262.44,
-"e": 262.54,
-"p": 1.0
+"s": 262.26,
+"e": 262.36,
+"p": 0.995
 },
 {
 "w": "few",
-"s": 262.54,
-"e": 262.74,
+"s": 262.36,
+"e": 262.56,
 "p": 1.0
 },
 {
 "w": "things",
-"s": 262.74,
-"e": 263.06,
-"p": 1.0
+"s": 262.56,
+"e": 262.88,
+"p": 0.998
 },
 {
 "w": "that",
-"s": 263.06,
-"e": 263.32,
-"p": 1.0
+"s": 262.88,
+"e": 263.12,
+"p": 0.999
 },
 {
 "w": "can",
-"s": 263.32,
-"e": 263.52,
-"p": 1.0
+"s": 263.12,
+"e": 263.34,
+"p": 0.996
 },
 {
 "w": "bring",
-"s": 263.52,
-"e": 263.76,
-"p": 1.0
+"s": 263.34,
+"e": 263.56,
+"p": 0.999
 },
 {
 "w": "more",
-"s": 263.76,
-"e": 264.08,
-"p": 1.0
+"s": 263.56,
+"e": 263.9,
+"p": 0.998
 },
 {
 "w": "work",
-"s": 264.08,
-"e": 264.44,
-"p": 1.0
+"s": 263.9,
+"e": 264.26,
+"p": 0.997
 },
 {
 "w": "into",
-"s": 264.44,
-"e": 264.7,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 264.7,
-"e": 264.88,
-"p": 1.0
-},
-{
-"w": "formal",
-"s": 264.88,
-"e": 265.2,
-"p": 0.996
-},
-{
-"w": "net.",
-"s": 265.2,
-"e": 265.54,
-"p": 0.997
-},
-{
-"w": "Simple",
-"s": 265.54,
-"e": 266.72,
-"p": 0.901
-},
-{
-"w": "registration",
-"s": 266.72,
-"e": 267.32,
-"p": 0.999
-},
-{
-"w": "for",
-"s": 267.32,
-"e": 267.66,
-"p": 1.0
-},
-{
-"w": "small",
-"s": 267.66,
-"e": 268.0,
-"p": 1.0
-},
-{
-"w": "businesses,",
-"s": 268.0,
-"e": 268.54,
-"p": 1.0
-},
-{
-"w": "digital",
-"s": 268.86,
-"e": 269.28,
-"p": 1.0
-},
-{
-"w": "payments",
-"s": 269.28,
-"e": 269.82,
-"p": 1.0
-},
-{
-"w": "that",
-"s": 269.82,
-"e": 270.08,
-"p": 1.0
-},
-{
-"w": "build",
-"s": 270.08,
-"e": 270.38,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 270.38,
-"e": 270.54,
-"p": 1.0
-},
-{
-"w": "record,",
-"s": 270.54,
-"e": 270.98,
-"p": 1.0
-},
-{
-"w": "easier",
-"s": 271.26,
-"e": 271.68,
-"p": 0.999
-},
-{
-"w": "access",
-"s": 271.68,
-"e": 272.1,
-"p": 1.0
-},
-{
-"w": "to",
-"s": 272.1,
-"e": 272.36,
-"p": 1.0
-},
-{
-"w": "credit",
-"s": 272.36,
-"e": 272.72,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 272.72,
-"e": 273.0,
-"p": 0.968
-},
-{
-"w": "social",
-"s": 273.0,
-"e": 273.32,
-"p": 0.921
-},
-{
-"w": "security",
-"s": 273.32,
-"e": 273.92,
-"p": 1.0
-},
-{
-"w": "that",
-"s": 273.92,
-"e": 274.46,
-"p": 0.98
-},
-{
-"w": "follows",
-"s": 274.46,
-"e": 274.88,
-"p": 0.993
-},
-{
-"w": "the",
-"s": 274.88,
-"e": 275.06,
-"p": 1.0
-},
-{
-"w": "worker.",
-"s": 275.06,
-"e": 275.4,
-"p": 1.0
-},
-{
-"w": "None",
-"s": 275.96,
-"e": 276.64,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 276.64,
-"e": 276.78,
-"p": 1.0
-},
-{
-"w": "this",
-"s": 276.78,
-"e": 276.94,
-"p": 1.0
-},
-{
-"w": "happens",
-"s": 276.94,
-"e": 277.28,
-"p": 1.0
-},
-{
-"w": "overnight",
-"s": 277.28,
-"e": 277.76,
-"p": 0.999
-},
-{
-"w": "and",
-"s": 277.76,
-"e": 278.24,
-"p": 0.67
-},
-{
-"w": "each",
-"s": 278.24,
-"e": 278.56,
-"p": 1.0
-},
-{
-"w": "country",
-"s": 278.56,
-"e": 278.96,
-"p": 1.0
-},
-{
-"w": "finds",
-"s": 278.96,
-"e": 279.4,
-"p": 1.0
-},
-{
-"w": "its",
-"s": 279.4,
-"e": 279.6,
-"p": 0.999
-},
-{
-"w": "own",
-"s": 279.6,
-"e": 279.88,
-"p": 1.0
-},
-{
-"w": "path.",
-"s": 279.88,
-"e": 280.3,
-"p": 1.0
-},
-{
-"w": "Let",
-"s": 280.68,
-"e": 281.36,
-"p": 0.999
-},
-{
-"w": "us",
-"s": 281.36,
-"e": 281.54,
-"p": 0.997
-},
-{
-"w": "put",
-"s": 281.54,
-"e": 281.7,
-"p": 1.0
-},
-{
-"w": "it",
-"s": 281.7,
-"e": 281.84,
-"p": 1.0
-},
-{
-"w": "together.",
-"s": 281.84,
-"e": 282.2,
-"p": 1.0
-},
-{
-"w": "Informal",
-"s": 283.24,
-"e": 283.92,
-"p": 0.986
-},
-{
-"w": "work",
-"s": 283.92,
-"e": 284.28,
-"p": 0.992
-},
-{
-"w": "means",
-"s": 284.28,
-"e": 284.6,
-"p": 1.0
-},
-{
-"w": "work",
-"s": 284.6,
-"e": 285.08,
-"p": 0.999
-},
-{
-"w": "without",
-"s": 285.08,
-"e": 285.32,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 285.32,
-"e": 285.54,
-"p": 1.0
-},
-{
-"w": "contract,",
-"s": 285.54,
-"e": 286.04,
-"p": 1.0
-},
-{
-"w": "paid",
-"s": 286.26,
-"e": 286.48,
-"p": 1.0
-},
-{
-"w": "leave",
-"s": 286.48,
-"e": 286.8,
-"p": 0.999
-},
-{
-"w": "or",
-"s": 286.8,
-"e": 287.04,
-"p": 0.972
-},
-{
-"w": "social",
-"s": 287.04,
-"e": 287.38,
-"p": 0.991
-},
-{
-"w": "security.",
-"s": 287.38,
-"e": 287.96,
-"p": 1.0
-},
-{
-"w": "In",
-"s": 288.38,
-"e": 289.06,
-"p": 1.0
-},
-{
-"w": "India,",
-"s": 289.06,
-"e": 289.42,
-"p": 1.0
-},
-{
-"w": "only",
-"s": 289.78,
-"e": 289.96,
-"p": 1.0
-},
-{
-"w": "about",
-"s": 289.96,
-"e": 290.2,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 290.2,
-"e": 290.34,
-"p": 0.999
-},
-{
-"w": "quarter",
-"s": 290.34,
-"e": 290.68,
-"p": 1.0
-},
-{
-"w": "of",
-"s": 290.68,
-"e": 290.88,
-"p": 1.0
-},
-{
-"w": "workers",
-"s": 290.88,
-"e": 291.26,
-"p": 1.0
-},
-{
-"w": "have",
-"s": 291.26,
-"e": 291.56,
-"p": 1.0
-},
-{
-"w": "a",
-"s": 291.56,
-"e": 291.68,
-"p": 1.0
-},
-{
-"w": "regular",
-"s": 291.68,
-"e": 292.06,
-"p": 1.0
-},
-{
-"w": "salary",
-"s": 292.06,
-"e": 292.56,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 292.56,
-"e": 292.94,
-"p": 0.812
-},
-{
-"w": "many",
-"s": 292.94,
-"e": 293.22,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 293.22,
-"e": 293.38,
-"p": 0.999
-},
-{
-"w": "them",
-"s": 293.38,
-"e": 293.6,
-"p": 1.0
-},
-{
-"w": "still",
-"s": 293.6,
-"e": 293.92,
-"p": 0.996
-},
-{
-"w": "have",
-"s": 293.92,
-"e": 294.26,
-"p": 1.0
-},
-{
-"w": "no",
-"s": 294.26,
-"e": 294.52,
-"p": 1.0
-},
-{
-"w": "written",
-"s": 294.52,
-"e": 294.8,
-"p": 0.998
-},
-{
-"w": "contract.",
-"s": 294.8,
-"e": 295.28,
-"p": 1.0
-},
-{
-"w": "Millions",
-"s": 296.08,
-"e": 296.68,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 296.68,
-"e": 296.82,
-"p": 0.999
-},
-{
-"w": "small",
-"s": 296.82,
-"e": 297.08,
-"p": 0.999
-},
-{
-"w": "businesses",
-"s": 297.08,
-"e": 297.62,
-"p": 0.998
-},
-{
-"w": "and",
-"s": 297.62,
-"e": 298.2,
-"p": 0.983
-},
-{
-"w": "their",
-"s": 298.2,
-"e": 298.38,
-"p": 0.999
-},
-{
-"w": "workers",
-"s": 298.38,
-"e": 298.8,
-"p": 1.0
-},
-{
-"w": "sit",
-"s": 298.8,
-"e": 299.16,
-"p": 0.999
-},
-{
-"w": "outside",
-"s": 299.16,
-"e": 299.5,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 299.5,
-"e": 299.78,
-"p": 0.998
-},
-{
-"w": "formal",
-"s": 299.78,
-"e": 300.08,
-"p": 0.992
-},
-{
-"w": "system.",
-"s": 300.08,
-"e": 300.56,
-"p": 1.0
-},
-{
-"w": "And",
-"s": 300.9,
-"e": 301.5,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 301.5,
-"e": 301.64,
-"p": 1.0
-},
-{
-"w": "cost",
-"s": 301.64,
-"e": 301.96,
-"p": 0.998
-},
-{
-"w": "shows",
-"s": 301.96,
-"e": 302.26,
-"p": 1.0
-},
-{
-"w": "up",
-"s": 302.26,
-"e": 302.54,
-"p": 1.0
-},
-{
-"w": "when",
-"s": 302.54,
-"e": 302.78,
-"p": 1.0
-},
-{
-"w": "something",
-"s": 302.78,
-"e": 303.16,
-"p": 1.0
-},
-{
-"w": "goes",
-"s": 303.16,
-"e": 303.48,
-"p": 1.0
-},
-{
-"w": "wrong,",
-"s": 303.48,
-"e": 303.8,
-"p": 1.0
-},
-{
-"w": "like",
-"s": 304.0,
-"e": 304.36,
-"p": 0.999
-},
-{
-"w": "illness,",
-"s": 304.36,
-"e": 304.84,
-"p": 0.999
-},
-{
-"w": "old",
-"s": 305.14,
-"e": 305.3,
-"p": 0.998
-},
-{
-"w": "age",
-"s": 305.3,
-"e": 305.68,
-"p": 1.0
-},
-{
-"w": "or",
-"s": 305.68,
-"e": 305.88,
-"p": 0.729
-},
-{
-"w": "a",
-"s": 305.88,
-"e": 306.04,
-"p": 0.997
-},
-{
-"w": "bad",
-"s": 306.04,
-"e": 306.32,
-"p": 1.0
-},
-{
-"w": "year.",
-"s": 306.32,
-"e": 306.62,
-"p": 1.0
-},
-{
-"w": "Here",
-"s": 307.1,
-"e": 307.7,
+"s": 264.26,
+"e": 264.52,
 "p": 0.995
 },
 {
-"w": "is",
-"s": 307.7,
-"e": 307.86,
-"p": 0.992
+"w": "the",
+"s": 264.52,
+"e": 264.68,
+"p": 0.998
 },
 {
-"w": "one",
-"s": 307.86,
-"e": 308.08,
-"p": 1.0
+"w": "formal",
+"s": 264.68,
+"e": 265.02,
+"p": 0.97
 },
 {
-"w": "useful",
-"s": 308.08,
-"e": 308.46,
-"p": 0.999
+"w": "net.",
+"s": 265.02,
+"e": 265.36,
+"p": 0.972
 },
 {
-"w": "thing",
-"s": 308.46,
-"e": 308.74,
-"p": 1.0
+"w": "Simple",
+"s": 265.98,
+"e": 266.58,
+"p": 0.99
 },
 {
-"w": "to",
-"s": 308.74,
-"e": 308.9,
-"p": 1.0
-},
-{
-"w": "take",
-"s": 308.9,
-"e": 309.12,
-"p": 1.0
-},
-{
-"w": "with",
-"s": 309.12,
-"e": 309.3,
-"p": 1.0
-},
-{
-"w": "you.",
-"s": 309.3,
-"e": 309.52,
-"p": 1.0
-},
-{
-"w": "When",
-"s": 309.92,
-"e": 310.48,
+"w": "registration",
+"s": 266.58,
+"e": 267.12,
 "p": 0.997
 },
 {
-"w": "you",
-"s": 310.48,
-"e": 310.6,
-"p": 1.0
+"w": "for",
+"s": 267.12,
+"e": 267.48,
+"p": 0.999
 },
 {
-"w": "hear",
-"s": 310.6,
-"e": 310.82,
-"p": 1.0
+"w": "small",
+"s": 267.48,
+"e": 267.8,
+"p": 0.998
+},
+{
+"w": "businesses,",
+"s": 267.8,
+"e": 268.32,
+"p": 0.678
+},
+{
+"w": "digital",
+"s": 268.66,
+"e": 269.12,
+"p": 0.993
+},
+{
+"w": "payments",
+"s": 269.12,
+"e": 269.62,
+"p": 0.995
 },
 {
 "w": "that",
-"s": 310.82,
-"e": 311.02,
-"p": 1.0
+"s": 269.62,
+"e": 269.88,
+"p": 0.99
 },
 {
-"w": "India",
-"s": 311.02,
-"e": 311.42,
-"p": 1.0
-},
-{
-"w": "has",
-"s": 311.42,
-"e": 311.68,
-"p": 1.0
-},
-{
-"w": "created",
-"s": 311.68,
-"e": 312.04,
-"p": 1.0
-},
-{
-"w": "new",
-"s": 312.04,
-"e": 312.34,
-"p": 1.0
-},
-{
-"w": "jobs,",
-"s": 312.34,
-"e": 312.82,
-"p": 1.0
-},
-{
-"w": "ask",
-"s": 313.02,
-"e": 313.36,
-"p": 0.999
-},
-{
-"w": "one",
-"s": 313.36,
-"e": 313.56,
-"p": 1.0
-},
-{
-"w": "more",
-"s": 313.56,
-"e": 313.76,
-"p": 1.0
-},
-{
-"w": "question.",
-"s": 313.76,
-"e": 314.14,
-"p": 1.0
-},
-{
-"w": "How",
-"s": 314.6,
-"e": 315.2,
-"p": 0.999
-},
-{
-"w": "many",
-"s": 315.2,
-"e": 315.44,
-"p": 1.0
-},
-{
-"w": "of",
-"s": 315.44,
-"e": 315.6,
-"p": 1.0
-},
-{
-"w": "those",
-"s": 315.6,
-"e": 315.84,
-"p": 0.999
-},
-{
-"w": "jobs",
-"s": 315.84,
-"e": 316.2,
-"p": 1.0
-},
-{
-"w": "come",
-"s": 316.2,
-"e": 316.46,
-"p": 0.999
-},
-{
-"w": "with",
-"s": 316.46,
-"e": 316.62,
-"p": 1.0
+"w": "build",
+"s": 269.88,
+"e": 270.2,
+"p": 0.981
 },
 {
 "w": "a",
-"s": 316.62,
-"e": 316.72,
+"s": 270.2,
+"e": 270.34,
+"p": 0.987
+},
+{
+"w": "record,",
+"s": 270.34,
+"e": 270.78,
 "p": 0.999
+},
+{
+"w": "easier",
+"s": 271.02,
+"e": 271.5,
+"p": 0.986
+},
+{
+"w": "access",
+"s": 271.5,
+"e": 271.92,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 271.92,
+"e": 272.18,
+"p": 0.999
+},
+{
+"w": "credit",
+"s": 272.18,
+"e": 272.52,
+"p": 0.989
+},
+{
+"w": "and",
+"s": 272.52,
+"e": 272.82,
+"p": 0.886
+},
+{
+"w": "social",
+"s": 272.82,
+"e": 273.14,
+"p": 0.764
+},
+{
+"w": "security",
+"s": 273.14,
+"e": 273.74,
+"p": 0.998
+},
+{
+"w": "that",
+"s": 273.74,
+"e": 274.28,
+"p": 0.909
+},
+{
+"w": "follows",
+"s": 274.28,
+"e": 274.7,
+"p": 0.955
+},
+{
+"w": "the",
+"s": 274.7,
+"e": 274.88,
+"p": 0.994
+},
+{
+"w": "worker.",
+"s": 274.88,
+"e": 275.2,
+"p": 0.994
+},
+{
+"w": "None",
+"s": 275.8,
+"e": 276.44,
+"p": 0.99
+},
+{
+"w": "of",
+"s": 276.44,
+"e": 276.58,
+"p": 0.999
+},
+{
+"w": "this",
+"s": 276.58,
+"e": 276.76,
+"p": 0.994
+},
+{
+"w": "happens",
+"s": 276.76,
+"e": 277.1,
+"p": 0.985
+},
+{
+"w": "overnight",
+"s": 277.1,
+"e": 277.56,
+"p": 0.979
+},
+{
+"w": "and",
+"s": 277.56,
+"e": 278.04,
+"p": 0.704
+},
+{
+"w": "each",
+"s": 278.04,
+"e": 278.38,
+"p": 0.998
+},
+{
+"w": "country",
+"s": 278.38,
+"e": 278.76,
+"p": 0.997
+},
+{
+"w": "finds",
+"s": 278.76,
+"e": 279.22,
+"p": 0.991
+},
+{
+"w": "its",
+"s": 279.22,
+"e": 279.42,
+"p": 0.968
+},
+{
+"w": "own",
+"s": 279.42,
+"e": 279.66,
+"p": 0.994
+},
+{
+"w": "path.",
+"s": 279.66,
+"e": 280.12,
+"p": 0.998
+},
+{
+"w": "Let",
+"s": 280.54,
+"e": 281.18,
+"p": 0.99
+},
+{
+"w": "us",
+"s": 281.18,
+"e": 281.34,
+"p": 0.969
+},
+{
+"w": "put",
+"s": 281.34,
+"e": 281.52,
+"p": 0.998
+},
+{
+"w": "it",
+"s": 281.52,
+"e": 281.66,
+"p": 0.99
+},
+{
+"w": "together.",
+"s": 281.66,
+"e": 281.98,
+"p": 0.999
+},
+{
+"w": "Informal",
+"s": 283.08,
+"e": 283.72,
+"p": 0.97
+},
+{
+"w": "work",
+"s": 283.72,
+"e": 284.1,
+"p": 0.89
+},
+{
+"w": "means",
+"s": 284.1,
+"e": 284.44,
+"p": 0.991
+},
+{
+"w": "work",
+"s": 284.44,
+"e": 284.9,
+"p": 0.975
+},
+{
+"w": "without",
+"s": 284.9,
+"e": 285.12,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 285.12,
+"e": 285.34,
+"p": 0.995
+},
+{
+"w": "contract,",
+"s": 285.34,
+"e": 285.9,
+"p": 0.998
+},
+{
+"w": "paid",
+"s": 286.08,
+"e": 286.3,
+"p": 0.996
+},
+{
+"w": "leave",
+"s": 286.3,
+"e": 286.58,
+"p": 0.992
+},
+{
+"w": "or",
+"s": 286.58,
+"e": 286.86,
+"p": 0.908
+},
+{
+"w": "social",
+"s": 286.86,
+"e": 287.18,
+"p": 0.894
+},
+{
+"w": "security.",
+"s": 287.18,
+"e": 287.78,
+"p": 0.999
+},
+{
+"w": "In",
+"s": 288.24,
+"e": 288.88,
+"p": 0.994
+},
+{
+"w": "India,",
+"s": 288.88,
+"e": 289.22,
+"p": 0.998
+},
+{
+"w": "only",
+"s": 289.6,
+"e": 289.78,
+"p": 0.995
+},
+{
+"w": "about",
+"s": 289.78,
+"e": 290.02,
+"p": 0.994
+},
+{
+"w": "a",
+"s": 290.02,
+"e": 290.16,
+"p": 0.985
+},
+{
+"w": "quarter",
+"s": 290.16,
+"e": 290.48,
+"p": 0.997
+},
+{
+"w": "of",
+"s": 290.48,
+"e": 290.68,
+"p": 0.998
+},
+{
+"w": "workers",
+"s": 290.68,
+"e": 291.08,
+"p": 0.992
+},
+{
+"w": "have",
+"s": 291.08,
+"e": 291.36,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 291.36,
+"e": 291.5,
+"p": 0.993
+},
+{
+"w": "regular",
+"s": 291.5,
+"e": 291.86,
+"p": 0.998
+},
+{
+"w": "salary",
+"s": 291.86,
+"e": 292.38,
+"p": 0.999
+},
+{
+"w": "and",
+"s": 292.38,
+"e": 292.74,
+"p": 0.789
+},
+{
+"w": "many",
+"s": 292.74,
+"e": 293.04,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 293.04,
+"e": 293.2,
+"p": 0.997
+},
+{
+"w": "them",
+"s": 293.2,
+"e": 293.4,
+"p": 0.999
+},
+{
+"w": "still",
+"s": 293.4,
+"e": 293.72,
+"p": 0.981
+},
+{
+"w": "have",
+"s": 293.72,
+"e": 294.06,
+"p": 0.998
+},
+{
+"w": "no",
+"s": 294.06,
+"e": 294.32,
+"p": 0.998
+},
+{
+"w": "written",
+"s": 294.32,
+"e": 294.62,
+"p": 0.777
+},
+{
+"w": "contract.",
+"s": 294.62,
+"e": 295.1,
+"p": 0.996
+},
+{
+"w": "Millions",
+"s": 295.9,
+"e": 296.5,
+"p": 0.99
+},
+{
+"w": "of",
+"s": 296.5,
+"e": 296.62,
+"p": 0.996
+},
+{
+"w": "small",
+"s": 296.62,
+"e": 296.9,
+"p": 0.995
+},
+{
+"w": "businesses",
+"s": 296.9,
+"e": 297.42,
+"p": 0.963
+},
+{
+"w": "and",
+"s": 297.42,
+"e": 298.0,
+"p": 0.937
+},
+{
+"w": "their",
+"s": 298.0,
+"e": 298.2,
+"p": 0.986
+},
+{
+"w": "workers",
+"s": 298.2,
+"e": 298.62,
+"p": 0.996
+},
+{
+"w": "sit",
+"s": 298.62,
+"e": 298.96,
+"p": 0.991
+},
+{
+"w": "outside",
+"s": 298.96,
+"e": 299.32,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 299.32,
+"e": 299.6,
+"p": 0.975
+},
+{
+"w": "formal",
+"s": 299.6,
+"e": 299.9,
+"p": 0.977
+},
+{
+"w": "system.",
+"s": 299.9,
+"e": 300.38,
+"p": 0.996
+},
+{
+"w": "And",
+"s": 300.76,
+"e": 301.32,
+"p": 0.976
+},
+{
+"w": "the",
+"s": 301.32,
+"e": 301.46,
+"p": 0.986
+},
+{
+"w": "cost",
+"s": 301.46,
+"e": 301.78,
+"p": 0.973
+},
+{
+"w": "shows",
+"s": 301.78,
+"e": 302.08,
+"p": 0.995
+},
+{
+"w": "up",
+"s": 302.08,
+"e": 302.36,
+"p": 0.996
+},
+{
+"w": "when",
+"s": 302.36,
+"e": 302.58,
+"p": 0.992
+},
+{
+"w": "something",
+"s": 302.58,
+"e": 302.98,
+"p": 0.998
+},
+{
+"w": "goes",
+"s": 302.98,
+"e": 303.28,
+"p": 0.997
+},
+{
+"w": "wrong,",
+"s": 303.28,
+"e": 303.6,
+"p": 0.998
+},
+{
+"w": "like",
+"s": 303.82,
+"e": 304.16,
+"p": 0.994
+},
+{
+"w": "illness,",
+"s": 304.16,
+"e": 304.64,
+"p": 0.98
+},
+{
+"w": "old",
+"s": 304.88,
+"e": 305.12,
+"p": 0.991
+},
+{
+"w": "age",
+"s": 305.12,
+"e": 305.5,
+"p": 0.996
+},
+{
+"w": "or",
+"s": 305.5,
+"e": 305.7,
+"p": 0.746
+},
+{
+"w": "a",
+"s": 305.7,
+"e": 305.84,
+"p": 0.958
+},
+{
+"w": "bad",
+"s": 305.84,
+"e": 306.12,
+"p": 0.993
+},
+{
+"w": "year.",
+"s": 306.12,
+"e": 306.44,
+"p": 0.999
+},
+{
+"w": "Here",
+"s": 306.92,
+"e": 307.52,
+"p": 0.984
+},
+{
+"w": "is",
+"s": 307.52,
+"e": 307.66,
+"p": 0.956
+},
+{
+"w": "one",
+"s": 307.66,
+"e": 307.88,
+"p": 0.994
+},
+{
+"w": "useful",
+"s": 307.88,
+"e": 308.28,
+"p": 0.99
+},
+{
+"w": "thing",
+"s": 308.28,
+"e": 308.54,
+"p": 0.998
+},
+{
+"w": "to",
+"s": 308.54,
+"e": 308.72,
+"p": 0.997
+},
+{
+"w": "take",
+"s": 308.72,
+"e": 308.94,
+"p": 0.998
+},
+{
+"w": "with",
+"s": 308.94,
+"e": 309.12,
+"p": 0.997
+},
+{
+"w": "you.",
+"s": 309.12,
+"e": 309.34,
+"p": 0.999
+},
+{
+"w": "When",
+"s": 309.74,
+"e": 310.3,
+"p": 0.986
+},
+{
+"w": "you",
+"s": 310.3,
+"e": 310.42,
+"p": 0.999
+},
+{
+"w": "hear",
+"s": 310.42,
+"e": 310.64,
+"p": 0.998
+},
+{
+"w": "that",
+"s": 310.64,
+"e": 310.82,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 310.82,
+"e": 311.24,
+"p": 0.995
+},
+{
+"w": "has",
+"s": 311.24,
+"e": 311.48,
+"p": 0.998
+},
+{
+"w": "created",
+"s": 311.48,
+"e": 311.86,
+"p": 0.998
+},
+{
+"w": "new",
+"s": 311.86,
+"e": 312.16,
+"p": 0.994
+},
+{
+"w": "jobs,",
+"s": 312.16,
+"e": 312.62,
+"p": 0.997
+},
+{
+"w": "ask",
+"s": 312.84,
+"e": 313.18,
+"p": 0.998
+},
+{
+"w": "one",
+"s": 313.18,
+"e": 313.36,
+"p": 0.997
+},
+{
+"w": "more",
+"s": 313.36,
+"e": 313.56,
+"p": 0.998
+},
+{
+"w": "question.",
+"s": 313.56,
+"e": 313.94,
+"p": 0.999
+},
+{
+"w": "How",
+"s": 314.42,
+"e": 315.02,
+"p": 0.986
+},
+{
+"w": "many",
+"s": 315.02,
+"e": 315.26,
+"p": 0.999
+},
+{
+"w": "of",
+"s": 315.26,
+"e": 315.4,
+"p": 0.999
+},
+{
+"w": "those",
+"s": 315.4,
+"e": 315.66,
+"p": 0.991
+},
+{
+"w": "jobs",
+"s": 315.66,
+"e": 316.0,
+"p": 0.997
+},
+{
+"w": "come",
+"s": 316.0,
+"e": 316.28,
+"p": 0.995
+},
+{
+"w": "with",
+"s": 316.28,
+"e": 316.42,
+"p": 0.999
+},
+{
+"w": "a",
+"s": 316.42,
+"e": 316.54,
+"p": 0.993
 },
 {
 "w": "safety",
-"s": 316.72,
-"e": 317.04,
-"p": 0.999
+"s": 316.54,
+"e": 316.86,
+"p": 0.992
 },
 {
 "w": "net?",
-"s": 317.04,
-"e": 317.36,
-"p": 1.0
+"s": 316.86,
+"e": 317.18,
+"p": 0.999
 }
 ]
 }

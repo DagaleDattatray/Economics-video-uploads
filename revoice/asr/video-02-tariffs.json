@@ -1,20 +1,20 @@
 {
 "model": "large-v3-turbo",
-"duration": 355.623625,
+"duration": 356.236375,
 "segments": [
 {
 "s": 0.0,
 "e": 3.62,
 "text": " Many people think a tariff is a tax that a foreign country pays.",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 4.1,
+"s": 4.14,
 "e": 8.98,
 "text": " When the United States studied its own tariffs from 2018, it found something",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
@@ -22,447 +22,479 @@
 "s": 8.98,
 "e": 13.06,
 "text": " different. Its own importers paid nearly the full cost.",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 13.52,
+"s": 13.56,
 "e": 15.84,
 "text": " So who really pays for a tariff?",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 16.44,
+"s": 16.48,
 "e": 20.22,
 "text": " A tariff is a tax on goods that come in from another country.",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 20.64,
-"e": 24.36,
+"s": 20.68,
+"e": 24.34,
 "text": " It is collected at the port or the airport when the goods arrive.",
-"lp": -0.146,
+"lp": -0.152,
 "nsp": 0.0,
 "cr": 1.63
 },
 {
-"s": 25.24,
+"s": 25.22,
 "e": 30.46,
 "text": " And it is paid by the importer, the business bringing the goods in to its own government.",
-"lp": -0.115,
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.59
 },
 {
 "s": 30.88,
-"e": 35.28,
+"e": 35.32,
 "text": " I think of an online order from abroad that arrives with a customs charge.",
-"lp": -0.115,
+"lp": -0.109,
 "nsp": 0.0,
-"cr": 1.58
+"cr": 1.59
 },
 {
-"s": 35.78,
+"s": 35.84,
 "e": 41.52,
 "text": " The shop that sold it does not pay that charge. The person receiving the parcel does.",
-"lp": -0.115,
+"lp": -0.109,
+"nsp": 0.0,
+"cr": 1.59
+},
+{
+"s": 42.18,
+"e": 49.18,
+"text": " Here is a simple example with made up numbers. A cycle shop in Pune buys bicycles from abroad",
+"lp": -0.109,
+"nsp": 0.0,
+"cr": 1.59
+},
+{
+"s": 49.18,
+"e": 55.92,
+"text": " for 10,000 rupees each. Imagine the government puts a 20% tariff on imported bicycles.",
+"lp": -0.114,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 56.6,
+"e": 62.96,
+"text": " Now the shop must pay 2,000 rupees more for each bicycle before it can sell a single one.",
+"lp": -0.114,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 63.4,
+"e": 68.58,
+"text": " That 2,000 rupees has to land somewhere. The shop has three choices.",
+"lp": -0.114,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 69.36,
+"e": 75.38,
+"text": " It can raise its price, so the customer pays. It can keep its price and earn less,",
+"lp": -0.114,
+"nsp": 0.0,
+"cr": 1.64
+},
+{
+"s": 75.38,
+"e": 81.66,
+"text": " so the shop pays. Or it can ask the foreign maker for a discount, so the maker pays.",
+"lp": -0.122,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 82.38,
+"e": 88.3,
+"text": " Usually, the cost is shared among all three. How it is shared depends on one thing.",
+"lp": -0.122,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 88.66,
+"e": 95.6,
+"text": " Who has a choice? Picture four people carrying a palanquin. If one of them steps away,",
+"lp": -0.122,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 95.88,
+"e": 100.48,
+"text": " the others are left carrying more of the weight. A tariff works the same way.",
+"lp": -0.122,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 101.44,
+"e": 107.0,
+"text": " The side with the most choices escapes the cost, and the side with the fewest choices carries it.",
+"lp": -0.069,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 42.24,
-"e": 48.66,
-"text": " Here is a simple example with made up numbers. Cycle shop in Pune buys bicycles from abroad",
-"lp": -0.115,
+"s": 107.36,
+"e": 112.68,
+"text": " If customers can easily buy something else, the shop cannot raise its price much.",
+"lp": -0.069,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 48.66,
-"e": 56.82,
-"text": " for 10,000 rupees each. Imagine the government puts a 20% tariff on imported bicycles. Now the",
-"lp": -0.099,
+"s": 113.24,
+"e": 118.34,
+"text": " If the foreign maker has many other buyers around the world, it will not cut its price.",
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.58
 },
 {
-"s": 56.82,
-"e": 64.02,
-"text": " shop must pay 2,000 rupees more for each bicycle before it can sell a single one. That 2,000",
-"lp": -0.099,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 64.02,
-"e": 71.16,
-"text": " rupees has to land somewhere. The shop has three choices. It can raise its price so the customer",
-"lp": -0.099,
-"nsp": 0.0,
-"cr": 1.55
-},
-{
-"s": 71.16,
-"e": 78.36,
-"text": " pays. It can keep its price and earn less, so the shop pays. Or it can ask the foreign",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.61
-},
-{
-"s": 78.36,
-"e": 85.98,
-"text": " maker for a discount, so the maker pays. Usually, the cost is shared among all three. How it",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.61
-},
-{
-"s": 85.98,
-"e": 92.52,
-"text": " is shared depends on one thing. Who has a choice? Picture four people carrying a palanquin.",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.61
-},
-{
-"s": 93.8,
-"e": 98.8,
-"text": " If one of them steps away, the others are left carrying more of the weight. A tariff",
-"lp": -0.09,
-"nsp": 0.0,
-"cr": 1.61
-},
-{
-"s": 98.8,
-"e": 105.24,
-"text": " works the same way. The side with the most choices escapes the cost, and the side with the fewest",
-"lp": -0.055,
-"nsp": 0.0,
-"cr": 1.6
-},
-{
-"s": 105.24,
-"e": 111.66,
-"text": " choices carries it. If customers can easily buy something else, the shop cannot raise its price",
-"lp": -0.055,
-"nsp": 0.0,
-"cr": 1.6
-},
-{
-"s": 111.66,
-"e": 117.72,
-"text": " much. If the foreign maker has many other buyers around the world, it will not cut its price.",
-"lp": -0.055,
-"nsp": 0.0,
-"cr": 1.6
-},
-{
-"s": 118.46,
-"e": 125.24,
+"s": 119.02,
+"e": 125.86,
 "text": " So what happens in real life? In 2023, the United States International Trade Commission,",
-"lp": -0.055,
+"lp": -0.069,
 "nsp": 0.0,
-"cr": 1.6
+"cr": 1.58
 },
 {
-"s": 125.24,
-"e": 131.28,
+"s": 125.86,
+"e": 131.88,
 "text": " a government agency studied the tariffs the country placed on steel, aluminium and many",
-"lp": -0.102,
+"lp": -0.112,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 131.28,
-"e": 139.44,
+"s": 131.88,
+"e": 140.06,
 "text": " Chinese goods from 2018. It found that import prices rose by about 1% for every 1% of tariff.",
-"lp": -0.102,
+"lp": -0.112,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 140.02,
-"e": 146.74,
+"s": 140.64,
+"e": 147.34,
 "text": " In other words, foreign sellers did not cut their prices. American importers paid nearly all of it.",
-"lp": -0.102,
+"lp": -0.112,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 147.3,
-"e": 152.08,
+"s": 147.96,
+"e": 152.7,
 "text": " In effect, the tariff worked like a tax on American buyers of those goods.",
-"lp": -0.102,
+"lp": -0.112,
 "nsp": 0.0,
 "cr": 1.58
 },
 {
-"s": 152.88,
-"e": 158.16,
-"text": " And the cost did not stop at imports. With foreign steel more expensive,",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 158.52,
-"e": 164.4,
-"text": " steel made at home could charge more too. The study found that steel prices in the United States",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 164.4,
-"e": 174.36,
-"text": " rose by about 2.4% and aluminium prices by about 1.6%. Steel makers gain. American steel production",
-"lp": -0.101,
-"nsp": 0.0,
-"cr": 1.52
-},
-{
-"s": 174.36,
-"e": 182.98,
-"text": " rose by about 1.9%, worth about 1.3 billion dollars in 2021. But many more businesses use",
-"lp": -0.084,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 182.98,
-"e": 189.48,
-"text": " steel than make it. Businesses that turn steel and aluminium into other products paid more for",
-"lp": -0.084,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 189.48,
-"e": 197.66,
-"text": " their metal. In those industries, production fell by about 0.6%, worth about 3.5 billion dollars in",
-"lp": -0.084,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 197.66,
-"e": 204.28,
-"text": " the same year. That fall was bigger than the gain for the steel makers. Then there is the boomerang.",
-"lp": -0.084,
-"nsp": 0.0,
-"cr": 1.7
-},
-{
-"s": 205.32,
-"e": 209.04,
-"text": " When one country puts up tariffs, others often answer with their own.",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 209.58,
-"e": 214.64,
-"text": " Six trading partners, including India, put tariffs on American goods in reply.",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 215.24,
-"e": 219.7,
-"text": " The United States Department of Agriculture estimates that American farm",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 219.7,
-"e": 225.8,
-"text": " exports lost more than $27 billion from mid-2018 to the end of 2019.",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 226.8,
-"e": 231.14,
-"text": " Farmers who had never imported anything ended up paying for a tariff.",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 231.66,
-"e": 232.98,
-"text": " Now, what about India?",
-"lp": -0.171,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 233.94,
-"e": 240.62,
-"text": " According to the World Trade Organization, India's simple average tariff in 2025 was 16%.",
+"s": 152.7,
+"e": 160.34,
+"text": " and the cost did not stop at imports. With foreign steel more expensive, steel made at home could",
 "lp": -0.112,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.56
 },
 {
-"s": 241.54,
-"e": 247.64,
-"text": " A simple average counts every product the same, whether India buys a lot of it or very little.",
+"s": 160.34,
+"e": 167.14,
+"text": " charge more too. The study found that steel prices in the United States rose by about 2.4%",
 "lp": -0.112,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.56
 },
 {
-"s": 248.1,
-"e": 255.82,
-"text": " On farm goods it was about 36% and on other goods about 13%. High farm tariffs are meant",
+"s": 167.14,
+"e": 175.96,
+"text": " and aluminium prices by about 1.6%. Steel makers gained. American steel production rose by about",
 "lp": -0.112,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.56
 },
 {
-"s": 255.82,
-"e": 262.14,
-"text": " to protect the incomes of farmers. For comparison, China's simple average was 7.5%.",
-"lp": -0.112,
+"s": 175.96,
+"e": 184.58,
+"text": " 1.9%, worth about 1.3 billion dollars in 2021. But many more businesses use steel than make",
+"lp": -0.108,
 "nsp": 0.0,
-"cr": 1.55
+"cr": 1.63
 },
 {
-"s": 262.88,
-"e": 269.36,
-"text": " India has also promised the World Trade Organization a ceiling, called the Bound Rate, which averages",
-"lp": -0.14,
+"s": 184.58,
+"e": 190.52,
+"text": " it. Businesses that turn steel and aluminium into other products paid more for their metal.",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 191.48,
+"e": 197.96,
+"text": " In those industries, production fell by about 0.6%, worth about 3.5 billion dollars",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 197.96,
+"e": 202.62,
+"text": " in the same year. That fall was bigger than the gain for the steel makers.",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.63
+},
+{
+"s": 202.62,
+"e": 208.6,
+"text": " workers. Then there is the boomerang. When one country puts up tariffs, others often",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 208.6,
+"e": 214.66,
+"text": " answer with their own. Six trading partners, including India, put tariffs on American goods",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 214.66,
+"e": 220.3,
+"text": " in reply. The United States Department of Agriculture estimates that American farm",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 220.3,
+"e": 228.86,
+"text": " exports lost more than $27 billion from mid-2018 to the end of 2019. Farmers who had never",
+"lp": -0.108,
+"nsp": 0.0,
+"cr": 1.47
+},
+{
+"s": 228.86,
+"e": 231.76,
+"text": " imported anything ended up paying for a tariff.",
+"lp": -0.169,
 "nsp": 0.0,
 "cr": 1.49
 },
 {
-"s": 269.36,
-"e": 276.78,
-"text": " about 51%. It works like the maximum retail price printed on a packet. A shop can charge",
-"lp": -0.14,
+"s": 232.74,
+"e": 233.62,
+"text": " Now what about India?",
+"lp": -0.169,
 "nsp": 0.0,
 "cr": 1.49
 },
 {
-"s": 276.78,
-"e": 282.5,
-"text": " less than that price, but never more. India charges far below its ceiling, which leaves",
-"lp": -0.14,
+"s": 234.3,
+"e": 240.4,
+"text": " According to the World Trade Organization, India's simple average tariff in 2025 was",
+"lp": -0.169,
 "nsp": 0.0,
 "cr": 1.49
 },
 {
-"s": 282.5,
-"e": 285.34,
-"text": " it room to raise tariffs without breaking its promise.",
-"lp": -0.14,
+"s": 240.4,
+"e": 241.26,
+"text": " 16%.",
+"lp": -0.169,
 "nsp": 0.0,
 "cr": 1.49
 },
 {
-"s": 286.22,
-"e": 292.6,
-"text": " Governments use tariffs for real reasons. They can protect farmers and young industries from",
-"lp": -0.122,
+"s": 242.26,
+"e": 247.92,
+"text": " A simple average counts every product the same, whether India buys a lot of it or very",
+"lp": -0.169,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.49
 },
 {
-"s": 292.6,
-"e": 301.58,
+"s": 247.92,
+"e": 248.24,
+"text": " little.",
+"lp": -0.169,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 249.36,
+"e": 254.26,
+"text": " On farm goods it was about 36% and on other goods about 13%.",
+"lp": -0.169,
+"nsp": 0.0,
+"cr": 1.49
+},
+{
+"s": 255.06,
+"e": 258.22,
+"text": " High farm tariffs are meant to protect the incomes of farmers.",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 258.82,
+"e": 262.76,
+"text": " For comparison, China's simple average was 7.5%.",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 263.46,
+"e": 269.96,
+"text": " India has also promised the World Trade Organization a ceiling, called the bound rate, which averages",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 269.96,
+"e": 271.2,
+"text": " about 51%.",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 271.2,
+"e": 275.52,
+"text": " It works like the maximum retail price printed on a packet.",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 275.98,
+"e": 279.4,
+"text": " A shop can charge less than that price, but never more.",
+"lp": -0.183,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 280.2,
+"e": 285.54,
+"text": " India charges far below its ceiling, which leaves it room to raise tariffs without breaking its",
+"lp": -0.091,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 285.54,
+"e": 293.2,
+"text": " promise. Governments use tariffs for real reasons. They can protect farmers and young industries from",
+"lp": -0.091,
+"nsp": 0.0,
+"cr": 1.51
+},
+{
+"s": 293.2,
+"e": 302.22,
 "text": " sudden foreign competition, and they raise money. In 2024-25, India collected about 2,33,000 crore",
-"lp": -0.122,
+"lp": -0.091,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.51
 },
 {
-"s": 301.58,
-"e": 307.82,
+"s": 302.22,
+"e": 308.42,
 "text": " rupees in customs duty. That was about 6% of the central government's gross tax revenue.",
-"lp": -0.122,
+"lp": -0.091,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.51
 },
 {
-"s": 308.24,
-"e": 310.08,
-"text": " But the same rules apply here.",
-"lp": -0.122,
+"s": 308.42,
+"e": 315.92,
+"text": " But the same rules apply here. When India raises a tariff, Indian buyers and Indian firms that use",
+"lp": -0.075,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.76
 },
 {
-"s": 310.96,
-"e": 316.24,
-"text": " When India raises a tariff, Indian buyers and Indian firms that use imported parts",
-"lp": -0.069,
+"s": 315.92,
+"e": 323.02,
+"text": " imported parts usually carry much of the cost. A phone made in India still uses many imported parts,",
+"lp": -0.075,
 "nsp": 0.0,
-"cr": 1.74
+"cr": 1.76
 },
 {
-"s": 316.24,
-"e": 322.4,
-"text": " usually carry much of the cost. A phone made in India still uses many imported parts,",
-"lp": -0.069,
+"s": 323.24,
+"e": 329.34,
+"text": " so a tariff on those parts can raise the price of an Indian phone. Whether that is worth it depends",
+"lp": -0.075,
 "nsp": 0.0,
-"cr": 1.74
+"cr": 1.76
 },
 {
-"s": 322.62,
-"e": 326.06,
-"text": " so a tariff on those parts can raise the price of an Indian phone.",
-"lp": -0.069,
+"s": 329.34,
+"e": 336.5,
+"text": " on what the tariff is meant to protect. So here is one idea to keep. A tariff is collected at the",
+"lp": -0.075,
 "nsp": 0.0,
-"cr": 1.74
+"cr": 1.76
 },
 {
-"s": 326.7,
-"e": 330.78,
-"text": " Whether that is worth it depends on what the tariff is meant to protect.",
-"lp": -0.069,
-"nsp": 0.0,
-"cr": 1.74
-},
-{
-"s": 331.48,
-"e": 336.22,
-"text": " So here is one idea to keep. A tariff is collected at the border,",
-"lp": -0.069,
-"nsp": 0.0,
-"cr": 1.74
-},
-{
-"s": 336.22,
-"e": 342.96,
-"text": " but it is paid by whoever has the fewest choices. Most often that is the people and businesses in",
-"lp": -0.063,
+"s": 336.5,
+"e": 342.78,
+"text": " border but it is paid by whoever has the fewest choices. Most often that is the people and",
+"lp": -0.072,
 "nsp": 0.0,
 "cr": 1.53
 },
 {
-"s": 342.96,
-"e": 348.32,
-"text": " the country that puts the tariff in place. The next time you hear that a tariff will make another",
-"lp": -0.063,
+"s": 342.78,
+"e": 348.22,
+"text": " businesses in the country that puts the tariff in place. The next time you hear that a tariff",
+"lp": -0.072,
 "nsp": 0.0,
 "cr": 1.53
 },
 {
-"s": 348.32,
-"e": 354.68,
-"text": " country pay, ask one question. Who here buys this and can they buy it somewhere else?",
-"lp": -0.063,
+"s": 348.22,
+"e": 354.92,
+"text": " will make another country pay, ask one question. Who here buys this and can they buy it somewhere",
+"lp": -0.072,
+"nsp": 0.0,
+"cr": 1.53
+},
+{
+"s": 354.92,
+"e": 355.28,
+"text": " else?",
+"lp": -0.072,
 "nsp": 0.0,
 "cr": 1.53
 }
@@ -471,14 +503,14 @@
 {
 "w": "Many",
 "s": 0.0,
-"e": 0.3,
-"p": 0.932
+"e": 0.32,
+"p": 0.943
 },
 {
 "w": "people",
-"s": 0.3,
+"s": 0.32,
 "e": 0.6,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "think",
@@ -490,13 +522,13 @@
 "w": "a",
 "s": 0.9,
 "e": 1.08,
-"p": 0.959
+"p": 0.965
 },
 {
 "w": "tariff",
 "s": 1.08,
 "e": 1.46,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "is",
@@ -508,7 +540,7 @@
 "w": "a",
 "s": 1.6,
 "e": 1.8,
-"p": 0.991
+"p": 0.989
 },
 {
 "w": "tax",
@@ -525,12 +557,12 @@
 {
 "w": "a",
 "s": 2.34,
-"e": 2.48,
-"p": 0.994
+"e": 2.46,
+"p": 0.993
 },
 {
 "w": "foreign",
-"s": 2.48,
+"s": 2.46,
 "e": 2.78,
 "p": 1.0
 },
@@ -538,7 +570,7 @@
 "w": "country",
 "s": 2.78,
 "e": 3.18,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "pays.",
@@ -548,21 +580,21 @@
 },
 {
 "w": "When",
-"s": 4.1,
+"s": 4.14,
 "e": 4.7,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "the",
 "s": 4.7,
 "e": 4.8,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "United",
 "s": 4.8,
 "e": 5.08,
-"p": 0.976
+"p": 0.97
 },
 {
 "w": "States",
@@ -573,14 +605,14 @@
 {
 "w": "studied",
 "s": 5.5,
-"e": 5.94,
+"e": 5.92,
 "p": 0.992
 },
 {
 "w": "its",
-"s": 5.94,
+"s": 5.92,
 "e": 6.16,
-"p": 0.979
+"p": 0.975
 },
 {
 "w": "own",
@@ -592,25 +624,25 @@
 "w": "tariffs",
 "s": 6.38,
 "e": 6.78,
-"p": 0.987
+"p": 0.986
 },
 {
 "w": "from",
 "s": 6.78,
 "e": 7.06,
-"p": 0.977
+"p": 0.972
 },
 {
 "w": "2018,",
 "s": 7.06,
 "e": 7.72,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "it",
-"s": 8.14,
+"s": 8.16,
 "e": 8.32,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "found",
@@ -622,7 +654,7 @@
 "w": "something",
 "s": 8.58,
 "e": 8.98,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "different.",
@@ -632,33 +664,33 @@
 },
 {
 "w": "Its",
-"s": 9.98,
+"s": 10.02,
 "e": 10.58,
-"p": 0.817
+"p": 0.842
 },
 {
 "w": "own",
 "s": 10.58,
 "e": 10.86,
-"p": 0.992
+"p": 0.988
 },
 {
 "w": "importers",
 "s": 10.86,
 "e": 11.44,
-"p": 0.991
+"p": 0.992
 },
 {
 "w": "paid",
 "s": 11.44,
 "e": 11.8,
-"p": 0.98
+"p": 0.981
 },
 {
 "w": "nearly",
 "s": 11.8,
 "e": 12.14,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "the",
@@ -680,21 +712,21 @@
 },
 {
 "w": "So",
-"s": 13.52,
+"s": 13.56,
 "e": 14.12,
-"p": 0.993
+"p": 0.989
 },
 {
 "w": "who",
 "s": 14.12,
 "e": 14.34,
-"p": 0.86
+"p": 0.838
 },
 {
 "w": "really",
 "s": 14.34,
 "e": 14.72,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "pays",
@@ -712,19 +744,19 @@
 "w": "a",
 "s": 15.3,
 "e": 15.42,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "tariff?",
 "s": 15.42,
 "e": 15.84,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "A",
-"s": 16.44,
+"s": 16.48,
 "e": 17.04,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "tariff",
@@ -742,7 +774,7 @@
 "w": "a",
 "s": 17.6,
 "e": 17.78,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "tax",
@@ -760,25 +792,25 @@
 "w": "goods",
 "s": 18.26,
 "e": 18.6,
-"p": 0.99
+"p": 0.986
 },
 {
 "w": "that",
 "s": 18.6,
 "e": 18.84,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "come",
 "s": 18.84,
 "e": 19.1,
-"p": 0.982
+"p": 0.98
 },
 {
 "w": "in",
 "s": 19.1,
 "e": 19.24,
-"p": 0.989
+"p": 0.988
 },
 {
 "w": "from",
@@ -800,9 +832,9 @@
 },
 {
 "w": "It",
-"s": 20.64,
+"s": 20.68,
 "e": 21.24,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "is",
@@ -813,12 +845,12 @@
 {
 "w": "collected",
 "s": 21.36,
-"e": 21.74,
+"e": 21.72,
 "p": 0.999
 },
 {
 "w": "at",
-"s": 21.74,
+"s": 21.72,
 "e": 21.94,
 "p": 0.999
 },
@@ -826,43 +858,43 @@
 "w": "the",
 "s": 21.94,
 "e": 22.06,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "port",
 "s": 22.06,
 "e": 22.44,
-"p": 0.975
+"p": 0.974
 },
 {
 "w": "or",
 "s": 22.44,
 "e": 22.68,
-"p": 0.972
+"p": 0.978
 },
 {
 "w": "the",
 "s": 22.68,
 "e": 22.84,
-"p": 0.974
+"p": 0.971
 },
 {
 "w": "airport",
 "s": 22.84,
-"e": 23.22,
-"p": 0.998
+"e": 23.24,
+"p": 0.997
 },
 {
 "w": "when",
-"s": 23.22,
+"s": 23.24,
 "e": 23.56,
-"p": 0.955
+"p": 0.951
 },
 {
 "w": "the",
 "s": 23.56,
 "e": 23.7,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "goods",
@@ -873,18 +905,18 @@
 {
 "w": "arrive.",
 "s": 23.96,
-"e": 24.36,
-"p": 0.983
+"e": 24.34,
+"p": 0.986
 },
 {
 "w": "And",
-"s": 25.16,
-"e": 25.48,
-"p": 0.387
+"s": 25.18,
+"e": 25.5,
+"p": 0.434
 },
 {
 "w": "it",
-"s": 25.48,
+"s": 25.5,
 "e": 25.68,
 "p": 0.98
 },
@@ -892,7 +924,7 @@
 "w": "is",
 "s": 25.68,
 "e": 25.84,
-"p": 0.98
+"p": 0.977
 },
 {
 "w": "paid",
@@ -910,37 +942,37 @@
 "w": "the",
 "s": 26.34,
 "e": 26.5,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "importer,",
 "s": 26.5,
-"e": 27.16,
-"p": 0.995
+"e": 27.14,
+"p": 0.993
 },
 {
 "w": "the",
-"s": 27.3,
+"s": 27.32,
 "e": 27.54,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "business",
 "s": 27.54,
 "e": 27.94,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "bringing",
 "s": 27.94,
 "e": 28.32,
-"p": 0.997
+"p": 0.99
 },
 {
 "w": "the",
 "s": 28.32,
 "e": 28.58,
-"p": 0.984
+"p": 0.987
 },
 {
 "w": "goods",
@@ -952,47 +984,47 @@
 "w": "in",
 "s": 28.9,
 "e": 29.2,
-"p": 0.932
+"p": 0.91
 },
 {
 "w": "to",
 "s": 29.2,
 "e": 29.56,
-"p": 0.854
+"p": 0.836
 },
 {
 "w": "its",
 "s": 29.56,
 "e": 29.78,
-"p": 0.975
+"p": 0.962
 },
 {
 "w": "own",
 "s": 29.78,
 "e": 30.0,
-"p": 0.98
+"p": 0.975
 },
 {
 "w": "government.",
 "s": 30.0,
 "e": 30.46,
-"p": 0.976
+"p": 0.977
 },
 {
 "w": "I",
 "s": 30.88,
 "e": 31.52,
-"p": 0.993
+"p": 0.987
 },
 {
 "w": "think",
 "s": 31.52,
-"e": 31.7,
+"e": 31.68,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 31.7,
+"s": 31.68,
 "e": 31.84,
 "p": 0.998
 },
@@ -1006,67 +1038,67 @@
 "w": "online",
 "s": 31.98,
 "e": 32.34,
-"p": 0.995
+"p": 0.993
 },
 {
 "w": "order",
 "s": 32.34,
 "e": 32.72,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "from",
 "s": 32.72,
 "e": 32.98,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "abroad",
 "s": 32.98,
 "e": 33.42,
-"p": 0.997
+"p": 0.993
 },
 {
 "w": "that",
 "s": 33.42,
 "e": 33.86,
-"p": 0.955
+"p": 0.924
 },
 {
 "w": "arrives",
 "s": 33.86,
 "e": 34.24,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "with",
 "s": 34.24,
 "e": 34.42,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "a",
 "s": 34.42,
 "e": 34.54,
-"p": 0.904
+"p": 0.836
 },
 {
 "w": "customs",
 "s": 34.54,
 "e": 34.86,
-"p": 0.983
+"p": 0.976
 },
 {
 "w": "charge.",
 "s": 34.86,
-"e": 35.28,
-"p": 0.999
+"e": 35.32,
+"p": 0.998
 },
 {
 "w": "The",
-"s": 35.78,
+"s": 35.84,
 "e": 36.42,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "shop",
@@ -1078,25 +1110,25 @@
 "w": "that",
 "s": 36.68,
 "e": 36.92,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "sold",
 "s": 36.92,
 "e": 37.3,
-"p": 0.96
+"p": 0.955
 },
 {
 "w": "it",
 "s": 37.3,
 "e": 37.54,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "does",
 "s": 37.54,
 "e": 37.9,
-"p": 0.898
+"p": 0.842
 },
 {
 "w": "not",
@@ -1114,7 +1146,7 @@
 "w": "that",
 "s": 38.32,
 "e": 38.56,
-"p": 0.989
+"p": 0.986
 },
 {
 "w": "charge.",
@@ -1124,57 +1156,57 @@
 },
 {
 "w": "The",
-"s": 39.26,
+"s": 39.24,
 "e": 39.84,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "person",
 "s": 39.84,
-"e": 40.16,
+"e": 40.18,
 "p": 0.999
 },
 {
 "w": "receiving",
-"s": 40.16,
-"e": 40.64,
-"p": 0.999
+"s": 40.18,
+"e": 40.62,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 40.64,
+"s": 40.62,
 "e": 40.84,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "parcel",
 "s": 40.84,
-"e": 41.24,
-"p": 0.995
+"e": 41.22,
+"p": 0.994
 },
 {
 "w": "does.",
-"s": 41.24,
+"s": 41.22,
 "e": 41.52,
-"p": 0.984
+"p": 0.976
 },
 {
 "w": "Here",
-"s": 42.24,
+"s": 42.18,
 "e": 42.82,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "is",
 "s": 42.82,
 "e": 42.94,
-"p": 0.961
+"p": 0.944
 },
 {
 "w": "a",
 "s": 42.94,
 "e": 43.06,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "simple",
@@ -1192,4537 +1224,4549 @@
 "w": "with",
 "s": 43.92,
 "e": 44.42,
-"p": 0.543
+"p": 0.642
 },
 {
 "w": "made",
 "s": 44.42,
 "e": 44.7,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "up",
 "s": 44.7,
 "e": 44.88,
-"p": 0.55
+"p": 0.647
 },
 {
 "w": "numbers.",
 "s": 44.88,
-"e": 45.32,
-"p": 0.997
+"e": 45.3,
+"p": 0.995
 },
 {
-"w": "Cycle",
-"s": 46.02,
-"e": 46.6,
-"p": 0.936
+"w": "A",
+"s": 45.8,
+"e": 46.44,
+"p": 0.993
+},
+{
+"w": "cycle",
+"s": 46.44,
+"e": 46.8,
+"p": 0.967
 },
 {
 "w": "shop",
-"s": 46.6,
-"e": 46.78,
-"p": 0.589
+"s": 46.8,
+"e": 47.1,
+"p": 0.991
 },
 {
 "w": "in",
-"s": 46.78,
-"e": 47.0,
-"p": 0.999
+"s": 47.1,
+"e": 47.28,
+"p": 0.994
 },
 {
 "w": "Pune",
-"s": 47.0,
-"e": 47.24,
-"p": 0.791
+"s": 47.28,
+"e": 47.58,
+"p": 0.78
 },
 {
 "w": "buys",
-"s": 47.24,
-"e": 47.56,
-"p": 0.991
+"s": 47.58,
+"e": 47.9,
+"p": 0.859
 },
 {
 "w": "bicycles",
-"s": 47.56,
-"e": 48.04,
-"p": 0.996
+"s": 47.9,
+"e": 48.48,
+"p": 0.99
 },
 {
 "w": "from",
-"s": 48.04,
-"e": 48.3,
-"p": 0.998
+"s": 48.48,
+"e": 48.78,
+"p": 0.996
 },
 {
 "w": "abroad",
-"s": 48.3,
-"e": 48.66,
-"p": 0.998
+"s": 48.78,
+"e": 49.18,
+"p": 0.997
 },
 {
 "w": "for",
-"s": 48.66,
-"e": 48.88,
-"p": 0.91
+"s": 49.18,
+"e": 49.46,
+"p": 0.888
 },
 {
 "w": "10",
-"s": 48.88,
-"e": 49.16,
-"p": 0.616
+"s": 49.46,
+"e": 49.76,
+"p": 0.605
 },
 {
 "w": ",000",
-"s": 49.16,
-"e": 49.66,
-"p": 0.896
+"s": 49.76,
+"e": 50.24,
+"p": 0.867
 },
 {
 "w": "rupees",
-"s": 49.66,
-"e": 49.86,
-"p": 0.825
+"s": 50.24,
+"e": 50.46,
+"p": 0.766
 },
 {
 "w": "each.",
-"s": 49.86,
-"e": 50.38,
-"p": 0.991
+"s": 50.46,
+"e": 51.02,
+"p": 0.99
 },
 {
 "w": "Imagine",
-"s": 51.12,
-"e": 51.72,
-"p": 0.987
+"s": 51.74,
+"e": 52.34,
+"p": 0.986
 },
 {
 "w": "the",
-"s": 51.72,
-"e": 51.9,
-"p": 0.985
+"s": 52.34,
+"e": 52.52,
+"p": 0.987
 },
 {
 "w": "government",
-"s": 51.9,
-"e": 52.24,
-"p": 0.972
+"s": 52.52,
+"e": 52.86,
+"p": 0.965
 },
 {
 "w": "puts",
-"s": 52.24,
-"e": 52.62,
+"s": 52.86,
+"e": 53.24,
 "p": 0.994
 },
 {
 "w": "a",
-"s": 52.62,
-"e": 52.76,
-"p": 0.994
+"s": 53.24,
+"e": 53.38,
+"p": 0.996
 },
 {
 "w": "20",
-"s": 52.76,
-"e": 53.1,
+"s": 53.38,
+"e": 53.7,
 "p": 0.997
 },
 {
 "w": "%",
-"s": 53.1,
-"e": 53.4,
-"p": 0.919
+"s": 53.7,
+"e": 54.02,
+"p": 0.925
 },
 {
 "w": "tariff",
-"s": 53.4,
-"e": 53.96,
-"p": 0.991
+"s": 54.02,
+"e": 54.58,
+"p": 0.989
 },
 {
 "w": "on",
-"s": 53.96,
-"e": 54.16,
+"s": 54.58,
+"e": 54.78,
 "p": 0.999
 },
 {
 "w": "imported",
-"s": 54.16,
-"e": 54.74,
-"p": 0.986
+"s": 54.78,
+"e": 55.36,
+"p": 0.985
 },
 {
 "w": "bicycles.",
-"s": 54.74,
-"e": 55.32,
-"p": 0.993
+"s": 55.36,
+"e": 55.92,
+"p": 0.992
 },
 {
 "w": "Now",
-"s": 56.0,
-"e": 56.6,
-"p": 0.996
+"s": 56.6,
+"e": 57.2,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 56.6,
-"e": 56.82,
-"p": 0.789
+"s": 57.2,
+"e": 57.44,
+"p": 0.78
 },
 {
 "w": "shop",
-"s": 56.82,
-"e": 57.08,
-"p": 0.996
-},
-{
-"w": "must",
-"s": 57.08,
-"e": 57.38,
-"p": 0.996
-},
-{
-"w": "pay",
-"s": 57.38,
-"e": 57.64,
-"p": 0.997
-},
-{
-"w": "2",
-"s": 57.64,
-"e": 57.9,
-"p": 0.753
-},
-{
-"w": ",000",
-"s": 57.9,
-"e": 58.3,
-"p": 0.996
-},
-{
-"w": "rupees",
-"s": 58.3,
-"e": 58.52,
+"s": 57.44,
+"e": 57.68,
 "p": 0.993
 },
 {
-"w": "more",
-"s": 58.52,
-"e": 59.04,
-"p": 0.998
-},
-{
-"w": "for",
-"s": 59.04,
-"e": 59.3,
+"w": "must",
+"s": 57.68,
+"e": 58.0,
 "p": 0.994
 },
 {
-"w": "each",
-"s": 59.3,
-"e": 59.54,
-"p": 0.998
+"w": "pay",
+"s": 58.0,
+"e": 58.26,
+"p": 0.996
 },
 {
-"w": "bicycle",
-"s": 59.54,
-"e": 60.18,
+"w": "2",
+"s": 58.26,
+"e": 58.52,
+"p": 0.722
+},
+{
+"w": ",000",
+"s": 58.52,
+"e": 58.9,
+"p": 0.994
+},
+{
+"w": "rupees",
+"s": 58.9,
+"e": 59.16,
+"p": 0.992
+},
+{
+"w": "more",
+"s": 59.16,
+"e": 59.64,
 "p": 0.997
 },
 {
+"w": "for",
+"s": 59.64,
+"e": 59.92,
+"p": 0.992
+},
+{
+"w": "each",
+"s": 59.92,
+"e": 60.16,
+"p": 0.996
+},
+{
+"w": "bicycle",
+"s": 60.16,
+"e": 60.78,
+"p": 0.996
+},
+{
 "w": "before",
-"s": 60.18,
-"e": 60.88,
-"p": 0.682
+"s": 60.78,
+"e": 61.48,
+"p": 0.64
 },
 {
 "w": "it",
-"s": 60.88,
-"e": 61.1,
-"p": 0.998
-},
-{
-"w": "can",
-"s": 61.1,
-"e": 61.26,
-"p": 0.998
-},
-{
-"w": "sell",
-"s": 61.26,
-"e": 61.56,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 61.56,
+"s": 61.48,
 "e": 61.72,
 "p": 0.997
 },
 {
-"w": "single",
+"w": "can",
 "s": 61.72,
-"e": 62.06,
+"e": 61.88,
+"p": 0.998
+},
+{
+"w": "sell",
+"s": 61.88,
+"e": 62.18,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 62.18,
+"e": 62.34,
+"p": 0.996
+},
+{
+"w": "single",
+"s": 62.34,
+"e": 62.68,
 "p": 0.999
 },
 {
 "w": "one.",
-"s": 62.06,
-"e": 62.34,
-"p": 0.973
+"s": 62.68,
+"e": 62.96,
+"p": 0.958
 },
 {
 "w": "That",
-"s": 62.78,
-"e": 63.38,
-"p": 0.994
+"s": 63.4,
+"e": 64.0,
+"p": 0.992
 },
 {
 "w": "2",
-"s": 63.38,
-"e": 63.62,
-"p": 0.954
+"s": 64.0,
+"e": 64.24,
+"p": 0.935
 },
 {
 "w": ",000",
-"s": 63.62,
-"e": 64.02,
+"s": 64.24,
+"e": 64.62,
 "p": 0.998
 },
 {
 "w": "rupees",
-"s": 64.02,
-"e": 64.34,
-"p": 0.997
+"s": 64.62,
+"e": 64.96,
+"p": 0.994
 },
 {
 "w": "has",
-"s": 64.34,
-"e": 64.7,
-"p": 0.998
+"s": 64.96,
+"e": 65.32,
+"p": 0.997
 },
 {
 "w": "to",
-"s": 64.7,
-"e": 64.88,
+"s": 65.32,
+"e": 65.5,
 "p": 0.999
 },
 {
 "w": "land",
-"s": 64.88,
-"e": 65.2,
+"s": 65.5,
+"e": 65.82,
 "p": 0.999
 },
 {
 "w": "somewhere.",
-"s": 65.2,
-"e": 65.66,
+"s": 65.82,
+"e": 66.26,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 66.08,
-"e": 66.68,
-"p": 0.998
+"s": 66.68,
+"e": 67.28,
+"p": 0.997
 },
 {
 "w": "shop",
-"s": 66.68,
-"e": 66.92,
-"p": 0.998
+"s": 67.28,
+"e": 67.52,
+"p": 0.996
 },
 {
 "w": "has",
-"s": 66.92,
-"e": 67.2,
-"p": 1.0
+"s": 67.52,
+"e": 67.82,
+"p": 0.999
 },
 {
 "w": "three",
-"s": 67.2,
-"e": 67.48,
-"p": 0.83
+"s": 67.82,
+"e": 68.1,
+"p": 0.782
 },
 {
 "w": "choices.",
-"s": 67.48,
-"e": 67.96,
+"s": 68.1,
+"e": 68.58,
 "p": 0.999
 },
 {
 "w": "It",
-"s": 68.72,
-"e": 69.32,
-"p": 0.985
+"s": 69.36,
+"e": 69.92,
+"p": 0.974
 },
 {
 "w": "can",
-"s": 69.32,
-"e": 69.48,
-"p": 1.0
+"s": 69.92,
+"e": 70.1,
+"p": 0.999
 },
 {
 "w": "raise",
-"s": 69.48,
-"e": 69.76,
-"p": 0.998
+"s": 70.1,
+"e": 70.36,
+"p": 0.997
 },
 {
 "w": "its",
-"s": 69.76,
-"e": 69.98,
-"p": 0.991
+"s": 70.36,
+"e": 70.58,
+"p": 0.986
 },
 {
-"w": "price",
-"s": 69.98,
-"e": 70.34,
+"w": "price,",
+"s": 70.58,
+"e": 70.94,
 "p": 0.999
 },
 {
 "w": "so",
-"s": 70.34,
-"e": 70.62,
-"p": 0.516
+"s": 70.96,
+"e": 71.24,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 70.62,
-"e": 70.76,
-"p": 0.998
+"s": 71.24,
+"e": 71.36,
+"p": 0.999
 },
 {
 "w": "customer",
-"s": 70.76,
-"e": 71.16,
-"p": 0.996
+"s": 71.36,
+"e": 71.76,
+"p": 0.997
 },
 {
 "w": "pays.",
-"s": 71.16,
-"e": 71.54,
-"p": 0.739
+"s": 71.76,
+"e": 72.22,
+"p": 0.999
 },
 {
 "w": "It",
-"s": 72.14,
-"e": 72.74,
-"p": 0.972
-},
-{
-"w": "can",
-"s": 72.74,
-"e": 72.9,
-"p": 0.997
-},
-{
-"w": "keep",
-"s": 72.9,
-"e": 73.16,
-"p": 0.997
-},
-{
-"w": "its",
-"s": 73.16,
+"s": 72.76,
 "e": 73.36,
-"p": 0.947
-},
-{
-"w": "price",
-"s": 73.36,
-"e": 73.8,
 "p": 0.998
 },
 {
+"w": "can",
+"s": 73.36,
+"e": 73.52,
+"p": 1.0
+},
+{
+"w": "keep",
+"s": 73.52,
+"e": 73.74,
+"p": 0.999
+},
+{
+"w": "its",
+"s": 73.74,
+"e": 73.98,
+"p": 0.999
+},
+{
+"w": "price",
+"s": 73.98,
+"e": 74.36,
+"p": 1.0
+},
+{
 "w": "and",
-"s": 73.8,
-"e": 74.14,
+"s": 74.36,
+"e": 74.76,
 "p": 0.986
 },
 {
 "w": "earn",
-"s": 74.14,
-"e": 74.42,
-"p": 0.998
+"s": 74.76,
+"e": 75.02,
+"p": 1.0
 },
 {
 "w": "less,",
-"s": 74.42,
-"e": 74.8,
+"s": 75.02,
+"e": 75.38,
 "p": 1.0
 },
 {
 "w": "so",
-"s": 74.92,
-"e": 75.14,
-"p": 0.992
+"s": 75.38,
+"e": 75.74,
+"p": 0.449
 },
 {
 "w": "the",
-"s": 75.14,
-"e": 75.28,
-"p": 0.996
+"s": 75.74,
+"e": 75.9,
+"p": 0.989
 },
 {
 "w": "shop",
-"s": 75.28,
-"e": 75.52,
+"s": 75.9,
+"e": 76.14,
 "p": 0.996
 },
 {
 "w": "pays.",
-"s": 75.52,
-"e": 75.88,
-"p": 0.998
+"s": 76.14,
+"e": 76.54,
+"p": 0.996
 },
 {
 "w": "Or",
-"s": 76.52,
-"e": 77.12,
-"p": 0.987
+"s": 77.1,
+"e": 77.74,
+"p": 0.988
 },
 {
 "w": "it",
-"s": 77.12,
-"e": 77.3,
-"p": 0.847
+"s": 77.74,
+"e": 77.92,
+"p": 0.827
 },
 {
 "w": "can",
-"s": 77.3,
-"e": 77.48,
+"s": 77.92,
+"e": 78.1,
 "p": 0.999
 },
 {
 "w": "ask",
-"s": 77.48,
-"e": 77.82,
+"s": 78.1,
+"e": 78.44,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 77.82,
-"e": 77.98,
-"p": 0.989
+"s": 78.44,
+"e": 78.58,
+"p": 0.99
 },
 {
 "w": "foreign",
-"s": 77.98,
-"e": 78.36,
-"p": 0.992
+"s": 78.58,
+"e": 78.96,
+"p": 0.996
 },
 {
 "w": "maker",
-"s": 78.36,
-"e": 78.7,
-"p": 0.989
+"s": 78.96,
+"e": 79.3,
+"p": 0.992
 },
 {
 "w": "for",
-"s": 78.7,
-"e": 79.02,
-"p": 0.997
-},
-{
-"w": "a",
-"s": 79.02,
-"e": 79.18,
-"p": 0.997
-},
-{
-"w": "discount,",
-"s": 79.18,
+"s": 79.3,
 "e": 79.64,
 "p": 0.998
 },
 {
-"w": "so",
+"w": "a",
 "s": 79.64,
-"e": 80.14,
+"e": 79.78,
 "p": 0.999
 },
 {
+"w": "discount,",
+"s": 79.78,
+"e": 80.24,
+"p": 0.999
+},
+{
+"w": "so",
+"s": 80.24,
+"e": 80.74,
+"p": 0.998
+},
+{
 "w": "the",
-"s": 80.14,
-"e": 80.28,
+"s": 80.74,
+"e": 80.9,
 "p": 0.999
 },
 {
 "w": "maker",
-"s": 80.28,
-"e": 80.58,
-"p": 0.984
+"s": 80.9,
+"e": 81.2,
+"p": 0.992
 },
 {
 "w": "pays.",
-"s": 80.58,
-"e": 81.04,
+"s": 81.2,
+"e": 81.66,
 "p": 0.999
 },
 {
 "w": "Usually,",
-"s": 81.84,
-"e": 82.44,
-"p": 0.989
+"s": 82.38,
+"e": 83.02,
+"p": 0.992
 },
 {
 "w": "the",
-"s": 82.64,
-"e": 82.7,
-"p": 0.998
+"s": 83.24,
+"e": 83.32,
+"p": 0.999
 },
 {
 "w": "cost",
-"s": 82.7,
-"e": 83.0,
-"p": 0.999
+"s": 83.32,
+"e": 83.62,
+"p": 1.0
 },
 {
 "w": "is",
-"s": 83.0,
-"e": 83.22,
+"s": 83.62,
+"e": 83.84,
 "p": 0.999
 },
 {
 "w": "shared",
-"s": 83.22,
-"e": 83.56,
-"p": 0.998
+"s": 83.84,
+"e": 84.16,
+"p": 0.999
 },
 {
 "w": "among",
-"s": 83.56,
-"e": 83.86,
-"p": 0.989
+"s": 84.16,
+"e": 84.48,
+"p": 0.995
 },
 {
 "w": "all",
-"s": 83.86,
-"e": 84.18,
-"p": 0.997
+"s": 84.48,
+"e": 84.8,
+"p": 0.999
 },
 {
 "w": "three.",
-"s": 84.18,
-"e": 84.5,
-"p": 0.884
+"s": 84.8,
+"e": 85.1,
+"p": 0.933
 },
 {
 "w": "How",
-"s": 85.2,
-"e": 85.8,
-"p": 0.994
-},
-{
-"w": "it",
-"s": 85.8,
-"e": 85.98,
+"s": 85.76,
+"e": 86.4,
 "p": 0.996
 },
 {
+"w": "it",
+"s": 86.4,
+"e": 86.58,
+"p": 0.998
+},
+{
 "w": "is",
-"s": 85.98,
-"e": 86.12,
-"p": 0.993
+"s": 86.58,
+"e": 86.74,
+"p": 0.998
 },
 {
 "w": "shared",
-"s": 86.12,
-"e": 86.5,
-"p": 0.999
+"s": 86.74,
+"e": 87.1,
+"p": 1.0
 },
 {
 "w": "depends",
-"s": 86.5,
-"e": 86.82,
-"p": 0.985
+"s": 87.1,
+"e": 87.44,
+"p": 0.988
 },
 {
 "w": "on",
-"s": 86.82,
-"e": 87.12,
-"p": 0.998
+"s": 87.44,
+"e": 87.74,
+"p": 0.999
 },
 {
 "w": "one",
-"s": 87.12,
-"e": 87.38,
-"p": 0.993
+"s": 87.74,
+"e": 88.0,
+"p": 0.998
 },
 {
 "w": "thing.",
-"s": 87.38,
-"e": 87.68,
-"p": 0.999
+"s": 88.0,
+"e": 88.3,
+"p": 1.0
 },
 {
 "w": "Who",
-"s": 88.08,
-"e": 88.68,
-"p": 0.985
+"s": 88.66,
+"e": 89.3,
+"p": 0.995
 },
 {
 "w": "has",
-"s": 88.68,
-"e": 88.9,
-"p": 0.999
+"s": 89.3,
+"e": 89.5,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 88.9,
-"e": 89.02,
-"p": 0.987
+"s": 89.5,
+"e": 89.64,
+"p": 0.996
 },
 {
 "w": "choice?",
-"s": 89.02,
-"e": 89.36,
-"p": 0.997
+"s": 89.64,
+"e": 89.96,
+"p": 0.999
 },
 {
 "w": "Picture",
-"s": 90.1,
-"e": 90.7,
-"p": 0.987
+"s": 90.74,
+"e": 91.3,
+"p": 0.993
 },
 {
 "w": "four",
-"s": 90.7,
-"e": 90.98,
-"p": 0.778
+"s": 91.3,
+"e": 91.62,
+"p": 0.927
 },
 {
 "w": "people",
-"s": 90.98,
-"e": 91.38,
-"p": 0.998
+"s": 91.62,
+"e": 91.98,
+"p": 0.999
 },
 {
 "w": "carrying",
-"s": 91.38,
-"e": 91.82,
-"p": 0.999
+"s": 91.98,
+"e": 92.44,
+"p": 1.0
 },
 {
 "w": "a",
-"s": 91.82,
-"e": 92.08,
-"p": 0.999
-},
-{
-"w": "palanquin.",
-"s": 92.08,
-"e": 92.52,
-"p": 0.972
-},
-{
-"w": "If",
-"s": 93.56,
-"e": 93.86,
+"s": 92.44,
+"e": 92.68,
 "p": 0.998
 },
 {
-"w": "one",
-"s": 93.86,
-"e": 94.0,
+"w": "palanquin.",
+"s": 92.68,
+"e": 93.12,
+"p": 0.976
+},
+{
+"w": "If",
+"s": 93.84,
+"e": 94.48,
 "p": 0.999
+},
+{
+"w": "one",
+"s": 94.48,
+"e": 94.64,
+"p": 1.0
 },
 {
 "w": "of",
-"s": 94.0,
-"e": 94.12,
-"p": 0.997
-},
-{
-"w": "them",
-"s": 94.12,
-"e": 94.28,
+"s": 94.64,
+"e": 94.74,
 "p": 0.999
 },
 {
+"w": "them",
+"s": 94.74,
+"e": 94.9,
+"p": 1.0
+},
+{
 "w": "steps",
-"s": 94.28,
-"e": 94.58,
-"p": 0.997
+"s": 94.9,
+"e": 95.2,
+"p": 0.999
 },
 {
 "w": "away,",
-"s": 94.58,
-"e": 94.98,
+"s": 95.2,
+"e": 95.6,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 95.28,
-"e": 95.48,
-"p": 0.993
+"s": 95.88,
+"e": 96.1,
+"p": 0.999
 },
 {
 "w": "others",
-"s": 95.48,
-"e": 95.74,
-"p": 0.995
+"s": 96.1,
+"e": 96.36,
+"p": 0.998
 },
 {
 "w": "are",
-"s": 95.74,
-"e": 95.92,
+"s": 96.36,
+"e": 96.54,
 "p": 1.0
 },
 {
 "w": "left",
-"s": 95.92,
-"e": 96.12,
+"s": 96.54,
+"e": 96.74,
 "p": 0.999
 },
 {
 "w": "carrying",
-"s": 96.12,
-"e": 96.48,
-"p": 0.999
+"s": 96.74,
+"e": 97.08,
+"p": 1.0
 },
 {
 "w": "more",
-"s": 96.48,
-"e": 96.78,
-"p": 0.999
+"s": 97.08,
+"e": 97.4,
+"p": 1.0
 },
 {
 "w": "of",
-"s": 96.78,
-"e": 96.96,
-"p": 0.998
+"s": 97.4,
+"e": 97.58,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 96.96,
-"e": 97.08,
-"p": 0.998
+"s": 97.58,
+"e": 97.68,
+"p": 0.999
 },
 {
 "w": "weight.",
-"s": 97.08,
-"e": 97.3,
-"p": 0.997
+"s": 97.68,
+"e": 97.92,
+"p": 0.996
 },
 {
 "w": "A",
-"s": 97.78,
-"e": 98.38,
-"p": 0.997
+"s": 98.44,
+"e": 99.0,
+"p": 0.999
 },
 {
 "w": "tariff",
-"s": 98.38,
-"e": 98.8,
-"p": 0.996
+"s": 99.0,
+"e": 99.4,
+"p": 0.999
 },
 {
 "w": "works",
-"s": 98.8,
-"e": 99.06,
-"p": 0.507
+"s": 99.4,
+"e": 99.72,
+"p": 0.999
 },
 {
 "w": "the",
-"s": 99.06,
-"e": 99.28,
-"p": 0.994
+"s": 99.72,
+"e": 99.9,
+"p": 1.0
 },
 {
 "w": "same",
-"s": 99.28,
-"e": 99.6,
-"p": 0.999
+"s": 99.9,
+"e": 100.22,
+"p": 1.0
 },
 {
 "w": "way.",
-"s": 99.6,
-"e": 99.86,
-"p": 0.998
+"s": 100.22,
+"e": 100.48,
+"p": 1.0
 },
 {
 "w": "The",
-"s": 100.48,
-"e": 101.08,
-"p": 0.976
+"s": 101.34,
+"e": 101.66,
+"p": 0.753
 },
 {
 "w": "side",
-"s": 101.08,
-"e": 101.38,
-"p": 0.997
+"s": 101.66,
+"e": 101.98,
+"p": 0.998
 },
 {
 "w": "with",
-"s": 101.38,
-"e": 101.58,
-"p": 0.999
+"s": 101.98,
+"e": 102.2,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 101.58,
-"e": 101.7,
-"p": 0.955
+"s": 102.2,
+"e": 102.3,
+"p": 0.993
 },
 {
 "w": "most",
-"s": 101.7,
-"e": 101.94,
-"p": 0.998
+"s": 102.3,
+"e": 102.56,
+"p": 0.999
 },
 {
 "w": "choices",
-"s": 101.94,
-"e": 102.44,
-"p": 0.996
+"s": 102.56,
+"e": 103.04,
+"p": 0.999
 },
 {
 "w": "escapes",
-"s": 102.44,
-"e": 102.96,
-"p": 0.989
+"s": 103.04,
+"e": 103.48,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 102.96,
-"e": 103.2,
-"p": 0.998
+"s": 103.48,
+"e": 103.82,
+"p": 1.0
 },
 {
 "w": "cost,",
-"s": 103.2,
-"e": 103.6,
-"p": 0.996
+"s": 103.82,
+"e": 104.2,
+"p": 0.999
 },
 {
 "w": "and",
-"s": 103.78,
-"e": 104.14,
-"p": 0.991
+"s": 104.34,
+"e": 104.74,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 104.14,
-"e": 104.3,
-"p": 0.994
+"s": 104.74,
+"e": 104.9,
+"p": 0.999
 },
 {
 "w": "side",
-"s": 104.3,
-"e": 104.54,
-"p": 0.998
+"s": 104.9,
+"e": 105.14,
+"p": 1.0
 },
 {
 "w": "with",
-"s": 104.54,
-"e": 104.72,
-"p": 0.999
+"s": 105.14,
+"e": 105.34,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 104.72,
-"e": 104.86,
-"p": 0.997
+"s": 105.34,
+"e": 105.48,
+"p": 1.0
 },
 {
 "w": "fewest",
-"s": 104.86,
-"e": 105.24,
-"p": 0.997
+"s": 105.48,
+"e": 105.86,
+"p": 0.999
 },
 {
 "w": "choices",
-"s": 105.24,
-"e": 105.62,
-"p": 0.988
+"s": 105.86,
+"e": 106.26,
+"p": 0.998
 },
 {
 "w": "carries",
-"s": 105.62,
-"e": 106.1,
-"p": 0.992
+"s": 106.26,
+"e": 106.72,
+"p": 0.999
 },
 {
 "w": "it.",
-"s": 106.1,
-"e": 106.38,
-"p": 0.998
+"s": 106.72,
+"e": 107.0,
+"p": 1.0
 },
 {
 "w": "If",
-"s": 106.8,
-"e": 107.4,
-"p": 0.992
+"s": 107.36,
+"e": 108.0,
+"p": 0.998
 },
 {
 "w": "customers",
-"s": 107.4,
-"e": 107.88,
-"p": 0.989
+"s": 108.0,
+"e": 108.46,
+"p": 0.997
 },
 {
 "w": "can",
-"s": 107.88,
-"e": 108.08,
-"p": 0.998
+"s": 108.46,
+"e": 108.7,
+"p": 1.0
 },
 {
 "w": "easily",
-"s": 108.08,
-"e": 108.48,
-"p": 0.997
+"s": 108.7,
+"e": 109.1,
+"p": 0.999
 },
 {
 "w": "buy",
-"s": 108.48,
-"e": 108.78,
-"p": 0.999
+"s": 109.1,
+"e": 109.4,
+"p": 1.0
 },
 {
 "w": "something",
-"s": 108.78,
-"e": 109.16,
-"p": 0.998
+"s": 109.4,
+"e": 109.78,
+"p": 0.999
 },
 {
 "w": "else,",
-"s": 109.16,
-"e": 109.58,
-"p": 0.999
+"s": 109.78,
+"e": 110.2,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 109.88,
-"e": 110.1,
-"p": 0.997
+"s": 110.48,
+"e": 110.7,
+"p": 0.999
 },
 {
 "w": "shop",
-"s": 110.1,
-"e": 110.4,
-"p": 0.991
+"s": 110.7,
+"e": 111.02,
+"p": 0.998
 },
 {
 "w": "cannot",
-"s": 110.4,
-"e": 110.72,
-"p": 0.989
+"s": 111.02,
+"e": 111.32,
+"p": 0.997
 },
 {
 "w": "raise",
-"s": 110.72,
-"e": 111.1,
-"p": 0.998
-},
-{
-"w": "its",
-"s": 111.1,
-"e": 111.32,
-"p": 0.989
-},
-{
-"w": "price",
 "s": 111.32,
-"e": 111.66,
+"e": 111.74,
 "p": 0.999
 },
 {
-"w": "much.",
-"s": 111.66,
-"e": 112.06,
+"w": "its",
+"s": 111.74,
+"e": 111.94,
 "p": 0.998
+},
+{
+"w": "price",
+"s": 111.94,
+"e": 112.26,
+"p": 1.0
+},
+{
+"w": "much.",
+"s": 112.26,
+"e": 112.68,
+"p": 1.0
 },
 {
 "w": "If",
-"s": 112.68,
-"e": 113.28,
-"p": 0.989
-},
-{
-"w": "the",
-"s": 113.28,
-"e": 113.4,
-"p": 0.996
-},
-{
-"w": "foreign",
-"s": 113.4,
-"e": 113.72,
-"p": 0.988
-},
-{
-"w": "maker",
-"s": 113.72,
-"e": 114.1,
-"p": 0.973
-},
-{
-"w": "has",
-"s": 114.1,
-"e": 114.42,
-"p": 0.998
-},
-{
-"w": "many",
-"s": 114.42,
-"e": 114.68,
-"p": 0.998
-},
-{
-"w": "other",
-"s": 114.68,
-"e": 114.96,
-"p": 0.994
-},
-{
-"w": "buyers",
-"s": 114.96,
-"e": 115.4,
-"p": 0.996
-},
-{
-"w": "around",
-"s": 115.4,
-"e": 115.7,
+"s": 113.24,
+"e": 113.88,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 115.7,
-"e": 115.88,
+"s": 113.88,
+"e": 114.02,
 "p": 0.999
+},
+{
+"w": "foreign",
+"s": 114.02,
+"e": 114.34,
+"p": 0.996
+},
+{
+"w": "maker",
+"s": 114.34,
+"e": 114.7,
+"p": 0.989
+},
+{
+"w": "has",
+"s": 114.7,
+"e": 115.04,
+"p": 1.0
+},
+{
+"w": "many",
+"s": 115.04,
+"e": 115.3,
+"p": 1.0
+},
+{
+"w": "other",
+"s": 115.3,
+"e": 115.58,
+"p": 0.997
+},
+{
+"w": "buyers",
+"s": 115.58,
+"e": 116.0,
+"p": 0.998
+},
+{
+"w": "around",
+"s": 116.0,
+"e": 116.32,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 116.32,
+"e": 116.48,
+"p": 1.0
 },
 {
 "w": "world,",
-"s": 115.88,
-"e": 116.22,
-"p": 0.999
+"s": 116.48,
+"e": 116.82,
+"p": 1.0
 },
 {
 "w": "it",
-"s": 116.46,
-"e": 116.68,
-"p": 0.998
+"s": 117.0,
+"e": 117.28,
+"p": 1.0
 },
 {
 "w": "will",
-"s": 116.68,
-"e": 116.8,
-"p": 0.985
+"s": 117.28,
+"e": 117.42,
+"p": 0.996
 },
 {
 "w": "not",
-"s": 116.8,
-"e": 117.0,
-"p": 0.998
+"s": 117.42,
+"e": 117.6,
+"p": 0.999
 },
 {
 "w": "cut",
-"s": 117.0,
-"e": 117.24,
+"s": 117.6,
+"e": 117.84,
 "p": 0.999
 },
 {
 "w": "its",
-"s": 117.24,
-"e": 117.4,
-"p": 0.995
+"s": 117.84,
+"e": 118.02,
+"p": 0.999
 },
 {
 "w": "price.",
-"s": 117.4,
-"e": 117.72,
-"p": 0.999
+"s": 118.02,
+"e": 118.34,
+"p": 1.0
 },
 {
 "w": "So",
-"s": 118.46,
-"e": 119.06,
-"p": 0.978
+"s": 119.02,
+"e": 119.66,
+"p": 0.988
 },
 {
 "w": "what",
-"s": 119.06,
-"e": 119.34,
-"p": 0.777
+"s": 119.66,
+"e": 119.94,
+"p": 0.833
 },
 {
 "w": "happens",
-"s": 119.34,
-"e": 119.72,
-"p": 0.998
+"s": 119.94,
+"e": 120.34,
+"p": 1.0
 },
 {
 "w": "in",
-"s": 119.72,
-"e": 119.94,
-"p": 0.999
+"s": 120.34,
+"e": 120.56,
+"p": 1.0
 },
 {
 "w": "real",
-"s": 119.94,
-"e": 120.2,
-"p": 0.993
+"s": 120.56,
+"e": 120.8,
+"p": 0.999
 },
 {
 "w": "life?",
-"s": 120.2,
-"e": 120.56,
-"p": 0.989
+"s": 120.8,
+"e": 121.18,
+"p": 0.995
 },
 {
 "w": "In",
-"s": 121.14,
-"e": 121.74,
-"p": 0.996
-},
-{
-"w": "2023,",
-"s": 121.74,
-"e": 122.36,
-"p": 0.996
-},
-{
-"w": "the",
-"s": 123.02,
-"e": 123.08,
-"p": 0.987
-},
-{
-"w": "United",
-"s": 123.08,
-"e": 123.34,
-"p": 0.942
-},
-{
-"w": "States",
-"s": 123.34,
-"e": 123.86,
+"s": 121.7,
+"e": 122.34,
 "p": 0.998
 },
 {
+"w": "2023,",
+"s": 122.34,
+"e": 123.0,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 123.58,
+"e": 123.7,
+"p": 0.997
+},
+{
+"w": "United",
+"s": 123.7,
+"e": 123.96,
+"p": 0.977
+},
+{
+"w": "States",
+"s": 123.96,
+"e": 124.46,
+"p": 1.0
+},
+{
 "w": "International",
-"s": 123.86,
-"e": 124.22,
-"p": 0.983
+"s": 124.46,
+"e": 124.82,
+"p": 0.995
 },
 {
 "w": "Trade",
-"s": 124.22,
-"e": 124.78,
-"p": 0.992
+"s": 124.82,
+"e": 125.38,
+"p": 0.999
 },
 {
 "w": "Commission,",
-"s": 124.78,
-"e": 125.24,
-"p": 0.993
+"s": 125.38,
+"e": 125.86,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 125.24,
-"e": 125.62,
-"p": 0.801
+"s": 125.86,
+"e": 126.22,
+"p": 0.814
 },
 {
 "w": "government",
-"s": 125.62,
-"e": 125.98,
+"s": 126.22,
+"e": 126.6,
 "p": 0.996
 },
 {
 "w": "agency",
-"s": 125.98,
-"e": 126.66,
+"s": 126.6,
+"e": 127.26,
 "p": 1.0
 },
 {
 "w": "studied",
-"s": 126.66,
-"e": 127.22,
-"p": 0.891
+"s": 127.26,
+"e": 127.84,
+"p": 0.915
 },
 {
 "w": "the",
-"s": 127.22,
-"e": 127.46,
+"s": 127.84,
+"e": 128.08,
 "p": 0.999
 },
 {
 "w": "tariffs",
-"s": 127.46,
-"e": 127.86,
+"s": 128.08,
+"e": 128.46,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 127.86,
-"e": 128.16,
+"s": 128.46,
+"e": 128.78,
 "p": 0.996
 },
 {
 "w": "country",
-"s": 128.16,
-"e": 128.48,
+"s": 128.78,
+"e": 129.08,
 "p": 0.999
 },
 {
 "w": "placed",
-"s": 128.48,
-"e": 128.9,
+"s": 129.08,
+"e": 129.5,
 "p": 1.0
 },
 {
 "w": "on",
-"s": 128.9,
-"e": 129.12,
+"s": 129.5,
+"e": 129.72,
 "p": 1.0
 },
 {
 "w": "steel,",
-"s": 129.12,
-"e": 129.54,
-"p": 0.996
+"s": 129.72,
+"e": 130.12,
+"p": 0.994
 },
 {
 "w": "aluminium",
-"s": 129.82,
-"e": 130.34,
-"p": 0.877
+"s": 130.44,
+"e": 130.96,
+"p": 0.911
 },
 {
 "w": "and",
-"s": 130.34,
-"e": 131.0,
-"p": 0.641
+"s": 130.96,
+"e": 131.62,
+"p": 0.691
 },
 {
 "w": "many",
-"s": 131.0,
-"e": 131.28,
-"p": 0.996
+"s": 131.62,
+"e": 131.88,
+"p": 0.995
 },
 {
 "w": "Chinese",
-"s": 131.28,
-"e": 131.6,
+"s": 131.88,
+"e": 132.22,
 "p": 0.997
 },
 {
 "w": "goods",
-"s": 131.6,
-"e": 132.04,
+"s": 132.22,
+"e": 132.64,
 "p": 0.998
 },
 {
 "w": "from",
-"s": 132.04,
-"e": 132.3,
+"s": 132.64,
+"e": 132.92,
 "p": 0.997
 },
 {
 "w": "2018.",
-"s": 132.3,
-"e": 132.96,
+"s": 132.92,
+"e": 133.58,
 "p": 0.998
 },
 {
 "w": "It",
-"s": 133.58,
-"e": 134.26,
-"p": 0.994
+"s": 134.18,
+"e": 134.86,
+"p": 0.996
 },
 {
 "w": "found",
-"s": 134.26,
-"e": 134.56,
+"s": 134.86,
+"e": 135.18,
 "p": 0.998
 },
 {
 "w": "that",
-"s": 134.56,
-"e": 134.8,
+"s": 135.18,
+"e": 135.42,
 "p": 0.999
 },
 {
 "w": "import",
-"s": 134.8,
-"e": 135.38,
-"p": 0.996
+"s": 135.42,
+"e": 135.98,
+"p": 0.995
 },
 {
 "w": "prices",
-"s": 135.38,
-"e": 135.88,
+"s": 135.98,
+"e": 136.48,
 "p": 0.999
 },
 {
 "w": "rose",
-"s": 135.88,
-"e": 136.22,
-"p": 0.999
+"s": 136.48,
+"e": 136.84,
+"p": 0.998
 },
 {
 "w": "by",
-"s": 136.22,
-"e": 136.48,
+"s": 136.84,
+"e": 137.08,
 "p": 0.998
 },
 {
 "w": "about",
-"s": 136.48,
-"e": 136.74,
-"p": 0.989
+"s": 137.08,
+"e": 137.36,
+"p": 0.991
 },
 {
 "w": "1",
-"s": 136.74,
-"e": 137.12,
-"p": 0.978
+"s": 137.36,
+"e": 137.72,
+"p": 0.981
 },
 {
 "w": "%",
-"s": 137.12,
-"e": 137.4,
+"s": 137.72,
+"e": 138.02,
 "p": 0.993
 },
 {
 "w": "for",
-"s": 137.4,
-"e": 137.8,
-"p": 0.998
+"s": 138.02,
+"e": 138.4,
+"p": 0.997
 },
 {
 "w": "every",
-"s": 137.8,
-"e": 138.18,
+"s": 138.4,
+"e": 138.8,
 "p": 0.999
 },
 {
 "w": "1",
-"s": 138.18,
-"e": 138.44,
-"p": 0.996
+"s": 138.8,
+"e": 139.04,
+"p": 0.993
 },
 {
 "w": "%",
-"s": 138.44,
-"e": 138.76,
+"s": 139.04,
+"e": 139.38,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 138.76,
-"e": 139.04,
-"p": 0.994
+"s": 139.38,
+"e": 139.66,
+"p": 0.993
 },
 {
 "w": "tariff.",
-"s": 139.04,
-"e": 139.44,
-"p": 0.985
+"s": 139.66,
+"e": 140.06,
+"p": 0.989
 },
 {
 "w": "In",
-"s": 140.02,
-"e": 140.46,
+"s": 140.64,
+"e": 141.08,
 "p": 0.998
 },
 {
 "w": "other",
-"s": 140.46,
-"e": 140.62,
+"s": 141.08,
+"e": 141.28,
 "p": 1.0
 },
 {
 "w": "words,",
-"s": 140.62,
-"e": 140.98,
+"s": 141.28,
+"e": 141.58,
 "p": 1.0
 },
 {
 "w": "foreign",
-"s": 141.28,
-"e": 141.5,
+"s": 141.88,
+"e": 142.12,
 "p": 0.998
 },
 {
 "w": "sellers",
-"s": 141.5,
-"e": 141.96,
+"s": 142.12,
+"e": 142.58,
 "p": 0.998
 },
 {
 "w": "did",
-"s": 141.96,
-"e": 142.24,
-"p": 0.981
+"s": 142.58,
+"e": 142.84,
+"p": 0.984
 },
 {
 "w": "not",
-"s": 142.24,
-"e": 142.42,
+"s": 142.84,
+"e": 143.06,
 "p": 1.0
 },
 {
 "w": "cut",
-"s": 142.42,
-"e": 142.7,
+"s": 143.06,
+"e": 143.3,
 "p": 1.0
 },
 {
 "w": "their",
-"s": 142.7,
-"e": 142.88,
+"s": 143.3,
+"e": 143.5,
 "p": 0.999
 },
 {
 "w": "prices.",
-"s": 142.88,
-"e": 143.36,
+"s": 143.5,
+"e": 143.96,
 "p": 0.998
 },
 {
 "w": "American",
-"s": 144.14,
-"e": 144.82,
-"p": 0.999
+"s": 144.76,
+"e": 145.44,
+"p": 0.998
 },
 {
 "w": "importers",
-"s": 144.82,
-"e": 145.36,
-"p": 0.996
+"s": 145.44,
+"e": 145.98,
+"p": 0.995
 },
 {
 "w": "paid",
-"s": 145.36,
-"e": 145.7,
+"s": 145.98,
+"e": 146.32,
 "p": 0.999
 },
 {
 "w": "nearly",
-"s": 145.7,
-"e": 146.08,
-"p": 1.0
+"s": 146.32,
+"e": 146.66,
+"p": 0.999
 },
 {
 "w": "all",
-"s": 146.08,
-"e": 146.36,
+"s": 146.66,
+"e": 146.98,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 146.36,
-"e": 146.56,
+"s": 146.98,
+"e": 147.18,
 "p": 0.999
 },
 {
 "w": "it.",
-"s": 146.56,
-"e": 146.74,
+"s": 147.18,
+"e": 147.34,
 "p": 0.999
 },
 {
 "w": "In",
-"s": 147.3,
-"e": 147.98,
+"s": 147.96,
+"e": 148.6,
 "p": 0.999
 },
 {
 "w": "effect,",
-"s": 147.98,
-"e": 148.32,
+"s": 148.6,
+"e": 148.92,
 "p": 0.997
 },
 {
 "w": "the",
-"s": 148.58,
-"e": 148.66,
+"s": 149.18,
+"e": 149.26,
 "p": 0.999
 },
 {
 "w": "tariff",
-"s": 148.66,
-"e": 149.06,
-"p": 0.996
+"s": 149.26,
+"e": 149.68,
+"p": 0.997
 },
 {
 "w": "worked",
-"s": 149.06,
-"e": 149.42,
-"p": 0.998
+"s": 149.68,
+"e": 150.02,
+"p": 0.997
 },
 {
 "w": "like",
-"s": 149.42,
-"e": 149.62,
+"s": 150.02,
+"e": 150.24,
 "p": 1.0
 },
 {
 "w": "a",
-"s": 149.62,
-"e": 149.76,
+"s": 150.24,
+"e": 150.38,
 "p": 0.999
 },
 {
 "w": "tax",
-"s": 149.76,
-"e": 150.1,
+"s": 150.38,
+"e": 150.7,
 "p": 0.999
 },
 {
 "w": "on",
-"s": 150.1,
-"e": 150.34,
+"s": 150.7,
+"e": 150.96,
 "p": 1.0
 },
 {
 "w": "American",
-"s": 150.34,
-"e": 150.74,
-"p": 0.998
+"s": 150.96,
+"e": 151.36,
+"p": 0.997
 },
 {
 "w": "buyers",
-"s": 150.74,
-"e": 151.28,
+"s": 151.36,
+"e": 151.9,
 "p": 0.996
 },
 {
 "w": "of",
-"s": 151.28,
-"e": 151.5,
+"s": 151.9,
+"e": 152.12,
 "p": 0.999
 },
 {
 "w": "those",
-"s": 151.5,
-"e": 151.74,
-"p": 0.998
+"s": 152.12,
+"e": 152.36,
+"p": 0.997
 },
 {
 "w": "goods.",
-"s": 151.74,
-"e": 152.08,
-"p": 0.998
+"s": 152.36,
+"e": 152.7,
+"p": 0.997
 },
 {
-"w": "And",
-"s": 152.78,
-"e": 153.12,
-"p": 0.416
+"w": "and",
+"s": 152.7,
+"e": 153.74,
+"p": 0.396
 },
 {
 "w": "the",
-"s": 153.12,
-"e": 153.3,
+"s": 153.74,
+"e": 153.9,
 "p": 0.965
 },
 {
 "w": "cost",
-"s": 153.3,
-"e": 153.68,
-"p": 0.957
+"s": 153.9,
+"e": 154.3,
+"p": 0.959
 },
 {
 "w": "did",
-"s": 153.68,
-"e": 154.0,
-"p": 0.91
+"s": 154.3,
+"e": 154.62,
+"p": 0.923
 },
 {
 "w": "not",
-"s": 154.0,
-"e": 154.18,
+"s": 154.62,
+"e": 154.8,
 "p": 0.998
 },
 {
 "w": "stop",
-"s": 154.18,
-"e": 154.56,
-"p": 0.997
+"s": 154.8,
+"e": 155.22,
+"p": 0.999
 },
 {
 "w": "at",
-"s": 154.56,
-"e": 154.94,
-"p": 0.997
+"s": 155.22,
+"e": 155.56,
+"p": 0.998
 },
 {
 "w": "imports.",
-"s": 154.94,
-"e": 155.5,
-"p": 0.986
-},
-{
-"w": "With",
-"s": 156.08,
-"e": 156.62,
-"p": 0.989
-},
-{
-"w": "foreign",
-"s": 156.62,
-"e": 156.96,
-"p": 0.969
-},
-{
-"w": "steel",
-"s": 156.96,
-"e": 157.26,
-"p": 0.996
-},
-{
-"w": "more",
-"s": 157.26,
-"e": 157.56,
-"p": 0.987
-},
-{
-"w": "expensive,",
-"s": 157.56,
-"e": 158.16,
-"p": 0.999
-},
-{
-"w": "steel",
-"s": 158.52,
-"e": 158.84,
-"p": 0.985
-},
-{
-"w": "made",
-"s": 158.84,
-"e": 159.06,
-"p": 0.973
-},
-{
-"w": "at",
-"s": 159.06,
-"e": 159.2,
-"p": 0.992
-},
-{
-"w": "home",
-"s": 159.2,
-"e": 159.44,
-"p": 0.998
-},
-{
-"w": "could",
-"s": 159.44,
-"e": 159.74,
-"p": 0.981
-},
-{
-"w": "charge",
-"s": 159.74,
-"e": 160.1,
-"p": 0.997
-},
-{
-"w": "more",
-"s": 160.1,
-"e": 160.38,
-"p": 0.998
-},
-{
-"w": "too.",
-"s": 160.38,
-"e": 160.6,
-"p": 0.947
-},
-{
-"w": "The",
-"s": 160.92,
-"e": 161.6,
-"p": 0.983
-},
-{
-"w": "study",
-"s": 161.6,
-"e": 161.9,
-"p": 0.995
-},
-{
-"w": "found",
-"s": 161.9,
-"e": 162.26,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 162.26,
-"e": 162.5,
-"p": 0.983
-},
-{
-"w": "steel",
-"s": 162.5,
-"e": 162.84,
-"p": 0.97
-},
-{
-"w": "prices",
-"s": 162.84,
-"e": 163.28,
-"p": 0.996
-},
-{
-"w": "in",
-"s": 163.28,
-"e": 163.52,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 163.52,
-"e": 163.62,
-"p": 0.99
-},
-{
-"w": "United",
-"s": 163.62,
-"e": 163.9,
-"p": 0.867
-},
-{
-"w": "States",
-"s": 163.9,
-"e": 164.4,
-"p": 0.986
-},
-{
-"w": "rose",
-"s": 164.4,
-"e": 164.8,
-"p": 0.987
-},
-{
-"w": "by",
-"s": 164.8,
-"e": 165.06,
-"p": 0.996
-},
-{
-"w": "about",
-"s": 165.06,
-"e": 165.34,
-"p": 0.961
-},
-{
-"w": "2",
-"s": 165.34,
-"e": 165.62,
-"p": 0.998
-},
-{
-"w": ".4",
-"s": 165.62,
-"e": 166.22,
-"p": 0.997
-},
-{
-"w": "%",
-"s": 166.22,
-"e": 166.52,
-"p": 0.732
-},
-{
-"w": "and",
-"s": 166.52,
-"e": 167.34,
-"p": 0.989
-},
-{
-"w": "aluminium",
-"s": 167.34,
-"e": 167.78,
-"p": 0.91
-},
-{
-"w": "prices",
-"s": 167.78,
-"e": 168.38,
-"p": 0.992
-},
-{
-"w": "by",
-"s": 168.38,
-"e": 168.7,
+"s": 155.56,
+"e": 156.14,
 "p": 0.991
 },
 {
-"w": "about",
-"s": 168.7,
-"e": 169.04,
-"p": 0.961
+"w": "With",
+"s": 156.68,
+"e": 157.24,
+"p": 0.992
 },
 {
-"w": "1",
-"s": 169.04,
-"e": 169.36,
-"p": 0.999
-},
-{
-"w": ".6%.",
-"s": 169.36,
-"e": 170.68,
-"p": 0.975
-},
-{
-"w": "Steel",
-"s": 170.68,
-"e": 171.82,
-"p": 0.756
-},
-{
-"w": "makers",
-"s": 171.82,
-"e": 172.16,
-"p": 0.677
-},
-{
-"w": "gain.",
-"s": 172.16,
-"e": 172.56,
-"p": 0.552
-},
-{
-"w": "American",
-"s": 172.88,
-"e": 173.56,
-"p": 0.986
-},
-{
-"w": "steel",
-"s": 173.56,
-"e": 173.86,
-"p": 0.961
-},
-{
-"w": "production",
-"s": 173.86,
-"e": 174.36,
-"p": 0.99
-},
-{
-"w": "rose",
-"s": 174.36,
-"e": 174.82,
-"p": 0.303
-},
-{
-"w": "by",
-"s": 174.82,
-"e": 175.08,
-"p": 0.998
-},
-{
-"w": "about",
-"s": 175.08,
-"e": 175.36,
+"w": "foreign",
+"s": 157.24,
+"e": 157.56,
 "p": 0.982
 },
 {
-"w": "1",
-"s": 175.36,
-"e": 175.72,
-"p": 1.0
-},
-{
-"w": ".9%,",
-"s": 175.72,
-"e": 176.58,
-"p": 0.95
-},
-{
-"w": "worth",
-"s": 176.58,
-"e": 177.26,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 177.26,
-"e": 177.54,
-"p": 0.998
-},
-{
-"w": "1",
-"s": 177.54,
-"e": 177.8,
-"p": 0.226
-},
-{
-"w": ".3",
-"s": 177.8,
-"e": 178.4,
-"p": 1.0
-},
-{
-"w": "billion",
-"s": 178.4,
-"e": 178.86,
-"p": 0.96
-},
-{
-"w": "dollars",
-"s": 178.86,
-"e": 179.22,
-"p": 0.975
-},
-{
-"w": "in",
-"s": 179.22,
-"e": 179.54,
-"p": 0.998
-},
-{
-"w": "2021.",
-"s": 179.54,
-"e": 180.28,
-"p": 0.999
-},
-{
-"w": "But",
-"s": 180.9,
-"e": 181.54,
-"p": 0.999
-},
-{
-"w": "many",
-"s": 181.54,
-"e": 181.8,
-"p": 0.992
+"w": "steel",
+"s": 157.56,
+"e": 157.88,
+"p": 0.997
 },
 {
 "w": "more",
-"s": 181.8,
-"e": 182.04,
+"s": 157.88,
+"e": 158.2,
+"p": 0.984
+},
+{
+"w": "expensive,",
+"s": 158.2,
+"e": 158.78,
 "p": 0.999
 },
 {
-"w": "businesses",
-"s": 182.04,
-"e": 182.56,
-"p": 0.992
-},
-{
-"w": "use",
-"s": 182.56,
-"e": 182.98,
-"p": 0.98
-},
-{
 "w": "steel",
-"s": 182.98,
-"e": 183.32,
-"p": 0.992
+"s": 159.12,
+"e": 159.46,
+"p": 0.991
 },
 {
-"w": "than",
-"s": 183.32,
-"e": 183.66,
-"p": 0.992
+"w": "made",
+"s": 159.46,
+"e": 159.68,
+"p": 0.988
 },
 {
-"w": "make",
-"s": 183.66,
-"e": 183.98,
-"p": 0.995
+"w": "at",
+"s": 159.68,
+"e": 159.8,
+"p": 0.994
 },
 {
-"w": "it.",
-"s": 183.98,
-"e": 184.16,
+"w": "home",
+"s": 159.8,
+"e": 160.06,
+"p": 0.999
+},
+{
+"w": "could",
+"s": 160.06,
+"e": 160.34,
+"p": 0.985
+},
+{
+"w": "charge",
+"s": 160.34,
+"e": 160.7,
+"p": 0.998
+},
+{
+"w": "more",
+"s": 160.7,
+"e": 161.0,
+"p": 0.999
+},
+{
+"w": "too.",
+"s": 161.0,
+"e": 161.22,
+"p": 0.965
+},
+{
+"w": "The",
+"s": 161.78,
+"e": 162.22,
+"p": 0.988
+},
+{
+"w": "study",
+"s": 162.22,
+"e": 162.5,
 "p": 0.996
 },
 {
-"w": "Businesses",
-"s": 185.12,
-"e": 185.76,
+"w": "found",
+"s": 162.5,
+"e": 162.86,
 "p": 0.999
 },
 {
 "w": "that",
-"s": 185.76,
-"e": 185.94,
-"p": 0.999
-},
-{
-"w": "turn",
-"s": 185.94,
-"e": 186.24,
-"p": 0.852
+"s": 162.86,
+"e": 163.12,
+"p": 0.99
 },
 {
 "w": "steel",
-"s": 186.24,
-"e": 186.6,
+"s": 163.12,
+"e": 163.46,
+"p": 0.988
+},
+{
+"w": "prices",
+"s": 163.46,
+"e": 163.88,
 "p": 0.998
+},
+{
+"w": "in",
+"s": 163.88,
+"e": 164.14,
+"p": 0.996
+},
+{
+"w": "the",
+"s": 164.14,
+"e": 164.24,
+"p": 0.997
+},
+{
+"w": "United",
+"s": 164.24,
+"e": 164.52,
+"p": 0.899
+},
+{
+"w": "States",
+"s": 164.52,
+"e": 164.98,
+"p": 0.996
+},
+{
+"w": "rose",
+"s": 164.98,
+"e": 165.4,
+"p": 0.994
+},
+{
+"w": "by",
+"s": 165.4,
+"e": 165.66,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 165.66,
+"e": 165.96,
+"p": 0.979
+},
+{
+"w": "2",
+"s": 165.96,
+"e": 166.22,
+"p": 0.999
+},
+{
+"w": ".4",
+"s": 166.22,
+"e": 166.84,
+"p": 0.999
+},
+{
+"w": "%",
+"s": 166.84,
+"e": 167.14,
+"p": 0.847
 },
 {
 "w": "and",
-"s": 186.6,
-"e": 186.92,
-"p": 0.998
+"s": 167.14,
+"e": 167.96,
+"p": 0.997
 },
 {
 "w": "aluminium",
-"s": 186.92,
-"e": 187.36,
-"p": 0.966
+"s": 167.96,
+"e": 168.4,
+"p": 0.941
 },
 {
-"w": "into",
-"s": 187.36,
-"e": 187.8,
-"p": 0.999
+"w": "prices",
+"s": 168.4,
+"e": 169.0,
+"p": 0.996
 },
 {
-"w": "other",
-"s": 187.8,
-"e": 188.12,
-"p": 0.999
+"w": "by",
+"s": 169.0,
+"e": 169.32,
+"p": 0.995
 },
 {
-"w": "products",
-"s": 188.12,
-"e": 188.6,
-"p": 0.999
+"w": "about",
+"s": 169.32,
+"e": 169.64,
+"p": 0.989
 },
 {
-"w": "paid",
-"s": 188.6,
-"e": 188.96,
-"p": 0.976
-},
-{
-"w": "more",
-"s": 188.96,
-"e": 189.26,
-"p": 0.999
-},
-{
-"w": "for",
-"s": 189.26,
-"e": 189.48,
+"w": "1",
+"s": 169.64,
+"e": 169.98,
 "p": 1.0
 },
 {
-"w": "their",
-"s": 189.48,
-"e": 189.64,
-"p": 0.999
+"w": ".6%.",
+"s": 169.98,
+"e": 171.3,
+"p": 0.986
 },
 {
-"w": "metal.",
-"s": 189.64,
-"e": 189.9,
-"p": 0.974
+"w": "Steel",
+"s": 171.3,
+"e": 172.42,
+"p": 0.813
 },
 {
-"w": "In",
-"s": 190.48,
-"e": 190.92,
-"p": 0.999
+"w": "makers",
+"s": 172.42,
+"e": 172.78,
+"p": 0.758
 },
 {
-"w": "those",
-"s": 190.92,
-"e": 191.18,
-"p": 0.998
+"w": "gained.",
+"s": 172.78,
+"e": 173.18,
+"p": 0.486
 },
 {
-"w": "industries,",
-"s": 191.18,
-"e": 191.76,
-"p": 0.999
+"w": "American",
+"s": 173.48,
+"e": 174.14,
+"p": 0.996
+},
+{
+"w": "steel",
+"s": 174.14,
+"e": 174.48,
+"p": 0.987
 },
 {
 "w": "production",
-"s": 191.92,
-"e": 192.28,
+"s": 174.48,
+"e": 174.98,
+"p": 0.997
+},
+{
+"w": "rose",
+"s": 174.98,
+"e": 175.42,
+"p": 0.997
+},
+{
+"w": "by",
+"s": 175.42,
+"e": 175.68,
 "p": 0.999
 },
 {
+"w": "about",
+"s": 175.68,
+"e": 175.96,
+"p": 0.993
+},
+{
+"w": "1",
+"s": 175.96,
+"e": 176.26,
+"p": 0.954
+},
+{
+"w": ".9%,",
+"s": 176.26,
+"e": 177.2,
+"p": 0.895
+},
+{
+"w": "worth",
+"s": 177.2,
+"e": 177.88,
+"p": 0.99
+},
+{
+"w": "about",
+"s": 177.88,
+"e": 178.14,
+"p": 0.981
+},
+{
+"w": "1",
+"s": 178.14,
+"e": 178.4,
+"p": 0.287
+},
+{
+"w": ".3",
+"s": 178.4,
+"e": 179.02,
+"p": 0.996
+},
+{
+"w": "billion",
+"s": 179.02,
+"e": 179.46,
+"p": 0.922
+},
+{
+"w": "dollars",
+"s": 179.46,
+"e": 179.84,
+"p": 0.91
+},
+{
+"w": "in",
+"s": 179.84,
+"e": 180.16,
+"p": 0.991
+},
+{
+"w": "2021.",
+"s": 180.16,
+"e": 180.9,
+"p": 0.994
+},
+{
+"w": "But",
+"s": 181.48,
+"e": 182.16,
+"p": 0.994
+},
+{
+"w": "many",
+"s": 182.16,
+"e": 182.42,
+"p": 0.982
+},
+{
+"w": "more",
+"s": 182.42,
+"e": 182.64,
+"p": 0.997
+},
+{
+"w": "businesses",
+"s": 182.64,
+"e": 183.18,
+"p": 0.964
+},
+{
+"w": "use",
+"s": 183.18,
+"e": 183.58,
+"p": 0.941
+},
+{
+"w": "steel",
+"s": 183.58,
+"e": 183.94,
+"p": 0.97
+},
+{
+"w": "than",
+"s": 183.94,
+"e": 184.28,
+"p": 0.965
+},
+{
+"w": "make",
+"s": 184.28,
+"e": 184.58,
+"p": 0.985
+},
+{
+"w": "it.",
+"s": 184.58,
+"e": 184.76,
+"p": 0.991
+},
+{
+"w": "Businesses",
+"s": 185.7,
+"e": 186.38,
+"p": 0.997
+},
+{
+"w": "that",
+"s": 186.38,
+"e": 186.56,
+"p": 0.998
+},
+{
+"w": "turn",
+"s": 186.56,
+"e": 186.84,
+"p": 0.778
+},
+{
+"w": "steel",
+"s": 186.84,
+"e": 187.22,
+"p": 0.981
+},
+{
+"w": "and",
+"s": 187.22,
+"e": 187.54,
+"p": 0.991
+},
+{
+"w": "aluminium",
+"s": 187.54,
+"e": 188.0,
+"p": 0.936
+},
+{
+"w": "into",
+"s": 188.0,
+"e": 188.42,
+"p": 0.996
+},
+{
+"w": "other",
+"s": 188.42,
+"e": 188.72,
+"p": 0.996
+},
+{
+"w": "products",
+"s": 188.72,
+"e": 189.2,
+"p": 0.996
+},
+{
+"w": "paid",
+"s": 189.2,
+"e": 189.56,
+"p": 0.954
+},
+{
+"w": "more",
+"s": 189.56,
+"e": 189.88,
+"p": 0.998
+},
+{
+"w": "for",
+"s": 189.88,
+"e": 190.1,
+"p": 0.999
+},
+{
+"w": "their",
+"s": 190.1,
+"e": 190.24,
+"p": 0.996
+},
+{
+"w": "metal.",
+"s": 190.24,
+"e": 190.52,
+"p": 0.971
+},
+{
+"w": "In",
+"s": 191.2,
+"e": 191.54,
+"p": 0.996
+},
+{
+"w": "those",
+"s": 191.54,
+"e": 191.78,
+"p": 0.994
+},
+{
+"w": "industries,",
+"s": 191.78,
+"e": 192.36,
+"p": 0.994
+},
+{
+"w": "production",
+"s": 192.58,
+"e": 192.88,
+"p": 0.997
+},
+{
 "w": "fell",
-"s": 192.28,
-"e": 192.72,
+"s": 192.88,
+"e": 193.32,
 "p": 0.999
 },
 {
 "w": "by",
-"s": 192.72,
-"e": 193.04,
-"p": 0.998
+"s": 193.32,
+"e": 193.66,
+"p": 0.992
 },
 {
 "w": "about",
-"s": 193.04,
-"e": 193.3,
-"p": 0.994
+"s": 193.66,
+"e": 193.92,
+"p": 0.98
 },
 {
 "w": "0",
-"s": 193.3,
-"e": 193.72,
-"p": 0.999
+"s": 193.92,
+"e": 194.32,
+"p": 0.996
 },
 {
 "w": ".6%,",
-"s": 193.72,
-"e": 194.72,
-"p": 0.985
+"s": 194.32,
+"e": 195.32,
+"p": 0.956
 },
 {
 "w": "worth",
-"s": 194.72,
-"e": 195.42,
-"p": 0.999
+"s": 195.32,
+"e": 196.04,
+"p": 0.996
 },
 {
 "w": "about",
-"s": 195.42,
-"e": 195.66,
-"p": 0.999
+"s": 196.04,
+"e": 196.26,
+"p": 0.994
 },
 {
 "w": "3",
-"s": 195.66,
-"e": 195.92,
-"p": 0.937
+"s": 196.26,
+"e": 196.52,
+"p": 0.876
 },
 {
 "w": ".5",
-"s": 195.92,
-"e": 196.58,
-"p": 0.999
+"s": 196.52,
+"e": 197.18,
+"p": 0.998
 },
 {
 "w": "billion",
-"s": 196.58,
-"e": 196.94,
-"p": 0.993
+"s": 197.18,
+"e": 197.56,
+"p": 0.983
 },
 {
 "w": "dollars",
-"s": 196.94,
-"e": 197.38,
-"p": 0.986
+"s": 197.56,
+"e": 197.96,
+"p": 0.976
 },
 {
 "w": "in",
-"s": 197.38,
-"e": 197.66,
-"p": 0.997
+"s": 197.96,
+"e": 198.28,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 197.66,
-"e": 197.78,
-"p": 0.999
+"s": 198.28,
+"e": 198.38,
+"p": 0.996
 },
 {
 "w": "same",
-"s": 197.78,
-"e": 198.04,
-"p": 1.0
+"s": 198.38,
+"e": 198.64,
+"p": 0.999
 },
 {
 "w": "year.",
-"s": 198.04,
-"e": 198.32,
+"s": 198.64,
+"e": 198.94,
 "p": 1.0
 },
 {
 "w": "That",
-"s": 199.0,
-"e": 199.46,
-"p": 0.999
+"s": 199.48,
+"e": 200.06,
+"p": 0.997
 },
 {
 "w": "fall",
-"s": 199.46,
-"e": 199.76,
-"p": 0.999
-},
-{
-"w": "was",
-"s": 199.76,
-"e": 199.98,
-"p": 1.0
-},
-{
-"w": "bigger",
-"s": 199.98,
-"e": 200.32,
-"p": 0.999
-},
-{
-"w": "than",
-"s": 200.32,
-"e": 200.56,
-"p": 0.999
-},
-{
-"w": "the",
-"s": 200.56,
-"e": 200.7,
-"p": 0.998
-},
-{
-"w": "gain",
-"s": 200.7,
-"e": 201.02,
-"p": 0.998
-},
-{
-"w": "for",
-"s": 201.02,
-"e": 201.24,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 201.24,
-"e": 201.4,
-"p": 0.98
-},
-{
-"w": "steel",
-"s": 201.4,
-"e": 201.66,
+"s": 200.06,
+"e": 200.38,
 "p": 0.992
 },
 {
-"w": "makers.",
-"s": 201.66,
-"e": 202.06,
-"p": 0.737
-},
-{
-"w": "Then",
-"s": 202.7,
-"e": 203.34,
-"p": 0.999
-},
-{
-"w": "there",
-"s": 203.34,
-"e": 203.52,
-"p": 0.973
-},
-{
-"w": "is",
-"s": 203.52,
-"e": 203.66,
-"p": 0.991
-},
-{
-"w": "the",
-"s": 203.66,
-"e": 203.78,
+"w": "was",
+"s": 200.38,
+"e": 200.6,
 "p": 0.998
 },
 {
-"w": "boomerang.",
-"s": 203.78,
+"w": "bigger",
+"s": 200.6,
+"e": 200.94,
+"p": 0.998
+},
+{
+"w": "than",
+"s": 200.94,
+"e": 201.16,
+"p": 0.996
+},
+{
+"w": "the",
+"s": 201.16,
+"e": 201.32,
+"p": 0.994
+},
+{
+"w": "gain",
+"s": 201.32,
+"e": 201.62,
+"p": 0.997
+},
+{
+"w": "for",
+"s": 201.62,
+"e": 201.84,
+"p": 0.993
+},
+{
+"w": "the",
+"s": 201.84,
+"e": 201.98,
+"p": 0.955
+},
+{
+"w": "steel",
+"s": 201.98,
+"e": 202.28,
+"p": 0.98
+},
+{
+"w": "makers.",
+"s": 202.28,
+"e": 202.62,
+"p": 0.771
+},
+{
+"w": "workers.",
+"s": 202.62,
+"e": 202.76,
+"p": 0.038
+},
+{
+"w": "Then",
+"s": 203.38,
+"e": 203.94,
+"p": 0.97
+},
+{
+"w": "there",
+"s": 203.94,
+"e": 204.12,
+"p": 0.941
+},
+{
+"w": "is",
+"s": 204.12,
 "e": 204.28,
-"p": 0.974
+"p": 0.887
+},
+{
+"w": "the",
+"s": 204.28,
+"e": 204.4,
+"p": 0.987
+},
+{
+"w": "boomerang.",
+"s": 204.4,
+"e": 204.92,
+"p": 0.973
 },
 {
 "w": "When",
-"s": 205.14,
-"e": 205.52,
-"p": 0.804
+"s": 205.42,
+"e": 206.14,
+"p": 0.99
 },
 {
 "w": "one",
-"s": 205.52,
-"e": 205.72,
+"s": 206.14,
+"e": 206.34,
 "p": 0.998
 },
 {
 "w": "country",
-"s": 205.72,
-"e": 206.06,
-"p": 0.997
+"s": 206.34,
+"e": 206.68,
+"p": 0.996
 },
 {
 "w": "puts",
-"s": 206.06,
-"e": 206.36,
+"s": 206.68,
+"e": 206.98,
 "p": 0.997
 },
 {
 "w": "up",
-"s": 206.36,
-"e": 206.54,
-"p": 0.969
+"s": 206.98,
+"e": 207.16,
+"p": 0.963
 },
 {
 "w": "tariffs,",
-"s": 206.54,
-"e": 206.9,
-"p": 0.991
-},
-{
-"w": "others",
-"s": 207.24,
-"e": 207.56,
+"s": 207.16,
+"e": 207.52,
 "p": 0.989
 },
 {
+"w": "others",
+"s": 207.86,
+"e": 208.2,
+"p": 0.984
+},
+{
 "w": "often",
-"s": 207.56,
-"e": 207.98,
-"p": 0.991
+"s": 208.2,
+"e": 208.6,
+"p": 0.985
 },
 {
 "w": "answer",
-"s": 207.98,
-"e": 208.44,
+"s": 208.6,
+"e": 209.04,
 "p": 0.996
 },
 {
 "w": "with",
-"s": 208.44,
-"e": 208.62,
-"p": 0.995
+"s": 209.04,
+"e": 209.24,
+"p": 0.994
 },
 {
 "w": "their",
-"s": 208.62,
-"e": 208.8,
+"s": 209.24,
+"e": 209.4,
 "p": 0.998
 },
 {
 "w": "own.",
-"s": 208.8,
-"e": 209.04,
+"s": 209.4,
+"e": 209.66,
 "p": 1.0
 },
 {
 "w": "Six",
-"s": 209.58,
-"e": 210.1,
-"p": 0.943
+"s": 209.98,
+"e": 210.7,
+"p": 0.926
 },
 {
 "w": "trading",
-"s": 210.1,
-"e": 210.48,
+"s": 210.7,
+"e": 211.1,
 "p": 0.994
 },
 {
 "w": "partners,",
-"s": 210.48,
-"e": 211.06,
+"s": 211.1,
+"e": 211.68,
 "p": 0.997
 },
 {
 "w": "including",
-"s": 211.26,
-"e": 211.7,
-"p": 0.998
+"s": 211.86,
+"e": 212.3,
+"p": 0.997
 },
 {
 "w": "India,",
-"s": 211.7,
-"e": 212.16,
+"s": 212.3,
+"e": 212.78,
 "p": 0.998
 },
 {
 "w": "put",
-"s": 212.48,
-"e": 212.6,
-"p": 0.997
+"s": 213.1,
+"e": 213.22,
+"p": 0.998
 },
 {
 "w": "tariffs",
-"s": 212.6,
-"e": 213.0,
-"p": 0.994
+"s": 213.22,
+"e": 213.62,
+"p": 0.996
 },
 {
 "w": "on",
-"s": 213.0,
-"e": 213.24,
+"s": 213.62,
+"e": 213.86,
 "p": 1.0
 },
 {
 "w": "American",
-"s": 213.24,
-"e": 213.64,
-"p": 0.996
+"s": 213.86,
+"e": 214.24,
+"p": 0.995
 },
 {
 "w": "goods",
-"s": 213.64,
-"e": 214.04,
-"p": 0.989
+"s": 214.24,
+"e": 214.66,
+"p": 0.991
 },
 {
 "w": "in",
-"s": 214.04,
-"e": 214.26,
-"p": 0.993
+"s": 214.66,
+"e": 214.88,
+"p": 0.995
 },
 {
 "w": "reply.",
-"s": 214.26,
-"e": 214.64,
-"p": 0.998
+"s": 214.88,
+"e": 215.24,
+"p": 0.999
 },
 {
 "w": "The",
-"s": 215.24,
-"e": 215.72,
-"p": 0.987
+"s": 215.9,
+"e": 216.34,
+"p": 0.985
 },
 {
 "w": "United",
-"s": 215.72,
-"e": 215.98,
-"p": 0.958
+"s": 216.34,
+"e": 216.6,
+"p": 0.903
 },
 {
 "w": "States",
-"s": 215.98,
-"e": 216.4,
-"p": 0.997
+"s": 216.6,
+"e": 217.02,
+"p": 0.995
 },
 {
 "w": "Department",
-"s": 216.4,
-"e": 216.8,
-"p": 0.948
+"s": 217.02,
+"e": 217.4,
+"p": 0.957
 },
 {
 "w": "of",
-"s": 216.8,
-"e": 217.1,
+"s": 217.4,
+"e": 217.72,
 "p": 0.997
 },
 {
 "w": "Agriculture",
-"s": 217.1,
-"e": 217.66,
-"p": 0.992
+"s": 217.72,
+"e": 218.26,
+"p": 0.99
 },
 {
 "w": "estimates",
-"s": 217.66,
-"e": 218.26,
-"p": 0.991
+"s": 218.26,
+"e": 218.88,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 218.26,
-"e": 218.68,
+"s": 218.88,
+"e": 219.3,
 "p": 0.997
 },
 {
 "w": "American",
-"s": 218.68,
-"e": 219.22,
+"s": 219.3,
+"e": 219.84,
 "p": 0.993
 },
 {
 "w": "farm",
-"s": 219.22,
-"e": 219.7,
+"s": 219.84,
+"e": 220.3,
 "p": 0.909
 },
 {
 "w": "exports",
-"s": 219.7,
-"e": 220.38,
+"s": 220.3,
+"e": 220.98,
 "p": 0.997
 },
 {
 "w": "lost",
-"s": 220.38,
-"e": 220.96,
-"p": 0.988
+"s": 220.98,
+"e": 221.58,
+"p": 0.992
 },
 {
 "w": "more",
-"s": 220.96,
-"e": 221.2,
-"p": 0.996
+"s": 221.58,
+"e": 221.82,
+"p": 0.994
 },
 {
 "w": "than",
-"s": 221.2,
-"e": 221.4,
+"s": 221.82,
+"e": 222.0,
 "p": 0.998
 },
 {
 "w": "$27",
-"s": 221.4,
-"e": 222.1,
-"p": 0.845
+"s": 222.0,
+"e": 222.72,
+"p": 0.864
 },
 {
 "w": "billion",
-"s": 222.1,
-"e": 222.58,
-"p": 0.866
+"s": 222.72,
+"e": 223.18,
+"p": 0.849
 },
 {
 "w": "from",
-"s": 222.58,
-"e": 223.26,
-"p": 0.927
+"s": 223.18,
+"e": 223.86,
+"p": 0.942
 },
 {
 "w": "mid",
-"s": 223.26,
-"e": 223.6,
+"s": 223.86,
+"e": 224.2,
 "p": 0.995
 },
 {
 "w": "-2018",
-"s": 223.6,
-"e": 224.24,
-"p": 0.873
+"s": 224.2,
+"e": 224.9,
+"p": 0.921
 },
 {
 "w": "to",
-"s": 224.24,
-"e": 224.7,
-"p": 0.989
+"s": 224.9,
+"e": 225.32,
+"p": 0.995
 },
 {
 "w": "the",
-"s": 224.7,
-"e": 224.82,
-"p": 0.988
+"s": 225.32,
+"e": 225.42,
+"p": 0.985
 },
 {
 "w": "end",
-"s": 224.82,
-"e": 225.04,
+"s": 225.42,
+"e": 225.66,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 225.04,
-"e": 225.16,
-"p": 0.998
+"s": 225.66,
+"e": 225.78,
+"p": 0.997
 },
 {
 "w": "2019.",
-"s": 225.16,
-"e": 225.8,
+"s": 225.78,
+"e": 226.44,
 "p": 0.996
 },
 {
 "w": "Farmers",
-"s": 226.8,
-"e": 227.56,
+"s": 227.46,
+"e": 228.18,
 "p": 0.996
 },
 {
 "w": "who",
-"s": 227.56,
-"e": 227.7,
+"s": 228.18,
+"e": 228.32,
 "p": 0.973
 },
 {
 "w": "had",
-"s": 227.7,
-"e": 227.9,
-"p": 0.99
+"s": 228.32,
+"e": 228.52,
+"p": 0.984
 },
 {
 "w": "never",
-"s": 227.9,
-"e": 228.24,
+"s": 228.52,
+"e": 228.86,
 "p": 0.999
 },
 {
 "w": "imported",
-"s": 228.24,
-"e": 228.8,
-"p": 0.995
+"s": 228.86,
+"e": 229.4,
+"p": 0.833
 },
 {
 "w": "anything",
-"s": 228.8,
-"e": 229.32,
-"p": 0.998
-},
-{
-"w": "ended",
-"s": 229.32,
-"e": 229.88,
-"p": 0.919
-},
-{
-"w": "up",
-"s": 229.88,
-"e": 230.08,
-"p": 0.999
-},
-{
-"w": "paying",
-"s": 230.08,
-"e": 230.36,
-"p": 0.999
-},
-{
-"w": "for",
-"s": 230.36,
-"e": 230.62,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 230.62,
-"e": 230.74,
-"p": 0.987
-},
-{
-"w": "tariff.",
-"s": 230.74,
-"e": 231.14,
-"p": 0.997
-},
-{
-"w": "Now,",
-"s": 231.66,
-"e": 232.18,
-"p": 0.972
-},
-{
-"w": "what",
-"s": 232.28,
-"e": 232.36,
+"s": 229.4,
+"e": 229.94,
 "p": 0.996
 },
 {
-"w": "about",
-"s": 232.36,
-"e": 232.6,
-"p": 0.999
+"w": "ended",
+"s": 229.94,
+"e": 230.48,
+"p": 0.392
 },
 {
-"w": "India?",
-"s": 232.6,
-"e": 232.98,
-"p": 0.999
+"w": "up",
+"s": 230.48,
+"e": 230.7,
+"p": 0.995
 },
 {
-"w": "According",
-"s": 233.94,
-"e": 234.32,
-"p": 0.9
-},
-{
-"w": "to",
-"s": 234.32,
-"e": 234.6,
+"w": "paying",
+"s": 230.7,
+"e": 230.98,
 "p": 0.998
 },
 {
+"w": "for",
+"s": 230.98,
+"e": 231.24,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 231.24,
+"e": 231.36,
+"p": 0.982
+},
+{
+"w": "tariff.",
+"s": 231.36,
+"e": 231.76,
+"p": 0.993
+},
+{
+"w": "Now",
+"s": 232.44,
+"e": 232.78,
+"p": 0.93
+},
+{
+"w": "what",
+"s": 232.78,
+"e": 232.96,
+"p": 0.768
+},
+{
+"w": "about",
+"s": 232.96,
+"e": 233.2,
+"p": 0.998
+},
+{
+"w": "India?",
+"s": 233.2,
+"e": 233.62,
+"p": 0.994
+},
+{
+"w": "According",
+"s": 234.3,
+"e": 234.98,
+"p": 0.994
+},
+{
+"w": "to",
+"s": 234.98,
+"e": 235.22,
+"p": 0.997
+},
+{
 "w": "the",
-"s": 234.6,
-"e": 234.72,
-"p": 0.975
+"s": 235.22,
+"e": 235.32,
+"p": 0.973
 },
 {
 "w": "World",
-"s": 234.72,
-"e": 234.94,
-"p": 0.864
+"s": 235.32,
+"e": 235.56,
+"p": 0.893
 },
 {
 "w": "Trade",
-"s": 234.94,
-"e": 235.18,
-"p": 0.993
+"s": 235.56,
+"e": 235.82,
+"p": 0.99
 },
 {
 "w": "Organization,",
-"s": 235.18,
-"e": 235.92,
-"p": 0.617
+"s": 235.82,
+"e": 236.54,
+"p": 0.654
 },
 {
 "w": "India's",
-"s": 236.4,
-"e": 236.98,
-"p": 0.991
-},
-{
-"w": "simple",
-"s": 236.98,
-"e": 237.28,
-"p": 0.649
-},
-{
-"w": "average",
-"s": 237.28,
-"e": 237.7,
-"p": 0.962
-},
-{
-"w": "tariff",
-"s": 237.7,
-"e": 238.24,
-"p": 0.978
-},
-{
-"w": "in",
-"s": 238.24,
-"e": 238.4,
-"p": 0.984
-},
-{
-"w": "2025",
-"s": 238.4,
-"e": 239.0,
-"p": 0.991
-},
-{
-"w": "was",
-"s": 239.0,
-"e": 239.8,
-"p": 0.989
-},
-{
-"w": "16%.",
-"s": 239.8,
-"e": 240.62,
-"p": 0.952
-},
-{
-"w": "A",
-"s": 241.44,
-"e": 241.78,
+"s": 237.02,
+"e": 237.58,
 "p": 0.993
 },
 {
 "w": "simple",
-"s": 241.78,
-"e": 242.14,
-"p": 0.983
+"s": 237.58,
+"e": 237.88,
+"p": 0.59
 },
 {
 "w": "average",
-"s": 242.14,
-"e": 242.62,
+"s": 237.88,
+"e": 238.32,
+"p": 0.967
+},
+{
+"w": "tariff",
+"s": 238.32,
+"e": 238.86,
+"p": 0.986
+},
+{
+"w": "in",
+"s": 238.86,
+"e": 239.02,
+"p": 0.989
+},
+{
+"w": "2025",
+"s": 239.02,
+"e": 239.64,
+"p": 0.987
+},
+{
+"w": "was",
+"s": 239.64,
+"e": 240.4,
+"p": 0.988
+},
+{
+"w": "16%.",
+"s": 240.4,
+"e": 241.26,
+"p": 0.95
+},
+{
+"w": "A",
+"s": 242.06,
+"e": 242.4,
+"p": 0.994
+},
+{
+"w": "simple",
+"s": 242.4,
+"e": 242.74,
+"p": 0.981
+},
+{
+"w": "average",
+"s": 242.74,
+"e": 243.24,
 "p": 0.998
 },
 {
 "w": "counts",
-"s": 242.62,
-"e": 243.02,
-"p": 0.996
+"s": 243.24,
+"e": 243.64,
+"p": 0.992
 },
 {
 "w": "every",
-"s": 243.02,
-"e": 243.46,
-"p": 0.994
+"s": 243.64,
+"e": 244.08,
+"p": 0.993
 },
 {
 "w": "product",
-"s": 243.46,
-"e": 243.9,
+"s": 244.08,
+"e": 244.5,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 243.9,
-"e": 244.12,
-"p": 0.994
+"s": 244.5,
+"e": 244.72,
+"p": 0.992
 },
 {
 "w": "same,",
-"s": 244.12,
-"e": 244.44,
+"s": 244.72,
+"e": 245.04,
 "p": 1.0
 },
 {
 "w": "whether",
-"s": 244.7,
-"e": 245.04,
-"p": 0.997
+"s": 245.3,
+"e": 245.66,
+"p": 0.994
 },
 {
 "w": "India",
-"s": 245.04,
-"e": 245.4,
+"s": 245.66,
+"e": 246.02,
 "p": 0.998
 },
 {
 "w": "buys",
-"s": 245.4,
-"e": 245.82,
+"s": 246.02,
+"e": 246.44,
 "p": 0.997
 },
 {
 "w": "a",
-"s": 245.82,
-"e": 245.96,
+"s": 246.44,
+"e": 246.58,
 "p": 0.993
 },
 {
 "w": "lot",
-"s": 245.96,
-"e": 246.2,
+"s": 246.58,
+"e": 246.8,
 "p": 0.997
 },
 {
 "w": "of",
-"s": 246.2,
-"e": 246.38,
-"p": 0.984
+"s": 246.8,
+"e": 246.98,
+"p": 0.98
 },
 {
 "w": "it",
-"s": 246.38,
-"e": 246.58,
+"s": 246.98,
+"e": 247.2,
 "p": 0.996
 },
 {
 "w": "or",
-"s": 246.58,
-"e": 246.96,
-"p": 0.689
+"s": 247.2,
+"e": 247.58,
+"p": 0.687
 },
 {
 "w": "very",
-"s": 246.96,
-"e": 247.3,
+"s": 247.58,
+"e": 247.92,
 "p": 0.996
 },
 {
 "w": "little.",
-"s": 247.3,
-"e": 247.64,
+"s": 247.92,
+"e": 248.24,
 "p": 0.999
 },
 {
 "w": "On",
-"s": 248.1,
-"e": 248.78,
-"p": 0.991
+"s": 249.08,
+"e": 249.42,
+"p": 0.995
 },
 {
 "w": "farm",
-"s": 248.78,
-"e": 249.12,
-"p": 0.966
+"s": 249.42,
+"e": 249.74,
+"p": 0.96
 },
 {
 "w": "goods",
-"s": 249.12,
-"e": 249.36,
-"p": 0.982
+"s": 249.74,
+"e": 249.98,
+"p": 0.986
 },
 {
 "w": "it",
-"s": 249.36,
-"e": 249.56,
-"p": 0.663
+"s": 249.98,
+"e": 250.16,
+"p": 0.768
 },
 {
 "w": "was",
-"s": 249.56,
-"e": 249.74,
+"s": 250.16,
+"e": 250.36,
 "p": 0.998
 },
 {
 "w": "about",
-"s": 249.74,
-"e": 249.96,
-"p": 0.974
+"s": 250.36,
+"e": 250.58,
+"p": 0.981
 },
 {
 "w": "36",
-"s": 249.96,
-"e": 250.56,
-"p": 0.998
+"s": 250.58,
+"e": 251.18,
+"p": 0.997
 },
 {
 "w": "%",
-"s": 250.56,
-"e": 250.96,
-"p": 0.559
+"s": 251.18,
+"e": 251.58,
+"p": 0.668
 },
 {
 "w": "and",
-"s": 250.96,
-"e": 251.56,
-"p": 0.987
+"s": 251.58,
+"e": 252.18,
+"p": 0.99
 },
 {
 "w": "on",
-"s": 251.56,
-"e": 251.74,
-"p": 0.983
+"s": 252.18,
+"e": 252.34,
+"p": 0.977
 },
 {
 "w": "other",
-"s": 251.74,
-"e": 252.0,
+"s": 252.34,
+"e": 252.62,
 "p": 0.996
 },
 {
 "w": "goods",
-"s": 252.0,
-"e": 252.26,
-"p": 0.993
+"s": 252.62,
+"e": 252.88,
+"p": 0.994
 },
 {
 "w": "about",
-"s": 252.26,
-"e": 252.52,
-"p": 0.909
+"s": 252.88,
+"e": 253.14,
+"p": 0.913
 },
 {
 "w": "13%.",
-"s": 252.52,
-"e": 253.64,
-"p": 0.987
+"s": 253.14,
+"e": 254.26,
+"p": 0.989
 },
 {
 "w": "High",
-"s": 253.64,
-"e": 254.66,
-"p": 0.991
+"s": 254.94,
+"e": 255.26,
+"p": 0.636
 },
 {
 "w": "farm",
-"s": 254.66,
-"e": 254.98,
-"p": 0.984
+"s": 255.26,
+"e": 255.6,
+"p": 0.97
 },
 {
 "w": "tariffs",
-"s": 254.98,
-"e": 255.36,
-"p": 0.969
+"s": 255.6,
+"e": 255.98,
+"p": 0.989
 },
 {
 "w": "are",
-"s": 255.36,
-"e": 255.62,
+"s": 255.98,
+"e": 256.24,
 "p": 0.998
 },
 {
 "w": "meant",
-"s": 255.62,
-"e": 255.82,
-"p": 0.997
+"s": 256.24,
+"e": 256.44,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 255.82,
-"e": 256.0,
+"s": 256.44,
+"e": 256.62,
 "p": 1.0
 },
 {
 "w": "protect",
-"s": 256.0,
-"e": 256.34,
+"s": 256.62,
+"e": 256.94,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 256.34,
-"e": 256.54,
+"s": 256.94,
+"e": 257.14,
 "p": 0.998
 },
 {
 "w": "incomes",
-"s": 256.54,
-"e": 256.98,
-"p": 0.976
+"s": 257.14,
+"e": 257.58,
+"p": 0.991
 },
 {
 "w": "of",
-"s": 256.98,
-"e": 257.16,
-"p": 0.999
+"s": 257.58,
+"e": 257.78,
+"p": 0.998
 },
 {
 "w": "farmers.",
-"s": 257.16,
-"e": 257.6,
-"p": 0.972
+"s": 257.78,
+"e": 258.22,
+"p": 0.988
 },
 {
 "w": "For",
-"s": 258.08,
-"e": 258.76,
-"p": 0.989
+"s": 258.82,
+"e": 259.36,
+"p": 0.992
 },
 {
 "w": "comparison,",
-"s": 258.76,
-"e": 259.32,
+"s": 259.36,
+"e": 259.94,
 "p": 0.999
 },
 {
 "w": "China's",
-"s": 259.68,
-"e": 260.04,
-"p": 0.996
-},
-{
-"w": "simple",
-"s": 260.04,
-"e": 260.3,
-"p": 0.975
-},
-{
-"w": "average",
-"s": 260.3,
-"e": 260.76,
+"s": 260.28,
+"e": 260.66,
 "p": 0.998
 },
 {
+"w": "simple",
+"s": 260.66,
+"e": 260.9,
+"p": 0.962
+},
+{
+"w": "average",
+"s": 260.9,
+"e": 261.38,
+"p": 0.999
+},
+{
 "w": "was",
-"s": 260.76,
-"e": 261.02,
+"s": 261.38,
+"e": 261.62,
 "p": 0.998
 },
 {
 "w": "7",
-"s": 261.02,
-"e": 261.32,
-"p": 0.997
-},
-{
-"w": ".5%.",
-"s": 261.32,
-"e": 262.14,
-"p": 0.872
-},
-{
-"w": "India",
-"s": 262.88,
-"e": 263.48,
-"p": 0.874
-},
-{
-"w": "has",
-"s": 263.48,
-"e": 263.72,
-"p": 0.908
-},
-{
-"w": "also",
-"s": 263.72,
-"e": 264.1,
-"p": 0.991
-},
-{
-"w": "promised",
-"s": 264.1,
-"e": 264.54,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 264.54,
-"e": 264.72,
-"p": 0.986
-},
-{
-"w": "World",
-"s": 264.72,
-"e": 264.96,
-"p": 0.85
-},
-{
-"w": "Trade",
-"s": 264.96,
-"e": 265.24,
-"p": 0.991
-},
-{
-"w": "Organization",
-"s": 265.24,
-"e": 265.96,
-"p": 0.734
-},
-{
-"w": "a",
-"s": 265.96,
-"e": 266.3,
-"p": 0.988
-},
-{
-"w": "ceiling,",
-"s": 266.3,
-"e": 266.76,
-"p": 0.856
-},
-{
-"w": "called",
-"s": 267.02,
-"e": 267.48,
-"p": 0.987
-},
-{
-"w": "the",
-"s": 267.48,
-"e": 267.64,
-"p": 0.973
-},
-{
-"w": "Bound",
-"s": 267.64,
-"e": 268.04,
-"p": 0.695
-},
-{
-"w": "Rate,",
-"s": 268.04,
-"e": 268.32,
-"p": 0.858
-},
-{
-"w": "which",
-"s": 268.54,
-"e": 268.8,
-"p": 0.997
-},
-{
-"w": "averages",
-"s": 268.8,
-"e": 269.36,
-"p": 0.99
-},
-{
-"w": "about",
-"s": 269.36,
-"e": 269.66,
-"p": 0.963
-},
-{
-"w": "51%.",
-"s": 269.66,
-"e": 270.58,
-"p": 0.948
-},
-{
-"w": "It",
-"s": 270.58,
-"e": 271.78,
-"p": 0.99
-},
-{
-"w": "works",
-"s": 271.78,
-"e": 272.12,
-"p": 0.997
-},
-{
-"w": "like",
-"s": 272.12,
-"e": 272.36,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 272.36,
-"e": 272.5,
-"p": 0.994
-},
-{
-"w": "maximum",
-"s": 272.5,
-"e": 272.96,
+"s": 261.62,
+"e": 261.94,
 "p": 0.995
 },
 {
-"w": "retail",
-"s": 272.96,
-"e": 273.38,
-"p": 0.998
+"w": ".5%.",
+"s": 261.94,
+"e": 262.76,
+"p": 0.98
 },
 {
-"w": "price",
-"s": 273.38,
-"e": 273.84,
-"p": 0.998
+"w": "India",
+"s": 263.46,
+"e": 264.1,
+"p": 0.997
 },
 {
-"w": "printed",
-"s": 273.84,
-"e": 274.26,
-"p": 0.993
+"w": "has",
+"s": 264.1,
+"e": 264.34,
+"p": 0.981
 },
 {
-"w": "on",
-"s": 274.26,
-"e": 274.48,
+"w": "also",
+"s": 264.34,
+"e": 264.7,
 "p": 0.999
+},
+{
+"w": "promised",
+"s": 264.7,
+"e": 265.16,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 265.16,
+"e": 265.34,
+"p": 0.995
+},
+{
+"w": "World",
+"s": 265.34,
+"e": 265.58,
+"p": 0.858
+},
+{
+"w": "Trade",
+"s": 265.58,
+"e": 265.84,
+"p": 0.998
+},
+{
+"w": "Organization",
+"s": 265.84,
+"e": 266.58,
+"p": 0.833
 },
 {
 "w": "a",
-"s": 274.48,
-"e": 274.6,
-"p": 0.993
+"s": 266.58,
+"e": 266.9,
+"p": 0.997
 },
 {
-"w": "packet.",
-"s": 274.6,
-"e": 274.9,
-"p": 0.983
+"w": "ceiling,",
+"s": 266.9,
+"e": 267.38,
+"p": 0.937
 },
 {
-"w": "A",
-"s": 275.34,
-"e": 275.94,
-"p": 0.993
+"w": "called",
+"s": 267.54,
+"e": 268.1,
+"p": 0.996
 },
 {
-"w": "shop",
-"s": 275.94,
-"e": 276.22,
-"p": 0.994
+"w": "the",
+"s": 268.1,
+"e": 268.26,
+"p": 0.992
 },
 {
-"w": "can",
-"s": 276.22,
-"e": 276.44,
+"w": "bound",
+"s": 268.26,
+"e": 268.6,
+"p": 0.44
+},
+{
+"w": "rate,",
+"s": 268.6,
+"e": 268.94,
+"p": 0.986
+},
+{
+"w": "which",
+"s": 269.16,
+"e": 269.42,
 "p": 0.999
 },
 {
+"w": "averages",
+"s": 269.42,
+"e": 269.96,
+"p": 0.996
+},
+{
+"w": "about",
+"s": 269.96,
+"e": 270.28,
+"p": 0.988
+},
+{
+"w": "51%.",
+"s": 270.28,
+"e": 271.2,
+"p": 0.992
+},
+{
+"w": "It",
+"s": 271.2,
+"e": 272.4,
+"p": 0.997
+},
+{
+"w": "works",
+"s": 272.4,
+"e": 272.74,
+"p": 0.999
+},
+{
+"w": "like",
+"s": 272.74,
+"e": 272.98,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 272.98,
+"e": 273.12,
+"p": 0.998
+},
+{
+"w": "maximum",
+"s": 273.12,
+"e": 273.58,
+"p": 0.998
+},
+{
+"w": "retail",
+"s": 273.58,
+"e": 274.0,
+"p": 0.999
+},
+{
+"w": "price",
+"s": 274.0,
+"e": 274.46,
+"p": 0.999
+},
+{
+"w": "printed",
+"s": 274.46,
+"e": 274.88,
+"p": 0.995
+},
+{
+"w": "on",
+"s": 274.88,
+"e": 275.1,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 275.1,
+"e": 275.2,
+"p": 0.998
+},
+{
+"w": "packet.",
+"s": 275.2,
+"e": 275.52,
+"p": 0.991
+},
+{
+"w": "A",
+"s": 275.98,
+"e": 276.56,
+"p": 0.998
+},
+{
+"w": "shop",
+"s": 276.56,
+"e": 276.84,
+"p": 0.999
+},
+{
+"w": "can",
+"s": 276.84,
+"e": 277.06,
+"p": 1.0
+},
+{
 "w": "charge",
-"s": 276.44,
-"e": 276.78,
+"s": 277.06,
+"e": 277.42,
 "p": 0.999
 },
 {
 "w": "less",
-"s": 276.78,
-"e": 277.08,
-"p": 0.999
+"s": 277.42,
+"e": 277.68,
+"p": 1.0
 },
 {
 "w": "than",
-"s": 277.08,
-"e": 277.3,
-"p": 0.992
+"s": 277.68,
+"e": 277.9,
+"p": 0.998
 },
 {
 "w": "that",
-"s": 277.3,
-"e": 277.5,
-"p": 0.992
+"s": 277.9,
+"e": 278.12,
+"p": 0.997
 },
 {
 "w": "price,",
-"s": 277.5,
-"e": 277.88,
-"p": 0.995
+"s": 278.12,
+"e": 278.5,
+"p": 0.997
 },
 {
 "w": "but",
-"s": 278.1,
-"e": 278.18,
-"p": 0.998
-},
-{
-"w": "never",
-"s": 278.18,
-"e": 278.46,
+"s": 278.72,
+"e": 278.8,
 "p": 0.999
 },
 {
+"w": "never",
+"s": 278.8,
+"e": 279.08,
+"p": 1.0
+},
+{
 "w": "more.",
-"s": 278.46,
-"e": 278.78,
-"p": 0.995
+"s": 279.08,
+"e": 279.4,
+"p": 0.997
 },
 {
 "w": "India",
-"s": 279.4,
-"e": 280.0,
-"p": 0.998
+"s": 280.2,
+"e": 280.58,
+"p": 0.981
 },
 {
 "w": "charges",
-"s": 280.0,
-"e": 280.42,
+"s": 280.58,
+"e": 281.0,
 "p": 0.997
 },
 {
 "w": "far",
-"s": 280.42,
-"e": 280.86,
+"s": 281.0,
+"e": 281.48,
 "p": 0.997
 },
 {
 "w": "below",
-"s": 280.86,
-"e": 281.2,
+"s": 281.48,
+"e": 281.8,
 "p": 0.999
 },
 {
 "w": "its",
-"s": 281.2,
-"e": 281.4,
-"p": 0.997
+"s": 281.8,
+"e": 282.02,
+"p": 0.998
 },
 {
 "w": "ceiling,",
-"s": 281.4,
-"e": 281.76,
+"s": 282.02,
+"e": 282.36,
 "p": 0.997
 },
 {
 "w": "which",
-"s": 282.0,
-"e": 282.22,
+"s": 282.72,
+"e": 282.84,
 "p": 0.997
 },
 {
 "w": "leaves",
-"s": 282.22,
-"e": 282.5,
-"p": 0.998
+"s": 282.84,
+"e": 283.14,
+"p": 0.999
 },
 {
 "w": "it",
-"s": 282.5,
-"e": 282.68,
-"p": 0.993
+"s": 283.14,
+"e": 283.3,
+"p": 0.994
 },
 {
 "w": "room",
-"s": 282.68,
-"e": 282.92,
-"p": 0.997
+"s": 283.3,
+"e": 283.54,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 282.92,
-"e": 283.14,
+"s": 283.54,
+"e": 283.76,
 "p": 1.0
 },
 {
 "w": "raise",
-"s": 283.14,
-"e": 283.44,
+"s": 283.76,
+"e": 284.04,
 "p": 0.999
 },
 {
 "w": "tariffs",
-"s": 283.44,
-"e": 283.9,
-"p": 0.992
+"s": 284.04,
+"e": 284.52,
+"p": 0.997
 },
 {
 "w": "without",
-"s": 283.9,
-"e": 284.24,
-"p": 0.996
+"s": 284.52,
+"e": 284.86,
+"p": 0.997
 },
 {
 "w": "breaking",
-"s": 284.24,
-"e": 284.7,
+"s": 284.86,
+"e": 285.3,
 "p": 0.999
 },
 {
 "w": "its",
-"s": 284.7,
-"e": 284.92,
-"p": 0.996
-},
-{
-"w": "promise.",
-"s": 284.92,
-"e": 285.34,
+"s": 285.3,
+"e": 285.54,
 "p": 0.997
 },
 {
-"w": "Governments",
-"s": 286.22,
-"e": 286.9,
-"p": 0.944
-},
-{
-"w": "use",
-"s": 286.9,
-"e": 287.14,
-"p": 0.995
-},
-{
-"w": "tariffs",
-"s": 287.14,
-"e": 287.54,
-"p": 0.988
-},
-{
-"w": "for",
-"s": 287.54,
-"e": 287.96,
+"w": "promise.",
+"s": 285.54,
+"e": 285.96,
 "p": 0.998
 },
 {
-"w": "real",
-"s": 287.96,
-"e": 288.26,
+"w": "Governments",
+"s": 286.84,
+"e": 287.52,
+"p": 0.973
+},
+{
+"w": "use",
+"s": 287.52,
+"e": 287.74,
+"p": 0.993
+},
+{
+"w": "tariffs",
+"s": 287.74,
+"e": 288.2,
+"p": 0.991
+},
+{
+"w": "for",
+"s": 288.2,
+"e": 288.56,
 "p": 0.999
 },
 {
+"w": "real",
+"s": 288.56,
+"e": 288.86,
+"p": 0.998
+},
+{
 "w": "reasons.",
-"s": 288.26,
-"e": 288.78,
-"p": 1.0
+"s": 288.86,
+"e": 289.4,
+"p": 0.999
 },
 {
 "w": "They",
-"s": 289.36,
-"e": 290.04,
+"s": 289.98,
+"e": 290.66,
 "p": 0.997
 },
 {
 "w": "can",
-"s": 290.04,
-"e": 290.2,
+"s": 290.66,
+"e": 290.82,
 "p": 0.999
 },
 {
 "w": "protect",
-"s": 290.2,
-"e": 290.6,
+"s": 290.82,
+"e": 291.2,
 "p": 0.999
 },
 {
 "w": "farmers",
-"s": 290.6,
-"e": 291.12,
+"s": 291.2,
+"e": 291.74,
 "p": 0.999
 },
 {
 "w": "and",
-"s": 291.12,
-"e": 291.46,
+"s": 291.74,
+"e": 292.06,
 "p": 0.999
 },
 {
 "w": "young",
-"s": 291.46,
-"e": 291.72,
+"s": 292.06,
+"e": 292.34,
 "p": 0.998
 },
 {
 "w": "industries",
-"s": 291.72,
-"e": 292.24,
+"s": 292.34,
+"e": 292.86,
 "p": 0.999
 },
 {
 "w": "from",
-"s": 292.24,
-"e": 292.6,
+"s": 292.86,
+"e": 293.2,
 "p": 1.0
 },
 {
 "w": "sudden",
-"s": 292.6,
-"e": 292.96,
-"p": 0.995
+"s": 293.2,
+"e": 293.58,
+"p": 0.993
 },
 {
 "w": "foreign",
-"s": 292.96,
-"e": 293.32,
-"p": 1.0
+"s": 293.58,
+"e": 293.92,
+"p": 0.999
 },
 {
 "w": "competition,",
-"s": 293.32,
-"e": 293.94,
+"s": 293.92,
+"e": 294.56,
 "p": 1.0
 },
 {
 "w": "and",
-"s": 294.24,
-"e": 294.56,
+"s": 294.82,
+"e": 295.18,
 "p": 0.999
 },
 {
 "w": "they",
-"s": 294.56,
-"e": 294.72,
+"s": 295.18,
+"e": 295.32,
 "p": 0.998
 },
 {
 "w": "raise",
-"s": 294.72,
-"e": 295.06,
-"p": 0.998
+"s": 295.32,
+"e": 295.66,
+"p": 0.999
 },
 {
 "w": "money.",
-"s": 295.06,
-"e": 295.36,
-"p": 1.0
+"s": 295.66,
+"e": 295.96,
+"p": 0.999
 },
 {
 "w": "In",
-"s": 295.7,
-"e": 296.38,
+"s": 296.44,
+"e": 297.0,
 "p": 0.994
 },
 {
 "w": "2024",
-"s": 296.38,
-"e": 297.0,
-"p": 0.99
+"s": 297.0,
+"e": 297.6,
+"p": 0.986
 },
 {
 "w": "-25,",
-"s": 297.0,
-"e": 297.9,
-"p": 0.936
+"s": 297.6,
+"e": 298.48,
+"p": 0.907
 },
 {
 "w": "India",
-"s": 298.36,
-"e": 298.68,
+"s": 298.94,
+"e": 299.3,
 "p": 0.999
 },
 {
 "w": "collected",
-"s": 298.68,
-"e": 299.16,
+"s": 299.3,
+"e": 299.78,
 "p": 0.999
 },
 {
 "w": "about",
-"s": 299.16,
-"e": 299.5,
-"p": 0.997
+"s": 299.78,
+"e": 300.1,
+"p": 0.995
 },
 {
 "w": "2",
-"s": 299.5,
-"e": 299.76,
-"p": 0.788
+"s": 300.1,
+"e": 300.34,
+"p": 0.439
 },
 {
 "w": ",33",
-"s": 299.76,
-"e": 300.54,
-"p": 0.973
+"s": 300.34,
+"e": 301.12,
+"p": 0.963
 },
 {
 "w": ",000",
-"s": 300.54,
-"e": 301.2,
-"p": 0.985
+"s": 301.12,
+"e": 301.82,
+"p": 0.982
 },
 {
 "w": "crore",
-"s": 301.2,
-"e": 301.58,
-"p": 0.974
+"s": 301.82,
+"e": 302.22,
+"p": 0.972
 },
 {
 "w": "rupees",
-"s": 301.58,
-"e": 301.92,
-"p": 0.907
+"s": 302.22,
+"e": 302.5,
+"p": 0.798
 },
 {
 "w": "in",
-"s": 301.92,
-"e": 302.24,
+"s": 302.5,
+"e": 302.88,
 "p": 1.0
 },
 {
 "w": "customs",
-"s": 302.24,
-"e": 302.58,
-"p": 0.99
+"s": 302.88,
+"e": 303.22,
+"p": 0.988
 },
 {
 "w": "duty.",
-"s": 302.58,
-"e": 303.06,
-"p": 0.998
+"s": 303.22,
+"e": 303.66,
+"p": 0.995
 },
 {
 "w": "That",
-"s": 303.54,
-"e": 304.14,
+"s": 304.08,
+"e": 304.76,
 "p": 0.999
 },
 {
 "w": "was",
-"s": 304.14,
-"e": 304.32,
+"s": 304.76,
+"e": 304.92,
 "p": 0.999
 },
 {
 "w": "about",
-"s": 304.32,
-"e": 304.56,
+"s": 304.92,
+"e": 305.18,
 "p": 0.999
 },
 {
 "w": "6",
-"s": 304.56,
-"e": 304.9,
-"p": 0.99
+"s": 305.18,
+"e": 305.52,
+"p": 0.969
 },
 {
 "w": "%",
-"s": 304.9,
-"e": 305.24,
-"p": 0.983
+"s": 305.52,
+"e": 305.84,
+"p": 0.965
 },
 {
 "w": "of",
-"s": 305.24,
-"e": 305.6,
+"s": 305.84,
+"e": 306.22,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 305.6,
-"e": 305.74,
-"p": 0.999
+"s": 306.22,
+"e": 306.36,
+"p": 0.998
 },
 {
 "w": "central",
-"s": 305.74,
-"e": 306.06,
-"p": 0.942
+"s": 306.36,
+"e": 306.68,
+"p": 0.939
 },
 {
 "w": "government's",
-"s": 306.06,
-"e": 306.68,
-"p": 0.996
+"s": 306.68,
+"e": 307.3,
+"p": 0.994
 },
 {
 "w": "gross",
-"s": 306.68,
-"e": 307.0,
-"p": 0.996
+"s": 307.3,
+"e": 307.6,
+"p": 0.993
 },
 {
 "w": "tax",
-"s": 307.0,
-"e": 307.28,
+"s": 307.6,
+"e": 307.9,
 "p": 0.998
 },
 {
 "w": "revenue.",
-"s": 307.28,
-"e": 307.82,
+"s": 307.9,
+"e": 308.42,
 "p": 0.999
 },
 {
 "w": "But",
-"s": 308.24,
-"e": 308.82,
-"p": 0.998
+"s": 308.42,
+"e": 309.42,
+"p": 0.594
 },
 {
 "w": "the",
-"s": 308.82,
-"e": 308.94,
-"p": 0.996
+"s": 309.42,
+"e": 309.54,
+"p": 0.971
 },
 {
 "w": "same",
-"s": 308.94,
-"e": 309.16,
-"p": 0.994
-},
-{
-"w": "rules",
-"s": 309.16,
-"e": 309.5,
-"p": 0.999
-},
-{
-"w": "apply",
-"s": 309.5,
-"e": 309.82,
-"p": 1.0
-},
-{
-"w": "here.",
-"s": 309.82,
-"e": 310.08,
-"p": 1.0
-},
-{
-"w": "When",
-"s": 310.96,
-"e": 311.28,
-"p": 0.887
-},
-{
-"w": "India",
-"s": 311.28,
-"e": 311.58,
+"s": 309.54,
+"e": 309.78,
 "p": 0.997
 },
 {
+"w": "rules",
+"s": 309.78,
+"e": 310.08,
+"p": 0.995
+},
+{
+"w": "apply",
+"s": 310.08,
+"e": 310.42,
+"p": 0.997
+},
+{
+"w": "here.",
+"s": 310.42,
+"e": 310.68,
+"p": 0.999
+},
+{
+"w": "When",
+"s": 311.36,
+"e": 311.9,
+"p": 0.974
+},
+{
+"w": "India",
+"s": 311.9,
+"e": 312.18,
+"p": 0.998
+},
+{
 "w": "raises",
-"s": 311.58,
-"e": 311.96,
+"s": 312.18,
+"e": 312.56,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 311.96,
-"e": 312.16,
-"p": 0.993
+"s": 312.56,
+"e": 312.78,
+"p": 0.995
 },
 {
 "w": "tariff,",
-"s": 312.16,
-"e": 312.62,
-"p": 0.993
+"s": 312.78,
+"e": 313.22,
+"p": 0.996
 },
 {
 "w": "Indian",
-"s": 313.0,
-"e": 313.24,
-"p": 0.997
+"s": 313.58,
+"e": 313.86,
+"p": 0.998
 },
 {
 "w": "buyers",
-"s": 313.24,
-"e": 313.72,
-"p": 0.994
-},
-{
-"w": "and",
-"s": 313.72,
-"e": 314.0,
-"p": 0.993
-},
-{
-"w": "Indian",
-"s": 314.0,
-"e": 314.26,
-"p": 0.993
-},
-{
-"w": "firms",
-"s": 314.26,
-"e": 314.74,
+"s": 313.86,
+"e": 314.3,
 "p": 0.997
 },
 {
+"w": "and",
+"s": 314.3,
+"e": 314.62,
+"p": 0.996
+},
+{
+"w": "Indian",
+"s": 314.62,
+"e": 314.88,
+"p": 0.994
+},
+{
+"w": "firms",
+"s": 314.88,
+"e": 315.36,
+"p": 0.998
+},
+{
 "w": "that",
-"s": 314.74,
-"e": 315.0,
+"s": 315.36,
+"e": 315.6,
 "p": 0.998
 },
 {
 "w": "use",
-"s": 315.0,
-"e": 315.32,
-"p": 0.993
+"s": 315.6,
+"e": 315.92,
+"p": 0.994
 },
 {
 "w": "imported",
-"s": 315.32,
-"e": 315.82,
+"s": 315.92,
+"e": 316.44,
 "p": 0.996
 },
 {
 "w": "parts",
-"s": 315.82,
-"e": 316.24,
+"s": 316.44,
+"e": 316.86,
 "p": 0.998
 },
 {
 "w": "usually",
-"s": 316.24,
-"e": 316.74,
-"p": 0.908
+"s": 316.86,
+"e": 317.34,
+"p": 0.937
 },
 {
 "w": "carry",
-"s": 316.74,
-"e": 317.16,
-"p": 0.998
-},
-{
-"w": "much",
-"s": 317.16,
-"e": 317.48,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 317.48,
-"e": 317.64,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 317.64,
-"e": 317.74,
-"p": 0.993
-},
-{
-"w": "cost.",
-"s": 317.74,
-"e": 318.08,
-"p": 0.996
-},
-{
-"w": "A",
-"s": 318.56,
-"e": 319.16,
-"p": 0.996
-},
-{
-"w": "phone",
-"s": 319.16,
-"e": 319.42,
-"p": 0.997
-},
-{
-"w": "made",
-"s": 319.42,
-"e": 319.68,
-"p": 0.998
-},
-{
-"w": "in",
-"s": 319.68,
-"e": 319.86,
+"s": 317.34,
+"e": 317.78,
 "p": 0.999
 },
 {
+"w": "much",
+"s": 317.78,
+"e": 318.08,
+"p": 0.998
+},
+{
+"w": "of",
+"s": 318.08,
+"e": 318.24,
+"p": 0.999
+},
+{
+"w": "the",
+"s": 318.24,
+"e": 318.36,
+"p": 0.996
+},
+{
+"w": "cost.",
+"s": 318.36,
+"e": 318.68,
+"p": 0.998
+},
+{
+"w": "A",
+"s": 319.18,
+"e": 319.78,
+"p": 0.995
+},
+{
+"w": "phone",
+"s": 319.78,
+"e": 320.02,
+"p": 0.995
+},
+{
+"w": "made",
+"s": 320.02,
+"e": 320.28,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 320.28,
+"e": 320.48,
+"p": 1.0
+},
+{
 "w": "India",
-"s": 319.86,
-"e": 320.2,
-"p": 0.997
+"s": 320.48,
+"e": 320.8,
+"p": 0.998
 },
 {
 "w": "still",
-"s": 320.2,
-"e": 320.58,
-"p": 0.989
+"s": 320.8,
+"e": 321.2,
+"p": 0.994
 },
 {
 "w": "uses",
-"s": 320.58,
-"e": 321.02,
+"s": 321.2,
+"e": 321.64,
 "p": 0.998
 },
 {
 "w": "many",
-"s": 321.02,
-"e": 321.34,
+"s": 321.64,
+"e": 321.94,
 "p": 0.998
 },
 {
 "w": "imported",
-"s": 321.34,
-"e": 321.92,
-"p": 0.995
+"s": 321.94,
+"e": 322.52,
+"p": 0.996
 },
 {
 "w": "parts,",
-"s": 321.92,
-"e": 322.4,
+"s": 322.52,
+"e": 323.02,
 "p": 0.999
 },
 {
 "w": "so",
-"s": 322.62,
-"e": 322.86,
-"p": 0.998
+"s": 323.24,
+"e": 323.46,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 322.86,
-"e": 323.04,
-"p": 0.995
+"s": 323.46,
+"e": 323.62,
+"p": 0.998
 },
 {
 "w": "tariff",
-"s": 323.04,
-"e": 323.42,
-"p": 0.997
+"s": 323.62,
+"e": 324.02,
+"p": 0.998
 },
 {
 "w": "on",
-"s": 323.42,
-"e": 323.54,
+"s": 324.02,
+"e": 324.16,
 "p": 0.996
 },
 {
 "w": "those",
-"s": 323.54,
-"e": 323.76,
-"p": 0.995
+"s": 324.16,
+"e": 324.36,
+"p": 0.997
 },
 {
 "w": "parts",
-"s": 323.76,
-"e": 324.06,
+"s": 324.36,
+"e": 324.7,
 "p": 0.999
 },
 {
 "w": "can",
-"s": 324.06,
-"e": 324.3,
+"s": 324.7,
+"e": 324.92,
 "p": 0.999
 },
 {
 "w": "raise",
-"s": 324.3,
-"e": 324.58,
+"s": 324.92,
+"e": 325.18,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 324.58,
-"e": 324.74,
+"s": 325.18,
+"e": 325.36,
 "p": 0.999
 },
 {
 "w": "price",
-"s": 324.74,
-"e": 325.04,
-"p": 0.997
-},
-{
-"w": "of",
-"s": 325.04,
-"e": 325.24,
-"p": 0.996
-},
-{
-"w": "an",
-"s": 325.24,
-"e": 325.36,
-"p": 0.994
-},
-{
-"w": "Indian",
 "s": 325.36,
-"e": 325.68,
+"e": 325.64,
 "p": 0.998
 },
 {
+"w": "of",
+"s": 325.64,
+"e": 325.84,
+"p": 0.998
+},
+{
+"w": "an",
+"s": 325.84,
+"e": 325.98,
+"p": 0.996
+},
+{
+"w": "Indian",
+"s": 325.98,
+"e": 326.3,
+"p": 0.999
+},
+{
 "w": "phone.",
-"s": 325.68,
-"e": 326.06,
+"s": 326.3,
+"e": 326.66,
 "p": 0.998
 },
 {
 "w": "Whether",
-"s": 326.7,
-"e": 327.3,
-"p": 0.996
+"s": 327.3,
+"e": 327.9,
+"p": 0.997
 },
 {
 "w": "that",
-"s": 327.3,
-"e": 327.5,
-"p": 0.992
+"s": 327.9,
+"e": 328.12,
+"p": 0.997
 },
 {
 "w": "is",
-"s": 327.5,
-"e": 327.66,
-"p": 0.984
+"s": 328.12,
+"e": 328.28,
+"p": 0.985
 },
 {
 "w": "worth",
-"s": 327.66,
-"e": 327.98,
+"s": 328.28,
+"e": 328.58,
 "p": 0.998
 },
 {
 "w": "it",
-"s": 327.98,
-"e": 328.28,
-"p": 0.997
+"s": 328.58,
+"e": 328.88,
+"p": 0.998
 },
 {
 "w": "depends",
-"s": 328.28,
-"e": 328.72,
-"p": 0.886
+"s": 328.88,
+"e": 329.34,
+"p": 0.931
 },
 {
 "w": "on",
-"s": 328.72,
-"e": 329.02,
-"p": 0.994
+"s": 329.34,
+"e": 329.64,
+"p": 0.997
 },
 {
 "w": "what",
-"s": 329.02,
-"e": 329.28,
+"s": 329.64,
+"e": 329.88,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 329.28,
-"e": 329.44,
+"s": 329.88,
+"e": 330.06,
 "p": 0.997
 },
 {
 "w": "tariff",
-"s": 329.44,
-"e": 329.82,
+"s": 330.06,
+"e": 330.44,
 "p": 0.997
 },
 {
 "w": "is",
-"s": 329.82,
-"e": 329.98,
+"s": 330.44,
+"e": 330.58,
 "p": 0.999
 },
 {
 "w": "meant",
-"s": 329.98,
-"e": 330.22,
+"s": 330.58,
+"e": 330.82,
 "p": 1.0
 },
 {
 "w": "to",
-"s": 330.22,
-"e": 330.4,
+"s": 330.82,
+"e": 331.02,
 "p": 1.0
 },
 {
 "w": "protect.",
-"s": 330.4,
-"e": 330.78,
+"s": 331.02,
+"e": 331.4,
 "p": 0.999
 },
 {
 "w": "So",
-"s": 331.48,
-"e": 332.08,
-"p": 0.99
+"s": 332.08,
+"e": 332.68,
+"p": 0.994
 },
 {
 "w": "here",
-"s": 332.08,
-"e": 332.36,
-"p": 0.888
+"s": 332.68,
+"e": 332.96,
+"p": 0.953
 },
 {
 "w": "is",
-"s": 332.36,
-"e": 332.52,
-"p": 0.946
+"s": 332.96,
+"e": 333.14,
+"p": 0.972
 },
 {
 "w": "one",
-"s": 332.52,
-"e": 332.74,
-"p": 0.996
+"s": 333.14,
+"e": 333.34,
+"p": 0.998
 },
 {
 "w": "idea",
-"s": 332.74,
-"e": 333.06,
-"p": 0.997
+"s": 333.34,
+"e": 333.66,
+"p": 0.998
 },
 {
 "w": "to",
-"s": 333.06,
-"e": 333.26,
-"p": 0.998
+"s": 333.66,
+"e": 333.88,
+"p": 0.999
 },
 {
 "w": "keep.",
-"s": 333.26,
-"e": 333.52,
-"p": 0.998
+"s": 333.88,
+"e": 334.12,
+"p": 0.999
 },
 {
 "w": "A",
-"s": 333.94,
-"e": 334.54,
-"p": 0.995
+"s": 334.56,
+"e": 335.16,
+"p": 0.994
 },
 {
 "w": "tariff",
-"s": 334.54,
-"e": 334.98,
-"p": 0.99
+"s": 335.16,
+"e": 335.6,
+"p": 0.994
 },
 {
 "w": "is",
-"s": 334.98,
-"e": 335.12,
+"s": 335.6,
+"e": 335.74,
 "p": 1.0
 },
 {
 "w": "collected",
-"s": 335.12,
-"e": 335.52,
-"p": 0.999
+"s": 335.74,
+"e": 336.12,
+"p": 0.998
 },
 {
 "w": "at",
-"s": 335.52,
-"e": 335.76,
-"p": 0.999
+"s": 336.12,
+"e": 336.38,
+"p": 1.0
 },
 {
 "w": "the",
-"s": 335.76,
-"e": 335.88,
+"s": 336.38,
+"e": 336.5,
 "p": 0.999
 },
 {
-"w": "border,",
-"s": 335.88,
-"e": 336.22,
-"p": 0.999
+"w": "border",
+"s": 336.5,
+"e": 336.84,
+"p": 0.781
 },
 {
 "w": "but",
-"s": 336.22,
-"e": 336.72,
-"p": 0.77
+"s": 336.84,
+"e": 337.34,
+"p": 0.596
 },
 {
 "w": "it",
-"s": 336.72,
-"e": 336.88,
-"p": 0.985
+"s": 337.34,
+"e": 337.5,
+"p": 0.968
 },
 {
 "w": "is",
-"s": 336.88,
-"e": 337.0,
-"p": 0.988
+"s": 337.5,
+"e": 337.62,
+"p": 0.982
 },
 {
 "w": "paid",
-"s": 337.0,
-"e": 337.26,
-"p": 0.999
+"s": 337.62,
+"e": 337.86,
+"p": 0.996
 },
 {
 "w": "by",
-"s": 337.26,
-"e": 337.44,
-"p": 0.998
+"s": 337.86,
+"e": 338.06,
+"p": 0.994
 },
 {
 "w": "whoever",
-"s": 337.44,
-"e": 337.8,
-"p": 0.996
+"s": 338.06,
+"e": 338.4,
+"p": 0.99
 },
 {
 "w": "has",
-"s": 337.8,
-"e": 338.1,
-"p": 0.999
+"s": 338.4,
+"e": 338.7,
+"p": 0.997
 },
 {
 "w": "the",
-"s": 338.1,
-"e": 338.26,
-"p": 0.999
+"s": 338.7,
+"e": 338.86,
+"p": 0.997
 },
 {
 "w": "fewest",
-"s": 338.26,
-"e": 338.7,
-"p": 0.999
+"s": 338.86,
+"e": 339.32,
+"p": 0.997
 },
 {
 "w": "choices.",
-"s": 338.7,
-"e": 339.12,
-"p": 0.998
+"s": 339.32,
+"e": 339.72,
+"p": 0.993
 },
 {
 "w": "Most",
-"s": 339.84,
-"e": 340.44,
-"p": 0.995
+"s": 340.42,
+"e": 341.06,
+"p": 0.985
 },
 {
 "w": "often",
-"s": 340.44,
-"e": 340.82,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 340.82,
-"e": 341.26,
-"p": 0.29
-},
-{
-"w": "is",
-"s": 341.26,
-"e": 341.42,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 341.42,
-"e": 341.56,
-"p": 0.998
-},
-{
-"w": "people",
-"s": 341.56,
-"e": 341.9,
-"p": 1.0
-},
-{
-"w": "and",
-"s": 341.9,
-"e": 342.16,
-"p": 0.999
-},
-{
-"w": "businesses",
-"s": 342.16,
-"e": 342.64,
+"s": 341.06,
+"e": 341.44,
 "p": 0.996
 },
 {
-"w": "in",
-"s": 342.64,
-"e": 342.96,
-"p": 0.999
+"w": "that",
+"s": 341.44,
+"e": 341.88,
+"p": 0.64
+},
+{
+"w": "is",
+"s": 341.88,
+"e": 342.04,
+"p": 0.991
 },
 {
 "w": "the",
-"s": 342.96,
-"e": 343.06,
-"p": 0.997
+"s": 342.04,
+"e": 342.16,
+"p": 0.985
 },
 {
-"w": "country",
-"s": 343.06,
-"e": 343.42,
+"w": "people",
+"s": 342.16,
+"e": 342.52,
 "p": 0.998
-},
-{
-"w": "that",
-"s": 343.42,
-"e": 343.92,
-"p": 0.992
-},
-{
-"w": "puts",
-"s": 343.92,
-"e": 344.24,
-"p": 0.992
-},
-{
-"w": "the",
-"s": 344.24,
-"e": 344.4,
-"p": 0.998
-},
-{
-"w": "tariff",
-"s": 344.4,
-"e": 344.78,
-"p": 0.997
-},
-{
-"w": "in",
-"s": 344.78,
-"e": 344.94,
-"p": 0.999
-},
-{
-"w": "place.",
-"s": 344.94,
-"e": 345.24,
-"p": 1.0
-},
-{
-"w": "The",
-"s": 345.54,
-"e": 346.08,
-"p": 0.992
-},
-{
-"w": "next",
-"s": 346.08,
-"e": 346.26,
-"p": 1.0
-},
-{
-"w": "time",
-"s": 346.26,
-"e": 346.48,
-"p": 1.0
-},
-{
-"w": "you",
-"s": 346.48,
-"e": 346.62,
-"p": 0.999
-},
-{
-"w": "hear",
-"s": 346.62,
-"e": 346.84,
-"p": 0.999
-},
-{
-"w": "that",
-"s": 346.84,
-"e": 347.06,
-"p": 0.999
-},
-{
-"w": "a",
-"s": 347.06,
-"e": 347.2,
-"p": 0.997
-},
-{
-"w": "tariff",
-"s": 347.2,
-"e": 347.62,
-"p": 0.998
-},
-{
-"w": "will",
-"s": 347.62,
-"e": 347.76,
-"p": 0.999
-},
-{
-"w": "make",
-"s": 347.76,
-"e": 347.98,
-"p": 0.999
-},
-{
-"w": "another",
-"s": 347.98,
-"e": 348.32,
-"p": 0.999
-},
-{
-"w": "country",
-"s": 348.32,
-"e": 348.74,
-"p": 0.999
-},
-{
-"w": "pay,",
-"s": 348.74,
-"e": 349.1,
-"p": 0.999
-},
-{
-"w": "ask",
-"s": 349.4,
-"e": 349.9,
-"p": 0.997
-},
-{
-"w": "one",
-"s": 349.9,
-"e": 350.16,
-"p": 0.998
-},
-{
-"w": "question.",
-"s": 350.16,
-"e": 350.6,
-"p": 1.0
-},
-{
-"w": "Who",
-"s": 351.08,
-"e": 351.68,
-"p": 0.997
-},
-{
-"w": "here",
-"s": 351.68,
-"e": 351.96,
-"p": 1.0
-},
-{
-"w": "buys",
-"s": 351.96,
-"e": 352.34,
-"p": 1.0
-},
-{
-"w": "this",
-"s": 352.34,
-"e": 352.74,
-"p": 1.0
 },
 {
 "w": "and",
-"s": 352.74,
-"e": 353.22,
-"p": 0.908
+"s": 342.52,
+"e": 342.78,
+"p": 0.995
+},
+{
+"w": "businesses",
+"s": 342.78,
+"e": 343.26,
+"p": 0.986
+},
+{
+"w": "in",
+"s": 343.26,
+"e": 343.56,
+"p": 0.996
+},
+{
+"w": "the",
+"s": 343.56,
+"e": 343.66,
+"p": 0.991
+},
+{
+"w": "country",
+"s": 343.66,
+"e": 344.04,
+"p": 0.995
+},
+{
+"w": "that",
+"s": 344.04,
+"e": 344.52,
+"p": 0.983
+},
+{
+"w": "puts",
+"s": 344.52,
+"e": 344.86,
+"p": 0.981
+},
+{
+"w": "the",
+"s": 344.86,
+"e": 345.02,
+"p": 0.993
+},
+{
+"w": "tariff",
+"s": 345.02,
+"e": 345.4,
+"p": 0.992
+},
+{
+"w": "in",
+"s": 345.4,
+"e": 345.54,
+"p": 0.997
+},
+{
+"w": "place.",
+"s": 345.54,
+"e": 345.86,
+"p": 0.998
+},
+{
+"w": "The",
+"s": 346.18,
+"e": 346.7,
+"p": 0.979
+},
+{
+"w": "next",
+"s": 346.7,
+"e": 346.88,
+"p": 0.999
+},
+{
+"w": "time",
+"s": 346.88,
+"e": 347.08,
+"p": 0.998
+},
+{
+"w": "you",
+"s": 347.08,
+"e": 347.24,
+"p": 0.997
+},
+{
+"w": "hear",
+"s": 347.24,
+"e": 347.46,
+"p": 0.997
+},
+{
+"w": "that",
+"s": 347.46,
+"e": 347.66,
+"p": 0.997
+},
+{
+"w": "a",
+"s": 347.66,
+"e": 347.8,
+"p": 0.989
+},
+{
+"w": "tariff",
+"s": 347.8,
+"e": 348.22,
+"p": 0.995
+},
+{
+"w": "will",
+"s": 348.22,
+"e": 348.38,
+"p": 0.997
+},
+{
+"w": "make",
+"s": 348.38,
+"e": 348.6,
+"p": 0.998
+},
+{
+"w": "another",
+"s": 348.6,
+"e": 348.92,
+"p": 0.998
+},
+{
+"w": "country",
+"s": 348.92,
+"e": 349.36,
+"p": 0.998
+},
+{
+"w": "pay,",
+"s": 349.36,
+"e": 349.72,
+"p": 0.996
+},
+{
+"w": "ask",
+"s": 349.98,
+"e": 350.5,
+"p": 0.996
+},
+{
+"w": "one",
+"s": 350.5,
+"e": 350.78,
+"p": 0.992
+},
+{
+"w": "question.",
+"s": 350.78,
+"e": 351.22,
+"p": 0.999
+},
+{
+"w": "Who",
+"s": 351.66,
+"e": 352.3,
+"p": 0.987
+},
+{
+"w": "here",
+"s": 352.3,
+"e": 352.58,
+"p": 0.999
+},
+{
+"w": "buys",
+"s": 352.58,
+"e": 352.96,
+"p": 0.998
+},
+{
+"w": "this",
+"s": 352.96,
+"e": 353.32,
+"p": 0.998
+},
+{
+"w": "and",
+"s": 353.32,
+"e": 353.82,
+"p": 0.947
 },
 {
 "w": "can",
-"s": 353.22,
-"e": 353.4,
+"s": 353.82,
+"e": 354.02,
 "p": 1.0
 },
 {
 "w": "they",
-"s": 353.4,
-"e": 353.6,
-"p": 1.0
-},
-{
-"w": "buy",
-"s": 353.6,
-"e": 353.84,
-"p": 1.0
-},
-{
-"w": "it",
-"s": 353.84,
-"e": 353.98,
-"p": 1.0
-},
-{
-"w": "somewhere",
-"s": 353.98,
-"e": 354.32,
+"s": 354.02,
+"e": 354.22,
 "p": 0.999
 },
 {
+"w": "buy",
+"s": 354.22,
+"e": 354.46,
+"p": 0.999
+},
+{
+"w": "it",
+"s": 354.46,
+"e": 354.58,
+"p": 0.998
+},
+{
+"w": "somewhere",
+"s": 354.58,
+"e": 354.92,
+"p": 0.998
+},
+{
 "w": "else?",
-"s": 354.32,
-"e": 354.68,
-"p": 1.0
+"s": 354.92,
+"e": 355.28,
+"p": 0.999
 }
 ]
 }
