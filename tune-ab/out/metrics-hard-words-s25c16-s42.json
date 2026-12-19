@@ -1,0 +1,55 @@
+{
+ "hard-words-s25c16-calm-s42.mp3": {
+  "seconds": 60.1,
+  "wpm_overall": 135,
+  "wpm_while_talking": 181,
+  "readback_match": 0.898,
+  "differences": [
+   [
+    "aayog",
+    "ayogu"
+   ],
+   [
+    "almirah",
+    "anmera"
+   ],
+   [
+    "surya ghar bhadla",
+    "sorya go budla"
+   ],
+   [
+    "antyodaya",
+    "antaideya"
+   ],
+   [
+    "one hundred",
+    "100"
+   ],
+   [
+    "rupay",
+    "rupaik"
+   ],
+   [
+    "shram",
+    "shroom"
+   ],
+   [
+    "jan aushadhi",
+    "junoshadi"
+   ],
+   [
+    "chappals",
+    "chupals"
+   ],
+   [
+    "trai",
+    "tri"
+   ],
+   [
+    "dirhams",
+    "dhums"
+   ]
+  ],
+  "voice_match": 0.948
+ }
+}
