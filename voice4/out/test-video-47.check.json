@@ -24,18 +24,18 @@
   },
   {
    "round": 3,
-   "takes_flagged": 1,
+   "takes_flagged": 2,
    "lufs": -16.2,
    "true_peak": -1.7
   }
  ],
  "listeners_match": [
-  0.998,
-  0.996
+  0.995,
+  0.995
  ],
  "listen_here": [
   {
-   "time": "3:01",
+   "time": "3:06",
    "lines": [
     27,
     28
@@ -43,15 +43,33 @@
    "why": [
     "heard \"Junoshadi / Juno Shadi\" for \"Jan Aushadhi\""
    ]
+  },
+  {
+   "time": "4:38",
+   "lines": [
+    40,
+    41
+   ],
+   "why": [
+    "Short click or pop in a silent spot (spike 0.17)"
+   ]
   }
  ],
  "possible_spots_one_listener": [
   {
-   "time": "4:13",
-   "said": "Aayog,",
+   "time": "3:25",
+   "said": "Third, what the risks are.",
+   "heard": [
+    "(nothing)",
+    "(as written)"
+   ]
+  },
+  {
+   "time": "4:17",
+   "said": "NITI Aayog,",
    "heard": [
     "(as written)",
-    "Ayog,"
+    "Neeti Ayog,"
    ]
   }
  ],
@@ -59,27 +77,32 @@
   {
    "time": "0:13.2",
    "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 2.8 semitones"
+   "note": "Voice changes at a join between voice pieces: voice pitch goes up 2.7 semitones"
   },
   {
-   "time": "0:22.4",
+   "time": "0:23.4",
    "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets brighter (+26%)"
+   "note": "Voice changes at a join between voice pieces: tone gets brighter (+29%)"
   },
   {
-   "time": "2:13.6",
+   "time": "2:18.8",
    "kind": "odd_piece",
-   "note": "Voice piece 2:13.6 to 2:20.2 differs: pitch +2.8 semitones vs the rest"
+   "note": "Voice piece 2:18.8 to 2:25.5 differs: pitch +3.0 semitones vs the rest"
   },
   {
-   "time": "2:49.7",
+   "time": "2:55.0",
    "kind": "odd_piece",
-   "note": "Voice piece 2:49.7 to 3:00.5 differs: speed -39% vs the rest"
+   "note": "Voice piece 2:55.0 to 3:05.8 differs: speed -39% vs the rest"
   },
   {
-   "time": "3:20.4",
+   "time": "3:23.9",
+   "kind": "long_pause",
+   "note": "Long silence of 2.1 s between sentences"
+  },
+  {
+   "time": "3:24.9",
    "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets brighter (+26%)"
+   "note": "Voice changes at a join between voice pieces: tone gets brighter (+34%)"
   }
  ],
  "takes_remade": 5
