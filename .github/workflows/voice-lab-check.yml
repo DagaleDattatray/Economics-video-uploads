@@ -3,7 +3,7 @@ on:
   push:
     paths: ["lab/run3.txt"]
 permissions:
-  contents: read
+  contents: write
   actions: read
 env:
   REF: private/voice-ref/clean/ref-sent.wav
@@ -14,7 +14,6 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with: {persist-credentials: false}
       - name: Fetch private reference
         uses: actions/checkout@v4
         with:
@@ -38,5 +37,9 @@ jobs:
           python tools/lab_eval.py /tmp/out $PASSAGE $REF
       - if: always()
         run: rm -rf private
-      - uses: actions/upload-artifact@v4
-        with: {name: lab-metrics, path: /tmp/out/metrics.json, retention-days: 5}
+      - name: Save clips and numbers to the branch (test only, delete after review)
+        run: |
+          rm -rf private; mkdir -p lab/out && cp /tmp/out/*.mp3 /tmp/out/metrics.json lab/out/
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add lab/out && git commit -qm "Voice lab clips [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1
