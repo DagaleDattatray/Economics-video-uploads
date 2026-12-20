@@ -24,7 +24,8 @@ def load(ref):
 def gen(text, seed):
     torch.manual_seed(seed); np.random.seed(seed)
     w = M["m"].generate(text=text, prompt_wav_path=M["ref"], prompt_text=M["pt"], reference_wav_path=M["ref"],
-                        cfg_value=CFG, inference_timesteps=STEPS)
+                        cfg_value=CFG, inference_timesteps=STEPS,
+                        retry_badcase=True, retry_badcase_max_times=2, retry_badcase_ratio_threshold=4.5)
     return np.asarray(w, np.float32).reshape(-1)
 def trim(w):
     sr = M["sr"]; hop = int(0.01 * sr); n = len(w) // hop
@@ -42,9 +43,9 @@ def sane(w, text):
     exp = max(0.8, len(text) / 15.0); d = len(w) / M["sr"]
     return 0.45 * exp < d < 2.0 * exp
 def take(text, first_line, seed0):
-    """One take of the text, re-made up to 3 times if its length is far off."""
+    """One take of the text, made again once if its length is far off (runaway takes are also cut short by the model)."""
     say = respell(text)
-    for attempt in range(3):
+    for attempt in range(2):
         w = trim(gen(say, seed0 + 1000 * attempt + first_line * 10))
         if sane(w, say): return w
         print(f"line {first_line}: retake {attempt + 1}", flush=True)
