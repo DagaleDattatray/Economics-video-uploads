@@ -1,0 +1,86 @@
+{
+ "name": "test-video-47",
+ "passed": false,
+ "loudness_lufs": -16.2,
+ "true_peak_dbfs": -1.7,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 2,
+   "lufs": -16.2,
+   "true_peak": -1.7
+  },
+  {
+   "round": 1,
+   "takes_flagged": 2,
+   "lufs": -16.2,
+   "true_peak": -1.7
+  },
+  {
+   "round": 2,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.7
+  },
+  {
+   "round": 3,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.7
+  }
+ ],
+ "listeners_match": [
+  0.998,
+  0.996
+ ],
+ "listen_here": [
+  {
+   "time": "3:01",
+   "lines": [
+    27,
+    28
+   ],
+   "why": [
+    "heard \"Junoshadi / Juno Shadi\" for \"Jan Aushadhi\""
+   ]
+  }
+ ],
+ "possible_spots_one_listener": [
+  {
+   "time": "4:13",
+   "said": "Aayog,",
+   "heard": [
+    "(as written)",
+    "Ayog,"
+   ]
+  }
+ ],
+ "minor_sound_notes": [
+  {
+   "time": "0:13.2",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: voice pitch goes up 2.8 semitones"
+  },
+  {
+   "time": "0:22.4",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: tone gets brighter (+26%)"
+  },
+  {
+   "time": "2:13.6",
+   "kind": "odd_piece",
+   "note": "Voice piece 2:13.6 to 2:20.2 differs: pitch +2.8 semitones vs the rest"
+  },
+  {
+   "time": "2:49.7",
+   "kind": "odd_piece",
+   "note": "Voice piece 2:49.7 to 3:00.5 differs: speed -39% vs the rest"
+  },
+  {
+   "time": "3:20.4",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: tone gets brighter (+26%)"
+  }
+ ],
+ "takes_remade": 5
+}
