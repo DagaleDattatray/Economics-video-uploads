@@ -1,0 +1,47 @@
+name: Render lab (Remotion 3D, split across runners)
+# Test: renders the video 47 3D scene in 4 chunks on 4 runners at once, then joins them. Public repo, free minutes.
+on:
+  push:
+    paths: ["remotion/run.txt"]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ["0-109", "110-219", "220-329", "330-437"]
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, sparse-checkout: remotion}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Render
+        working-directory: remotion
+        env: {REMOTION_NO_AUDIO: "1"}
+        run: |
+          npm ci --no-audit --no-fund
+          start=$(date +%s)
+          npx remotion render src/index.ts Medicine /tmp/part.mp4 --frames=${{ matrix.chunk }} --codec=h264 --crf=18 --muted --log=error
+          echo "chunk ${{ matrix.chunk }} took $(( $(date +%s) - start )) s"
+      - uses: actions/upload-artifact@v4
+        with: {name: "r-${{ matrix.chunk }}", path: /tmp/part.mp4, retention-days: 2}
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: lab}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "r-*", path: /tmp/r}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          for c in 0-109 110-219 220-329 330-437; do echo "file '/tmp/r/r-$c/part.mp4'" >> /tmp/list.txt; done
+          mkdir -p lab/out && ffmpeg -loglevel error -f concat -safe 0 -i /tmp/list.txt -c copy lab/out/remotion-3d-split.mp4
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add lab/out && git commit -qm "Render lab: split render [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1
