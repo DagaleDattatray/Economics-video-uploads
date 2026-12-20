@@ -1,6 +1,6 @@
 {
-  "approved": false,
-  "note": "Set approved to true only after Dattatray says yes to this schedule.",
+  "approved": true,
+  "note": "Approved by Dattatray on 20 Dec 2026 (11:58 IST): videos 2 to 48, 6 PM IST daily, after a private test clip.",
   "expected_channel_id": "UCUdaIrWyAh6ZCfv25HRcyMA",
   "allow_test_clip_check": true,
   "contains_synthetic_media": false,
