@@ -3,7 +3,8 @@ name: YouTube upload and schedule
 #   {"mode": "check"}     refresh the key and read the channel. Uploads nothing.
 #   {"mode": "schedule"}  upload the videos in youtube/schedule.json as private,
 #                          each set to go public at its publish time. Does nothing
-#                          unless schedule.json says "approved": true.
+#                          unless schedule.json says "approved": true, and stops
+#                          unless the channel id matches Economics By Dattatray.
 # Results are committed back to youtube/results/.
 # Privacy: this repo is public. The three YT_ secrets are never printed; the
 # short-lived access token is masked in the log. No pull_request trigger, so
@@ -20,11 +21,21 @@ jobs:
   run:
     if: github.repository == 'DagaleDattatray/Economics-video-uploads'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/youtube/files/
+            !/*.mp4
+      - name: Fetch video files only for schedule mode
+        run: |
+          if grep -q '"schedule"' youtube/run.json; then git sparse-checkout disable; du -sh youtube/files; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

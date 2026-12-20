@@ -136,10 +136,29 @@ def schedule():
         return 1
     want = sched.get("expected_channel_id")
     st, _, raw = http("GET", API + "/channels?part=snippet&mine=true", tok)
-    ids = [c["id"] for c in json.loads(raw).get("items", [])] if st == 200 else []
+    how = "channels.list"
+    if st == 200:
+        ids = [c["id"] for c in json.loads(raw).get("items", [])]
+    elif st == 403 and sched.get("allow_test_clip_check") and "test_clip" not in done:
+        # The key can only upload, so upload a 3-second private clip and read
+        # which channel YouTube put it on. It stays private; delete it in Studio.
+        how = "test clip"
+        res, err = resumable_upload(tok, os.path.join(ROOT, "youtube", "check-clip.mp4"), {
+            "snippet": {"title": "Channel check - safe to delete", "description": "Private test upload.",
+                        "categoryId": "27"},
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}})
+        ids = [res["snippet"]["channelId"]] if res else []
+        done["test_clip"] = {"youtube_id": res["id"] if res else None, "channel_id": ids[0] if ids else None,
+                             "error": err, "uploaded_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        save("uploaded.json", done)
+    elif "test_clip" in done:
+        how = "earlier test clip"
+        ids = [done["test_clip"].get("channel_id")]
+    else:
+        ids = []
     if not want or want not in ids:
-        msg = {"mode": "schedule", "stopped": "channel not confirmed, uploaded nothing",
-               "channels_list_status": st, "channel_ids_seen": ids}
+        msg = {"mode": "schedule", "stopped": "channel not confirmed, uploaded no video",
+               "checked_by": how, "channels_list_status": st, "channel_ids_seen": ids}
         save("last-run.json", msg)
         print(json.dumps(msg, indent=2))
         return 1

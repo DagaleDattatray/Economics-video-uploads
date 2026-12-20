@@ -2,13 +2,13 @@ In 2014, one gigabyte of mobile data in India cost about ₹269. In 2026 it earn
 
 Chapters
 0:00 1 GB cost ₹269 in 2014
-0:21 The bus
-0:40 Three questions
-0:46 How cheap did data get
-1:47 Why the price fell
-3:12 What cheap data changed
-4:17 Recap
-4:40 One thing to take with you
+0:24 The bus
+0:48 Three questions
+0:56 How cheap did data get
+2:03 Why the price fell
+3:36 What cheap data changed
+4:47 Recap
+5:16 One thing to take with you
 
 The words, in plain English
 - Gigabyte (GB): a unit of data. 1 GB is about 1,000 megabytes (MB).
