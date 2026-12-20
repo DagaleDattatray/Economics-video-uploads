@@ -1,0 +1,120 @@
+The average person in an Indian city spent six thousand nine hundred and ninety six rupees a month.
+More than half spent less.
+How can most people be below average?
+This is the first episode of Statistics in plain words.
+Each episode takes one idea from statistics, explains it in everyday words, and then tests it on real numbers from India.
+Today the idea is the average, and the question is simple.
+When someone says the average Indian, who are they actually describing?
+The number comes from the household consumption survey, run by the statistics ministry.
+For twenty twenty three to twenty four, it visited two lakh sixty one thousand nine hundred and fifty three households across India.
+It recorded what each household spent, on food, rent, fuel, travel, school fees and much more, and turned it into a figure for one month.
+Then it divided each household's spending by the number of people living in it.
+That gives spending per person per month.
+Statisticians call it monthly per capita consumption expenditure.
+Per capita just means per head.
+In villages, the average was four thousand one hundred and twenty two rupees.
+In cities, it was six thousand nine hundred and ninety six rupees.
+These figures are before adding the value of free items from government schemes.
+The average that most of us learnt in school has a proper name.
+It is called the mean.
+You add up all the values and divide by how many values there are.
+Three people spend one hundred, two hundred and six hundred rupees.
+Together that is nine hundred.
+Divided by three, the mean is three hundred.
+There is an easier way to picture it.
+Imagine every household's spending poured into its own glass, some full, some nearly empty.
+Now pour all the glasses into one big jug, and share it out equally.
+The level in each glass after sharing is the mean.
+That picture shows the mean's biggest strength.
+Every single value counts.
+If even one glass is very full, the shared level goes up for everyone.
+That is also its biggest weakness, as a simple example shows.
+Here is a made up example.
+Eleven batters play one innings.
+One of them scores one hundred and fifty.
+Another scores forty.
+The other nine score twelve, ten, nine, eight, six, five, three, two and zero.
+The team scores two hundred and forty five runs in all.
+Divide by eleven, and the mean is about twenty two runs per batter.
+A value that sits far away from all the others, like that one hundred and fifty, is called an outlier.
+Outliers are not mistakes.
+Sometimes one batter really does play the innings of a lifetime.
+Now look at the scoreboard again.
+Nine of the eleven batters scored less than twenty two.
+Only two scored more.
+The mean is honest arithmetic, but it does not describe a typical batter in this team.
+One big innings has pulled it up.
+So statisticians use another kind of average, called the median.
+To find it, line everyone up from the smallest value to the largest, and pick the person standing exactly in the middle.
+Line up our eleven batters by score.
+The sixth batter is in the middle, with five on each side.
+That batter scored eight runs.
+So the median is eight.
+If there is an even number of values, there is no single middle person.
+Then you take the two in the middle and find the halfway point between them.
+With ten values, for example, the median is halfway between the fifth and the sixth.
+There is a third kind of average you will meet in exams, called the mode.
+It is simply the most common value.
+A shoe shop cares about the mode, because it wants to stock the size that most customers ask for.
+In a smooth set of data, the mode is the peak, where values crowd together most.
+The mean said twenty two.
+The median said eight.
+Both are correct.
+They answer different questions.
+The mean asks, if everything were shared equally, how much would each get.
+The median asks, what does the person in the middle get.
+When values are spread evenly, the two answers are close.
+When a few values are very large, the mean gets pulled towards them, and the median stays where it is.
+Data like this has a long tail.
+Most values sit at the low end, and a few stretch far out to the high end.
+Incomes, spending, house prices and city sizes often look like this.
+That is why, in such data, the mean usually sits above the median.
+Now back to India's spending survey.
+The statistics ministry also lines up every person by spending, from lowest to highest, and splits them into groups.
+In cities, the poorest five percent spent, on average, two thousand three hundred and seventy six rupees per person a month.
+The richest five percent spent, on average, twenty thousand three hundred and ten rupees.
+That is about eight and a half times as much.
+In villages, the gap is smaller but still large.
+The poorest five percent spent, on average, one thousand six hundred and seventy seven rupees.
+The richest five percent spent ten thousand one hundred and thirty seven rupees, about six times as much.
+So where is the person in the middle?
+The ministry's fact sheet gives the average for each group, not the exact median.
+But it still tells us a lot.
+The person in the middle sits exactly where the group just below the middle meets the group just above it.
+In cities, those two groups spent, on average, about five thousand six hundred and about six thousand three hundred rupees.
+So the middle city dweller spent somewhere in that range.
+That is clearly below the mean of six thousand nine hundred and ninety six.
+The villages tell the same story.
+The middle person there spent between about three thousand five hundred and about three thousand nine hundred rupees, below the mean of four thousand one hundred and twenty two.
+That is how most people can be below average.
+The mean is being pulled up by the long tail.
+Here is a way to see that pull directly.
+Using the ministry's own group averages, imagine the richest five percent of city dwellers left the survey.
+The city mean would fall from six thousand nine hundred and ninety six rupees to about six thousand three hundred.
+One group, just five people in every hundred, lifts the mean by about seven hundred rupees.
+The middle person would move far less, because the middle of the line shifts by only a few places.
+Analysts like to check their own working, so here is one check.
+If you take the twelve group averages and weight each one by the share of people in it, you get back six thousand nine hundred and ninety six rupees, exactly the mean the ministry reports.
+The groups and the average agree.
+You can check all of this yourself.
+The fact sheet is free on the statistics ministry's website, and the link is in the description.
+Look for the table of spending by groups, and find the two groups on either side of the middle.
+None of this means the mean is wrong.
+It is the right tool when you care about totals.
+If a city planner needs to know how much a whole city spends, the mean times the number of people gives the answer.
+The median cannot do that.
+The median is the right tool when you want to know what is typical, what an ordinary person in the middle actually experiences.
+The common mistake is to hear an average and picture a typical person.
+Suppose a headline says average spending went up.
+That can be true even if most people saw no change at all, because a few large values moved.
+So when you hear an average, ask one more question.
+What is the median?
+The gap between the two is itself useful.
+If the mean is well above the median, a few large values are pulling it up.
+If the two are close, the values are spread more evenly.
+Many analysts put the mean and the median side by side as a first check on any new set of numbers.
+So here is the one idea to keep.
+When numbers are uneven, the average alone can hide most people.
+Ask for the median too.
+And remember that two sets of numbers can share exactly the same average and still feel completely different to live with.
+That idea is called spread, and it is the next episode of Statistics in plain words.
