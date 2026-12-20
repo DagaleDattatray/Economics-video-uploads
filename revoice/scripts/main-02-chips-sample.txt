@@ -1,0 +1,12 @@
+In twenty twenty six, India's new chip plants began commercial production.
+By July, three of them were running, the Electronics Ministry says.
+But what does a chip plant actually do?
+Every chip starts as a thin, shiny disc of pure silicon, called a wafer.
+On one wafer, machines print hundreds of tiny chips at once.
+Some chips hold billions of switches, each far smaller than a speck of dust.
+India's new plants do the next step.
+They cut each chip free, wire it up, seal it inside a tough black shell, and test it.
+That shell is the little black square you see on every circuit board.
+These chips will go into cars, scooters and factory machines, in India and abroad.
+Twelve projects are approved, and India's first wafer fab is being built in Dholayra, in Gujarat.
+So the next scooter you ride may run on a chip made in India.
