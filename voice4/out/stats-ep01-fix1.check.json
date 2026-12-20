@@ -1,0 +1,42 @@
+{
+ "name": "stats-ep01-fix1",
+ "passed": true,
+ "loudness_lufs": -16.2,
+ "true_peak_dbfs": -1.8,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  }
+ ],
+ "listeners_match": [
+  0.988,
+  0.977
+ ],
+ "listen_here": [],
+ "possible_spots_one_listener": [
+  {
+   "time": "0:08",
+   "said": "dweller spent",
+   "heard": [
+    "(as written)",
+    "dwellers spend"
+   ]
+  }
+ ],
+ "minor_sound_notes": [
+  {
+   "time": "0:16.0",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: tone gets brighter (+31%)"
+  },
+  {
+   "time": "0:23.5",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: tone gets duller (-26%)"
+  }
+ ],
+ "takes_remade": 0
+}
