@@ -1,0 +1,33 @@
+name: Collect render chunks again
+# Push collect-ep/job-N.txt with "<run id> <composition>" to put that render run's chunks on branch render-out/<composition>-series.
+on:
+  push:
+    paths: ["collect-ep/job-*.txt"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            collect-ep/
+      - id: s
+        run: |
+          L=$(git diff --name-only HEAD~1 HEAD -- 'collect-ep/job-*.txt' | head -1); read RUN COMP < "$L"
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"; echo "comp=$COMP" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", merge-multiple: true, path: /tmp/chunks, run-id: "${{ steps.s.outputs.run }}", github-token: "${{ github.token }}"}
+      - name: Save chunks to render-out branch
+        env: {COMP: "${{ steps.s.outputs.comp }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          ls -la /tmp/chunks; cd /tmp/chunks
+          git init -q -b "render-out/$COMP-series"; git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add *.mp4; git commit -qm "Render chunks for $COMP [skip ci]"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" "render-out/$COMP-series"

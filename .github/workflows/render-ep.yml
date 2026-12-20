@@ -71,10 +71,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {pattern: "c*", merge-multiple: true, path: /tmp/chunks}
       - name: Save chunks to render-out branch
-        env: {COMP: "${{ needs.plan.outputs.comp }}"}
+        env: {COMP: "${{ needs.plan.outputs.comp }}", GH_TOKEN: "${{ github.token }}"}
         run: |
-          ls -la /tmp/chunks
-          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
-          git checkout --orphan "render-out/$COMP-series"; git rm -rq --cached . ; rm -rf ./* .github
-          cp /tmp/chunks/*.mp4 . ; git add *.mp4 ; git commit -qm "Render chunks for $COMP [skip ci]"
-          git push -f origin "render-out/$COMP-series"
+          ls -la /tmp/chunks; cd /tmp/chunks
+          git init -q -b "render-out/$COMP-series"; git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add *.mp4; git commit -qm "Render chunks for $COMP [skip ci]"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" "render-out/$COMP-series"
