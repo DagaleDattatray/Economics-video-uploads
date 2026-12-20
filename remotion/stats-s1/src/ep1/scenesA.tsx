@@ -98,6 +98,14 @@ export const Survey: React.FC<{t: number}> = ({t}) => {
             opacity={0.55 + 0.4 * Math.sin(t * 3 + i)} />)}
         </g>
       </svg>
+      {(() => { const tHh = W(3, 'household'), tMin = W(3, 'ministry'), tFor = W(3, 'For'); const g = pop(t, tHh - 0.2) * (1 - R(t, tTwo - 0.6, 0.35));
+        if (g <= 0.001) return null;
+        return <div style={{position: 'absolute', left: 1290, top: 420, transform: `translate(-50%,-50%) translateY(${(1 - Math.min(1, g)) * 30}px)`, textAlign: 'center', opacity: Math.min(1, g), width: 820}}>
+          <div style={{display: 'inline-block', fontFamily: font('X'), fontSize: 26, letterSpacing: 5, color: NAVY, background: AMBER_L, padding: '8px 18px', borderRadius: 10}}>THE SOURCE</div>
+          <div style={{fontFamily: font('K'), fontSize: 64, color: WHITE, lineHeight: 1.1, marginTop: 22}}>Household Consumption<br />Expenditure Survey</div>
+          <div style={{fontFamily: font('X'), fontSize: 34, color: MUTED, marginTop: 18, opacity: R(t, tMin - 0.6, 0.4)}}>by the Ministry of Statistics (MoSPI)</div>
+          <div style={{fontFamily: font('K'), fontSize: 96, color: AMBER, marginTop: 14, opacity: R(t, tFor - 0.1, 0.4)}}>2023-24</div>
+        </div>; })()}
       <div style={{position: 'absolute', left: lerp(1290, 2400, mapOut), top: 420, transform: 'translate(-50%,-50%)', textAlign: 'center', opacity: R(t, tTwo - 0.3, 0.5)}}>
         <div style={{fontFamily: font('K'), fontSize: 130, color: AMBER, lineHeight: 1}}>{Math.round(hh).toLocaleString('en-IN')}</div>
         <div style={{fontFamily: font('X'), fontSize: 40, letterSpacing: 6, color: WHITE}}>HOUSEHOLDS VISITED</div>
@@ -144,6 +152,16 @@ export const Mean: React.FC<{t: number}> = ({t}) => {
   const sumP = R(t, tNine - 0.3, 0.5);
   return (
     <>
+      {(() => { const tA = W(5, 'average'), tSch = W(5, 'school'), tPr = W(5, 'proper');
+        const g = pop(t, tA - 0.15) * (1 - R(t, tMean - 0.45, 0.35)); if (g <= 0.001) return null;
+        const q = R(t, tPr - 0.1, 0.4);
+        return <div style={{position: 'absolute', left: 960, top: 520, transform: `translate(-50%, -50%) scale(${0.9 + 0.1 * g})`, opacity: Math.min(1, g)}}>
+          <div style={{width: 820, height: 420, borderRadius: 22, background: '#1E3A2F', border: '16px solid #8A5A34', boxShadow: '0 30px 80px rgba(0,0,0,0.55)', position: 'relative'}}>
+            <div style={{position: 'absolute', top: 40, left: 0, right: 0, textAlign: 'center', fontFamily: font('X'), fontSize: 30, letterSpacing: 4, color: '#CFE3D6', opacity: R(t, tSch - 0.1, 0.4)}}>FROM SCHOOL</div>
+            <div style={{position: 'absolute', top: 150, left: 0, right: 0, textAlign: 'center', fontFamily: font('K'), fontSize: 84, color: '#F2F5EE'}}>average = <span style={{color: AMBER_L, opacity: q}}>?</span></div>
+            <div style={{position: 'absolute', top: 290, left: 0, right: 0, textAlign: 'center', fontFamily: font('X'), fontSize: 34, color: AMBER_L, opacity: q}}>it has a proper name</div>
+          </div>
+        </div>; })()}
       <TermCard t={t} at={tMean - 0.25} y={140} term="MEAN" means="add everything up, divide by how many" />
       <div style={{position: 'absolute', left: 0, right: 0, top: 260, textAlign: 'center', opacity: R(t, tAdd, 0.5) * (1 - R(t, tThree - 0.4, 0.4))}}>
         <span style={{fontFamily: font('K'), fontSize: 62, color: WHITE}}>mean = </span>
