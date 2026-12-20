@@ -51,11 +51,15 @@ def take(text, first_line, seed0):
         print(f"line {first_line}: retake {attempt + 1}", flush=True)
     return w
 def plan_takes(rows):
-    """Two lines per take unless together too long; a question ends a take. rows: [(line_no, text)]"""
+    """Two lines per take unless together too long; a question ends a take; a short line (6 words or fewer,
+    like a heading "Third, what the risks are.") is its own take, because the model rushes it when it leads
+    into a long sentence. rows: [(line_no, text)]"""
+    short = lambda x: len(x.split()) <= 6
     takes, i = [], 0
     while i < len(rows):
         ln, t = rows[i]
-        if i + 1 < len(rows) and len(t) + len(rows[i + 1][1]) <= MAXC and not t.rstrip().endswith("?"):
+        if (i + 1 < len(rows) and len(t) + len(rows[i + 1][1]) <= MAXC and not t.rstrip().endswith("?")
+                and not short(t) and not short(rows[i + 1][1])):
             takes.append(([int(ln), int(rows[i + 1][0])], t + " " + rows[i + 1][1])); i += 2
         else:
             takes.append(([int(ln)], t)); i += 1

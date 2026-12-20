@@ -73,6 +73,22 @@ def listen(mp3, words, asr):
     vs = json.loads(subprocess.run([sys.executable, f"{HERE}/voice_scan.py", mp3, script, words, asr], capture_output=True, text=True, check=True).stdout)
     return sc, vs
 
+import difflib
+letters = lambda x: re.sub(r"[^a-z]", "", x.lower())
+def name_heard_close(said, heard):
+    """A hard Indian name (one in respell.json) that a listener wrote phonetically, close to the script or to our
+    respelling, was said right: the listener just cannot spell it. Such spots are listed, not re-made."""
+    for k, v in V.table.items():
+        if k[:1].isupper() and letters(k) and letters(k) in letters(said):   # names and acronyms only
+            if all(h == "(as written)" or max(difflib.SequenceMatcher(None, letters(h), letters(x)).ratio() for x in (k, v)) >= 0.7
+                   for h in heard):
+                return True
+    return False
+
+def click_in_word(t, words_path):
+    W = json.load(open(words_path))["words"]
+    return any(w["s"] - 0.08 <= t <= w["e"] + 0.02 for w in W)
+
 def take_at(marks, t=None, line=None):
     for k, m in enumerate(marks):
         if line is not None and line in m["lines"]: return k
@@ -86,12 +102,17 @@ for rnd in range(ROUNDS + 1):
     marks = build(mp3)
     sc, vs = listen(mp3, words, asr)
     lufs, tp = loudness(mp3)
-    bad = {}
+    bad, names = {}, []
     for s in sc["spots"]:
-        if s["level"] == "likely":
+        dropped = "(nothing)" in s["heard"] and len(s["said"].split()) >= 2
+        if s["level"] == "likely" or dropped:
+            if not dropped and name_heard_close(s["said"], s["heard"]):
+                names.append({"time": s["time"], "said": s["said"], "heard": s["heard"]}); continue
             k = take_at(marks, line=s["line"] - 1)
-            if k is not None: bad.setdefault(k, []).append(f"heard \"{' / '.join(s['heard'])}\" for \"{s['said']}\"")
+            why = "a listener heard nothing for" if dropped else "heard \"" + " / ".join(s["heard"]) + "\" for"
+            if k is not None: bad.setdefault(k, []).append(f"{why} \"{s['said']}\"")
     for f in vs["flags"]:
+        if f["kind"] == "click" and click_in_word(f["t"], words): continue   # a word's own onset, not a click
         if f["kind"] in SERIOUS and f["sev"] >= 2 or f["kind"] in ("after_end", "clipping"):
             k = take_at(marks, t=f["t"])
             if k is not None: bad.setdefault(k, []).append(f["note"])
@@ -111,6 +132,7 @@ minor = [{"time": f["time"], "kind": f["kind"], "note": f["note"]} for f in vs["
 ok = not listen_here and -17 <= lufs <= -15 and tp <= -1.0
 json.dump({"name": name, "passed": ok, "loudness_lufs": lufs, "true_peak_dbfs": tp, "rounds": history,
            "listeners_match": sc["match"], "listen_here": listen_here,
+           "names_listeners_spell_differently": names,
            "possible_spots_one_listener": [{"time": s["time"], "said": s["said"], "heard": s["heard"]} for s in sc["spots"] if s["level"] != "likely"],
            "minor_sound_notes": minor, "takes_remade": sum(t["tries"] for t in takes)},
           open(f"{odir}/{name}.check.json", "w"), indent=1, ensure_ascii=False)
