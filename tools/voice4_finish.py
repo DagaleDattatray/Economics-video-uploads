@@ -1,0 +1,105 @@
+"""Finish a voice 4 voiceover with automatic checks and fixes (his rule, 20 Dec 2026: no mistakes in sound).
+Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
+1. Join the raw parts (VoxCPM2 takes from voice4_speak.py).
+2. Finish: 6% slower (pitch kept), light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
+3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
+   (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
+4. Every take with a spot that BOTH listeners heard wrong, or a serious sound flag, is re-made with a new seed and
+   spliced in. Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
+Writes OUT_DIR/NAME.mp3, NAME.words.json (captions), NAME.takes.json, NAME.check.json."""
+import json, os, re, subprocess, sys, glob, numpy as np, soundfile as sf
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import voice4_speak as V
+name, pdir, ref, odir = sys.argv[1:5]
+os.makedirs(odir, exist_ok=True)
+TEMPO, ROUNDS = 0.94, 3
+POLISH = ("highpass=f=70,equalizer=f=250:t=q:w=1.0:g=-1.5,treble=g=3.5:f=6000,deesser=i=0.25:m=0.5:f=0.5,"
+          "acompressor=threshold=-20dB:ratio=1.8:attack=12:release=200:makeup=1.5")
+SERIOUS = {"cut_end", "click", "mumble", "stray", "after_end", "clipping", "stretched"}
+script = f"voice4/scripts/{name}.txt"
+lines = [l.strip() for l in open(script, encoding="utf-8") if l.strip()]
+
+# ---- 1. raw takes as separate arrays (so a bad take can be swapped)
+takes, sr = [], None
+for f in sorted(glob.glob(f"{pdir}/{name}--p*.wav")):
+    a, sr = sf.read(f, dtype="float32"); m = json.load(open(f + ".json"))
+    for t in m["takes"]:
+        s, e = int(round(t["s"] * sr)), int(round(t["e"] * sr))
+        text = t.get("text") or " ".join(lines[i] for i in t["lines"])
+        takes.append({"lines": t["lines"], "text": text, "audio": a[s:e], "tries": 0})
+print(name, len(takes), "takes", flush=True)
+
+def ff(args): return subprocess.run(["ffmpeg", "-hide_banner", "-nostdin"] + args, capture_output=True, text=True)
+
+def build(out):
+    pieces, marks, pos = [], [], 0
+    for t in takes:
+        marks.append({"lines": t["lines"], "s": pos / sr / TEMPO, "e": (pos + len(t["audio"])) / sr / TEMPO})
+        g = np.zeros(int(sr * V.gap_after(t["text"])), np.float32)
+        pieces += [t["audio"], g]; pos += len(t["audio"]) + len(g)
+    sf.write("/tmp/joined.wav", np.concatenate(pieces), sr)
+    pre = f"atempo={TEMPO},{POLISH}"
+    r = ff(["-i", "/tmp/joined.wav", "-af", pre + ",loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    m = json.loads(r.stderr[r.stderr.rfind("{"):r.stderr.rfind("}") + 1])
+    ln = ("loudnorm=I=-16:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
+          "measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}").format(**m)
+    r = ff(["-y", "-loglevel", "error", "-i", "/tmp/joined.wav", "-af", pre + "," + ln, "-ar", "48000", "-b:a", "192k", out])
+    assert r.returncode == 0, r.stderr
+    return marks
+
+def loudness(f):
+    r = ff(["-i", f, "-af", "ebur128=peak=true", "-f", "null", "-"])
+    i = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr); tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)
+    return float(i[-1]), float(tp[-1])
+
+def listen(mp3, words, asr):
+    subprocess.run([sys.executable, f"{HERE}/word_timings.py", mp3, words], check=True)
+    subprocess.run([sys.executable, f"{HERE}/asr_check.py", "/tmp/asr", mp3], check=True)
+    os.replace(f"/tmp/asr/{os.path.splitext(os.path.basename(mp3))[0]}.json", asr)
+    sc = json.loads(subprocess.run([sys.executable, f"{HERE}/speech_check.py", script, words, asr], capture_output=True, text=True, check=True).stdout)
+    vs = json.loads(subprocess.run([sys.executable, f"{HERE}/voice_scan.py", mp3, script, words, asr], capture_output=True, text=True, check=True).stdout)
+    return sc, vs
+
+def take_at(marks, t=None, line=None):
+    for k, m in enumerate(marks):
+        if line is not None and line in m["lines"]: return k
+        if t is not None and m["s"] - 0.3 <= t <= m["e"] + 0.7: return k
+    return None
+
+loaded = False
+mp3 = f"{odir}/{name}.mp3"; words = f"{odir}/{name}.words.json"; asr = f"/tmp/{name}.asr.json"
+history = []
+for rnd in range(ROUNDS + 1):
+    marks = build(mp3)
+    sc, vs = listen(mp3, words, asr)
+    lufs, tp = loudness(mp3)
+    bad = {}
+    for s in sc["spots"]:
+        if s["level"] == "likely":
+            k = take_at(marks, line=s["line"] - 1)
+            if k is not None: bad.setdefault(k, []).append(f"heard \"{' / '.join(s['heard'])}\" for \"{s['said']}\"")
+    for f in vs["flags"]:
+        if f["kind"] in SERIOUS and f["sev"] >= 2 or f["kind"] in ("after_end", "clipping"):
+            k = take_at(marks, t=f["t"])
+            if k is not None: bad.setdefault(k, []).append(f["note"])
+    history.append({"round": rnd, "takes_flagged": len(bad), "lufs": lufs, "true_peak": tp})
+    print(f"round {rnd}: {len(bad)} takes flagged, {lufs} LUFS, peak {tp} dBFS", flush=True)
+    fixable = [k for k in bad if takes[k]["tries"] < ROUNDS]
+    if not fixable or rnd == ROUNDS: break
+    if not loaded: V.load(ref); loaded = True
+    for k in fixable:
+        t = takes[k]; t["tries"] += 1
+        t["audio"] = V.take(t["text"], t["lines"][0], 4242 + 977 * t["tries"])
+        print(f"  re-made lines {t['lines']} (try {t['tries']}): {bad[k][0][:90]}", flush=True)
+
+listen_here = [{"time": f"{int(marks[k]['s'] // 60)}:{int(marks[k]['s'] % 60):02d}", "lines": [i + 1 for i in marks[k]["lines"]],
+                "why": v} for k, v in sorted(bad.items())]
+minor = [{"time": f["time"], "kind": f["kind"], "note": f["note"]} for f in vs["flags"] if f["kind"] not in SERIOUS]
+ok = not listen_here and -17 <= lufs <= -15 and tp <= -1.0
+json.dump({"name": name, "passed": ok, "loudness_lufs": lufs, "true_peak_dbfs": tp, "rounds": history,
+           "listeners_match": sc["match"], "listen_here": listen_here,
+           "possible_spots_one_listener": [{"time": s["time"], "said": s["said"], "heard": s["heard"]} for s in sc["spots"] if s["level"] != "likely"],
+           "minor_sound_notes": minor, "takes_remade": sum(t["tries"] for t in takes)},
+          open(f"{odir}/{name}.check.json", "w"), indent=1, ensure_ascii=False)
+json.dump({"tempo": TEMPO, "takes": marks}, open(f"{odir}/{name}.takes.json", "w"), indent=0)
+print("PASSED" if ok else "NEEDS A LISTEN", name, flush=True)

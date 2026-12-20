@@ -1,0 +1,63 @@
+name: Voice 4 finish again
+# Re-runs only the join + check + fix step on the voice parts of an earlier Voice 4 run (public repo, free minutes).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "Voice 4 run id with the speak artifacts", required: true}
+      names: {description: 'JSON list of script names, e.g. ["test-video-47"]', required: true}
+permissions:
+  contents: write
+  actions: read
+env:
+  REF: private/voice-ref/clean/ref-sent.wav
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        name: ${{ fromJSON(inputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch private voice reference (only for re-making flagged takes)
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            voice-ref/clean/ref-sent.wav
+            voice-ref/clean/ref-sent.txt
+      - uses: actions/download-artifact@v4
+        with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {name: parts, path: /tmp/parts, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: hf-voxcpm2-whisper}
+      - name: Join, check, fix
+        env: {NAME: "${{ matrix.name }}"}
+        run: |
+          W=$(ls /tmp/audio/$NAME--p*.wav | wc -l); P=$(ls /tmp/parts/$NAME--p*.txt | wc -l)
+          echo "$NAME: $W of $P parts"; test "$W" = "$P"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          IDX="--extra-index-url https://download.pytorch.org/whl/cpu"
+          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1 soundfile numpy faster-whisper
+          pip install -q $IDX voxcpm==2.0.3 torch==2.15.0 torchaudio==2.11.1
+          python tools/voice4_finish.py "$NAME" /tmp/audio $REF voice4/out
+      - name: Delete private voice files
+        if: always()
+        run: rm -rf private
+      - name: Save
+        env: {NAME: "${{ matrix.name }}"}
+        run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add voice4/out && git commit -qm "Voice 4: $NAME [skip ci]"
+          for i in 1 2 3 4 5 6 7 8 9 10; do if git pull --rebase -q && git push; then exit 0; fi; sleep $((RANDOM % 20 + 5)); done; exit 1
