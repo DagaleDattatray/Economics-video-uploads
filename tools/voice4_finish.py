@@ -1,7 +1,7 @@
 """Finish a voice 4 voiceover with automatic checks and fixes (his rule, 20 Dec 2026: no mistakes in sound).
 Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
 1. Join the raw parts (VoxCPM2 takes from voice4_speak.py).
-2. Finish: 6% slower (pitch kept), light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
+2. Finish: 6% slower (pitch kept), takes faster than 180 words a minute slowed to 172, light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
 3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
    (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
 4. Every take with a spot that BOTH listeners heard wrong, or a serious sound flag, is re-made with a new seed and
@@ -31,9 +31,22 @@ print(name, len(takes), "takes", flush=True)
 
 def ff(args): return subprocess.run(["ffmpeg", "-hide_banner", "-nostdin"] + args, capture_output=True, text=True)
 
+MAX_WPM, TARGET_WPM = 180, 172
+def even_pace(t):
+    """Slow a take that runs faster than MAX_WPM (after the 6% slow-down) to TARGET_WPM, pitch kept, at most 12%."""
+    n = len(re.findall(r"[A-Za-z']+", t["text"])); d = len(t["audio"]) / sr / TEMPO
+    wpm = n / d * 60 if d else 0
+    if wpm <= MAX_WPM: return t["audio"]
+    f = min(1.12, wpm / TARGET_WPM)
+    sf.write("/tmp/take.wav", t["audio"], sr)
+    r = ff(["-y", "-loglevel", "error", "-i", "/tmp/take.wav", "-af", f"atempo={1 / f:.4f}", "/tmp/take2.wav"])
+    assert r.returncode == 0, r.stderr
+    return sf.read("/tmp/take2.wav", dtype="float32")[0]
+
 def build(out):
     pieces, marks, pos = [], [], 0
     for t in takes:
+        if not t.get("paced"): t["audio"] = even_pace(t); t["paced"] = True
         marks.append({"lines": t["lines"], "s": pos / sr / TEMPO, "e": (pos + len(t["audio"])) / sr / TEMPO})
         g = np.zeros(int(sr * V.gap_after(t["text"])), np.float32)
         pieces += [t["audio"], g]; pos += len(t["audio"]) + len(g)
@@ -89,7 +102,7 @@ for rnd in range(ROUNDS + 1):
     if not loaded: V.load(ref); loaded = True
     for k in fixable:
         t = takes[k]; t["tries"] += 1
-        t["audio"] = V.take(t["text"], t["lines"][0], 4242 + 977 * t["tries"])
+        t["audio"] = V.take(t["text"], t["lines"][0], 4242 + 977 * t["tries"]); t["paced"] = False
         print(f"  re-made lines {t['lines']} (try {t['tries']}): {bad[k][0][:90]}", flush=True)
 
 listen_here = [{"time": f"{int(marks[k]['s'] // 60)}:{int(marks[k]['s'] % 60):02d}", "lines": [i + 1 for i in marks[k]["lines"]],
