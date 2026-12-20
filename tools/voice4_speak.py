@@ -25,7 +25,7 @@ def gen(text, seed):
     torch.manual_seed(seed); np.random.seed(seed)
     w = M["m"].generate(text=text, prompt_wav_path=M["ref"], prompt_text=M["pt"], reference_wav_path=M["ref"],
                         cfg_value=CFG, inference_timesteps=STEPS,
-                        retry_badcase=True, retry_badcase_max_times=2, retry_badcase_ratio_threshold=4.5)
+                        retry_badcase=True, retry_badcase_max_times=2, retry_badcase_ratio_threshold=6.0)
     return np.asarray(w, np.float32).reshape(-1)
 def trim(w):
     sr = M["sr"]; hop = int(0.01 * sr); n = len(w) // hop
