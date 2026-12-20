@@ -81,16 +81,25 @@ export const Chip: React.FC<{t: number; at: number; text: string; y: number; ton
 
 // captions: chunks of up to 6 words, current word lit in amber (house style)
 export function chunks(words: Word[]) {
+  // caption lines: up to 6 words (or 50 characters); a sentence end of one or two words stays on its line when it fits
   const out: Word[][] = []; let cur: Word[] = [];
+  const len = (ws: Word[]) => ws.map((x) => x[0]).join(' ').length;
   words.forEach((w, i) => {
     cur.push(w); const next = words[i + 1];
-    if (cur.length >= 6 || (/[.,?]$/.test(w[0]) && cur.length >= 3) || !next || next[1] - w[2] > 0.5) { out.push(cur); cur = []; }
+    if (!next || next[1] - w[2] > 0.5 || /[.?]$/.test(w[0]) || (/,$/.test(w[0]) && cur.length >= 3)) { out.push(cur); cur = []; return; }
+    let tail: Word[] = [];
+    if (/[.?]$/.test(next[0])) tail = [next];
+    else if (words[i + 2] && /[.?]$/.test(words[i + 2][0]) && words[i + 2][1] - next[2] <= 0.5) tail = [next, words[i + 2]];
+    const keep = tail.length > 0 && len([...cur, ...tail]) <= 52;
+    if ((cur.length >= 6 && !keep) || len([...cur, next]) > 52) { out.push(cur); cur = []; }
   });
   return out;
 }
 export const Captions: React.FC<{t: number; words: Word[]}> = ({t, words}) => {
   const {fps} = useVideoConfig();
-  const ch = React.useMemo(() => chunks(words), [words]).find((c) => t >= c[0][1] - 0.15 && t < c[c.length - 1][2] + 0.35);
+  // the newest line that has started wins, so the next line shows as soon as its first word is spoken
+  const all = React.useMemo(() => chunks(words), [words]);
+  const ch = [...all].reverse().find((c) => t >= c[0][1] - 0.15 && t < c[c.length - 1][2] + 0.35);
   if (!ch) return null;
   const s = spring({frame: (t - ch[0][1] + 0.15) * fps, fps, config: {damping: 16, stiffness: 220}});
   return (
