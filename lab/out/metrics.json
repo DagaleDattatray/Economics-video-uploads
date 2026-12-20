@@ -1,0 +1,325 @@
+{
+ "_his_real_reference": {
+  "brightness": -19.9,
+  "top_khz": 12
+ },
+ "qwen3-rawref-calm.mp3": {
+  "seconds": 26.6,
+  "wpm": 160,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.934,
+  "tone_step": 2.3,
+  "pitch_range_st": 3.83,
+  "brightness": -24.9,
+  "top_khz": 12,
+  "sample_rate": 48000
+ },
+ "qwen3-rawref-plain.mp3": {
+  "seconds": 25.0,
+  "wpm": 171,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.933,
+  "tone_step": 2.25,
+  "pitch_range_st": 3.73,
+  "brightness": -24.6,
+  "top_khz": 12,
+  "sample_rate": 48000
+ },
+ "v2-para-cleanref-calm.mp3": {
+  "seconds": 27.0,
+  "wpm": 158,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.917,
+  "tone_step": 2.5,
+  "pitch_range_st": 3.69,
+  "brightness": -24.6,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-para-cleanref-plain.mp3": {
+  "seconds": 25.4,
+  "wpm": 168,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.919,
+  "tone_step": 2.55,
+  "pitch_range_st": 3.71,
+  "brightness": -24.3,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-para-rawref-calm.mp3": {
+  "seconds": 27.9,
+  "wpm": 153,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.942,
+  "tone_step": 2.15,
+  "pitch_range_st": 3.81,
+  "brightness": -23.9,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-para-rawref-plain.mp3": {
+  "seconds": 26.3,
+  "wpm": 162,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.94,
+  "tone_step": 3.0,
+  "pitch_range_st": 3.8,
+  "brightness": -23.6,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-sent-rawref-calm.mp3": {
+  "seconds": 28.1,
+  "wpm": 152,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.944,
+  "tone_step": 3.4,
+  "pitch_range_st": 4.27,
+  "brightness": -24.5,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-sent-rawref-plain.mp3": {
+  "seconds": 26.5,
+  "wpm": 161,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.943,
+  "tone_step": 3.1,
+  "pitch_range_st": 4.18,
+  "brightness": -24.2,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v2-style-cleanref-plain.mp3": {
+  "seconds": 25.4,
+  "wpm": 168,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.915,
+  "tone_step": 2.75,
+  "pitch_range_st": 3.69,
+  "brightness": -24.1,
+  "top_khz": 18,
+  "sample_rate": 48000
+ },
+ "v3-live-now.mp3": {
+  "seconds": 27.6,
+  "wpm": 154,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.945,
+  "tone_step": 2.95,
+  "pitch_range_st": 4.53,
+  "brightness": -25.0,
+  "top_khz": 15,
+  "sample_rate": 48000
+ },
+ "v3-live-widened-soft.mp3": {
+  "seconds": 27.6,
+  "wpm": 154,
+  "readback_match": 0.897,
+  "differences": [
+   [
+    "eleventh",
+    "11th"
+   ],
+   [
+    "ninety percent",
+    "90"
+   ],
+   [
+    "three thousand",
+    "3 000"
+   ],
+   [
+    "ten thousand five hundred",
+    "10 500"
+   ]
+  ],
+  "voice_match": 0.94,
+  "tone_step": 2.55,
+  "pitch_range_st": 4.61,
+  "brightness": -19.8,
+  "top_khz": 20,
+  "sample_rate": 48000
+ }
+}
