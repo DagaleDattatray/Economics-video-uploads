@@ -1,17 +1,29 @@
 name: Voice 4 finish again
 # Re-runs only the join + check + fix step on the voice parts of an earlier Voice 4 run (public repo, free minutes).
+# Push voice4/refinish-N.txt with two lines: the Voice 4 run id, then a JSON list of names, e.g. ["test-video-47"].
 on:
-  workflow_dispatch:
-    inputs:
-      run_id: {description: "Voice 4 run id with the speak artifacts", required: true}
-      names: {description: 'JSON list of script names, e.g. ["test-video-47"]', required: true}
+  push:
+    paths: ["voice4/refinish-*.txt"]
 permissions:
   contents: write
   actions: read
 env:
   REF: private/voice-ref/clean/ref-sent.wav
 jobs:
+  read:
+    runs-on: ubuntu-latest
+    outputs:
+      run_id: ${{ steps.r.outputs.run_id }}
+      names: ${{ steps.r.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2, persist-credentials: false}
+      - id: r
+        run: |
+          L=$(git diff --name-only HEAD~1 HEAD -- 'voice4/refinish-*.txt' | head -1); test -f "$L"
+          echo "run_id=$(sed -n 1p $L)" >> "$GITHUB_OUTPUT"; echo "names=$(sed -n 2p $L)" >> "$GITHUB_OUTPUT"
   finish:
+    needs: read
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:
@@ -35,9 +47,9 @@ jobs:
             voice-ref/clean/ref-sent.wav
             voice-ref/clean/ref-sent.txt
       - uses: actions/download-artifact@v4
-        with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+        with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ needs.read.outputs.run_id }}", github-token: "${{ github.token }}"}
       - uses: actions/download-artifact@v4
-        with: {name: parts, path: /tmp/parts, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+        with: {name: parts, path: /tmp/parts, run-id: "${{ needs.read.outputs.run_id }}", github-token: "${{ github.token }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - uses: actions/cache@v4
