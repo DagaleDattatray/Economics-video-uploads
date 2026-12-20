@@ -1,0 +1,106 @@
+name: Voice lab
+# Test only (20 Dec 2026): new free voice models on one short passage. Private voice files are handled as in
+# my-voice.yml: fetched with VOICE_REPO_TOKEN into private/, never printed, never cached, deleted at the end.
+on:
+  push:
+    paths: ["lab/run.txt"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  REF: private/voice-ref/clean/ref-sent.wav
+  PASSAGE: lab/passage4.txt
+jobs:
+  speak:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {variant: v15-v3,  clean: "0", chains: "calm"}
+          - {variant: v2-sent, clean: "0", chains: "plain calm"}
+          - {variant: v2-para, clean: "0", chains: "plain calm"}
+          - {variant: v2-para, clean: "1", chains: "plain calm"}
+          - {variant: v2-style, clean: "1", chains: "plain"}
+          - {variant: qwen3,   clean: "0", chains: "plain calm"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Fetch private voice files
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            lora/voxcpm15/lora_weights.safetensors
+            lora/voxcpm15/lora_config.json
+            voice-ref/clean/ref-sent.wav
+            voice-ref/clean/ref-sent.txt
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev
+          IDX="--extra-index-url https://download.pytorch.org/whl/cpu"
+          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1
+          if [ "${{ matrix.variant }}" = qwen3 ]; then pip install -q $IDX qwen-tts torch==2.15.0 torchaudio==2.11.1;
+          else pip install -q $IDX voxcpm==2.0.3 torch==2.15.0 torchaudio==2.11.1; fi
+          if [ "${{ matrix.clean }}" = 1 ] || [ "${{ matrix.variant }}" = v15-v3 ]; then pip install -q $IDX clearvoice torch==2.15.0 torchaudio==2.11.1; fi
+          pip install -q soundfile
+      - name: Clean the reference
+        if: matrix.clean == '1'
+        run: python tools/enhance.py $REF private/ref-clean.wav se+sr && cp private/voice-ref/clean/ref-sent.txt private/ref-clean.txt
+      - name: Speak
+        run: |
+          mkdir -p /tmp/out; R=$REF; tag=rawref
+          if [ "${{ matrix.clean }}" = 1 ]; then R=private/ref-clean.wav; tag=cleanref; fi
+          LORA=private/lora/voxcpm15 python tools/vox_lab.py ${{ matrix.variant }} $PASSAGE $R /tmp/raw.wav
+          for c in ${{ matrix.chains }}; do python tools/voice_post.py /tmp/raw.wav $c "/tmp/out/${{ matrix.variant }}-$tag-$c.mp3"; done
+          if [ "${{ matrix.variant }}" = v15-v3 ]; then
+            python tools/enhance.py /tmp/raw.wav /tmp/raw-sr.wav sr
+            python tools/voice_post.py /tmp/raw-sr.wav calmsoft "/tmp/out/v15-v3-$tag-widened-calmsoft.mp3"
+          fi
+      - name: Delete private voice files
+        if: always()
+        run: rm -rf private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab-${{ matrix.variant }}-${{ matrix.clean }}
+          path: /tmp/out
+          retention-days: 5
+  check:
+    needs: speak
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Fetch private reference
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            voice-ref/clean/ref-sent.wav
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: lab-*, merge-multiple: true, path: /tmp/out}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 faster-whisper librosa soundfile webrtcvad-wheels
+          pip install -q --no-deps resemblyzer
+          python tools/lab_eval.py /tmp/out $PASSAGE $REF
+      - if: always()
+        run: rm -rf private
+      - uses: actions/upload-artifact@v4
+        with: {name: lab-metrics, path: /tmp/out/metrics.json, retention-days: 5}
