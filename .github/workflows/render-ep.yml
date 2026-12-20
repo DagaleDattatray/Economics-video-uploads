@@ -1,0 +1,80 @@
+name: Render series episode (Remotion, split across runners)
+# Push render-ep/job-N.txt with one line: "<composition> <total frames> <chunks>", e.g. "Ep1 16395 24".
+# Each runner renders one frame range of remotion/stats-s1 to H.264; the collect job puts the chunks on branch
+# render-out/<composition> (each file under 100 MB) so they can be joined with ffmpeg's concat demuxer.
+# Public repo: these minutes are free and do not use his GitHub Pro allowance.
+on:
+  push:
+    paths: ["render-ep/job-*.txt"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.s.outputs.chunks }}
+      comp: ${{ steps.s.outputs.comp }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            render-ep/
+      - id: s
+        run: |
+          L=$(git diff --name-only HEAD~1 HEAD -- 'render-ep/job-*.txt' | head -1); test -f "$L"; read COMP TOTAL N < "$L"
+          python3 -c "
+          import json,sys; c,t,n=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); s=-(-t//n)
+          print('chunks='+json.dumps([{'i':f'{k:02d}','a':k*s,'b':min(t,(k+1)*s)-1} for k in range(n) if k*s<t]))
+          print('comp='+c)" "$COMP" "$TOTAL" "$N" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            remotion/
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Install
+        working-directory: remotion/stats-s1
+        run: npm ci --no-audit --no-fund
+      - name: Render frames ${{ matrix.a }}-${{ matrix.b }}
+        working-directory: remotion/stats-s1
+        run: npx remotion render ${{ needs.plan.outputs.comp }} /tmp/c${{ matrix.i }}.mp4 --frames=${{ matrix.a }}-${{ matrix.b }} --crf=17 --concurrency=4 --log=error
+      - uses: actions/upload-artifact@v4
+        with: {name: "c${{ matrix.i }}", path: "/tmp/c${{ matrix.i }}.mp4", retention-days: 2}
+  collect:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            render-ep/
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", merge-multiple: true, path: /tmp/chunks}
+      - name: Save chunks to render-out branch
+        env: {COMP: "${{ needs.plan.outputs.comp }}"}
+        run: |
+          ls -la /tmp/chunks
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git checkout --orphan "render-out/$COMP-series"; git rm -rq --cached . ; rm -rf ./* .github
+          cp /tmp/chunks/*.mp4 . ; git add *.mp4 ; git commit -qm "Render chunks for $COMP [skip ci]"
+          git push -f origin "render-out/$COMP-series"
