@@ -5,7 +5,7 @@ lst, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True)
 parts, names = [], []
 for name in [l.strip() for l in open(lst) if l.strip() and not l.startswith("#")]:
     lines = [l.strip() for l in open(f"voice4/scripts/{name}.txt", encoding="utf-8") if l.strip()]
-    total = sum(len(l) for l in lines); n = max(1, round(total / 600)); target = total / n
+    total = sum(len(l) for l in lines); n = max(1, round(total / 400)); target = total / n
     cur, size, k = [], 0, 0
     for i, l in enumerate(lines):
         cur.append((i, l)); size += len(l)
