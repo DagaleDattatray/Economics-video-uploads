@@ -1,0 +1,42 @@
+name: Voice lab check
+on:
+  push:
+    paths: ["lab/run3.txt"]
+permissions:
+  contents: read
+  actions: read
+env:
+  REF: private/voice-ref/clean/ref-sent.wav
+  PASSAGE: lab/passage4.txt
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Fetch private reference
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            voice-ref/clean/ref-sent.wav
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: lab-*, merge-multiple: true, path: /tmp/out, run-id: "50593338606", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: lab-*, merge-multiple: true, path: /tmp/out, run-id: "50594209741", github-token: "${{ github.token }}"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 faster-whisper librosa soundfile webrtcvad-wheels
+          pip install -q --no-deps resemblyzer
+          python tools/lab_eval.py /tmp/out $PASSAGE $REF
+      - if: always()
+        run: rm -rf private
+      - uses: actions/upload-artifact@v4
+        with: {name: lab-metrics, path: /tmp/out/metrics.json, retention-days: 5}

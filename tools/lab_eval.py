@@ -16,7 +16,7 @@ def spec(y, sr):
     ref_lvl = band(300, 1000); top = 0
     for k in range(4, int(sr / 2000)):
         if band(k * 1000, (k + 1) * 1000) > ref_lvl - 60: top = k + 1
-    return round(band(4000, 8000) - ref_lvl, 1), top
+    return round(float(band(4000, 8000) - ref_lvl), 1), int(top)
 res = {}
 y, sr = librosa.load(ref, sr=None); res["_his_real_reference"] = {"brightness": spec(y, sr)[0], "top_khz": spec(y, sr)[1]}
 for f in sorted(glob.glob(os.path.join(d, "*.mp3"))):
