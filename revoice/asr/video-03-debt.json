@@ -1,36 +1,36 @@
 {
 "model": "large-v3-turbo",
-"duration": 394.8395,
+"duration": 394.874625,
 "segments": [
 {
 "s": 0.0,
 "e": 4.1,
 "text": " Japan's government owes about twice what its whole economy makes in a year.",
-"lp": -0.091,
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.53
 },
 {
-"s": 4.78,
-"e": 12.44,
-"text": " Sri Lanka owed a lot less than that. Yet in 2022, it was Sri Lanka that stopped paying its foreign",
-"lp": -0.091,
+"s": 4.76,
+"e": 12.14,
+"text": " Sri Lanka owed a lot less than that. Yet, in 2022, it was Sri Lanka that stopped paying its",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.53
 },
 {
-"s": 12.44,
+"s": 12.14,
 "e": 19.16,
-"text": " loans. So when does debt become a problem? The answer is not just how much a country owes.",
-"lp": -0.091,
+"text": " foreign loans. So when does debt become a problem? The answer is not just how much a country owes.",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.53
 },
 {
 "s": 20.02,
 "e": 26.58,
-"text": " First, why does a government borrow at all? Every year, a government collects money through taxes",
-"lp": -0.091,
+"text": " First, why does a government borrow at all? Every year, a government collects money through taxes,",
+"lp": -0.088,
 "nsp": 0.0,
 "cr": 1.53
 },
@@ -51,8 +51,8 @@
 "cr": 1.57
 },
 {
-"s": 35.46,
-"e": 37.84,
+"s": 35.5,
+"e": 37.86,
 "text": " To fill that gap, it borrows.",
 "lp": -0.199,
 "nsp": 0.0,
@@ -67,7 +67,7 @@
 "cr": 1.57
 },
 {
-"s": 41.54,
+"s": 41.64,
 "e": 44.36,
 "text": " Few families can pay for a house in cash.",
 "lp": -0.199,
@@ -91,186 +91,186 @@
 "cr": 1.57
 },
 {
-"s": 53.14,
-"e": 54.5,
+"s": 53.16,
+"e": 54.52,
 "text": " It sells bonds.",
 "lp": -0.199,
 "nsp": 0.0,
 "cr": 1.57
 },
 {
-"s": 55.46,
-"e": 61.76,
-"text": " A bond is a promise note. You lend the government money and it promises to pay you interest and to",
-"lp": -0.095,
+"s": 54.52,
+"e": 61.14,
+"text": " A bond is a promise note. You lend the government money and it promises to pay you interest",
+"lp": -0.11,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.52
 },
 {
-"s": 61.76,
-"e": 68.44,
-"text": " return the money on a fixed date. Governments borrow for three main reasons. One, to build",
-"lp": -0.095,
+"s": 61.14,
+"e": 66.54,
+"text": " and to return the money on a fixed date. Governments borrow for three main reasons.",
+"lp": -0.11,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.52
 },
 {
-"s": 68.44,
-"e": 76.22,
-"text": " things that last for decades like railways, ports and power lines. Two, to protect people in a crisis.",
-"lp": -0.095,
+"s": 67.2,
+"e": 72.9,
+"text": " One, to build things that last for decades like railways, ports and power lines.",
+"lp": -0.11,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.52
 },
 {
-"s": 77.12,
-"e": 83.24,
-"text": " In 2020, when the pandemic shut down work, the International Monetary Fund's data shows",
-"lp": -0.095,
+"s": 73.66,
+"e": 80.46,
+"text": " Two, to protect people in a crisis. In 2020, when the pandemic shut down work,",
+"lp": -0.11,
 "nsp": 0.0,
-"cr": 1.53
+"cr": 1.52
 },
 {
-"s": 83.24,
-"e": 90.48,
-"text": " India's government debt jumped from about 75% of the economy to about 88% in a single year.",
-"lp": -0.095,
+"s": 80.46,
+"e": 84.98,
+"text": " work, the International Monetary Fund's data shows India's government debt jumped",
+"lp": -0.155,
 "nsp": 0.0,
-"cr": 1.54
+"cr": 1.48
 },
 {
-"s": 91.1,
+"s": 84.98,
+"e": 92.6,
+"text": " from about 75% of the economy to about 88% in a single year. It was like an umbrella",
+"lp": -0.155,
+"nsp": 0.0,
+"cr": 1.48
+},
+{
+"s": 92.6,
 "e": 93.8,
-"text": " It was like an umbrella opened in a storm.",
-"lp": -0.095,
+"text": " opened in a storm.",
+"lp": -0.155,
 "nsp": 0.0,
-"cr": 1.54
+"cr": 1.48
 },
 {
-"s": 94.54,
+"s": 94.18,
 "e": 98.92,
 "text": " 3. To spread a big cost over the many years that will benefit from it.",
-"lp": -0.095,
+"lp": -0.155,
 "nsp": 0.0,
-"cr": 1.54
+"cr": 1.48
 },
 {
 "s": 99.38,
-"e": 103.64,
-"text": " So borrowing itself is normal. To compare countries,",
-"lp": -0.095,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 103.86,
-"e": 107.7,
-"text": " economists measure debt against the size of the economy, called GDP.",
-"lp": -0.095,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 108.52,
-"e": 111.78,
-"text": " It is like comparing a loan with a person's yearly income.",
-"lp": -0.095,
-"nsp": 0.0,
-"cr": 1.54
-},
-{
-"s": 112.42,
-"e": 118.22,
-"text": " A 10 lakh rupee loan is heavy for someone who earns 5 lakh a year and light for someone who",
-"lp": -0.127,
+"e": 105.46,
+"text": " So borrowing itself is normal. To compare countries, economists measure debt against",
+"lp": -0.155,
 "nsp": 0.0,
 "cr": 1.48
 },
 {
-"s": 118.22,
+"s": 105.46,
+"e": 111.78,
+"text": " the size of the economy, called GDP. It is like comparing a loan with a person's yearly income.",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 112.22,
+"e": 118.2,
+"text": " A 10 lakh rupee loan is heavy for someone who earns 5 lakh a year and light for someone who",
+"lp": -0.076,
+"nsp": 0.0,
+"cr": 1.56
+},
+{
+"s": 118.2,
 "e": 125.38,
 "text": " earns 50 lakh. Here is how big economies compare, using the International Monetary Fund's figures for",
-"lp": -0.127,
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.56
 },
 {
 "s": 125.38,
-"e": 135.04,
-"text": " 2025. Germany owes about 63% of its economy. India about 84%, counting the central and state",
-"lp": -0.127,
+"e": 134.7,
+"text": " 2025. Germany owes about 63% of its economy. India, about 84%, counting the central and",
+"lp": -0.076,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.56
 },
 {
-"s": 135.04,
-"e": 146.24,
-"text": " governments together. China, about 99%. The United States, about 124%. Italy, about 137%.",
-"lp": -0.133,
+"s": 134.7,
+"e": 146.22,
+"text": " state governments together. China \u2013 about 99%. The United States \u2013 about 124%. Italy \u2013 about 137%.",
+"lp": -0.175,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.42
 },
 {
-"s": 147.16,
-"e": 154.96,
-"text": " And Japan, about 207%. If size were the whole story, Japan would be in the deepest trouble.",
-"lp": -0.133,
+"s": 147.06,
+"e": 154.98,
+"text": " And Japan \u2013 about 207%. If size were the whole story, Japan would be in the deepest trouble.",
+"lp": -0.175,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.42
 },
 {
 "s": 155.46,
-"e": 160.2,
+"e": 160.24,
 "text": " It is not. So here are three warning signs that matter more than size.",
-"lp": -0.133,
+"lp": -0.175,
 "nsp": 0.0,
-"cr": 1.43
+"cr": 1.42
 },
 {
-"s": 161.16,
+"s": 161.12,
 "e": 170.1,
 "text": " Warning sign one. Interest starts eating the budget. Imagine a family tally. Every rupee the",
-"lp": -0.122,
+"lp": -0.124,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
 "s": 170.1,
-"e": 176.64,
+"e": 176.66,
 "text": " family earns is shared out for food, rent and school fees. Now imagine one bowl on that plate",
-"lp": -0.122,
+"lp": -0.124,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
-"s": 176.64,
+"s": 176.66,
 "e": 184.48,
-"text": " that must be filled first before anything else. That bowl is interest. For India's central",
-"lp": -0.122,
+"text": " that must be filled first, before anything else. That bowl is interest. For India's central",
+"lp": -0.124,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.47
 },
 {
 "s": 184.48,
-"e": 191.5,
-"text": " government in the budget for 2026-27, the Reserve Bank says interest takes about 40 rupees",
-"lp": -0.11,
+"e": 191.18,
+"text": " government in the budget for 2026-27, the Reserve Bank says interest takes about 40",
+"lp": -0.107,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 191.5,
-"e": 197.8,
-"text": " out of every 100 rupees of revenue. That money cannot go to hospitals or roads.",
-"lp": -0.11,
+"s": 191.18,
+"e": 197.82,
+"text": " rupees out of every 100 rupees of revenue. That money cannot go to hospitals or roads.",
+"lp": -0.107,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 198.28,
+"s": 198.42,
 "e": 202.38,
 "text": " The bigger that bowl grows, the less room there is on the plate.",
-"lp": -0.11,
+"lp": -0.107,
 "nsp": 0.0,
 "cr": 1.51
 },
@@ -278,241 +278,233 @@
 "s": 203.04,
 "e": 210.74,
 "text": " Warning sign 2. The debt grows faster than the economy. Picture a snowball rolling down a hill.",
-"lp": -0.11,
+"lp": -0.107,
 "nsp": 0.0,
 "cr": 1.51
 },
 {
-"s": 211.54,
-"e": 214.66,
-"text": " The interest rate is how fast the snowball grows.",
-"lp": -0.124,
+"s": 210.74,
+"e": 218.24,
+"text": " The interest rate is how fast the snowball grows. The economy's growth is how fast the person in",
+"lp": -0.13,
 "nsp": 0.0,
-"cr": 1.82
+"cr": 1.79
 },
 {
-"s": 214.98,
-"e": 219.28,
-"text": " The economy's growth is how fast the person in front of it can run.",
-"lp": -0.124,
-"nsp": 0.0,
-"cr": 1.82
-},
-{
-"s": 219.66,
+"s": 218.24,
 "e": 224.2,
-"text": " If the economy grows faster than the interest rate, the runner stays ahead",
-"lp": -0.124,
+"text": " front of it can run. If the economy grows faster than the interest rate, the runner stays ahead",
+"lp": -0.13,
 "nsp": 0.0,
-"cr": 1.82
+"cr": 1.79
 },
 {
 "s": 224.2,
-"e": 226.4,
-"text": " and debt shrinks compared to income.",
-"lp": -0.124,
-"nsp": 0.0,
-"cr": 1.82
-},
-{
-"s": 226.78,
 "e": 230.44,
-"text": " If the interest rate is higher, the snowball catches up,",
-"lp": -0.124,
+"text": " and debt shrinks compared to income. If the interest rate is higher, the snowball catches up,",
+"lp": -0.13,
 "nsp": 0.0,
-"cr": 1.82
+"cr": 1.79
 },
 {
 "s": 230.6,
 "e": 235.18,
 "text": " even when apart from interest, the government spends no more than it collects.",
-"lp": -0.124,
+"lp": -0.13,
 "nsp": 0.0,
-"cr": 1.82
+"cr": 1.79
 },
 {
-"s": 237.92,
-"e": 245.52,
-"text": " who you owe and in which currency. Japan borrows in its own currency, the yen, mostly from lenders",
-"lp": -0.178,
+"s": 235.78,
+"e": 240.48,
+"text": " Warning sign 3. Who you owe and in which currency.",
+"lp": -0.13,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.79
 },
 {
-"s": 245.52,
-"e": 252.98,
-"text": " at home. Japan's finance ministry says foreign investors held only about 13% of its bonds in June",
-"lp": -0.178,
+"s": 241.26,
+"e": 246.14,
+"text": " Japan borrows in its own currency, the Yen, mostly from lenders at home.",
+"lp": -0.216,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.5
 },
 {
-"s": 252.98,
-"e": 261.9,
-"text": " 2026. India is similar. The Reserve Bank's data shows about 95% of the central government's debt",
-"lp": -0.178,
+"s": 246.84,
+"e": 254.02,
+"text": " Japan's finance ministry says foreign investors held only about 13% of its bonds in June 2026.",
+"lp": -0.216,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.5
 },
 {
-"s": 261.9,
-"e": 264.72,
-"text": " is owed at home. Sri Lanka was different.",
-"lp": -0.178,
+"s": 254.82,
+"e": 256.28,
+"text": " India is similar.",
+"lp": -0.216,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.5
 },
 {
-"s": 265.34,
-"e": 270.1,
+"s": 256.7,
+"e": 262.94,
+"text": " The Reserve Bank's data shows about 95% of the central government's debt is owed at home.",
+"lp": -0.216,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 263.5,
+"e": 264.74,
+"text": " Sri Lanka was different.",
+"lp": -0.216,
+"nsp": 0.0,
+"cr": 1.5
+},
+{
+"s": 265.52,
+"e": 270.12,
 "text": " Much of its debt was in foreign currency, like dollars, which it cannot print.",
-"lp": -0.153,
+"lp": -0.216,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.5
 },
 {
 "s": 270.8,
-"e": 273.54,
-"text": " And that is where the dominoes began to fall.",
-"lp": -0.153,
+"e": 277.78,
+"text": " And that is where the dominoes began to fall. In 2019, it cut taxes, so less money came in.",
+"lp": -0.104,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 273.9,
-"e": 277.74,
-"text": " In 2019, it cut taxes, so less money came in.",
-"lp": -0.153,
+"s": 278.24,
+"e": 283.84,
+"text": " Then a tax and the pandemic kept tourists away, and tourists were a big source of dollars.",
+"lp": -0.104,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 278.74,
-"e": 283.8,
-"text": " Then attacks and the pandemic kept tourists away, and tourists were a big source of dollars.",
-"lp": -0.153,
+"s": 284.3,
+"e": 290.92,
+"text": " The International Monetary Fund says Sri Lanka's foreign exchange reserves fell from about $7.6",
+"lp": -0.104,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 284.58,
-"e": 289.8,
-"text": " The International Monetary Fund says Sri Lanka's foreign exchange reserves fell from about",
-"lp": -0.153,
+"s": 290.92,
+"e": 300.1,
+"text": " billion in 2019 to about $1.9 billion at the end of 2022. In April 2022, it announced it would",
+"lp": -0.104,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.49
 },
 {
-"s": 289.8,
-"e": 300.06,
-"text": " $7.6 billion in 2019 to about $1.9 billion at the end of 2022. In April 2022, it announced it would",
-"lp": -0.059,
+"s": 300.1,
+"e": 306.26,
+"text": " stop paying its foreign debts. Prices soared and the country had trouble paying for essential",
+"lp": -0.065,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.57
 },
 {
-"s": 300.06,
-"e": 306.9,
-"text": " stop paying its foreign debts. Prices soared and the country had trouble paying for essential imports.",
-"lp": -0.059,
+"s": 306.26,
+"e": 314.38,
+"text": " imports. In March 2023, the International Monetary Fund approved a loan of about $3 billion to help",
+"lp": -0.065,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.57
 },
 {
-"s": 307.4,
-"e": 314.5,
-"text": " In March 2023, the International Monetary Fund approved a loan of about $3 billion to help it",
-"lp": -0.059,
+"s": 314.38,
+"e": 320.14,
+"text": " it recover. Sri Lanka's debt was smaller than Japan's, but it was owed in money it could not",
+"lp": -0.065,
 "nsp": 0.0,
-"cr": 1.44
+"cr": 1.57
 },
 {
-"s": 314.5,
-"e": 320.48,
-"text": " recover. Sri Lanka's debt was smaller than Japan's, but it was owed in money it could not make.",
-"lp": -0.082,
+"s": 320.14,
+"e": 327.28,
+"text": " make. Now look at the whole world. The International Monetary Fund says government debt across the",
+"lp": -0.065,
 "nsp": 0.0,
-"cr": 1.48
+"cr": 1.57
 },
 {
-"s": 320.88,
-"e": 327.24,
-"text": " Now look at the whole world. The International Monetary Fund says government debt across the",
-"lp": -0.082,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 327.24,
-"e": 336.6,
-"text": " world reached nearly 94% of the world economy in 2025. It expects that to cross 100% by 2029.",
-"lp": -0.082,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 337.3,
-"e": 343.76,
-"text": " And the World Bank says developing countries owed a record $9.4 trillion to foreign lenders in",
-"lp": -0.082,
-"nsp": 0.0,
-"cr": 1.48
-},
-{
-"s": 343.76,
-"e": 351.18,
-"text": " 2025. So where does India stand? India's debt is mostly in rupees and mostly owed at",
+"s": 327.28,
+"e": 335.62,
+"text": " world reached nearly 94% of the world economy in 2025. It expects that to cross 100% by",
 "lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.41
 },
 {
-"s": 351.18,
-"e": 357.94,
-"text": " home, which lowers the risk. But the interest bowl is large. That is why the central government",
+"s": 335.62,
+"e": 343.54,
+"text": " 2029. And the World Bank says developing countries owed a record $9.4 trillion to foreign lenders",
 "lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.41
 },
 {
-"s": 357.94,
-"e": 366.54,
-"text": " has set a goal. Its debt is budgeted at about 56% of the economy in 2026-27 and it aims",
+"s": 343.54,
+"e": 351.56,
+"text": " in 2025. So where does India stand? India's debt is mostly in rupees and mostly owed at home,",
 "lp": -0.096,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.41
 },
 {
-"s": 366.54,
-"e": 370.16,
-"text": " to bring it down to about 50% by March 2031.",
-"lp": -0.096,
+"s": 351.56,
+"e": 358.46,
+"text": " which lowers the risk. But the interest bowl is large. That is why the central government has set",
+"lp": -0.077,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.42
 },
 {
-"s": 370.92,
-"e": 375.54,
-"text": " So the next time you hear that a country has a lot of debt, ask three questions.",
-"lp": -0.151,
+"s": 358.46,
+"e": 367.58,
+"text": " a goal. Its debt is budgeted at about 56% of the economy in 2026-27 and it aims to bring it down to",
+"lp": -0.077,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.42
 },
 {
-"s": 376.62,
-"e": 387.06,
-"text": " What did the money pay for? Is the economy growing faster than the interest? And who is owed in which",
-"lp": -0.151,
+"s": 367.58,
+"e": 375.06,
+"text": " about 50% by March 2031. So the next time you hear that a country has a lot of debt, ask three",
+"lp": -0.077,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.42
 },
 {
-"s": 387.06,
-"e": 394.0,
-"text": " currency? Debt is a tool like a home loan. It can build a house or it can take one away.",
-"lp": -0.151,
+"s": 375.06,
+"e": 384.44,
+"text": " questions. What did the money pay for? Is the economy growing faster than the interest?",
+"lp": -0.134,
 "nsp": 0.0,
-"cr": 1.46
+"cr": 1.31
+},
+{
+"s": 385.02,
+"e": 392.54,
+"text": " And who is owed in which currency? Debt is a tool like a home loan. It can build a house",
+"lp": -0.134,
+"nsp": 0.0,
+"cr": 1.31
+},
+{
+"s": 392.54,
+"e": 394.02,
+"text": " or it can take one away.",
+"lp": -0.426,
+"nsp": 0.0,
+"cr": 0.75
 }
 ],
 "words": [
@@ -526,7 +518,7 @@
 "w": "government",
 "s": 0.56,
 "e": 0.9,
-"p": 0.964
+"p": 0.966
 },
 {
 "w": "owes",
@@ -538,31 +530,31 @@
 "w": "about",
 "s": 1.32,
 "e": 1.56,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "twice",
 "s": 1.56,
 "e": 1.98,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "what",
 "s": 1.98,
 "e": 2.26,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "its",
 "s": 2.26,
 "e": 2.46,
-"p": 0.958
+"p": 0.962
 },
 {
 "w": "whole",
 "s": 2.46,
 "e": 2.68,
-"p": 0.966
+"p": 0.976
 },
 {
 "w": "economy",
@@ -586,7 +578,7 @@
 "w": "a",
 "s": 3.68,
 "e": 3.78,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "year.",
@@ -596,19 +588,19 @@
 },
 {
 "w": "Sri",
-"s": 4.78,
-"e": 5.42,
-"p": 0.988
+"s": 4.76,
+"e": 5.4,
+"p": 0.989
 },
 {
 "w": "Lanka",
-"s": 5.42,
-"e": 5.74,
+"s": 5.4,
+"e": 5.72,
 "p": 0.995
 },
 {
 "w": "owed",
-"s": 5.74,
+"s": 5.72,
 "e": 6.12,
 "p": 0.996
 },
@@ -634,7 +626,7 @@
 "w": "than",
 "s": 6.9,
 "e": 7.12,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "that.",
@@ -643,28 +635,28 @@
 "p": 0.999
 },
 {
-"w": "Yet",
-"s": 7.94,
-"e": 8.58,
+"w": "Yet,",
+"s": 7.98,
+"e": 8.56,
 "p": 0.997
 },
 {
 "w": "in",
-"s": 8.58,
+"s": 8.76,
 "e": 8.82,
-"p": 0.554
+"p": 0.997
 },
 {
 "w": "2022,",
 "s": 8.82,
-"e": 9.46,
-"p": 0.994
+"e": 9.5,
+"p": 0.993
 },
 {
 "w": "it",
-"s": 10.02,
+"s": 10.04,
 "e": 10.08,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "was",
@@ -688,7 +680,7 @@
 "w": "that",
 "s": 10.86,
 "e": 11.16,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "stopped",
@@ -706,7 +698,7 @@
 "w": "its",
 "s": 11.88,
 "e": 12.14,
-"p": 0.979
+"p": 0.98
 },
 {
 "w": "foreign",
@@ -722,27 +714,27 @@
 },
 {
 "w": "So",
-"s": 13.36,
+"s": 13.54,
 "e": 14.0,
-"p": 0.986
+"p": 0.984
 },
 {
 "w": "when",
 "s": 14.0,
-"e": 14.3,
-"p": 0.771
+"e": 14.28,
+"p": 0.556
 },
 {
 "w": "does",
-"s": 14.3,
+"s": 14.28,
 "e": 14.56,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "debt",
 "s": 14.56,
 "e": 14.88,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "become",
@@ -764,7 +756,7 @@
 },
 {
 "w": "The",
-"s": 16.26,
+"s": 16.36,
 "e": 16.9,
 "p": 0.996
 },
@@ -772,7 +764,7 @@
 "w": "answer",
 "s": 16.9,
 "e": 17.22,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "is",
@@ -784,7 +776,7 @@
 "w": "not",
 "s": 17.44,
 "e": 17.64,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "just",
@@ -796,7 +788,7 @@
 "w": "how",
 "s": 17.88,
 "e": 18.1,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "much",
@@ -808,7 +800,7 @@
 "w": "a",
 "s": 18.36,
 "e": 18.5,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "country",
@@ -826,13 +818,13 @@
 "w": "First,",
 "s": 20.02,
 "e": 20.66,
-"p": 0.989
+"p": 0.986
 },
 {
 "w": "why",
-"s": 20.94,
+"s": 20.92,
 "e": 21.16,
-"p": 0.988
+"p": 0.989
 },
 {
 "w": "does",
@@ -844,7 +836,7 @@
 "w": "a",
 "s": 21.36,
 "e": 21.48,
-"p": 0.956
+"p": 0.96
 },
 {
 "w": "government",
@@ -862,7 +854,7 @@
 "w": "at",
 "s": 22.28,
 "e": 22.54,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "all?",
@@ -891,20 +883,20 @@
 {
 "w": "government",
 "s": 24.68,
-"e": 25.08,
+"e": 25.06,
 "p": 0.998
 },
 {
 "w": "collects",
-"s": 25.08,
+"s": 25.06,
 "e": 25.54,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "money",
 "s": 25.54,
 "e": 25.84,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "through",
@@ -913,7 +905,7 @@
 "p": 0.998
 },
 {
-"w": "taxes",
+"w": "taxes,",
 "s": 26.12,
 "e": 26.58,
 "p": 0.998
@@ -922,7 +914,7 @@
 "w": "and",
 "s": 26.58,
 "e": 27.04,
-"p": 0.535
+"p": 0.593
 },
 {
 "w": "it",
@@ -952,17 +944,17 @@
 "w": "roads,",
 "s": 28.08,
 "e": 28.44,
-"p": 0.983
+"p": 0.987
 },
 {
 "w": "schools,",
 "s": 28.66,
 "e": 28.94,
-"p": 0.954
+"p": 0.953
 },
 {
 "w": "salaries",
-"s": 29.12,
+"s": 29.1,
 "e": 29.52,
 "p": 0.999
 },
@@ -970,13 +962,13 @@
 "w": "and",
 "s": 29.52,
 "e": 29.86,
-"p": 0.745
+"p": 0.769
 },
 {
 "w": "defence.",
 "s": 29.86,
 "e": 30.28,
-"p": 0.819
+"p": 0.807
 },
 {
 "w": "When",
@@ -1042,31 +1034,31 @@
 "w": "called",
 "s": 34.02,
 "e": 34.3,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "the",
 "s": 34.3,
 "e": 34.48,
-"p": 0.992
+"p": 0.996
 },
 {
 "w": "deficit.",
 "s": 34.48,
 "e": 34.94,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "To",
-"s": 35.46,
-"e": 36.06,
+"s": 35.5,
+"e": 36.08,
 "p": 0.996
 },
 {
 "w": "fill",
-"s": 36.06,
+"s": 36.08,
 "e": 36.36,
-"p": 0.979
+"p": 0.98
 },
 {
 "w": "that",
@@ -1089,14 +1081,14 @@
 {
 "w": "borrows.",
 "s": 37.34,
-"e": 37.84,
+"e": 37.86,
 "p": 0.999
 },
 {
 "w": "Think",
 "s": 38.56,
 "e": 39.16,
-"p": 0.971
+"p": 0.981
 },
 {
 "w": "of",
@@ -1114,7 +1106,7 @@
 "w": "family",
 "s": 39.46,
 "e": 39.84,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "that",
@@ -1142,13 +1134,13 @@
 },
 {
 "w": "Few",
-"s": 41.54,
-"e": 42.18,
+"s": 41.64,
+"e": 42.16,
 "p": 0.999
 },
 {
 "w": "families",
-"s": 42.18,
+"s": 42.16,
 "e": 42.62,
 "p": 1.0
 },
@@ -1198,13 +1190,13 @@
 "w": "So",
 "s": 44.78,
 "e": 45.38,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "they",
 "s": 45.38,
 "e": 45.54,
-"p": 0.905
+"p": 0.888
 },
 {
 "w": "take",
@@ -1222,25 +1214,25 @@
 "w": "home",
 "s": 45.88,
 "e": 46.1,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "loan,",
 "s": 46.1,
-"e": 46.38,
+"e": 46.4,
 "p": 1.0
 },
 {
 "w": "move",
 "s": 46.88,
 "e": 47.06,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "in",
 "s": 47.06,
 "e": 47.22,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "today",
@@ -1252,13 +1244,13 @@
 "w": "and",
 "s": 47.54,
 "e": 48.0,
-"p": 0.98
+"p": 0.984
 },
 {
 "w": "pay",
 "s": 48.0,
 "e": 48.28,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "it",
@@ -1276,13 +1268,13 @@
 "w": "over",
 "s": 48.66,
 "e": 49.02,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "20",
 "s": 49.02,
 "e": 49.36,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "years.",
@@ -1294,13 +1286,13 @@
 "w": "A",
 "s": 50.22,
 "e": 50.76,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "government",
 "s": 50.76,
 "e": 51.12,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "does",
@@ -1322,171 +1314,171 @@
 },
 {
 "w": "It",
-"s": 53.14,
+"s": 53.16,
 "e": 53.78,
-"p": 0.995
+"p": 0.996
 },
 {
 "w": "sells",
 "s": 53.78,
 "e": 54.08,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "bonds.",
 "s": 54.08,
-"e": 54.5,
+"e": 54.52,
 "p": 0.999
 },
 {
 "w": "A",
-"s": 55.38,
+"s": 54.52,
 "e": 55.7,
-"p": 0.766
+"p": 0.762
 },
 {
 "w": "bond",
 "s": 55.7,
 "e": 56.02,
-"p": 0.971
+"p": 0.988
 },
 {
 "w": "is",
 "s": 56.02,
 "e": 56.22,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "a",
 "s": 56.22,
 "e": 56.34,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "promise",
 "s": 56.34,
 "e": 56.72,
-"p": 0.778
+"p": 0.787
 },
 {
 "w": "note.",
 "s": 56.72,
 "e": 57.02,
-"p": 0.982
+"p": 0.992
 },
 {
 "w": "You",
-"s": 57.34,
+"s": 57.38,
 "e": 57.88,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "lend",
 "s": 57.88,
 "e": 58.16,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
 "s": 58.16,
 "e": 58.32,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "government",
 "s": 58.32,
 "e": 58.66,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "money",
 "s": 58.66,
 "e": 59.08,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "and",
 "s": 59.08,
 "e": 59.52,
-"p": 0.672
+"p": 0.71
 },
 {
 "w": "it",
 "s": 59.52,
-"e": 59.64,
-"p": 0.998
+"e": 59.66,
+"p": 1.0
 },
 {
 "w": "promises",
-"s": 59.64,
+"s": 59.66,
 "e": 60.04,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "to",
 "s": 60.04,
 "e": 60.28,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "pay",
 "s": 60.28,
 "e": 60.46,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "you",
 "s": 60.46,
-"e": 60.62,
-"p": 0.996
-},
-{
-"w": "interest",
-"s": 60.62,
-"e": 61.12,
+"e": 60.64,
 "p": 0.998
 },
 {
+"w": "interest",
+"s": 60.64,
+"e": 61.14,
+"p": 0.999
+},
+{
 "w": "and",
-"s": 61.12,
+"s": 61.14,
 "e": 61.6,
-"p": 0.911
+"p": 0.95
 },
 {
 "w": "to",
 "s": 61.6,
 "e": 61.76,
-"p": 0.991
+"p": 0.998
 },
 {
 "w": "return",
 "s": 61.76,
 "e": 62.08,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "the",
 "s": 62.08,
 "e": 62.26,
-"p": 0.994
+"p": 0.999
 },
 {
 "w": "money",
 "s": 62.26,
 "e": 62.48,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "on",
 "s": 62.48,
 "e": 62.7,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "a",
 "s": 62.7,
 "e": 62.8,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "fixed",
@@ -1498,13 +1490,13 @@
 "w": "date.",
 "s": 63.1,
 "e": 63.4,
-"p": 0.978
+"p": 0.988
 },
 {
 "w": "Governments",
-"s": 64.22,
+"s": 64.2,
 "e": 64.86,
-"p": 0.994
+"p": 0.996
 },
 {
 "w": "borrow",
@@ -1516,13 +1508,13 @@
 "w": "for",
 "s": 65.18,
 "e": 65.44,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "three",
 "s": 65.44,
 "e": 65.7,
-"p": 0.932
+"p": 0.964
 },
 {
 "w": "main",
@@ -1533,14 +1525,14 @@
 {
 "w": "reasons.",
 "s": 66.06,
-"e": 66.52,
+"e": 66.54,
 "p": 1.0
 },
 {
 "w": "One,",
-"s": 67.22,
+"s": 67.2,
 "e": 67.86,
-"p": 0.775
+"p": 0.823
 },
 {
 "w": "to",
@@ -1552,31 +1544,31 @@
 "w": "build",
 "s": 68.16,
 "e": 68.44,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "things",
 "s": 68.44,
 "e": 68.72,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "that",
 "s": 68.72,
-"e": 68.96,
+"e": 68.98,
 "p": 1.0
 },
 {
 "w": "last",
-"s": 68.96,
+"s": 68.98,
 "e": 69.32,
-"p": 0.994
+"p": 0.997
 },
 {
 "w": "for",
 "s": 69.32,
 "e": 69.52,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "decades",
@@ -1588,7 +1580,7 @@
 "w": "like",
 "s": 70.08,
 "e": 70.54,
-"p": 0.592
+"p": 0.599
 },
 {
 "w": "railways,",
@@ -1600,53 +1592,53 @@
 "w": "ports",
 "s": 71.38,
 "e": 71.86,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "and",
 "s": 71.86,
 "e": 72.2,
-"p": 0.736
+"p": 0.79
 },
 {
 "w": "power",
 "s": 72.2,
-"e": 72.52,
+"e": 72.54,
 "p": 1.0
 },
 {
 "w": "lines.",
-"s": 72.52,
+"s": 72.54,
 "e": 72.9,
-"p": 0.894
+"p": 0.948
 },
 {
 "w": "Two,",
-"s": 73.64,
+"s": 73.66,
 "e": 74.1,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "to",
 "s": 74.42,
 "e": 74.64,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "protect",
 "s": 74.64,
-"e": 75.02,
+"e": 75.04,
 "p": 1.0
 },
 {
 "w": "people",
-"s": 75.02,
-"e": 75.44,
+"s": 75.04,
+"e": 75.42,
 "p": 1.0
 },
 {
 "w": "in",
-"s": 75.44,
+"s": 75.42,
 "e": 75.7,
 "p": 1.0
 },
@@ -1654,29 +1646,29 @@
 "w": "a",
 "s": 75.7,
 "e": 75.8,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "crisis.",
 "s": 75.8,
 "e": 76.22,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "In",
-"s": 77.12,
+"s": 76.92,
 "e": 77.58,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "2020,",
 "s": 77.58,
 "e": 78.12,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "when",
-"s": 78.62,
+"s": 78.58,
 "e": 78.92,
 "p": 0.999
 },
@@ -1684,19 +1676,19 @@
 "w": "the",
 "s": 78.92,
 "e": 79.04,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "pandemic",
 "s": 79.04,
-"e": 79.5,
-"p": 0.997
+"e": 79.48,
+"p": 0.999
 },
 {
 "w": "shut",
-"s": 79.5,
+"s": 79.48,
 "e": 79.8,
-"p": 0.878
+"p": 0.954
 },
 {
 "w": "down",
@@ -1708,59 +1700,65 @@
 "w": "work,",
 "s": 80.08,
 "e": 80.46,
-"p": 0.989
+"p": 0.991
+},
+{
+"w": "work,",
+"s": 80.46,
+"e": 80.5,
+"p": 0.069
 },
 {
 "w": "the",
-"s": 80.72,
+"s": 80.68,
 "e": 80.88,
-"p": 0.994
+"p": 0.986
 },
 {
 "w": "International",
 "s": 80.88,
 "e": 81.36,
-"p": 0.875
+"p": 0.771
 },
 {
 "w": "Monetary",
 "s": 81.36,
 "e": 82.02,
-"p": 0.995
+"p": 0.982
 },
 {
 "w": "Fund's",
 "s": 82.02,
-"e": 82.38,
-"p": 0.959
+"e": 82.4,
+"p": 0.854
 },
 {
 "w": "data",
-"s": 82.38,
+"s": 82.4,
 "e": 82.74,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "shows",
 "s": 82.74,
-"e": 83.24,
-"p": 0.993
+"e": 83.22,
+"p": 0.981
 },
 {
 "w": "India's",
-"s": 83.24,
+"s": 83.22,
 "e": 83.74,
-"p": 0.973
+"p": 0.983
 },
 {
 "w": "government",
 "s": 83.74,
-"e": 84.08,
-"p": 0.951
+"e": 84.06,
+"p": 0.957
 },
 {
 "w": "debt",
-"s": 84.08,
+"s": 84.06,
 "e": 84.5,
 "p": 0.995
 },
@@ -1768,7 +1766,7 @@
 "w": "jumped",
 "s": 84.5,
 "e": 84.98,
-"p": 0.993
+"p": 0.99
 },
 {
 "w": "from",
@@ -1780,25 +1778,25 @@
 "w": "about",
 "s": 85.2,
 "e": 85.5,
-"p": 0.9
+"p": 0.906
 },
 {
 "w": "75",
 "s": 85.5,
 "e": 86.2,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "%",
 "s": 86.2,
 "e": 86.64,
-"p": 0.966
+"p": 0.941
 },
 {
 "w": "of",
 "s": 86.64,
 "e": 86.88,
-"p": 0.978
+"p": 0.974
 },
 {
 "w": "the",
@@ -1816,25 +1814,25 @@
 "w": "to",
 "s": 87.46,
 "e": 88.02,
-"p": 0.931
+"p": 0.92
 },
 {
 "w": "about",
 "s": 88.02,
 "e": 88.3,
-"p": 0.968
+"p": 0.962
 },
 {
 "w": "88",
 "s": 88.3,
-"e": 88.92,
+"e": 88.94,
 "p": 0.997
 },
 {
 "w": "%",
-"s": 88.92,
+"s": 88.94,
 "e": 89.34,
-"p": 0.987
+"p": 0.986
 },
 {
 "w": "in",
@@ -1862,9 +1860,9 @@
 },
 {
 "w": "It",
-"s": 91.1,
+"s": 90.88,
 "e": 91.6,
-"p": 0.934
+"p": 0.829
 },
 {
 "w": "was",
@@ -1882,125 +1880,125 @@
 "w": "an",
 "s": 92.0,
 "e": 92.14,
-"p": 0.991
+"p": 0.99
 },
 {
 "w": "umbrella",
 "s": 92.14,
 "e": 92.6,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "opened",
 "s": 92.6,
 "e": 93.12,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "in",
 "s": 93.12,
 "e": 93.34,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "a",
 "s": 93.34,
-"e": 93.44,
+"e": 93.42,
 "p": 0.991
 },
 {
 "w": "storm.",
-"s": 93.44,
+"s": 93.42,
 "e": 93.8,
 "p": 0.998
 },
 {
 "w": "3.",
-"s": 94.54,
+"s": 94.18,
 "e": 94.9,
-"p": 0.505
+"p": 0.465
 },
 {
 "w": "To",
-"s": 95.42,
+"s": 95.32,
 "e": 95.52,
-"p": 0.837
+"p": 0.842
 },
 {
 "w": "spread",
 "s": 95.52,
 "e": 95.84,
-"p": 0.995
+"p": 0.988
 },
 {
 "w": "a",
 "s": 95.84,
 "e": 96.02,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "big",
 "s": 96.02,
 "e": 96.26,
-"p": 0.995
+"p": 0.992
 },
 {
 "w": "cost",
 "s": 96.26,
-"e": 96.64,
+"e": 96.62,
 "p": 0.998
 },
 {
 "w": "over",
-"s": 96.64,
+"s": 96.62,
 "e": 96.88,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "the",
 "s": 96.88,
 "e": 97.04,
-"p": 0.991
+"p": 0.993
 },
 {
 "w": "many",
 "s": 97.04,
 "e": 97.3,
-"p": 0.992
+"p": 0.989
 },
 {
 "w": "years",
 "s": 97.3,
 "e": 97.66,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "that",
 "s": 97.66,
 "e": 97.88,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "will",
 "s": 97.88,
-"e": 98.04,
-"p": 0.912
+"e": 98.06,
+"p": 0.9
 },
 {
 "w": "benefit",
-"s": 98.04,
+"s": 98.06,
 "e": 98.42,
 "p": 0.998
 },
 {
 "w": "from",
 "s": 98.42,
-"e": 98.72,
+"e": 98.74,
 "p": 0.996
 },
 {
 "w": "it.",
-"s": 98.72,
+"s": 98.74,
 "e": 98.92,
 "p": 0.998
 },
@@ -2008,19 +2006,19 @@
 "w": "So",
 "s": 99.38,
 "e": 99.9,
-"p": 0.965
+"p": 0.941
 },
 {
 "w": "borrowing",
 "s": 99.9,
-"e": 100.34,
-"p": 0.784
+"e": 100.32,
+"p": 0.591
 },
 {
 "w": "itself",
-"s": 100.34,
+"s": 100.32,
 "e": 100.78,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "is",
@@ -2031,62 +2029,62 @@
 {
 "w": "normal.",
 "s": 101.14,
-"e": 101.5,
-"p": 0.992
+"e": 101.52,
+"p": 0.988
 },
 {
 "w": "To",
-"s": 102.0,
+"s": 102.16,
 "e": 102.68,
-"p": 0.991
+"p": 0.986
 },
 {
 "w": "compare",
 "s": 102.68,
 "e": 103.06,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "countries,",
 "s": 103.06,
-"e": 103.64,
+"e": 103.7,
 "p": 0.992
 },
 {
 "w": "economists",
-"s": 103.86,
-"e": 104.4,
-"p": 0.984
+"s": 103.84,
+"e": 104.42,
+"p": 0.987
 },
 {
 "w": "measure",
-"s": 104.4,
+"s": 104.42,
 "e": 104.82,
-"p": 0.956
+"p": 0.967
 },
 {
 "w": "debt",
 "s": 104.82,
 "e": 105.16,
-"p": 0.981
+"p": 0.976
 },
 {
 "w": "against",
 "s": 105.16,
-"e": 105.48,
+"e": 105.46,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 105.48,
-"e": 105.72,
-"p": 0.997
+"s": 105.46,
+"e": 105.7,
+"p": 0.979
 },
 {
 "w": "size",
-"s": 105.72,
+"s": 105.7,
 "e": 106.0,
-"p": 0.997
+"p": 0.985
 },
 {
 "w": "of",
@@ -2098,37 +2096,37 @@
 "w": "the",
 "s": 106.18,
 "e": 106.3,
-"p": 0.994
+"p": 0.992
 },
 {
 "w": "economy,",
 "s": 106.3,
 "e": 106.78,
-"p": 0.999
+"p": 0.997
 },
 {
 "w": "called",
-"s": 107.02,
+"s": 107.04,
 "e": 107.22,
 "p": 0.991
 },
 {
 "w": "GDP.",
 "s": 107.22,
-"e": 107.7,
-"p": 0.984
+"e": 107.76,
+"p": 0.964
 },
 {
 "w": "It",
-"s": 108.52,
+"s": 108.4,
 "e": 109.0,
-"p": 0.989
+"p": 0.986
 },
 {
 "w": "is",
 "s": 109.0,
 "e": 109.12,
-"p": 0.806
+"p": 0.766
 },
 {
 "w": "like",
@@ -2158,79 +2156,79 @@
 "w": "with",
 "s": 110.26,
 "e": 110.48,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "a",
 "s": 110.48,
-"e": 110.6,
-"p": 0.996
+"e": 110.58,
+"p": 0.991
 },
 {
 "w": "person's",
-"s": 110.6,
+"s": 110.58,
 "e": 111.08,
 "p": 0.99
 },
 {
 "w": "yearly",
 "s": 111.08,
-"e": 111.36,
-"p": 0.998
+"e": 111.38,
+"p": 0.999
 },
 {
 "w": "income.",
-"s": 111.36,
+"s": 111.38,
 "e": 111.78,
 "p": 0.999
 },
 {
 "w": "A",
-"s": 112.38,
-"e": 112.7,
-"p": 0.876
+"s": 112.22,
+"e": 112.72,
+"p": 0.994
 },
 {
 "w": "10",
-"s": 112.7,
+"s": 112.72,
 "e": 112.92,
-"p": 0.794
+"p": 0.876
 },
 {
 "w": "lakh",
 "s": 112.92,
-"e": 113.16,
-"p": 0.931
+"e": 113.14,
+"p": 0.904
 },
 {
 "w": "rupee",
-"s": 113.16,
-"e": 113.46,
-"p": 0.893
+"s": 113.14,
+"e": 113.48,
+"p": 0.908
 },
 {
 "w": "loan",
-"s": 113.46,
-"e": 113.8,
+"s": 113.48,
+"e": 113.78,
 "p": 0.996
 },
 {
 "w": "is",
-"s": 113.8,
+"s": 113.78,
 "e": 114.02,
 "p": 0.998
 },
 {
 "w": "heavy",
 "s": 114.02,
-"e": 114.44,
-"p": 0.983
+"e": 114.4,
+"p": 0.986
 },
 {
 "w": "for",
-"s": 114.44,
+"s": 114.4,
 "e": 114.74,
-"p": 0.989
+"p": 0.991
 },
 {
 "w": "someone",
@@ -2242,7 +2240,7 @@
 "w": "who",
 "s": 115.08,
 "e": 115.32,
-"p": 0.993
+"p": 0.995
 },
 {
 "w": "earns",
@@ -2253,20 +2251,20 @@
 {
 "w": "5",
 "s": 115.64,
-"e": 115.96,
-"p": 0.952
+"e": 115.94,
+"p": 0.957
 },
 {
 "w": "lakh",
-"s": 115.96,
+"s": 115.94,
 "e": 116.2,
-"p": 0.994
+"p": 0.995
 },
 {
 "w": "a",
 "s": 116.2,
 "e": 116.46,
-"p": 0.983
+"p": 0.966
 },
 {
 "w": "year",
@@ -2278,13 +2276,13 @@
 "w": "and",
 "s": 116.72,
 "e": 117.16,
-"p": 0.862
+"p": 0.801
 },
 {
 "w": "light",
 "s": 117.16,
 "e": 117.4,
-"p": 0.977
+"p": 0.98
 },
 {
 "w": "for",
@@ -2296,449 +2294,473 @@
 "w": "someone",
 "s": 117.66,
 "e": 117.98,
-"p": 0.996
+"p": 0.995
 },
 {
 "w": "who",
 "s": 117.98,
-"e": 118.22,
+"e": 118.2,
 "p": 0.997
 },
 {
 "w": "earns",
-"s": 118.22,
-"e": 118.56,
-"p": 0.998
-},
-{
-"w": "50",
-"s": 118.56,
-"e": 118.96,
-"p": 0.993
-},
-{
-"w": "lakh.",
-"s": 118.96,
-"e": 119.22,
+"s": 118.2,
+"e": 118.54,
 "p": 0.997
 },
 {
+"w": "50",
+"s": 118.54,
+"e": 118.94,
+"p": 0.987
+},
+{
+"w": "lakh.",
+"s": 118.94,
+"e": 119.22,
+"p": 0.998
+},
+{
 "w": "Here",
-"s": 119.94,
+"s": 119.98,
 "e": 120.58,
 "p": 0.989
 },
 {
 "w": "is",
 "s": 120.58,
-"e": 120.74,
-"p": 0.91
+"e": 120.72,
+"p": 0.909
 },
 {
 "w": "how",
-"s": 120.74,
+"s": 120.72,
 "e": 120.96,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "big",
 "s": 120.96,
 "e": 121.24,
-"p": 0.994
+"p": 0.988
 },
 {
 "w": "economies",
 "s": 121.24,
-"e": 121.82,
-"p": 0.998
+"e": 121.84,
+"p": 0.997
 },
 {
 "w": "compare,",
-"s": 121.82,
-"e": 122.36,
-"p": 0.999
+"s": 121.84,
+"e": 122.38,
+"p": 0.998
 },
 {
 "w": "using",
-"s": 122.6,
+"s": 122.54,
 "e": 123.1,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "the",
 "s": 123.1,
 "e": 123.28,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "International",
 "s": 123.28,
 "e": 123.76,
-"p": 0.699
+"p": 0.735
 },
 {
 "w": "Monetary",
 "s": 123.76,
 "e": 124.34,
-"p": 0.992
+"p": 0.989
 },
 {
 "w": "Fund's",
 "s": 124.34,
-"e": 124.74,
-"p": 0.804
+"e": 124.78,
+"p": 0.777
 },
 {
 "w": "figures",
-"s": 124.74,
+"s": 124.78,
 "e": 125.1,
-"p": 0.978
+"p": 0.963
 },
 {
 "w": "for",
 "s": 125.1,
 "e": 125.38,
-"p": 0.994
+"p": 0.993
 },
 {
 "w": "2025.",
 "s": 125.38,
-"e": 126.08,
-"p": 0.987
+"e": 126.04,
+"p": 0.986
 },
 {
 "w": "Germany",
-"s": 127.16,
-"e": 127.8,
+"s": 127.24,
+"e": 127.84,
 "p": 0.935
 },
 {
 "w": "owes",
-"s": 127.8,
+"s": 127.84,
 "e": 128.1,
-"p": 0.99
+"p": 0.994
 },
 {
 "w": "about",
 "s": 128.1,
-"e": 128.4,
-"p": 0.994
+"e": 128.38,
+"p": 0.986
 },
 {
 "w": "63",
-"s": 128.4,
+"s": 128.38,
 "e": 129.04,
-"p": 0.997
+"p": 0.995
 },
 {
 "w": "%",
 "s": 129.04,
 "e": 129.44,
-"p": 0.956
+"p": 0.93
 },
 {
 "w": "of",
 "s": 129.44,
 "e": 129.74,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "its",
 "s": 129.74,
 "e": 129.88,
-"p": 0.995
+"p": 0.983
 },
 {
 "w": "economy.",
 "s": 129.88,
 "e": 130.36,
-"p": 0.998
+"p": 0.997
 },
 {
-"w": "India",
-"s": 131.26,
-"e": 131.62,
-"p": 0.998
+"w": "India,",
+"s": 131.04,
+"e": 131.64,
+"p": 0.987
 },
 {
 "w": "about",
-"s": 131.62,
-"e": 132.04,
-"p": 0.277
+"s": 131.92,
+"e": 132.06,
+"p": 0.988
 },
 {
 "w": "84%,",
-"s": 132.04,
-"e": 133.28,
-"p": 0.939
+"s": 132.06,
+"e": 133.0,
+"p": 0.915
 },
 {
 "w": "counting",
-"s": 133.28,
+"s": 133.0,
 "e": 133.76,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "the",
 "s": 133.76,
 "e": 133.98,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "central",
 "s": 133.98,
 "e": 134.4,
-"p": 0.926
+"p": 0.865
 },
 {
 "w": "and",
 "s": 134.4,
-"e": 134.72,
-"p": 0.998
+"e": 134.7,
+"p": 0.993
 },
 {
 "w": "state",
-"s": 134.72,
-"e": 135.04,
-"p": 0.998
+"s": 134.7,
+"e": 135.02,
+"p": 0.168
 },
 {
 "w": "governments",
-"s": 135.04,
-"e": 135.48,
-"p": 0.765
+"s": 135.02,
+"e": 135.5,
+"p": 0.986
 },
 {
 "w": "together.",
-"s": 135.48,
+"s": 135.5,
 "e": 136.04,
-"p": 0.969
+"p": 0.958
 },
 {
-"w": "China,",
+"w": "China",
 "s": 136.74,
 "e": 137.34,
-"p": 0.942
+"p": 0.925
+},
+{
+"w": "\u2013",
+"s": 137.34,
+"e": 137.8,
+"p": 0.117
 },
 {
 "w": "about",
-"s": 137.56,
+"s": 137.8,
 "e": 137.9,
-"p": 0.977
+"p": 0.745
 },
 {
 "w": "99%.",
 "s": 137.9,
 "e": 138.86,
-"p": 0.902
+"p": 0.834
 },
 {
 "w": "The",
 "s": 138.86,
 "e": 140.3,
-"p": 0.983
+"p": 0.969
 },
 {
 "w": "United",
 "s": 140.3,
 "e": 140.56,
-"p": 0.965
+"p": 0.925
 },
 {
-"w": "States,",
+"w": "States",
 "s": 140.56,
 "e": 141.0,
-"p": 0.995
+"p": 0.992
+},
+{
+"w": "\u2013",
+"s": 141.0,
+"e": 141.28,
+"p": 0.929
 },
 {
 "w": "about",
 "s": 141.28,
 "e": 141.4,
-"p": 0.996
+"p": 0.97
 },
 {
 "w": "124%.",
 "s": 141.4,
 "e": 143.32,
-"p": 0.991
+"p": 0.981
 },
 {
-"w": "Italy,",
+"w": "Italy",
 "s": 143.32,
 "e": 144.4,
-"p": 0.987
+"p": 0.986
+},
+{
+"w": "\u2013",
+"s": 144.4,
+"e": 144.7,
+"p": 0.946
 },
 {
 "w": "about",
-"s": 144.68,
-"e": 144.8,
-"p": 0.996
+"s": 144.7,
+"e": 144.82,
+"p": 0.951
 },
 {
 "w": "137%.",
-"s": 144.8,
-"e": 146.24,
-"p": 0.974
+"s": 144.82,
+"e": 146.22,
+"p": 0.957
 },
 {
 "w": "And",
-"s": 147.16,
+"s": 147.06,
 "e": 147.76,
-"p": 0.95
+"p": 0.88
 },
 {
-"w": "Japan,",
+"w": "Japan",
 "s": 147.76,
-"e": 148.06,
+"e": 148.04,
 "p": 0.997
+},
+{
+"w": "\u2013",
+"s": 148.04,
+"e": 148.58,
+"p": 0.952
 },
 {
 "w": "about",
 "s": 148.58,
-"e": 148.72,
-"p": 0.999
+"e": 148.74,
+"p": 0.986
 },
 {
 "w": "207%.",
-"s": 148.72,
+"s": 148.74,
 "e": 150.48,
-"p": 0.997
+"p": 0.992
 },
 {
 "w": "If",
 "s": 150.48,
 "e": 151.44,
-"p": 0.993
+"p": 0.978
 },
 {
 "w": "size",
 "s": 151.44,
 "e": 151.74,
-"p": 0.896
+"p": 0.903
 },
 {
 "w": "were",
 "s": 151.74,
 "e": 151.98,
-"p": 0.981
+"p": 0.959
 },
 {
 "w": "the",
 "s": 151.98,
 "e": 152.1,
-"p": 0.998
+"p": 0.994
 },
 {
 "w": "whole",
 "s": 152.1,
 "e": 152.3,
-"p": 0.998
+"p": 0.996
 },
 {
 "w": "story,",
 "s": 152.3,
 "e": 152.76,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "Japan",
 "s": 152.98,
-"e": 153.36,
-"p": 0.998
+"e": 153.38,
+"p": 0.996
 },
 {
 "w": "would",
-"s": 153.36,
+"s": 153.38,
 "e": 153.6,
-"p": 0.997
+"p": 0.996
 },
 {
 "w": "be",
 "s": 153.6,
 "e": 153.8,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "in",
 "s": 153.8,
-"e": 154.02,
-"p": 0.998
+"e": 154.0,
+"p": 0.996
 },
 {
 "w": "the",
-"s": 154.02,
-"e": 154.14,
-"p": 0.997
+"s": 154.0,
+"e": 154.16,
+"p": 0.991
 },
 {
 "w": "deepest",
-"s": 154.14,
+"s": 154.16,
 "e": 154.54,
-"p": 0.991
+"p": 0.984
 },
 {
 "w": "trouble.",
 "s": 154.54,
-"e": 154.96,
-"p": 0.997
+"e": 154.98,
+"p": 0.996
 },
 {
 "w": "It",
 "s": 155.46,
 "e": 156.06,
-"p": 0.845
+"p": 0.802
 },
 {
 "w": "is",
 "s": 156.06,
 "e": 156.2,
-"p": 0.975
+"p": 0.948
 },
 {
 "w": "not.",
 "s": 156.2,
-"e": 156.42,
-"p": 0.989
+"e": 156.4,
+"p": 0.979
 },
 {
 "w": "So",
-"s": 156.64,
+"s": 156.68,
 "e": 157.24,
-"p": 0.989
+"p": 0.973
 },
 {
 "w": "here",
 "s": 157.24,
-"e": 157.46,
-"p": 0.728
+"e": 157.48,
+"p": 0.743
 },
 {
 "w": "are",
-"s": 157.46,
+"s": 157.48,
 "e": 157.62,
-"p": 0.999
+"p": 0.995
 },
 {
 "w": "three",
 "s": 157.62,
 "e": 157.86,
-"p": 0.808
+"p": 0.657
 },
 {
 "w": "warning",
 "s": 157.86,
 "e": 158.28,
-"p": 0.983
+"p": 0.967
 },
 {
 "w": "signs",
 "s": 158.28,
-"e": 158.66,
-"p": 1.0
+"e": 158.68,
+"p": 0.998
 },
 {
 "w": "that",
-"s": 158.66,
+"s": 158.68,
 "e": 158.9,
 "p": 0.996
 },
@@ -2746,115 +2768,115 @@
 "w": "matter",
 "s": 158.9,
 "e": 159.3,
-"p": 0.996
+"p": 0.994
 },
 {
 "w": "more",
 "s": 159.3,
-"e": 159.58,
-"p": 0.998
+"e": 159.6,
+"p": 0.996
 },
 {
 "w": "than",
-"s": 159.58,
+"s": 159.6,
 "e": 159.78,
-"p": 0.999
+"p": 0.996
 },
 {
 "w": "size.",
 "s": 159.78,
-"e": 160.2,
-"p": 0.997
+"e": 160.24,
+"p": 0.993
 },
 {
 "w": "Warning",
-"s": 161.16,
+"s": 161.12,
 "e": 161.54,
-"p": 0.098
+"p": 0.101
 },
 {
 "w": "sign",
 "s": 161.54,
 "e": 161.96,
-"p": 0.761
+"p": 0.807
 },
 {
 "w": "one.",
 "s": 161.96,
 "e": 162.32,
-"p": 0.336
+"p": 0.347
 },
 {
 "w": "Interest",
-"s": 163.3,
-"e": 164.02,
-"p": 0.986
+"s": 163.28,
+"e": 164.0,
+"p": 0.99
 },
 {
 "w": "starts",
-"s": 164.02,
+"s": 164.0,
 "e": 164.3,
-"p": 0.975
+"p": 0.987
 },
 {
 "w": "eating",
 "s": 164.3,
 "e": 164.64,
-"p": 0.997
+"p": 0.999
 },
 {
 "w": "the",
 "s": 164.64,
-"e": 164.86,
-"p": 0.995
+"e": 164.88,
+"p": 0.998
 },
 {
 "w": "budget.",
-"s": 164.86,
+"s": 164.88,
 "e": 165.18,
-"p": 0.974
+"p": 0.986
 },
 {
 "w": "Imagine",
 "s": 166.5,
 "e": 167.22,
-"p": 0.984
+"p": 0.991
 },
 {
 "w": "a",
 "s": 167.22,
 "e": 167.42,
-"p": 0.993
+"p": 0.997
 },
 {
 "w": "family",
 "s": 167.42,
 "e": 167.82,
-"p": 0.971
+"p": 0.989
 },
 {
 "w": "tally.",
 "s": 167.82,
 "e": 168.22,
-"p": 0.658
+"p": 0.752
 },
 {
 "w": "Every",
-"s": 168.86,
+"s": 168.88,
 "e": 169.56,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "rupee",
 "s": 169.56,
-"e": 169.86,
-"p": 0.948
+"e": 169.88,
+"p": 0.971
 },
 {
 "w": "the",
-"s": 169.86,
+"s": 169.88,
 "e": 170.1,
-"p": 0.952
+"p": 0.987
 },
 {
 "w": "family",
@@ -2865,110 +2887,110 @@
 {
 "w": "earns",
 "s": 170.5,
-"e": 170.86,
-"p": 0.997
+"e": 170.88,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 170.86,
+"s": 170.88,
 "e": 171.06,
-"p": 0.992
+"p": 0.998
 },
 {
 "w": "shared",
 "s": 171.06,
 "e": 171.38,
-"p": 0.997
+"p": 0.998
 },
 {
 "w": "out",
 "s": 171.38,
 "e": 171.64,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "for",
 "s": 171.64,
 "e": 171.9,
-"p": 0.994
+"p": 0.998
 },
 {
 "w": "food,",
 "s": 171.9,
 "e": 172.36,
-"p": 0.987
+"p": 0.996
 },
 {
 "w": "rent",
 "s": 172.52,
 "e": 172.88,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "and",
 "s": 172.88,
 "e": 173.12,
-"p": 0.807
+"p": 0.856
 },
 {
 "w": "school",
 "s": 173.12,
-"e": 173.42,
-"p": 0.998
-},
-{
-"w": "fees.",
-"s": 173.42,
-"e": 173.74,
+"e": 173.44,
 "p": 0.999
 },
 {
+"w": "fees.",
+"s": 173.44,
+"e": 173.74,
+"p": 1.0
+},
+{
 "w": "Now",
-"s": 174.3,
+"s": 174.2,
 "e": 174.72,
-"p": 0.989
+"p": 0.992
 },
 {
 "w": "imagine",
 "s": 174.72,
-"e": 175.12,
-"p": 0.871
+"e": 175.14,
+"p": 0.924
 },
 {
 "w": "one",
-"s": 175.12,
-"e": 175.46,
-"p": 0.986
+"s": 175.14,
+"e": 175.48,
+"p": 0.995
 },
 {
 "w": "bowl",
-"s": 175.46,
+"s": 175.48,
 "e": 175.84,
-"p": 0.986
+"p": 0.994
 },
 {
 "w": "on",
 "s": 175.84,
 "e": 176.1,
-"p": 0.985
+"p": 0.993
 },
 {
 "w": "that",
 "s": 176.1,
 "e": 176.28,
-"p": 0.989
+"p": 0.993
 },
 {
 "w": "plate",
 "s": 176.28,
-"e": 176.64,
-"p": 0.998
+"e": 176.66,
+"p": 0.999
 },
 {
 "w": "that",
-"s": 176.64,
+"s": 176.66,
 "e": 177.0,
-"p": 0.959
+"p": 0.985
 },
 {
 "w": "must",
@@ -2980,91 +3002,91 @@
 "w": "be",
 "s": 177.28,
 "e": 177.46,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "filled",
 "s": 177.46,
 "e": 177.8,
-"p": 0.996
+"p": 0.998
 },
 {
-"w": "first",
+"w": "first,",
 "s": 177.8,
-"e": 178.28,
-"p": 0.995
+"e": 178.3,
+"p": 0.998
 },
 {
 "w": "before",
-"s": 178.28,
-"e": 178.92,
-"p": 0.55
+"s": 178.54,
+"e": 178.94,
+"p": 0.998
 },
 {
 "w": "anything",
-"s": 178.92,
+"s": 178.94,
 "e": 179.34,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "else.",
 "s": 179.34,
 "e": 179.78,
-"p": 0.998
+"p": 1.0
 },
 {
 "w": "That",
 "s": 180.68,
 "e": 181.4,
-"p": 0.972
+"p": 0.984
 },
 {
 "w": "bowl",
 "s": 181.4,
-"e": 181.72,
-"p": 0.991
+"e": 181.7,
+"p": 0.995
 },
 {
 "w": "is",
-"s": 181.72,
+"s": 181.7,
 "e": 182.02,
-"p": 0.996
+"p": 0.999
 },
 {
 "w": "interest.",
 "s": 182.02,
-"e": 182.48,
-"p": 0.97
+"e": 182.5,
+"p": 0.981
 },
 {
 "w": "For",
-"s": 183.08,
+"s": 183.02,
 "e": 183.74,
-"p": 0.992
+"p": 0.994
 },
 {
 "w": "India's",
 "s": 183.74,
 "e": 184.24,
-"p": 0.972
+"p": 0.994
 },
 {
 "w": "central",
 "s": 184.24,
 "e": 184.48,
-"p": 0.908
+"p": 0.928
 },
 {
 "w": "government",
 "s": 184.48,
 "e": 184.96,
-"p": 0.775
+"p": 0.784
 },
 {
 "w": "in",
 "s": 184.96,
 "e": 185.3,
-"p": 0.935
+"p": 0.939
 },
 {
 "w": "the",
@@ -3075,14 +3097,14 @@
 {
 "w": "budget",
 "s": 185.44,
-"e": 185.8,
-"p": 0.932
+"e": 185.82,
+"p": 0.927
 },
 {
 "w": "for",
-"s": 185.8,
+"s": 185.82,
 "e": 186.04,
-"p": 0.987
+"p": 0.988
 },
 {
 "w": "2026",
@@ -3094,25 +3116,25 @@
 "w": "-27,",
 "s": 186.94,
 "e": 187.86,
-"p": 0.688
+"p": 0.672
 },
 {
 "w": "the",
-"s": 188.24,
+"s": 188.28,
 "e": 188.58,
-"p": 0.992
+"p": 0.991
 },
 {
 "w": "Reserve",
 "s": 188.58,
 "e": 188.86,
-"p": 0.863
+"p": 0.887
 },
 {
 "w": "Bank",
 "s": 188.86,
 "e": 189.26,
-"p": 0.937
+"p": 0.938
 },
 {
 "w": "says",
@@ -3124,7 +3146,7 @@
 "w": "interest",
 "s": 189.56,
 "e": 190.06,
-"p": 0.973
+"p": 0.971
 },
 {
 "w": "takes",
@@ -3142,13 +3164,13 @@
 "w": "40",
 "s": 190.7,
 "e": 191.18,
-"p": 0.65
+"p": 0.638
 },
 {
 "w": "rupees",
 "s": 191.18,
 "e": 191.5,
-"p": 0.885
+"p": 0.85
 },
 {
 "w": "out",
@@ -3160,25 +3182,25 @@
 "w": "of",
 "s": 191.92,
 "e": 192.12,
-"p": 0.993
+"p": 0.992
 },
 {
 "w": "every",
 "s": 192.12,
-"e": 192.62,
+"e": 192.64,
 "p": 0.995
 },
 {
 "w": "100",
-"s": 192.62,
+"s": 192.64,
 "e": 192.98,
-"p": 0.767
+"p": 0.773
 },
 {
 "w": "rupees",
 "s": 192.98,
 "e": 193.38,
-"p": 0.995
+"p": 0.994
 },
 {
 "w": "of",
@@ -3196,7 +3218,7 @@
 "w": "That",
 "s": 194.74,
 "e": 195.38,
-"p": 0.983
+"p": 0.984
 },
 {
 "w": "money",
@@ -3207,12 +3229,12 @@
 {
 "w": "cannot",
 "s": 195.66,
-"e": 195.96,
-"p": 0.963
+"e": 195.94,
+"p": 0.953
 },
 {
 "w": "go",
-"s": 195.96,
+"s": 195.94,
 "e": 196.26,
 "p": 0.997
 },
@@ -3226,7 +3248,7 @@
 "w": "hospitals",
 "s": 196.46,
 "e": 197.06,
-"p": 0.959
+"p": 0.962
 },
 {
 "w": "or",
@@ -3237,12 +3259,12 @@
 {
 "w": "roads.",
 "s": 197.38,
-"e": 197.8,
+"e": 197.82,
 "p": 0.995
 },
 {
 "w": "The",
-"s": 198.28,
+"s": 198.42,
 "e": 198.92,
 "p": 0.996
 },
@@ -3262,19 +3284,19 @@
 "w": "bowl",
 "s": 199.42,
 "e": 199.74,
-"p": 0.953
+"p": 0.933
 },
 {
 "w": "grows,",
 "s": 199.74,
 "e": 200.28,
-"p": 0.998
+"p": 0.997
 },
 {
 "w": "the",
 "s": 200.48,
 "e": 200.7,
-"p": 0.999
+"p": 0.998
 },
 {
 "w": "less",
@@ -3304,7 +3326,7 @@
 "w": "on",
 "s": 201.78,
 "e": 201.96,
-"p": 0.993
+"p": 0.994
 },
 {
 "w": "the",
@@ -3322,23 +3344,23 @@
 "w": "Warning",
 "s": 203.04,
 "e": 203.58,
-"p": 0.953
+"p": 0.947
 },
 {
 "w": "sign",
 "s": 203.58,
 "e": 203.92,
-"p": 0.697
+"p": 0.75
 },
 {
 "w": "2.",
 "s": 203.92,
 "e": 204.26,
-"p": 0.667
+"p": 0.632
 },
 {
 "w": "The",
-"s": 204.96,
+"s": 204.92,
 "e": 205.56,
 "p": 0.978
 },
@@ -3346,7 +3368,7 @@
 "w": "debt",
 "s": 205.56,
 "e": 205.82,
-"p": 0.992
+"p": 0.99
 },
 {
 "w": "grows",
@@ -3387,12 +3409,12 @@
 {
 "w": "a",
 "s": 208.92,
-"e": 209.14,
+"e": 209.16,
 "p": 0.999
 },
 {
 "w": "snowball",
-"s": 209.14,
+"s": 209.16,
 "e": 209.6,
 "p": 0.983
 },
@@ -3418,55 +3440,55 @@
 "w": "hill.",
 "s": 210.52,
 "e": 210.74,
-"p": 0.993
+"p": 0.991
 },
 {
 "w": "The",
-"s": 211.5,
+"s": 210.74,
 "e": 211.84,
-"p": 0.856
+"p": 0.93
 },
 {
 "w": "interest",
 "s": 211.84,
 "e": 212.18,
-"p": 0.984
+"p": 0.987
 },
 {
 "w": "rate",
 "s": 212.18,
-"e": 212.5,
-"p": 0.999
+"e": 212.48,
+"p": 1.0
 },
 {
 "w": "is",
-"s": 212.5,
+"s": 212.48,
 "e": 212.84,
-"p": 0.996
+"p": 0.997
 },
 {
 "w": "how",
 "s": 212.84,
-"e": 213.12,
-"p": 0.998
+"e": 213.1,
+"p": 0.999
 },
 {
 "w": "fast",
-"s": 213.12,
+"s": 213.1,
 "e": 213.52,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "the",
 "s": 213.52,
 "e": 213.74,
-"p": 0.998
+"p": 0.999
 },
 {
 "w": "snowball",
 "s": 213.74,
 "e": 214.08,
-"p": 0.995
+"p": 0.997
 },
 {
 "w": "grows.",
@@ -3478,7 +3500,7 @@
 "w": "The",
 "s": 214.98,
 "e": 215.66,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "economy's",
@@ -3507,14 +3529,14 @@
 {
 "w": "fast",
 "s": 217.08,
-"e": 217.54,
+"e": 217.52,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 217.54,
+"s": 217.52,
 "e": 217.7,
-"p": 0.993
+"p": 0.996
 },
 {
 "w": "person",
@@ -3549,18 +3571,18 @@
 {
 "w": "can",
 "s": 218.72,
-"e": 218.96,
+"e": 218.98,
 "p": 1.0
 },
 {
 "w": "run.",
-"s": 218.96,
+"s": 218.98,
 "e": 219.28,
 "p": 1.0
 },
 {
 "w": "If",
-"s": 219.66,
+"s": 219.62,
 "e": 220.3,
 "p": 0.999
 },
@@ -3609,24 +3631,24 @@
 {
 "w": "rate,",
 "s": 222.5,
-"e": 222.8,
+"e": 222.78,
 "p": 1.0
 },
 {
 "w": "the",
-"s": 223.16,
+"s": 223.1,
 "e": 223.22,
-"p": 0.999
+"p": 1.0
 },
 {
 "w": "runner",
 "s": 223.22,
-"e": 223.44,
-"p": 0.997
+"e": 223.46,
+"p": 0.998
 },
 {
 "w": "stays",
-"s": 223.44,
+"s": 223.46,
 "e": 223.8,
 "p": 0.999
 },
@@ -3640,7 +3662,7 @@
 "w": "and",
 "s": 224.2,
 "e": 224.74,
-"p": 0.767
+"p": 0.764
 },
 {
 "w": "debt",
@@ -3674,7 +3696,7 @@
 },
 {
 "w": "If",
-"s": 226.78,
+"s": 226.88,
 "e": 227.46,
 "p": 1.0
 },
@@ -3687,12 +3709,12 @@
 {
 "w": "interest",
 "s": 227.6,
-"e": 227.92,
+"e": 227.94,
 "p": 1.0
 },
 {
 "w": "rate",
-"s": 227.92,
+"s": 227.94,
 "e": 228.22,
 "p": 0.999
 },
@@ -3717,12 +3739,12 @@
 {
 "w": "snowball",
 "s": 229.24,
-"e": 229.64,
+"e": 229.66,
 "p": 1.0
 },
 {
 "w": "catches",
-"s": 229.64,
+"s": 229.66,
 "e": 230.1,
 "p": 0.999
 },
@@ -3735,12 +3757,12 @@
 {
 "w": "even",
 "s": 230.6,
-"e": 231.04,
+"e": 231.06,
 "p": 1.0
 },
 {
 "w": "when",
-"s": 231.04,
+"s": 231.06,
 "e": 231.32,
 "p": 1.0
 },
@@ -3748,7 +3770,7 @@
 "w": "apart",
 "s": 231.32,
 "e": 231.66,
-"p": 0.65
+"p": 0.562
 },
 {
 "w": "from",
@@ -3784,7 +3806,7 @@
 "w": "no",
 "s": 233.74,
 "e": 234.08,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "more",
@@ -3802,2233 +3824,2257 @@
 "w": "it",
 "s": 234.52,
 "e": 234.68,
-"p": 1.0
+"p": 0.999
 },
 {
 "w": "collects.",
 "s": 234.68,
 "e": 235.18,
-"p": 1.0
+"p": 0.999
 },
 {
-"w": "who",
-"s": 237.92,
-"e": 238.56,
-"p": 0.059
+"w": "Warning",
+"s": 235.78,
+"e": 236.46,
+"p": 0.835
+},
+{
+"w": "sign",
+"s": 236.46,
+"e": 236.8,
+"p": 0.685
+},
+{
+"w": "3.",
+"s": 236.8,
+"e": 237.2,
+"p": 0.92
+},
+{
+"w": "Who",
+"s": 237.96,
+"e": 238.64,
+"p": 0.993
 },
 {
 "w": "you",
-"s": 238.56,
-"e": 238.76,
-"p": 0.995
+"s": 238.64,
+"e": 238.8,
+"p": 0.948
 },
 {
 "w": "owe",
-"s": 238.76,
-"e": 239.08,
-"p": 0.991
-},
-{
-"w": "and",
-"s": 239.08,
-"e": 239.52,
-"p": 0.718
-},
-{
-"w": "in",
-"s": 239.52,
-"e": 239.68,
-"p": 0.986
-},
-{
-"w": "which",
-"s": 239.68,
-"e": 239.92,
-"p": 0.998
-},
-{
-"w": "currency.",
-"s": 239.92,
-"e": 240.46,
+"s": 238.8,
+"e": 239.12,
 "p": 0.997
 },
 {
+"w": "and",
+"s": 239.12,
+"e": 239.56,
+"p": 0.945
+},
+{
+"w": "in",
+"s": 239.56,
+"e": 239.72,
+"p": 0.999
+},
+{
+"w": "which",
+"s": 239.72,
+"e": 239.96,
+"p": 1.0
+},
+{
+"w": "currency.",
+"s": 239.96,
+"e": 240.48,
+"p": 1.0
+},
+{
 "w": "Japan",
-"s": 241.28,
-"e": 241.92,
-"p": 0.992
+"s": 241.26,
+"e": 241.88,
+"p": 0.968
 },
 {
 "w": "borrows",
-"s": 241.92,
-"e": 242.34,
+"s": 241.88,
+"e": 242.38,
 "p": 0.993
 },
 {
 "w": "in",
-"s": 242.34,
-"e": 242.5,
-"p": 0.983
+"s": 242.38,
+"e": 242.54,
+"p": 0.99
 },
 {
 "w": "its",
-"s": 242.5,
-"e": 242.68,
-"p": 0.992
+"s": 242.54,
+"e": 242.7,
+"p": 0.993
 },
 {
 "w": "own",
-"s": 242.68,
-"e": 242.9,
-"p": 0.974
-},
-{
-"w": "currency,",
-"s": 242.9,
-"e": 243.46,
-"p": 0.998
-},
-{
-"w": "the",
-"s": 243.62,
-"e": 243.8,
+"s": 242.7,
+"e": 242.94,
 "p": 0.983
 },
 {
-"w": "yen,",
-"s": 243.8,
-"e": 244.08,
-"p": 0.447
+"w": "currency,",
+"s": 242.94,
+"e": 243.5,
+"p": 0.997
+},
+{
+"w": "the",
+"s": 243.66,
+"e": 243.84,
+"p": 0.987
+},
+{
+"w": "Yen,",
+"s": 243.84,
+"e": 244.14,
+"p": 0.71
 },
 {
 "w": "mostly",
-"s": 244.3,
-"e": 244.84,
+"s": 244.34,
+"e": 244.88,
 "p": 0.993
 },
 {
 "w": "from",
-"s": 244.84,
-"e": 245.1,
+"s": 244.88,
+"e": 245.14,
 "p": 0.997
 },
 {
 "w": "lenders",
-"s": 245.1,
-"e": 245.52,
+"s": 245.14,
+"e": 245.56,
 "p": 0.995
 },
 {
 "w": "at",
-"s": 245.52,
-"e": 245.76,
-"p": 0.996
-},
-{
-"w": "home.",
-"s": 245.76,
-"e": 246.12,
+"s": 245.56,
+"e": 245.8,
 "p": 0.997
 },
 {
+"w": "home.",
+"s": 245.8,
+"e": 246.14,
+"p": 0.996
+},
+{
 "w": "Japan's",
-"s": 246.78,
-"e": 247.42,
-"p": 0.994
+"s": 246.84,
+"e": 247.46,
+"p": 0.997
 },
 {
 "w": "finance",
-"s": 247.42,
-"e": 247.76,
-"p": 0.725
+"s": 247.46,
+"e": 247.8,
+"p": 0.623
 },
 {
 "w": "ministry",
-"s": 247.76,
-"e": 248.36,
-"p": 0.992
+"s": 247.8,
+"e": 248.4,
+"p": 0.994
 },
 {
 "w": "says",
-"s": 248.36,
-"e": 248.68,
+"s": 248.4,
+"e": 248.72,
 "p": 0.995
 },
 {
 "w": "foreign",
-"s": 248.68,
-"e": 249.04,
+"s": 248.72,
+"e": 249.08,
 "p": 0.99
 },
 {
 "w": "investors",
-"s": 249.04,
-"e": 249.6,
-"p": 0.998
+"s": 249.08,
+"e": 249.64,
+"p": 0.999
 },
 {
 "w": "held",
-"s": 249.6,
-"e": 250.04,
-"p": 0.997
+"s": 249.64,
+"e": 250.08,
+"p": 0.998
 },
 {
 "w": "only",
-"s": 250.04,
-"e": 250.42,
-"p": 0.994
-},
-{
-"w": "about",
-"s": 250.42,
-"e": 250.7,
-"p": 0.982
-},
-{
-"w": "13",
-"s": 250.7,
-"e": 251.28,
+"s": 250.08,
+"e": 250.46,
 "p": 0.995
 },
 {
+"w": "about",
+"s": 250.46,
+"e": 250.74,
+"p": 0.981
+},
+{
+"w": "13",
+"s": 250.74,
+"e": 251.32,
+"p": 0.994
+},
+{
 "w": "%",
-"s": 251.28,
-"e": 251.66,
-"p": 0.924
+"s": 251.32,
+"e": 251.7,
+"p": 0.935
 },
 {
 "w": "of",
-"s": 251.66,
-"e": 251.92,
+"s": 251.7,
+"e": 251.96,
 "p": 0.998
 },
 {
 "w": "its",
-"s": 251.92,
-"e": 252.1,
+"s": 251.96,
+"e": 252.14,
 "p": 0.995
 },
 {
 "w": "bonds",
-"s": 252.1,
-"e": 252.46,
-"p": 0.993
+"s": 252.14,
+"e": 252.5,
+"p": 0.994
 },
 {
 "w": "in",
-"s": 252.46,
-"e": 252.7,
+"s": 252.5,
+"e": 252.74,
 "p": 0.996
 },
 {
 "w": "June",
-"s": 252.7,
-"e": 252.98,
-"p": 0.994
+"s": 252.74,
+"e": 253.02,
+"p": 0.996
 },
 {
 "w": "2026.",
-"s": 252.98,
-"e": 254.0,
-"p": 0.927
+"s": 253.02,
+"e": 254.02,
+"p": 0.915
 },
 {
 "w": "India",
-"s": 254.76,
-"e": 255.4,
-"p": 0.974
+"s": 254.82,
+"e": 255.44,
+"p": 0.985
 },
 {
 "w": "is",
-"s": 255.4,
-"e": 255.8,
-"p": 0.995
+"s": 255.44,
+"e": 255.84,
+"p": 0.997
 },
 {
 "w": "similar.",
-"s": 255.8,
-"e": 256.24,
+"s": 255.84,
+"e": 256.28,
 "p": 0.998
 },
 {
 "w": "The",
-"s": 256.8,
-"e": 257.3,
-"p": 0.995
+"s": 256.7,
+"e": 257.32,
+"p": 0.996
 },
 {
 "w": "Reserve",
-"s": 257.3,
-"e": 257.6,
-"p": 0.925
+"s": 257.32,
+"e": 257.62,
+"p": 0.939
 },
 {
 "w": "Bank's",
-"s": 257.6,
-"e": 258.02,
-"p": 0.975
+"s": 257.62,
+"e": 258.06,
+"p": 0.967
 },
 {
 "w": "data",
-"s": 258.02,
-"e": 258.28,
+"s": 258.06,
+"e": 258.34,
 "p": 0.999
 },
 {
 "w": "shows",
-"s": 258.28,
-"e": 258.74,
-"p": 0.986
+"s": 258.34,
+"e": 258.78,
+"p": 0.992
 },
 {
 "w": "about",
-"s": 258.74,
-"e": 259.08,
-"p": 0.951
+"s": 258.78,
+"e": 259.12,
+"p": 0.972
 },
 {
 "w": "95",
-"s": 259.08,
-"e": 259.74,
-"p": 0.997
+"s": 259.12,
+"e": 259.76,
+"p": 0.998
 },
 {
 "w": "%",
-"s": 259.74,
-"e": 260.2,
-"p": 0.988
+"s": 259.76,
+"e": 260.24,
+"p": 0.989
 },
 {
 "w": "of",
-"s": 260.2,
-"e": 260.5,
+"s": 260.24,
+"e": 260.54,
 "p": 0.998
 },
 {
 "w": "the",
-"s": 260.5,
-"e": 260.62,
-"p": 0.993
+"s": 260.54,
+"e": 260.66,
+"p": 0.996
 },
 {
 "w": "central",
-"s": 260.62,
-"e": 260.98,
-"p": 0.932
+"s": 260.66,
+"e": 261.02,
+"p": 0.928
 },
 {
 "w": "government's",
-"s": 260.98,
-"e": 261.62,
-"p": 0.992
+"s": 261.02,
+"e": 261.66,
+"p": 0.989
 },
 {
 "w": "debt",
-"s": 261.62,
-"e": 261.9,
-"p": 0.998
+"s": 261.66,
+"e": 261.92,
+"p": 0.999
 },
 {
 "w": "is",
-"s": 261.9,
-"e": 262.2,
-"p": 0.997
+"s": 261.92,
+"e": 262.22,
+"p": 0.998
 },
 {
 "w": "owed",
-"s": 262.2,
-"e": 262.46,
+"s": 262.22,
+"e": 262.48,
 "p": 1.0
 },
 {
 "w": "at",
-"s": 262.46,
-"e": 262.62,
-"p": 0.998
+"s": 262.48,
+"e": 262.66,
+"p": 0.999
 },
 {
 "w": "home.",
-"s": 262.62,
-"e": 262.92,
+"s": 262.66,
+"e": 262.94,
 "p": 0.999
 },
 {
 "w": "Sri",
-"s": 263.28,
-"e": 263.92,
-"p": 0.754
+"s": 263.5,
+"e": 263.94,
+"p": 0.644
 },
 {
 "w": "Lanka",
-"s": 263.92,
-"e": 264.16,
+"s": 263.94,
+"e": 264.2,
 "p": 0.996
 },
 {
 "w": "was",
-"s": 264.16,
-"e": 264.44,
-"p": 0.998
+"s": 264.2,
+"e": 264.46,
+"p": 0.994
 },
 {
 "w": "different.",
-"s": 264.44,
-"e": 264.72,
-"p": 0.745
+"s": 264.46,
+"e": 264.74,
+"p": 0.532
 },
 {
 "w": "Much",
-"s": 265.34,
-"e": 265.94,
-"p": 0.903
+"s": 265.52,
+"e": 265.98,
+"p": 0.991
 },
 {
 "w": "of",
-"s": 265.94,
-"e": 266.12,
+"s": 265.98,
+"e": 266.14,
 "p": 0.999
 },
 {
 "w": "its",
-"s": 266.12,
-"e": 266.28,
-"p": 0.992
+"s": 266.14,
+"e": 266.3,
+"p": 0.997
 },
 {
 "w": "debt",
-"s": 266.28,
-"e": 266.58,
-"p": 0.996
-},
-{
-"w": "was",
-"s": 266.58,
-"e": 266.84,
+"s": 266.3,
+"e": 266.6,
 "p": 0.998
 },
 {
+"w": "was",
+"s": 266.6,
+"e": 266.86,
+"p": 0.999
+},
+{
 "w": "in",
-"s": 266.84,
-"e": 267.02,
-"p": 0.996
+"s": 266.86,
+"e": 267.04,
+"p": 0.997
 },
 {
 "w": "foreign",
-"s": 267.02,
-"e": 267.36,
-"p": 0.987
+"s": 267.04,
+"e": 267.38,
+"p": 0.989
 },
 {
 "w": "currency,",
-"s": 267.36,
-"e": 267.92,
-"p": 0.989
+"s": 267.38,
+"e": 267.96,
+"p": 0.994
 },
 {
 "w": "like",
 "s": 268.08,
-"e": 268.32,
+"e": 268.36,
 "p": 0.998
 },
 {
 "w": "dollars,",
-"s": 268.32,
-"e": 268.78,
-"p": 0.907
+"s": 268.36,
+"e": 268.76,
+"p": 0.921
 },
 {
 "w": "which",
-"s": 268.98,
-"e": 269.2,
+"s": 269.0,
+"e": 269.24,
 "p": 0.998
 },
 {
 "w": "it",
-"s": 269.2,
-"e": 269.4,
-"p": 0.996
+"s": 269.24,
+"e": 269.44,
+"p": 0.997
 },
 {
 "w": "cannot",
-"s": 269.4,
-"e": 269.68,
-"p": 0.955
+"s": 269.44,
+"e": 269.72,
+"p": 0.978
 },
 {
 "w": "print.",
-"s": 269.68,
-"e": 270.1,
+"s": 269.72,
+"e": 270.12,
 "p": 0.999
 },
 {
 "w": "And",
 "s": 270.8,
-"e": 271.4,
-"p": 0.983
+"e": 271.44,
+"p": 0.744
 },
 {
 "w": "that",
-"s": 271.4,
-"e": 271.62,
-"p": 0.991
+"s": 271.44,
+"e": 271.66,
+"p": 0.998
 },
 {
 "w": "is",
-"s": 271.62,
-"e": 271.82,
-"p": 0.909
+"s": 271.66,
+"e": 271.84,
+"p": 0.953
 },
 {
 "w": "where",
-"s": 271.82,
-"e": 272.02,
-"p": 0.995
-},
-{
-"w": "the",
-"s": 272.02,
-"e": 272.18,
-"p": 0.988
-},
-{
-"w": "dominoes",
-"s": 272.18,
-"e": 272.7,
-"p": 0.928
-},
-{
-"w": "began",
-"s": 272.7,
-"e": 272.98,
-"p": 0.993
-},
-{
-"w": "to",
-"s": 272.98,
-"e": 273.22,
+"s": 271.84,
+"e": 272.04,
 "p": 0.999
 },
 {
+"w": "the",
+"s": 272.04,
+"e": 272.22,
+"p": 0.999
+},
+{
+"w": "dominoes",
+"s": 272.22,
+"e": 272.74,
+"p": 0.98
+},
+{
+"w": "began",
+"s": 272.74,
+"e": 273.04,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 273.04,
+"e": 273.26,
+"p": 1.0
+},
+{
 "w": "fall.",
-"s": 273.22,
-"e": 273.54,
-"p": 0.998
+"s": 273.26,
+"e": 273.58,
+"p": 1.0
 },
 {
 "w": "In",
-"s": 273.9,
-"e": 274.4,
-"p": 0.995
+"s": 274.1,
+"e": 274.42,
+"p": 0.999
 },
 {
 "w": "2019,",
-"s": 274.4,
-"e": 275.08,
-"p": 0.997
+"s": 274.42,
+"e": 275.12,
+"p": 1.0
 },
 {
 "w": "it",
-"s": 275.42,
-"e": 275.48,
-"p": 0.998
+"s": 275.46,
+"e": 275.5,
+"p": 1.0
 },
 {
 "w": "cut",
-"s": 275.48,
-"e": 275.74,
-"p": 0.997
+"s": 275.5,
+"e": 275.76,
+"p": 0.999
 },
 {
 "w": "taxes,",
-"s": 275.74,
-"e": 276.24,
-"p": 0.997
+"s": 275.76,
+"e": 276.26,
+"p": 1.0
 },
 {
 "w": "so",
-"s": 276.46,
-"e": 276.66,
-"p": 0.998
+"s": 276.52,
+"e": 276.7,
+"p": 1.0
 },
 {
 "w": "less",
-"s": 276.66,
-"e": 276.94,
-"p": 0.998
+"s": 276.7,
+"e": 277.0,
+"p": 1.0
 },
 {
 "w": "money",
-"s": 276.94,
-"e": 277.28,
+"s": 277.0,
+"e": 277.32,
 "p": 1.0
 },
 {
 "w": "came",
-"s": 277.28,
-"e": 277.5,
-"p": 0.999
-},
-{
-"w": "in.",
-"s": 277.5,
-"e": 277.74,
-"p": 0.999
-},
-{
-"w": "Then",
-"s": 278.46,
-"e": 278.76,
-"p": 0.985
-},
-{
-"w": "attacks",
-"s": 278.76,
-"e": 279.16,
-"p": 0.432
-},
-{
-"w": "and",
-"s": 279.16,
-"e": 279.64,
-"p": 0.59
-},
-{
-"w": "the",
-"s": 279.64,
-"e": 279.78,
-"p": 0.996
-},
-{
-"w": "pandemic",
-"s": 279.78,
-"e": 280.22,
-"p": 0.998
-},
-{
-"w": "kept",
-"s": 280.22,
-"e": 280.74,
-"p": 0.976
-},
-{
-"w": "tourists",
-"s": 280.74,
-"e": 281.18,
-"p": 0.998
-},
-{
-"w": "away,",
-"s": 281.18,
-"e": 281.56,
+"s": 277.32,
+"e": 277.52,
 "p": 1.0
 },
 {
-"w": "and",
-"s": 281.72,
-"e": 282.02,
-"p": 0.998
+"w": "in.",
+"s": 277.52,
+"e": 277.78,
+"p": 1.0
 },
 {
-"w": "tourists",
-"s": 282.02,
-"e": 282.42,
-"p": 0.997
-},
-{
-"w": "were",
-"s": 282.42,
-"e": 282.64,
+"w": "Then",
+"s": 278.24,
+"e": 278.8,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 282.64,
-"e": 282.8,
-"p": 0.996
+"s": 278.8,
+"e": 278.96,
+"p": 0.642
 },
 {
-"w": "big",
-"s": 282.8,
-"e": 283.02,
-"p": 0.995
+"w": "tax",
+"s": 278.96,
+"e": 279.28,
+"p": 1.0
 },
 {
-"w": "source",
-"s": 283.02,
-"e": 283.3,
-"p": 0.999
-},
-{
-"w": "of",
-"s": 283.3,
-"e": 283.5,
-"p": 0.998
-},
-{
-"w": "dollars.",
-"s": 283.5,
-"e": 283.8,
-"p": 0.993
-},
-{
-"w": "The",
-"s": 284.58,
-"e": 284.92,
-"p": 0.994
-},
-{
-"w": "International",
-"s": 284.92,
-"e": 285.4,
-"p": 0.972
-},
-{
-"w": "Monetary",
-"s": 285.4,
-"e": 286.06,
-"p": 0.997
-},
-{
-"w": "Fund",
-"s": 286.06,
-"e": 286.36,
-"p": 0.999
-},
-{
-"w": "says",
-"s": 286.36,
-"e": 286.74,
-"p": 0.994
-},
-{
-"w": "Sri",
-"s": 286.74,
-"e": 287.08,
-"p": 0.941
-},
-{
-"w": "Lanka's",
-"s": 287.08,
-"e": 287.5,
-"p": 0.994
-},
-{
-"w": "foreign",
-"s": 287.5,
-"e": 287.8,
-"p": 0.996
-},
-{
-"w": "exchange",
-"s": 287.8,
-"e": 288.22,
-"p": 0.994
-},
-{
-"w": "reserves",
-"s": 288.22,
-"e": 288.92,
-"p": 0.997
-},
-{
-"w": "fell",
-"s": 288.92,
-"e": 289.28,
-"p": 0.996
-},
-{
-"w": "from",
-"s": 289.28,
-"e": 289.54,
-"p": 0.999
-},
-{
-"w": "about",
-"s": 289.54,
-"e": 289.8,
-"p": 0.977
-},
-{
-"w": "$7",
-"s": 289.8,
-"e": 290.2,
-"p": 0.766
-},
-{
-"w": ".6",
-"s": 290.2,
-"e": 290.88,
-"p": 0.997
-},
-{
-"w": "billion",
-"s": 290.88,
-"e": 291.34,
-"p": 0.924
-},
-{
-"w": "in",
-"s": 291.34,
-"e": 292.08,
-"p": 0.96
-},
-{
-"w": "2019",
-"s": 292.08,
-"e": 292.8,
-"p": 0.997
-},
-{
-"w": "to",
-"s": 292.8,
-"e": 293.26,
-"p": 0.929
-},
-{
-"w": "about",
-"s": 293.26,
-"e": 293.56,
-"p": 0.939
-},
-{
-"w": "$1",
-"s": 293.56,
-"e": 293.9,
-"p": 0.977
-},
-{
-"w": ".9",
-"s": 293.9,
-"e": 294.52,
-"p": 0.998
-},
-{
-"w": "billion",
-"s": 294.52,
-"e": 294.82,
-"p": 0.988
-},
-{
-"w": "at",
-"s": 294.82,
-"e": 295.42,
-"p": 0.968
+"w": "and",
+"s": 279.28,
+"e": 279.68,
+"p": 0.661
 },
 {
 "w": "the",
-"s": 295.42,
-"e": 295.56,
+"s": 279.68,
+"e": 279.8,
+"p": 1.0
+},
+{
+"w": "pandemic",
+"s": 279.8,
+"e": 280.28,
+"p": 1.0
+},
+{
+"w": "kept",
+"s": 280.28,
+"e": 280.78,
 "p": 0.999
 },
 {
-"w": "end",
-"s": 295.56,
-"e": 295.78,
+"w": "tourists",
+"s": 280.78,
+"e": 281.22,
+"p": 1.0
+},
+{
+"w": "away,",
+"s": 281.22,
+"e": 281.62,
+"p": 1.0
+},
+{
+"w": "and",
+"s": 281.76,
+"e": 282.04,
+"p": 1.0
+},
+{
+"w": "tourists",
+"s": 282.04,
+"e": 282.46,
+"p": 1.0
+},
+{
+"w": "were",
+"s": 282.46,
+"e": 282.66,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 282.66,
+"e": 282.84,
+"p": 1.0
+},
+{
+"w": "big",
+"s": 282.84,
+"e": 283.04,
+"p": 0.999
+},
+{
+"w": "source",
+"s": 283.04,
+"e": 283.34,
 "p": 1.0
 },
 {
 "w": "of",
-"s": 295.78,
-"e": 295.98,
-"p": 0.997
+"s": 283.34,
+"e": 283.54,
+"p": 1.0
 },
 {
-"w": "2022.",
-"s": 295.98,
-"e": 296.74,
-"p": 0.997
+"w": "dollars.",
+"s": 283.54,
+"e": 283.84,
+"p": 0.999
 },
 {
-"w": "In",
-"s": 297.22,
-"e": 297.9,
-"p": 0.995
+"w": "The",
+"s": 284.3,
+"e": 284.94,
+"p": 1.0
 },
 {
-"w": "April",
-"s": 297.9,
-"e": 298.16,
+"w": "International",
+"s": 284.94,
+"e": 285.44,
+"p": 0.994
+},
+{
+"w": "Monetary",
+"s": 285.44,
+"e": 286.08,
+"p": 0.999
+},
+{
+"w": "Fund",
+"s": 286.08,
+"e": 286.38,
+"p": 1.0
+},
+{
+"w": "says",
+"s": 286.38,
+"e": 286.78,
+"p": 0.999
+},
+{
+"w": "Sri",
+"s": 286.78,
+"e": 287.1,
+"p": 0.993
+},
+{
+"w": "Lanka's",
+"s": 287.1,
+"e": 287.54,
 "p": 0.998
 },
 {
+"w": "foreign",
+"s": 287.54,
+"e": 287.84,
+"p": 0.997
+},
+{
+"w": "exchange",
+"s": 287.84,
+"e": 288.24,
+"p": 0.999
+},
+{
+"w": "reserves",
+"s": 288.24,
+"e": 288.94,
+"p": 0.999
+},
+{
+"w": "fell",
+"s": 288.94,
+"e": 289.3,
+"p": 1.0
+},
+{
+"w": "from",
+"s": 289.3,
+"e": 289.56,
+"p": 1.0
+},
+{
+"w": "about",
+"s": 289.56,
+"e": 289.86,
+"p": 0.995
+},
+{
+"w": "$7",
+"s": 289.86,
+"e": 290.22,
+"p": 0.946
+},
+{
+"w": ".6",
+"s": 290.22,
+"e": 290.92,
+"p": 1.0
+},
+{
+"w": "billion",
+"s": 290.92,
+"e": 291.4,
+"p": 0.977
+},
+{
+"w": "in",
+"s": 291.4,
+"e": 292.12,
+"p": 0.996
+},
+{
+"w": "2019",
+"s": 292.12,
+"e": 292.82,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 292.82,
+"e": 293.3,
+"p": 0.998
+},
+{
+"w": "about",
+"s": 293.3,
+"e": 293.58,
+"p": 0.999
+},
+{
+"w": "$1",
+"s": 293.58,
+"e": 293.92,
+"p": 0.995
+},
+{
+"w": ".9",
+"s": 293.92,
+"e": 294.56,
+"p": 1.0
+},
+{
+"w": "billion",
+"s": 294.56,
+"e": 294.9,
+"p": 0.999
+},
+{
+"w": "at",
+"s": 294.9,
+"e": 295.46,
+"p": 0.995
+},
+{
+"w": "the",
+"s": 295.46,
+"e": 295.6,
+"p": 1.0
+},
+{
+"w": "end",
+"s": 295.6,
+"e": 295.84,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 295.84,
+"e": 296.02,
+"p": 1.0
+},
+{
+"w": "2022.",
+"s": 296.02,
+"e": 296.76,
+"p": 0.999
+},
+{
+"w": "In",
+"s": 297.28,
+"e": 297.92,
+"p": 0.996
+},
+{
+"w": "April",
+"s": 297.92,
+"e": 298.2,
+"p": 0.999
+},
+{
 "w": "2022,",
-"s": 298.16,
-"e": 298.74,
-"p": 0.986
+"s": 298.2,
+"e": 298.76,
+"p": 0.996
 },
 {
 "w": "it",
-"s": 299.24,
-"e": 299.36,
+"s": 299.26,
+"e": 299.4,
 "p": 0.996
 },
 {
 "w": "announced",
-"s": 299.36,
-"e": 299.66,
-"p": 0.999
+"s": 299.4,
+"e": 299.72,
+"p": 1.0
 },
 {
 "w": "it",
-"s": 299.66,
-"e": 299.9,
-"p": 0.976
+"s": 299.72,
+"e": 299.94,
+"p": 0.995
 },
 {
 "w": "would",
-"s": 299.9,
-"e": 300.06,
-"p": 0.998
-},
-{
-"w": "stop",
-"s": 300.06,
-"e": 300.4,
-"p": 0.998
-},
-{
-"w": "paying",
-"s": 300.4,
-"e": 300.72,
+"s": 299.94,
+"e": 300.1,
 "p": 0.999
 },
 {
+"w": "stop",
+"s": 300.1,
+"e": 300.42,
+"p": 0.683
+},
+{
+"w": "paying",
+"s": 300.42,
+"e": 300.76,
+"p": 0.998
+},
+{
 "w": "its",
-"s": 300.72,
-"e": 300.96,
-"p": 0.985
+"s": 300.76,
+"e": 301.0,
+"p": 0.95
 },
 {
 "w": "foreign",
-"s": 300.96,
-"e": 301.24,
-"p": 0.998
+"s": 301.0,
+"e": 301.3,
+"p": 0.999
 },
 {
 "w": "debts.",
-"s": 301.24,
-"e": 301.62,
-"p": 0.974
+"s": 301.3,
+"e": 301.64,
+"p": 0.982
 },
 {
 "w": "Prices",
-"s": 302.46,
-"e": 303.04,
-"p": 0.997
+"s": 302.44,
+"e": 303.08,
+"p": 0.995
 },
 {
 "w": "soared",
-"s": 303.04,
-"e": 303.58,
-"p": 0.993
+"s": 303.08,
+"e": 303.62,
+"p": 0.995
 },
 {
 "w": "and",
-"s": 303.58,
-"e": 304.12,
-"p": 0.798
+"s": 303.62,
+"e": 304.14,
+"p": 0.687
 },
 {
 "w": "the",
-"s": 304.12,
-"e": 304.24,
-"p": 0.998
+"s": 304.14,
+"e": 304.28,
+"p": 0.997
 },
 {
 "w": "country",
-"s": 304.24,
-"e": 304.56,
+"s": 304.28,
+"e": 304.6,
 "p": 0.998
 },
 {
 "w": "had",
-"s": 304.56,
-"e": 304.82,
-"p": 0.999
+"s": 304.6,
+"e": 304.86,
+"p": 0.997
 },
 {
 "w": "trouble",
-"s": 304.82,
-"e": 305.18,
+"s": 304.86,
+"e": 305.22,
 "p": 0.998
 },
 {
 "w": "paying",
-"s": 305.18,
-"e": 305.52,
-"p": 1.0
+"s": 305.22,
+"e": 305.54,
+"p": 0.999
 },
 {
 "w": "for",
-"s": 305.52,
-"e": 305.78,
-"p": 0.997
+"s": 305.54,
+"e": 305.82,
+"p": 0.996
 },
 {
 "w": "essential",
-"s": 305.78,
-"e": 306.22,
+"s": 305.82,
+"e": 306.26,
 "p": 0.997
 },
 {
 "w": "imports.",
-"s": 306.22,
-"e": 306.9,
-"p": 0.998
+"s": 306.26,
+"e": 306.92,
+"p": 0.997
 },
 {
 "w": "In",
-"s": 307.4,
-"e": 308.08,
-"p": 0.995
-},
-{
-"w": "March",
-"s": 308.08,
-"e": 308.36,
-"p": 0.992
-},
-{
-"w": "2023,",
-"s": 308.36,
-"e": 309.04,
+"s": 307.48,
+"e": 308.12,
 "p": 0.988
 },
 {
+"w": "March",
+"s": 308.12,
+"e": 308.4,
+"p": 0.988
+},
+{
+"w": "2023,",
+"s": 308.4,
+"e": 309.0,
+"p": 0.958
+},
+{
 "w": "the",
-"s": 309.68,
-"e": 309.78,
-"p": 0.982
+"s": 309.74,
+"e": 309.8,
+"p": 0.978
 },
 {
 "w": "International",
-"s": 309.78,
-"e": 310.12,
-"p": 0.962
+"s": 309.8,
+"e": 310.24,
+"p": 0.966
 },
 {
 "w": "Monetary",
-"s": 310.12,
-"e": 310.9,
-"p": 0.999
+"s": 310.24,
+"e": 310.94,
+"p": 0.998
 },
 {
 "w": "Fund",
-"s": 310.9,
-"e": 311.16,
+"s": 310.94,
+"e": 311.2,
 "p": 0.998
 },
 {
 "w": "approved",
-"s": 311.16,
-"e": 311.68,
+"s": 311.2,
+"e": 311.74,
 "p": 0.998
 },
 {
 "w": "a",
-"s": 311.68,
-"e": 311.9,
+"s": 311.74,
+"e": 311.94,
 "p": 0.999
 },
 {
 "w": "loan",
-"s": 311.9,
-"e": 312.16,
+"s": 311.94,
+"e": 312.2,
 "p": 0.999
 },
 {
 "w": "of",
-"s": 312.16,
-"e": 312.42,
-"p": 0.998
+"s": 312.2,
+"e": 312.46,
+"p": 0.997
 },
 {
 "w": "about",
-"s": 312.42,
-"e": 312.66,
-"p": 0.99
+"s": 312.46,
+"e": 312.7,
+"p": 0.985
 },
 {
 "w": "$3",
-"s": 312.66,
-"e": 313.08,
-"p": 0.992
+"s": 312.7,
+"e": 313.14,
+"p": 0.885
 },
 {
 "w": "billion",
-"s": 313.08,
-"e": 313.5,
-"p": 0.957
+"s": 313.14,
+"e": 313.54,
+"p": 0.821
 },
 {
 "w": "to",
-"s": 313.5,
-"e": 314.12,
-"p": 0.993
+"s": 313.54,
+"e": 314.16,
+"p": 0.985
 },
 {
 "w": "help",
-"s": 314.12,
-"e": 314.34,
+"s": 314.16,
+"e": 314.38,
 "p": 0.999
 },
 {
 "w": "it",
-"s": 314.34,
-"e": 314.5,
-"p": 0.996
+"s": 314.38,
+"e": 314.54,
+"p": 0.992
 },
 {
 "w": "recover.",
-"s": 314.5,
+"s": 314.54,
 "e": 314.9,
-"p": 0.863
+"p": 0.998
 },
 {
 "w": "Sri",
-"s": 315.18,
-"e": 315.94,
-"p": 0.931
+"s": 315.34,
+"e": 315.98,
+"p": 0.942
 },
 {
 "w": "Lanka's",
-"s": 315.94,
-"e": 316.4,
-"p": 0.997
+"s": 315.98,
+"e": 316.42,
+"p": 0.998
 },
 {
 "w": "debt",
-"s": 316.4,
+"s": 316.42,
 "e": 316.68,
 "p": 0.999
 },
 {
 "w": "was",
 "s": 316.68,
-"e": 316.9,
+"e": 316.94,
 "p": 0.999
 },
 {
 "w": "smaller",
-"s": 316.9,
-"e": 317.26,
-"p": 0.997
+"s": 316.94,
+"e": 317.3,
+"p": 0.996
 },
 {
 "w": "than",
-"s": 317.26,
-"e": 317.48,
+"s": 317.3,
+"e": 317.5,
 "p": 0.999
 },
 {
 "w": "Japan's,",
-"s": 317.48,
-"e": 318.08,
-"p": 0.996
+"s": 317.5,
+"e": 318.12,
+"p": 0.994
 },
 {
 "w": "but",
-"s": 318.18,
-"e": 318.42,
-"p": 0.999
+"s": 318.2,
+"e": 318.44,
+"p": 0.998
 },
 {
 "w": "it",
-"s": 318.42,
-"e": 318.52,
-"p": 0.992
+"s": 318.44,
+"e": 318.58,
+"p": 0.99
 },
 {
 "w": "was",
-"s": 318.52,
-"e": 318.74,
+"s": 318.58,
+"e": 318.76,
 "p": 0.999
 },
 {
 "w": "owed",
-"s": 318.74,
-"e": 319.06,
+"s": 318.76,
+"e": 319.1,
 "p": 0.999
 },
 {
 "w": "in",
-"s": 319.06,
-"e": 319.2,
-"p": 0.998
-},
-{
-"w": "money",
-"s": 319.2,
-"e": 319.48,
-"p": 0.997
-},
-{
-"w": "it",
-"s": 319.48,
-"e": 319.72,
-"p": 0.998
-},
-{
-"w": "could",
-"s": 319.72,
-"e": 319.9,
-"p": 0.95
-},
-{
-"w": "not",
-"s": 319.9,
-"e": 320.1,
-"p": 0.998
-},
-{
-"w": "make.",
-"s": 320.1,
-"e": 320.48,
-"p": 0.999
-},
-{
-"w": "Now",
-"s": 320.88,
-"e": 321.4,
-"p": 0.975
-},
-{
-"w": "look",
-"s": 321.4,
-"e": 321.66,
-"p": 0.838
-},
-{
-"w": "at",
-"s": 321.66,
-"e": 321.78,
-"p": 1.0
-},
-{
-"w": "the",
-"s": 321.78,
-"e": 321.9,
-"p": 0.998
-},
-{
-"w": "whole",
-"s": 321.9,
-"e": 322.08,
-"p": 0.99
-},
-{
-"w": "world.",
-"s": 322.08,
-"e": 322.48,
-"p": 0.999
-},
-{
-"w": "The",
-"s": 322.94,
-"e": 323.7,
+"s": 319.1,
+"e": 319.24,
 "p": 0.996
 },
 {
+"w": "money",
+"s": 319.24,
+"e": 319.5,
+"p": 0.991
+},
+{
+"w": "it",
+"s": 319.5,
+"e": 319.76,
+"p": 0.995
+},
+{
+"w": "could",
+"s": 319.76,
+"e": 319.92,
+"p": 0.911
+},
+{
+"w": "not",
+"s": 319.92,
+"e": 320.14,
+"p": 0.997
+},
+{
+"w": "make.",
+"s": 320.14,
+"e": 320.52,
+"p": 0.998
+},
+{
+"w": "Now",
+"s": 320.98,
+"e": 321.46,
+"p": 0.957
+},
+{
+"w": "look",
+"s": 321.46,
+"e": 321.7,
+"p": 0.852
+},
+{
+"w": "at",
+"s": 321.7,
+"e": 321.82,
+"p": 0.998
+},
+{
+"w": "the",
+"s": 321.82,
+"e": 321.92,
+"p": 0.996
+},
+{
+"w": "whole",
+"s": 321.92,
+"e": 322.12,
+"p": 0.982
+},
+{
+"w": "world.",
+"s": 322.12,
+"e": 322.52,
+"p": 0.998
+},
+{
+"w": "The",
+"s": 323.1,
+"e": 323.74,
+"p": 0.991
+},
+{
 "w": "International",
-"s": 323.7,
-"e": 324.14,
-"p": 0.967
+"s": 323.74,
+"e": 324.22,
+"p": 0.97
 },
 {
 "w": "Monetary",
-"s": 324.14,
-"e": 324.84,
-"p": 0.999
+"s": 324.22,
+"e": 324.88,
+"p": 0.998
 },
 {
 "w": "Fund",
-"s": 324.84,
-"e": 325.14,
-"p": 0.999
+"s": 324.88,
+"e": 325.2,
+"p": 0.995
 },
 {
 "w": "says",
-"s": 325.14,
-"e": 325.54,
-"p": 0.999
+"s": 325.2,
+"e": 325.58,
+"p": 0.996
 },
 {
 "w": "government",
-"s": 325.54,
-"e": 326.04,
-"p": 0.986
+"s": 325.58,
+"e": 326.08,
+"p": 0.957
 },
 {
 "w": "debt",
-"s": 326.04,
-"e": 326.5,
-"p": 0.999
+"s": 326.08,
+"e": 326.56,
+"p": 0.998
 },
 {
 "w": "across",
-"s": 326.5,
-"e": 326.94,
-"p": 0.999
+"s": 326.56,
+"e": 327.0,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 326.94,
-"e": 327.24,
-"p": 1.0
+"s": 327.0,
+"e": 327.28,
+"p": 0.999
 },
 {
 "w": "world",
-"s": 327.24,
-"e": 327.58,
-"p": 0.999
+"s": 327.28,
+"e": 327.64,
+"p": 0.837
 },
 {
 "w": "reached",
-"s": 327.58,
-"e": 328.02,
-"p": 0.999
+"s": 327.64,
+"e": 328.06,
+"p": 0.968
 },
 {
 "w": "nearly",
-"s": 328.02,
-"e": 328.42,
-"p": 0.999
+"s": 328.06,
+"e": 328.44,
+"p": 0.995
 },
 {
 "w": "94",
-"s": 328.42,
-"e": 329.12,
-"p": 0.998
+"s": 328.44,
+"e": 329.14,
+"p": 0.994
 },
 {
 "w": "%",
-"s": 329.12,
-"e": 329.46,
-"p": 0.988
+"s": 329.14,
+"e": 329.48,
+"p": 0.96
 },
 {
 "w": "of",
-"s": 329.46,
-"e": 329.74,
-"p": 0.999
+"s": 329.48,
+"e": 329.78,
+"p": 0.994
 },
 {
 "w": "the",
-"s": 329.74,
-"e": 329.86,
-"p": 0.999
+"s": 329.78,
+"e": 329.88,
+"p": 0.995
 },
 {
 "w": "world",
-"s": 329.86,
-"e": 330.08,
-"p": 0.998
+"s": 329.88,
+"e": 330.12,
+"p": 0.978
 },
 {
 "w": "economy",
-"s": 330.08,
+"s": 330.12,
 "e": 330.52,
-"p": 0.999
+"p": 0.995
 },
 {
 "w": "in",
 "s": 330.52,
-"e": 330.94,
-"p": 0.998
+"e": 330.98,
+"p": 0.988
 },
 {
 "w": "2025.",
-"s": 330.94,
+"s": 330.98,
 "e": 331.68,
-"p": 0.99
+"p": 0.993
 },
 {
 "w": "It",
-"s": 332.3,
-"e": 333.06,
-"p": 1.0
+"s": 332.38,
+"e": 333.1,
+"p": 0.991
 },
 {
 "w": "expects",
-"s": 333.06,
-"e": 333.52,
-"p": 0.999
+"s": 333.1,
+"e": 333.56,
+"p": 0.994
 },
 {
 "w": "that",
-"s": 333.52,
-"e": 333.76,
-"p": 0.999
+"s": 333.56,
+"e": 333.78,
+"p": 0.974
 },
 {
 "w": "to",
-"s": 333.76,
-"e": 333.92,
-"p": 1.0
-},
-{
-"w": "cross",
-"s": 333.92,
-"e": 334.22,
-"p": 0.997
-},
-{
-"w": "100",
-"s": 334.22,
-"e": 334.78,
-"p": 1.0
-},
-{
-"w": "%",
-"s": 334.78,
-"e": 335.18,
-"p": 0.999
-},
-{
-"w": "by",
-"s": 335.18,
-"e": 335.6,
-"p": 0.999
-},
-{
-"w": "2029.",
-"s": 335.6,
-"e": 336.6,
-"p": 0.998
-},
-{
-"w": "And",
-"s": 337.16,
-"e": 337.54,
-"p": 0.997
-},
-{
-"w": "the",
-"s": 337.54,
-"e": 337.66,
+"s": 333.78,
+"e": 333.94,
 "p": 0.996
 },
 {
+"w": "cross",
+"s": 333.94,
+"e": 334.24,
+"p": 0.995
+},
+{
+"w": "100",
+"s": 334.24,
+"e": 334.82,
+"p": 0.995
+},
+{
+"w": "%",
+"s": 334.82,
+"e": 335.2,
+"p": 0.987
+},
+{
+"w": "by",
+"s": 335.2,
+"e": 335.62,
+"p": 0.995
+},
+{
+"w": "2029.",
+"s": 335.62,
+"e": 336.64,
+"p": 0.997
+},
+{
+"w": "And",
+"s": 336.82,
+"e": 337.58,
+"p": 0.959
+},
+{
+"w": "the",
+"s": 337.58,
+"e": 337.7,
+"p": 0.969
+},
+{
 "w": "World",
-"s": 337.66,
-"e": 337.88,
-"p": 0.983
+"s": 337.7,
+"e": 337.9,
+"p": 0.922
 },
 {
 "w": "Bank",
-"s": 337.88,
-"e": 338.12,
-"p": 1.0
+"s": 337.9,
+"e": 338.16,
+"p": 0.992
 },
 {
 "w": "says",
-"s": 338.12,
+"s": 338.16,
 "e": 338.5,
-"p": 0.999
+"p": 0.993
 },
 {
 "w": "developing",
 "s": 338.5,
-"e": 339.0,
-"p": 0.986
+"e": 339.02,
+"p": 0.855
 },
 {
 "w": "countries",
-"s": 339.0,
-"e": 339.62,
-"p": 0.999
-},
-{
-"w": "owed",
-"s": 339.62,
-"e": 339.98,
+"s": 339.02,
+"e": 339.66,
 "p": 0.998
 },
 {
+"w": "owed",
+"s": 339.66,
+"e": 340.0,
+"p": 0.993
+},
+{
 "w": "a",
-"s": 339.98,
-"e": 340.1,
-"p": 1.0
+"s": 340.0,
+"e": 340.14,
+"p": 0.996
 },
 {
 "w": "record",
-"s": 340.1,
-"e": 340.48,
-"p": 0.999
+"s": 340.14,
+"e": 340.5,
+"p": 0.997
 },
 {
 "w": "$9",
-"s": 340.48,
-"e": 340.86,
-"p": 0.956
+"s": 340.5,
+"e": 340.9,
+"p": 0.879
 },
 {
 "w": ".4",
-"s": 340.86,
-"e": 341.58,
-"p": 1.0
+"s": 340.9,
+"e": 341.62,
+"p": 0.996
 },
 {
 "w": "trillion",
-"s": 341.58,
+"s": 341.62,
 "e": 342.04,
-"p": 0.994
+"p": 0.932
 },
 {
 "w": "to",
 "s": 342.04,
-"e": 342.68,
-"p": 0.998
+"e": 342.72,
+"p": 0.959
 },
 {
 "w": "foreign",
-"s": 342.68,
-"e": 343.06,
-"p": 1.0
-},
-{
-"w": "lenders",
-"s": 343.06,
-"e": 343.48,
-"p": 1.0
-},
-{
-"w": "in",
-"s": 343.48,
-"e": 343.76,
-"p": 1.0
-},
-{
-"w": "2025.",
-"s": 343.76,
-"e": 344.5,
-"p": 0.892
-},
-{
-"w": "So",
-"s": 345.46,
-"e": 345.84,
-"p": 0.929
-},
-{
-"w": "where",
-"s": 345.84,
-"e": 346.02,
-"p": 0.782
-},
-{
-"w": "does",
-"s": 346.02,
-"e": 346.2,
-"p": 0.994
-},
-{
-"w": "India",
-"s": 346.2,
-"e": 346.52,
+"s": 342.72,
+"e": 343.1,
 "p": 0.997
 },
 {
+"w": "lenders",
+"s": 343.1,
+"e": 343.54,
+"p": 0.998
+},
+{
+"w": "in",
+"s": 343.54,
+"e": 343.8,
+"p": 0.997
+},
+{
+"w": "2025.",
+"s": 343.8,
+"e": 344.54,
+"p": 0.996
+},
+{
+"w": "So",
+"s": 345.18,
+"e": 345.86,
+"p": 0.952
+},
+{
+"w": "where",
+"s": 345.86,
+"e": 346.08,
+"p": 0.838
+},
+{
+"w": "does",
+"s": 346.08,
+"e": 346.24,
+"p": 0.997
+},
+{
+"w": "India",
+"s": 346.24,
+"e": 346.56,
+"p": 0.998
+},
+{
 "w": "stand?",
-"s": 346.52,
-"e": 346.9,
-"p": 0.994
+"s": 346.56,
+"e": 346.94,
+"p": 0.997
 },
 {
 "w": "India's",
-"s": 347.84,
-"e": 348.46,
+"s": 347.74,
+"e": 348.5,
 "p": 0.996
 },
 {
 "w": "debt",
-"s": 348.46,
-"e": 348.74,
-"p": 0.995
+"s": 348.5,
+"e": 348.78,
+"p": 0.997
 },
 {
 "w": "is",
-"s": 348.74,
-"e": 348.92,
+"s": 348.78,
+"e": 348.96,
 "p": 0.998
 },
 {
 "w": "mostly",
-"s": 348.92,
-"e": 349.36,
-"p": 0.995
+"s": 348.96,
+"e": 349.4,
+"p": 0.997
 },
 {
 "w": "in",
-"s": 349.36,
-"e": 349.58,
-"p": 0.995
+"s": 349.4,
+"e": 349.6,
+"p": 0.998
 },
 {
 "w": "rupees",
-"s": 349.58,
-"e": 349.86,
-"p": 0.875
+"s": 349.6,
+"e": 349.9,
+"p": 0.895
 },
 {
 "w": "and",
-"s": 349.86,
-"e": 350.26,
-"p": 0.952
+"s": 349.9,
+"e": 350.28,
+"p": 0.966
 },
 {
 "w": "mostly",
-"s": 350.26,
-"e": 350.7,
+"s": 350.28,
+"e": 350.74,
 "p": 0.994
 },
 {
 "w": "owed",
-"s": 350.7,
-"e": 351.04,
+"s": 350.74,
+"e": 351.06,
 "p": 0.998
 },
 {
 "w": "at",
-"s": 351.04,
-"e": 351.18,
-"p": 0.99
+"s": 351.06,
+"e": 351.22,
+"p": 0.995
 },
 {
 "w": "home,",
-"s": 351.18,
-"e": 351.52,
-"p": 0.997
+"s": 351.22,
+"e": 351.56,
+"p": 0.998
 },
 {
 "w": "which",
-"s": 351.68,
+"s": 351.56,
 "e": 351.96,
-"p": 0.998
+"p": 0.617
 },
 {
 "w": "lowers",
 "s": 351.96,
-"e": 352.3,
-"p": 0.997
+"e": 352.34,
+"p": 0.996
 },
 {
 "w": "the",
-"s": 352.3,
-"e": 352.52,
-"p": 0.995
+"s": 352.34,
+"e": 352.54,
+"p": 0.997
 },
 {
 "w": "risk.",
-"s": 352.52,
-"e": 352.84,
+"s": 352.54,
+"e": 352.9,
 "p": 0.997
 },
 {
 "w": "But",
-"s": 353.3,
-"e": 353.92,
+"s": 353.34,
+"e": 353.94,
 "p": 0.996
 },
 {
 "w": "the",
-"s": 353.92,
-"e": 354.1,
-"p": 0.987
+"s": 353.94,
+"e": 354.12,
+"p": 0.988
 },
 {
 "w": "interest",
-"s": 354.1,
-"e": 354.46,
-"p": 0.987
+"s": 354.12,
+"e": 354.5,
+"p": 0.991
 },
 {
 "w": "bowl",
-"s": 354.46,
-"e": 354.78,
-"p": 0.875
+"s": 354.5,
+"e": 354.84,
+"p": 0.907
 },
 {
 "w": "is",
-"s": 354.78,
-"e": 355.06,
+"s": 354.84,
+"e": 355.1,
 "p": 0.999
 },
 {
 "w": "large.",
-"s": 355.06,
-"e": 355.48,
-"p": 0.995
+"s": 355.1,
+"e": 355.52,
+"p": 0.998
 },
 {
 "w": "That",
-"s": 356.26,
-"e": 356.78,
-"p": 0.979
+"s": 356.22,
+"e": 356.82,
+"p": 0.996
 },
 {
 "w": "is",
-"s": 356.78,
-"e": 356.92,
-"p": 0.871
+"s": 356.82,
+"e": 356.94,
+"p": 0.936
 },
 {
 "w": "why",
-"s": 356.92,
-"e": 357.06,
+"s": 356.94,
+"e": 357.1,
 "p": 0.999
 },
 {
 "w": "the",
-"s": 357.06,
-"e": 357.22,
-"p": 0.981
+"s": 357.1,
+"e": 357.26,
+"p": 0.994
 },
 {
 "w": "central",
-"s": 357.22,
-"e": 357.52,
-"p": 0.9
+"s": 357.26,
+"e": 357.56,
+"p": 0.931
 },
 {
 "w": "government",
-"s": 357.52,
-"e": 357.94,
-"p": 0.991
+"s": 357.56,
+"e": 357.98,
+"p": 0.998
 },
 {
 "w": "has",
-"s": 357.94,
-"e": 358.22,
-"p": 0.988
+"s": 357.98,
+"e": 358.26,
+"p": 0.998
 },
 {
 "w": "set",
-"s": 358.22,
-"e": 358.44,
-"p": 0.997
+"s": 358.26,
+"e": 358.46,
+"p": 0.999
 },
 {
 "w": "a",
-"s": 358.44,
-"e": 358.56,
-"p": 0.996
+"s": 358.46,
+"e": 358.58,
+"p": 0.999
 },
 {
 "w": "goal.",
-"s": 358.56,
-"e": 358.84,
+"s": 358.58,
+"e": 358.9,
 "p": 0.999
 },
 {
 "w": "Its",
-"s": 359.4,
-"e": 359.84,
-"p": 0.876
-},
-{
-"w": "debt",
-"s": 359.84,
-"e": 360.14,
-"p": 0.998
-},
-{
-"w": "is",
-"s": 360.14,
-"e": 360.34,
-"p": 0.998
-},
-{
-"w": "budgeted",
-"s": 360.34,
-"e": 360.96,
-"p": 0.996
-},
-{
-"w": "at",
-"s": 360.96,
-"e": 361.18,
-"p": 0.985
-},
-{
-"w": "about",
-"s": 361.18,
-"e": 361.42,
-"p": 0.962
-},
-{
-"w": "56",
-"s": 361.42,
-"e": 362.1,
-"p": 0.995
-},
-{
-"w": "%",
-"s": 362.1,
-"e": 362.52,
-"p": 0.945
-},
-{
-"w": "of",
-"s": 362.52,
-"e": 362.86,
-"p": 0.991
-},
-{
-"w": "the",
-"s": 362.86,
-"e": 363.0,
-"p": 0.998
-},
-{
-"w": "economy",
-"s": 363.0,
-"e": 363.46,
-"p": 0.997
-},
-{
-"w": "in",
-"s": 363.46,
-"e": 363.84,
-"p": 0.954
-},
-{
-"w": "2026",
-"s": 363.84,
-"e": 364.7,
-"p": 0.992
-},
-{
-"w": "-27",
-"s": 364.7,
-"e": 365.5,
-"p": 0.817
-},
-{
-"w": "and",
-"s": 365.5,
-"e": 366.1,
-"p": 0.689
-},
-{
-"w": "it",
-"s": 366.1,
-"e": 366.24,
+"s": 359.36,
+"e": 359.86,
 "p": 0.965
 },
 {
-"w": "aims",
-"s": 366.24,
-"e": 366.54,
-"p": 0.997
-},
-{
-"w": "to",
-"s": 366.54,
-"e": 366.72,
-"p": 0.998
-},
-{
-"w": "bring",
-"s": 366.72,
-"e": 366.92,
+"w": "debt",
+"s": 359.86,
+"e": 360.16,
 "p": 0.999
 },
 {
-"w": "it",
-"s": 366.92,
-"e": 367.08,
-"p": 0.996
+"w": "is",
+"s": 360.16,
+"e": 360.38,
+"p": 0.999
 },
 {
-"w": "down",
-"s": 367.08,
-"e": 367.34,
-"p": 0.995
+"w": "budgeted",
+"s": 360.38,
+"e": 361.0,
+"p": 0.999
 },
 {
-"w": "to",
-"s": 367.34,
-"e": 367.54,
-"p": 0.996
+"w": "at",
+"s": 361.0,
+"e": 361.22,
+"p": 0.997
 },
 {
 "w": "about",
-"s": 367.54,
-"e": 367.74,
-"p": 0.977
+"s": 361.22,
+"e": 361.46,
+"p": 0.989
 },
 {
-"w": "50",
-"s": 367.74,
-"e": 368.18,
+"w": "56",
+"s": 361.46,
+"e": 362.14,
 "p": 0.997
 },
 {
 "w": "%",
-"s": 368.18,
-"e": 368.52,
-"p": 0.991
-},
-{
-"w": "by",
-"s": 368.52,
-"e": 368.92,
-"p": 0.998
-},
-{
-"w": "March",
-"s": 368.92,
-"e": 369.24,
-"p": 0.963
-},
-{
-"w": "2031.",
-"s": 369.24,
-"e": 370.16,
-"p": 0.937
-},
-{
-"w": "So",
-"s": 370.92,
-"e": 371.42,
-"p": 0.728
-},
-{
-"w": "the",
-"s": 371.42,
-"e": 371.6,
-"p": 0.515
-},
-{
-"w": "next",
-"s": 371.6,
-"e": 371.8,
-"p": 0.998
-},
-{
-"w": "time",
-"s": 371.8,
-"e": 372.0,
-"p": 0.997
-},
-{
-"w": "you",
-"s": 372.0,
-"e": 372.16,
-"p": 0.988
-},
-{
-"w": "hear",
-"s": 372.16,
-"e": 372.38,
-"p": 0.991
-},
-{
-"w": "that",
-"s": 372.38,
-"e": 372.56,
-"p": 0.977
-},
-{
-"w": "a",
-"s": 372.56,
-"e": 372.7,
-"p": 0.971
-},
-{
-"w": "country",
-"s": 372.7,
-"e": 373.0,
-"p": 0.993
-},
-{
-"w": "has",
-"s": 373.0,
-"e": 373.26,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 373.26,
-"e": 373.38,
-"p": 0.985
-},
-{
-"w": "lot",
-"s": 373.38,
-"e": 373.56,
-"p": 0.998
+"s": 362.14,
+"e": 362.54,
+"p": 0.97
 },
 {
 "w": "of",
-"s": 373.56,
-"e": 373.74,
-"p": 0.995
-},
-{
-"w": "debt,",
-"s": 373.74,
-"e": 374.08,
-"p": 0.99
-},
-{
-"w": "ask",
-"s": 374.52,
-"e": 374.74,
-"p": 0.99
-},
-{
-"w": "three",
-"s": 374.74,
-"e": 375.02,
-"p": 0.677
-},
-{
-"w": "questions.",
-"s": 375.02,
-"e": 375.54,
-"p": 0.991
-},
-{
-"w": "What",
-"s": 376.62,
-"e": 376.72,
-"p": 0.902
-},
-{
-"w": "did",
-"s": 376.72,
-"e": 376.86,
-"p": 0.99
+"s": 362.54,
+"e": 362.9,
+"p": 0.998
 },
 {
 "w": "the",
-"s": 376.86,
-"e": 376.96,
-"p": 0.99
+"s": 362.9,
+"e": 363.02,
+"p": 1.0
 },
 {
-"w": "money",
-"s": 376.96,
-"e": 377.14,
+"w": "economy",
+"s": 363.02,
+"e": 363.5,
+"p": 0.999
+},
+{
+"w": "in",
+"s": 363.5,
+"e": 363.88,
+"p": 0.992
+},
+{
+"w": "2026",
+"s": 363.88,
+"e": 364.72,
 "p": 0.997
 },
 {
-"w": "pay",
-"s": 377.14,
-"e": 377.38,
+"w": "-27",
+"s": 364.72,
+"e": 365.52,
+"p": 0.821
+},
+{
+"w": "and",
+"s": 365.52,
+"e": 366.14,
+"p": 0.669
+},
+{
+"w": "it",
+"s": 366.14,
+"e": 366.28,
+"p": 0.986
+},
+{
+"w": "aims",
+"s": 366.28,
+"e": 366.58,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 366.58,
+"e": 366.76,
+"p": 0.999
+},
+{
+"w": "bring",
+"s": 366.76,
+"e": 366.98,
+"p": 1.0
+},
+{
+"w": "it",
+"s": 366.98,
+"e": 367.12,
+"p": 0.999
+},
+{
+"w": "down",
+"s": 367.12,
+"e": 367.38,
+"p": 0.999
+},
+{
+"w": "to",
+"s": 367.38,
+"e": 367.58,
+"p": 0.999
+},
+{
+"w": "about",
+"s": 367.58,
+"e": 367.78,
+"p": 0.993
+},
+{
+"w": "50",
+"s": 367.78,
+"e": 368.24,
+"p": 0.999
+},
+{
+"w": "%",
+"s": 368.24,
+"e": 368.56,
+"p": 0.997
+},
+{
+"w": "by",
+"s": 368.56,
+"e": 368.96,
+"p": 0.999
+},
+{
+"w": "March",
+"s": 368.96,
+"e": 369.28,
+"p": 0.988
+},
+{
+"w": "2031.",
+"s": 369.28,
+"e": 370.2,
+"p": 0.979
+},
+{
+"w": "So",
+"s": 370.88,
+"e": 371.48,
+"p": 0.995
+},
+{
+"w": "the",
+"s": 371.48,
+"e": 371.64,
+"p": 0.787
+},
+{
+"w": "next",
+"s": 371.64,
+"e": 371.82,
+"p": 1.0
+},
+{
+"w": "time",
+"s": 371.82,
+"e": 372.04,
+"p": 1.0
+},
+{
+"w": "you",
+"s": 372.04,
+"e": 372.2,
+"p": 0.999
+},
+{
+"w": "hear",
+"s": 372.2,
+"e": 372.42,
+"p": 0.999
+},
+{
+"w": "that",
+"s": 372.42,
+"e": 372.6,
+"p": 0.998
+},
+{
+"w": "a",
+"s": 372.6,
+"e": 372.72,
+"p": 0.998
+},
+{
+"w": "country",
+"s": 372.72,
+"e": 373.04,
+"p": 0.999
+},
+{
+"w": "has",
+"s": 373.04,
+"e": 373.28,
+"p": 1.0
+},
+{
+"w": "a",
+"s": 373.28,
+"e": 373.4,
+"p": 0.999
+},
+{
+"w": "lot",
+"s": 373.4,
+"e": 373.6,
+"p": 1.0
+},
+{
+"w": "of",
+"s": 373.6,
+"e": 373.78,
+"p": 0.999
+},
+{
+"w": "debt,",
+"s": 373.78,
+"e": 374.14,
+"p": 0.999
+},
+{
+"w": "ask",
+"s": 374.4,
+"e": 374.78,
 "p": 0.996
 },
 {
+"w": "three",
+"s": 374.78,
+"e": 375.06,
+"p": 0.842
+},
+{
+"w": "questions.",
+"s": 375.06,
+"e": 375.54,
+"p": 0.451
+},
+{
+"w": "What",
+"s": 376.12,
+"e": 376.76,
+"p": 0.879
+},
+{
+"w": "did",
+"s": 376.76,
+"e": 376.9,
+"p": 0.973
+},
+{
+"w": "the",
+"s": 376.9,
+"e": 377.0,
+"p": 0.979
+},
+{
+"w": "money",
+"s": 377.0,
+"e": 377.2,
+"p": 0.988
+},
+{
+"w": "pay",
+"s": 377.2,
+"e": 377.44,
+"p": 0.995
+},
+{
 "w": "for?",
-"s": 377.38,
-"e": 377.72,
-"p": 0.997
+"s": 377.44,
+"e": 377.76,
+"p": 0.99
 },
 {
 "w": "Is",
 "s": 378.62,
-"e": 379.12,
-"p": 0.928
+"e": 379.16,
+"p": 0.921
 },
 {
 "w": "the",
-"s": 379.12,
-"e": 379.24,
-"p": 0.99
+"s": 379.16,
+"e": 379.28,
+"p": 0.984
 },
 {
 "w": "economy",
-"s": 379.24,
-"e": 379.58,
-"p": 0.816
+"s": 379.28,
+"e": 379.64,
+"p": 0.706
 },
 {
 "w": "growing",
-"s": 379.58,
-"e": 382.84,
-"p": 0.995
+"s": 379.64,
+"e": 382.86,
+"p": 0.989
 },
 {
 "w": "faster",
-"s": 382.84,
-"e": 383.46,
-"p": 0.998
-},
-{
-"w": "than",
-"s": 383.46,
-"e": 383.78,
-"p": 0.994
-},
-{
-"w": "the",
-"s": 383.78,
-"e": 383.94,
-"p": 0.966
-},
-{
-"w": "interest?",
-"s": 383.94,
-"e": 384.38,
-"p": 0.993
-},
-{
-"w": "And",
-"s": 385.08,
-"e": 385.58,
-"p": 0.956
-},
-{
-"w": "who",
-"s": 385.58,
-"e": 385.78,
-"p": 0.974
-},
-{
-"w": "is",
-"s": 385.78,
-"e": 385.98,
-"p": 0.992
-},
-{
-"w": "owed",
-"s": 385.98,
-"e": 386.42,
+"s": 382.86,
+"e": 383.5,
 "p": 0.995
 },
 {
-"w": "in",
-"s": 386.42,
-"e": 386.86,
-"p": 0.685
+"w": "than",
+"s": 383.5,
+"e": 383.82,
+"p": 0.986
 },
 {
-"w": "which",
-"s": 386.86,
-"e": 387.06,
-"p": 0.998
+"w": "the",
+"s": 383.82,
+"e": 383.98,
+"p": 0.911
 },
 {
-"w": "currency?",
-"s": 387.06,
-"e": 387.58,
-"p": 0.999
+"w": "interest?",
+"s": 383.98,
+"e": 384.44,
+"p": 0.981
 },
 {
-"w": "Debt",
-"s": 388.46,
-"e": 388.96,
-"p": 0.998
+"w": "And",
+"s": 385.02,
+"e": 385.64,
+"p": 0.845
+},
+{
+"w": "who",
+"s": 385.64,
+"e": 385.84,
+"p": 0.927
 },
 {
 "w": "is",
-"s": 388.96,
-"e": 389.16,
-"p": 0.998
+"s": 385.84,
+"e": 386.02,
+"p": 0.977
 },
 {
-"w": "a",
-"s": 389.16,
-"e": 389.3,
-"p": 0.998
+"w": "owed",
+"s": 386.02,
+"e": 386.46,
+"p": 0.994
 },
 {
-"w": "tool",
-"s": 389.3,
-"e": 389.58,
-"p": 0.999
+"w": "in",
+"s": 386.46,
+"e": 386.88,
+"p": 0.744
 },
 {
-"w": "like",
-"s": 389.58,
-"e": 390.0,
-"p": 0.905
-},
-{
-"w": "a",
-"s": 390.0,
-"e": 390.14,
-"p": 0.991
-},
-{
-"w": "home",
-"s": 390.14,
-"e": 390.34,
-"p": 0.991
-},
-{
-"w": "loan.",
-"s": 390.34,
-"e": 390.64,
-"p": 0.999
-},
-{
-"w": "It",
-"s": 391.04,
-"e": 391.5,
-"p": 0.998
-},
-{
-"w": "can",
-"s": 391.5,
-"e": 391.66,
-"p": 1.0
-},
-{
-"w": "build",
-"s": 391.66,
-"e": 391.94,
-"p": 0.998
-},
-{
-"w": "a",
-"s": 391.94,
-"e": 392.1,
-"p": 0.999
-},
-{
-"w": "house",
-"s": 392.1,
-"e": 392.48,
-"p": 0.998
-},
-{
-"w": "or",
-"s": 392.48,
-"e": 392.98,
-"p": 0.847
-},
-{
-"w": "it",
-"s": 392.98,
-"e": 393.14,
+"w": "which",
+"s": 386.88,
+"e": 387.1,
 "p": 0.993
 },
 {
+"w": "currency?",
+"s": 387.1,
+"e": 387.62,
+"p": 0.994
+},
+{
+"w": "Debt",
+"s": 388.38,
+"e": 389.02,
+"p": 0.994
+},
+{
+"w": "is",
+"s": 389.02,
+"e": 389.2,
+"p": 0.993
+},
+{
+"w": "a",
+"s": 389.2,
+"e": 389.34,
+"p": 0.993
+},
+{
+"w": "tool",
+"s": 389.34,
+"e": 389.62,
+"p": 0.996
+},
+{
+"w": "like",
+"s": 389.62,
+"e": 390.04,
+"p": 0.921
+},
+{
+"w": "a",
+"s": 390.04,
+"e": 390.16,
+"p": 0.977
+},
+{
+"w": "home",
+"s": 390.16,
+"e": 390.4,
+"p": 0.978
+},
+{
+"w": "loan.",
+"s": 390.4,
+"e": 390.68,
+"p": 0.998
+},
+{
+"w": "It",
+"s": 391.0,
+"e": 391.54,
+"p": 0.991
+},
+{
 "w": "can",
-"s": 393.14,
-"e": 393.28,
+"s": 391.54,
+"e": 391.7,
 "p": 0.999
+},
+{
+"w": "build",
+"s": 391.7,
+"e": 391.96,
+"p": 0.992
+},
+{
+"w": "a",
+"s": 391.96,
+"e": 392.12,
+"p": 0.995
+},
+{
+"w": "house",
+"s": 392.12,
+"e": 392.54,
+"p": 0.996
+},
+{
+"w": "or",
+"s": 392.54,
+"e": 393.08,
+"p": 0.428
+},
+{
+"w": "it",
+"s": 393.08,
+"e": 393.2,
+"p": 0.854
+},
+{
+"w": "can",
+"s": 393.2,
+"e": 393.32,
+"p": 0.983
 },
 {
 "w": "take",
-"s": 393.28,
-"e": 393.52,
-"p": 0.999
+"s": 393.32,
+"e": 393.58,
+"p": 0.993
 },
 {
 "w": "one",
-"s": 393.52,
-"e": 393.8,
-"p": 0.999
+"s": 393.58,
+"e": 393.84,
+"p": 0.967
 },
 {
 "w": "away.",
-"s": 393.8,
-"e": 394.0,
-"p": 0.999
+"s": 393.84,
+"e": 394.02,
+"p": 0.991
 }
 ]
 }
