@@ -24,7 +24,7 @@ export const OneMonth: React.FC<{t: number}> = ({t}) => {
       <Pin t={t} at={tOct - 0.1} x={X(9)} y={Y(VEG[9])} text="Oct 2024: +42.2%" color={VEGC} dx={-300} dy={0} />
       <Chip t={t} at={tAbove - 0.3} x={X(9) + 330} y={Y(25)} label="DEVIATION" value="+35.7 points" color={VEGC} size={46} />
       <Chip t={t} at={tCer + 0.6} x={X(9) + 330} y={Y(-2)} label="CEREALS, SAME MONTH" value="+1.4 points" color={CERC} size={46} />
-      <NOTE t={t} at={tAvg} y={960} text="42.2 − 6.5 = 35.7 · cereals 6.9 − 5.5 = 1.4" />
+      <NOTE t={t} at={tAvg} y={905} text="42.2 − 6.5 = 35.7 · cereals 6.9 − 5.5 = 1.4" />
     </>
   );
 };
@@ -96,7 +96,7 @@ export const Ranges: React.FC<{t: number}> = ({t}) => {
       </svg>
       <Chip t={t} at={tC + 0.4} x={1500} y={Y(-18)} label="CEREALS RANGE" value="9.1 points" color={CERC} size={44} />
       <Chip t={t} at={tV + 0.4} x={1500} y={Y(36)} label="VEGETABLES RANGE" value="69.8 points" color={VEGC} size={44} />
-      <NOTE t={t} at={tV + 0.6} y={960} text="cereals 8.75% (Jun 2024) to −0.35% (Dec 2025) · vegetables +42.18% (Oct 2024) to −27.57% (Oct 2025)" />
+      <NOTE t={t} at={tV + 0.6} y={912} text="cereals 8.75% (Jun 2024) to −0.35% (Dec 2025) · vegetables +42.18% (Oct 2024) to −27.57% (Oct 2025)" />
     </>
   );
 };
@@ -158,11 +158,12 @@ export const Analysts: React.FC<{t: number}> = ({t}) => {
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
         {line(k, 0.06, TEAL, 640)}{line(k, 1, AMBER, 700)}
       </svg>
+      <KLine t={t} at={s - 0.1} y={150} size={54} text="Analysts use it all the time" hi={['Analysts']} until={tVol - 0.5} />
       <Lbl x={1700} y={460} text="fund 1" size={32} w="K" color={TEAL} o={k} />
       <Lbl x={1700} y={600} text="fund 2" size={32} w="K" color={AMBER} o={k} />
       <TermCard t={t} at={tVol - 0.2} y={150} term="VOLATILITY" means="the standard deviation of returns" />
-      <KLine t={t} at={tTwo} y={870} size={42} text="same average return, very different to hold" color={WHITE} weight="X" />
-      <NOTE t={t} at={tCmp} y={960} text="illustration only, not real funds · for learning only, not financial advice" />
+      <KLine t={t} at={tTwo} y={850} size={42} text="same average return, very different to hold" color={WHITE} weight="X" />
+      <NOTE t={t} at={tCmp} y={300} text="illustration only, not real funds · for learning only, not financial advice" />
     </>
   );
 };
@@ -201,8 +202,10 @@ export const Quiz: React.FC<{t: number}> = ({t}) => {
   return (
     <>
       <Example t={t} at={tTr} />
-      {board(600, 'TRAIN 1', ['1 min late', '2 min early', 'on time', '1 min early'], TEAL, tOne - 0.2)}
-      {board(1320, 'TRAIN 2', ['40 min late', '40 min early', 'on time', '35 min early'], AMBER, tOth - 0.2)}
+      <KLine t={t} at={s - 0.1} y={150} size={50} text="Try this one yourself" hi={['yourself']} until={tTr - 0.3} />
+      <KLine t={t} at={tTr - 0.1} y={150} size={50} text="Two trains, both on time on average" hi={['average']} until={tWh - 0.4} />
+      {board(600, 'TRAIN 1', ['1 min late', '2 min early', 'on time', '1 min late'], TEAL, tOne - 0.2)}
+      {board(1320, 'TRAIN 2', ['40 min late', '40 min early', '35 min late', '35 min early'], AMBER, tOth - 0.2)}
       <KLine t={t} at={tWh - 0.2} y={150} size={50} text="Which has the bigger standard deviation?" hi={['bigger']} until={SEC(25).e + 0.5} />
       <KLine t={t} at={SEC(25).e + 0.6} y={150} size={50} text="Train 2: same average, far bigger spread" hi={['Train', '2:']} />
     </>

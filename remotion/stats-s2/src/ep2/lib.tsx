@@ -127,5 +127,5 @@ export const Person: React.FC<{x: number; y: number; s?: number; c?: string; o?:
 export const NOTE: React.FC<{t: number; at: number; text: string; x?: number; y?: number; until?: number}> = ({t, at, text, x = 960, y = 900, until = 1e9}) => {
   const p = R(t, at, 0.5); if (p <= 0) return null;
   return <div style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)', opacity: p * (1 - R(t, until, 0.3)),
-    fontFamily: font('S'), fontSize: 22, color: MUTED, letterSpacing: 1}}>{text}</div>;
+    fontFamily: font('S'), fontSize: 22, color: MUTED, letterSpacing: 1, whiteSpace: 'nowrap'}}>{text}</div>;
 };

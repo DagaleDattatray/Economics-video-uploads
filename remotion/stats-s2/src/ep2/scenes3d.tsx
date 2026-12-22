@@ -129,9 +129,9 @@ export const Coaster: React.FC<{t: number}> = ({t}) => {
       </ThreeCanvas>
       <Lbl x={c0.x} y={c0.y - 20} text="CEREALS ~8%" size={30} w="K" color={'#3CC6B8'} o={R(t, tCer, 0.4) * (1 - R(t, tVeg, 0.4))} />
       <Lbl x={c1.x} y={c1.y - 20} text="~0%" size={30} w="K" color={'#3CC6B8'} o={R(t, tZero - 0.3, 0.4) * (1 - R(t, tVeg, 0.4))} />
-      <Lbl x={pk.x} y={pk.y - 30} text={'+42.2%  Oct 2024'} size={36} w="K" color={AMBER} o={R(t, tOct + 0.2, 0.4)} />
+      <Lbl x={pk.x} y={Math.max(175, pk.y - 30)} text={'+42.2%  Oct 2024'} size={36} w="K" color={AMBER} o={R(t, tOct + 0.2, 0.4)} />
       <Lbl x={lo.x} y={lo.y + 40} text={'−27.6%  Oct 2025'} size={36} w="K" color={'#FF6B6B'} o={R(t, tLow, 0.4)} />
-      <Lbl x={160} y={130} anchor="l" text="Vegetables and cereals: % change on a year earlier, month by month" size={28} w="X" color={MUTED} o={R(t, s, 0.5)} />
+      <Lbl x={160} y={130} anchor="l" text="Vegetables and cereals: % change on a year earlier, month by month" size={28} w="X" color={MUTED} o={R(t, s, 0.5) * (1 - R(t, tOct - 0.6, 0.4))} />
     </>
   );
 };

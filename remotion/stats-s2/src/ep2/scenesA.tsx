@@ -119,7 +119,7 @@ export const Months: React.FC<{t: number}> = ({t}) => {
     <>
       <div style={{position: 'absolute', left: 125, top: y - 70, opacity: R(t, at - 0.3, 0.4), fontFamily: font('K'), fontSize: 40, color: c}}>{name}
         <span style={{fontFamily: font('S'), fontSize: 26, color: MUTED, marginLeft: 18}}>{sub}</span></div>
-      {vals.map((v, i) => { const p = pop(t, at + i * 0.06); if (p <= 0) return null; const fill = R(t, tEach + i * 0.05, 0.4);
+      {vals.map((v, i) => { const p = pop(t, Math.min(at, s + 0.6 + (y > 500 ? 0.5 : 0)) + i * 0.04); if (p <= 0) return null; const fill = R(t, tEach + i * 0.05, 0.4);
         return <div key={i} style={{position: 'absolute', left: 125 + i * 70, top: y, width: 64, height: 92, borderRadius: 10, background: PANEL,
           border: `2px solid ${c}55`, opacity: cl(p), transform: `scale(${0.8 + 0.2 * p})`, textAlign: 'center', overflow: 'hidden'}}>
           <div style={{fontFamily: font('X'), fontSize: 14, color: MUTED, marginTop: 6}}>{LABELS[i].slice(0, 3).toUpperCase()}</div>
@@ -135,10 +135,10 @@ export const Months: React.FC<{t: number}> = ({t}) => {
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0, opacity: R(t, s, 0.6)}}>
         <line x1={125 + 12 * 70 - 3} x2={125 + 12 * 70 - 3} y1={330} y2={760} stroke="#22324F" strokeWidth={2} strokeDasharray="6 8" />
       </svg>
-      <Lbl x={125 + 6 * 70 - 3} y={800} text="2024" size={28} color={MUTED} w="X" o={R(t, s + 0.5, 0.5)} />
-      <Lbl x={125 + 18 * 70 - 3} y={800} text="2025" size={28} color={MUTED} w="X" o={R(t, s + 0.5, 0.5)} />
+      <Lbl x={125 + 6 * 70 - 3} y={800} text="2024" size={28} color={MUTED} w="X" o={R(t, s + 0.8, 0.5)} />
+      <Lbl x={125 + 18 * 70 - 3} y={800} text="2025" size={28} color={MUTED} w="X" o={R(t, s + 0.8, 0.5)} />
       <KLine t={t} at={tMk - 0.1} y={870} size={42} text="24 numbers for cereals, 24 for vegetables" color={MUTED} weight="X" />
-      <NOTE t={t} at={tEach} y={868} text="% change on the same month a year earlier, as first published each month" />
+      <NOTE t={t} at={tEach} y={868} until={tMk - 0.4} text="% change on the same month a year earlier, as first published each month" />
     </>
   );
 };
@@ -152,8 +152,8 @@ export const Means: React.FC<{t: number}> = ({t}) => {
       <KLine t={t} at={s - 0.1} y={150} size={56} text="mean = add up 24 rates, divide by 24" hi={['mean']} />
       <Chip t={t} at={tMc - 0.3} x={620} y={500} label="CEREALS · MEAN" value={'+' + MC.toFixed(1) + '%'} color={CERC} size={130} />
       <Chip t={t} at={tVg - 0.3} x={1300} y={500} label="VEGETABLES · MEAN" value={'+' + MV.toFixed(1) + '%'} color={VEGC} size={130} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', opacity: sum * (1 - R(t, tMc - 0.4, 0.3)), fontFamily: font('S'), fontSize: 30, color: MUTED}}>
-        {CER.map((v) => v.toFixed(1)).join(' + ')}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 280, textAlign: 'center', opacity: sum * (1 - R(t, tMc - 0.4, 0.3)), fontFamily: font('S'), fontSize: 30, lineHeight: 1.6, color: MUTED}}>
+        {CER.slice(0, 12).map((v) => v.toFixed(1)).join(' + ')} +<br />{CER.slice(12).map((v) => v.toFixed(1)).join(' + ')}
       </div>
       <KLine t={t} at={tIf} y={760} size={54} text="only one point apart" hi={['one', 'point']} color={AMBER_L} />
     </>
@@ -176,7 +176,7 @@ export const Halves: React.FC<{t: number}> = ({t}) => {
       <Chip t={t} at={t24 + 0.4} x={X(5.5)} y={Y(MV24) - 110} label="2024 AVERAGE" value={'+' + MV24.toFixed(1) + '%'} color={VEGC} size={50} until={tCalm - 0.6} />
       <Chip t={t} at={tBel} x={X(14)} y={Y(MV25) + 100} label="2025 AVERAGE" value={'−' + Math.abs(MV25).toFixed(1) + '%'} color={CORAL} size={50} until={tCalm - 0.6} />
       <Chip t={t} at={tCalm} x={1790} y={Y(MV) - 70} label="BOTH YEARS" value={'+' + MV.toFixed(1) + '%'} color={AMBER_L} size={50} />
-      <NOTE t={t} at={tPut} y={960} text="(26.8% − 13.9%) ÷ 2 = 6.5%" />
+      <NOTE t={t} at={tPut} y={905} text="(26.8% − 13.9%) ÷ 2 ≈ 6.5%" />
     </>
   );
 };

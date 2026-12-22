@@ -66,7 +66,7 @@ export const MilkA: React.FC<{t: number}> = ({t}) => {
       <TermCard t={t} at={tRange - 0.2} y={120} term="RANGE" means="largest value minus smallest value" />
       <Chip t={t} at={tTen - 0.2} x={1690} y={YA - 20} label="RANGE" value="10 min" color={TEAL} size={50} />
       <Chip t={t} at={tTwoH - 0.2} x={1690} y={YB - 20} label="RANGE" value="2 hours" color={AMBER} size={50} />
-      <NOTE t={t} at={tIgn} y={960} text="the range looks only at the two most extreme days" />
+      <NOTE t={t} at={tIgn} y={905} text="the range looks only at the two most extreme days" />
     </>
   );
 };
@@ -108,8 +108,8 @@ export const MilkSD: React.FC<{t: number}> = ({t}) => {
             <div style={{fontSize: 62, color: c as string, opacity: R(t, tRoot - 0.2, 0.5)}}>{`√${(v as number).toLocaleString('en-IN')} ≈ ${Math.sqrt(v as number).toFixed(1)} min`}</div>
           </div>))}
       </div>
-      <TermCard t={t} at={tSD - 0.2} y={120} term="STANDARD DEVIATION" means="square root of the variance" />
-      <KLine t={t} at={tTw - 0.3} y={960} size={44} text="same average, about 12 times the spread" hi={['12']} weight="X" />
+      <TermCard t={t} at={tSD - 0.2} y={120} term="STANDARD DEVIATION" means="square root of the variance" until={tTw - 0.4} />
+      <KLine t={t} at={tTw - 0.3} y={150} size={52} text="same average, about 12 times the spread" hi={['12']} weight="X" />
     </>
   );
 };
@@ -152,6 +152,13 @@ export const Clouds: React.FC<{t: number}> = ({t}) => {
     <>
       <TermCard t={t} at={s} y={140} term="STANDARD DEVIATION" means="the typical distance from the average" />
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+        <g opacity={R(t, s + 0.3, 0.5) * (1 - R(t, tSmall - 0.6, 0.4))}>
+          <line x1={760} x2={760} y1={440} y2={680} stroke={AMBER_L} strokeWidth={3} strokeDasharray="10 8" />
+          <text x={760} y={420} textAnchor="middle" fill={AMBER_L} style={{fontFamily: font('X'), fontSize: 28}}>average</text>
+          <line x1={760} x2={lerp(760, 1150, R(t, s + 0.8, 0.8, Easing.out(Easing.cubic)))} y1={560} y2={560} stroke={WHITE} strokeWidth={5} />
+          <circle cx={1160} cy={560} r={16} fill={TEAL} opacity={R(t, s + 0.6, 0.3)} />
+          <text x={990} y={620} textAnchor="middle" fill={WHITE} style={{fontFamily: font('X'), fontSize: 30}} opacity={R(t, s + 1.4, 0.4)}>distance from the average</text>
+        </g>
         <line x1={500} x2={500} y1={420} y2={700} stroke={AMBER_L} strokeWidth={3} strokeDasharray="10 8" opacity={R(t, tSmall - 0.3, 0.4)} />
         <line x1={1420} x2={1420} y1={420} y2={700} stroke={AMBER_L} strokeWidth={3} strokeDasharray="10 8" opacity={R(t, tLarge - 0.3, 0.4)} />
         {cloud(500, 40, TEAL, tSmall - 0.2)}
