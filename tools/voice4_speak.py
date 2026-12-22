@@ -2,10 +2,12 @@
 "New voice sample" reference, two script lines per take (smoother pitch than one sentence per take), cfg 2.0,
 16 steps, hard words respelled (voice4/respell.json), silence and stray sounds trimmed, 0.7 s between takes.
 A take that is far too short or long for its text is re-made (up to 3 tries).
+Guard (his yes, 22 Dec 2026): a take where the model stopped while still sounding (last word cut short, as with
+"yourself" in Stats Ep 1) is re-made too; see cut_at_end().
 Usage: python tools/voice4_speak.py PART_TXT REF_WAV OUT_WAV   (PART_TXT rows: "<line>\t<text>")
 Writes OUT_WAV and OUT_WAV.json (start/end of each take with its line numbers).
 Prints nothing about the private reference (logs in this repo are public)."""
-import os, re, sys, json, time, numpy as np, soundfile as sf, torch
+import os, re, sys, json, time, numpy as np, soundfile as sf
 CFG, STEPS, MAXC = 2.0, 16, 300
 HERE = os.path.dirname(os.path.abspath(__file__))
 table = json.load(open(os.path.join(HERE, "..", "voice4", "respell.json")))
@@ -15,6 +17,7 @@ def respell(s):
         s = re.sub(r"(?<![A-Za-z])" + re.escape(k) + r"(?![A-Za-z])", table[k], s)
     return s
 def load(ref):
+    import torch
     from voxcpm import VoxCPM
     torch.set_num_threads(os.cpu_count() or 2)
     M["m"] = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
@@ -22,6 +25,7 @@ def load(ref):
     M["pt"] = open(ref.rsplit(".", 1)[0] + ".txt").read().strip()
     return M["sr"]
 def gen(text, seed):
+    import torch
     torch.manual_seed(seed); np.random.seed(seed)
     w = M["m"].generate(text=text, prompt_wav_path=M["ref"], prompt_text=M["pt"], reference_wav_path=M["ref"],
                         cfg_value=CFG, inference_timesteps=STEPS,
@@ -39,17 +43,27 @@ def trim(w):
     w = w[a:b].copy(); fi, fo = int(0.008 * sr), int(0.03 * sr)
     w[:fi] *= np.linspace(0, 1, fi); w[-fo:] *= np.linspace(1, 0, fo)
     return w
+def cut_at_end(w, sr=None):
+    """True when the model's output stops while the voice is still sounding, so the last word is cut short.
+    trim() keeps 0.12 s after the last frame within 42 dB of the loudest; on a natural end that tail is quiet. If a
+    frame 40 to 110 ms before the end (before the 30 ms fade) is still that loud, the output ran out mid-word."""
+    sr = sr or M["sr"]; hop = int(0.01 * sr); n = len(w) // hop
+    if n < 20: return False
+    e = 20 * np.log10(np.sqrt((w[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    return bool(e[-11:-4].max() > e.max() - 42)
 def sane(w, text):
     exp = max(0.8, len(text) / 15.0); d = len(w) / M["sr"]
     return 0.45 * exp < d < 2.0 * exp
 def take(text, first_line, seed0):
-    """One take of the text, made again once if its length is far off (runaway takes are also cut short by the model)."""
-    say = respell(text)
-    for attempt in range(2):
+    """One take of the text, made again (up to 2 more times) if its length is far off or its last word is cut short."""
+    say = respell(text); best = None
+    for attempt in range(3):
         w = trim(gen(say, seed0 + 1000 * attempt + first_line * 10))
-        if sane(w, say): return w
-        print(f"line {first_line}: retake {attempt + 1}", flush=True)
-    return w
+        ok_len, cut = sane(w, say), cut_at_end(w)
+        if ok_len and not cut: return w
+        if best is None or (ok_len and not sane(best, say)): best = w
+        print(f"line {first_line}: retake {attempt + 1} ({'last word cut short' if cut else 'length off'})", flush=True)
+    return best
 def plan_takes(rows):
     """Two lines per take unless together too long; a question ends a take; a short line (6 words or fewer,
     like a heading "Third, what the risks are.") is its own take, because the model rushes it when it leads

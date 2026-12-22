@@ -4,7 +4,7 @@ Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
 2. Finish: 6% slower (pitch kept), light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
 3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
    (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
-4. Every take with a spot that BOTH listeners heard wrong, or a serious sound flag, is re-made with a new seed and
+4. Every take with a spot that BOTH listeners heard wrong, a serious sound flag, or a last word cut short, is re-made with a new seed and
    spliced in. Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
 Writes OUT_DIR/NAME.mp3, NAME.words.json (captions), NAME.takes.json, NAME.check.json."""
 import json, os, re, subprocess, sys, glob, numpy as np, soundfile as sf
@@ -103,6 +103,8 @@ for rnd in range(ROUNDS + 1):
         if f["kind"] in SERIOUS and f["sev"] >= 2 or f["kind"] in ("after_end", "clipping"):
             k = take_at(marks, t=f["t"])
             if k is not None: bad.setdefault(k, []).append(f["note"])
+    for k, t in enumerate(takes):   # guard (22 Dec 2026): last word of a take cut short by the model
+        if V.cut_at_end(t["audio"], sr): bad.setdefault(k, []).append("last word cut short (voice stops mid-word)")
     history.append({"round": rnd, "takes_flagged": len(bad), "lufs": lufs, "true_peak": tp})
     print(f"round {rnd}: {len(bad)} takes flagged, {lufs} LUFS, peak {tp} dBFS", flush=True)
     fixable = [k for k in bad if takes[k]["tries"] < ROUNDS]

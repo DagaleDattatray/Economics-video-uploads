@@ -1,0 +1,25 @@
+name: Voice 4 cut-word check
+# Runs the cut-word guard over the raw takes of an earlier Voice 4 run (no model, a minute or two, public repo).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "Voice 4 run id with the speak artifacts", required: true}
+      name: {description: "script name", required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "a--${{ inputs.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+      - run: pip install -q numpy soundfile
+      - run: python tools/voice4_endcheck.py /tmp/audio "${{ inputs.name }}" "voice4/out/${{ inputs.name }}.endcheck.json"
+      - name: Save result
+        run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add voice4/out/*.endcheck.json; git commit -m "Voice 4 cut-word check: ${{ inputs.name }} [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
