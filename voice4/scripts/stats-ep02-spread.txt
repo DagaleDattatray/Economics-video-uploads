@@ -1,0 +1,117 @@
+In October twenty twenty four, vegetables cost forty two percent more than a year before.
+One year later, they cost more than twenty seven percent less.
+Over the same two years, cereal prices rose at a far steadier pace.
+Yet on average, the two rose by similar amounts.
+How can that be?
+This is the second episode of Statistics in plain words.
+Last time, we saw that an average can hide where most people stand.
+Today we look at something else an average hides.
+It is called spread.
+It tells you how much the numbers swing around their average.
+The numbers come from the consumer price index, which the statistics ministry publishes every month.
+It tracks the prices that households pay for hundreds of things, from rice to rent.
+For each group of items, the ministry reports how much higher prices are than in the same month one year earlier.
+That is the yearly inflation rate.
+We will follow two groups through twenty four months, from January twenty twenty four to December twenty twenty five.
+The first is cereals, which means rice, wheat, flour and other grains.
+The second is vegetables.
+Each month gives us one number for each group.
+That makes twenty four numbers for cereals, and twenty four for vegetables.
+First, the averages.
+Add up the twenty four rates for cereals and divide by twenty four.
+The mean is about five and a half percent.
+Do the same for vegetables.
+The mean is about six and a half percent.
+If you only saw these two numbers, you would say the two groups behaved in much the same way.
+Now look at the months themselves.
+Cereals started at about eight percent and slid down slowly to around zero.
+Vegetables were a different story.
+For most of twenty twenty four, they were more than twenty five percent above the year before, and in October they reached forty two percent.
+Then, from February twenty twenty five, they fell below the year before, as low as minus twenty seven and a half percent.
+Here is the strange part.
+In twenty twenty four, vegetable prices were about twenty seven percent above the year before, on average.
+In twenty twenty five, they were about fourteen percent below.
+Put the two years together, and those huge swings average out to a calm looking six and a half percent.
+Both groups have an average.
+But the averages say nothing about the ride.
+One group moved like a slow escalator.
+The other moved like a roller coaster.
+The idea that captures this difference is spread, and there are a few ways to measure it.
+Here is a made up example.
+Two milkmen both arrive at seven in the morning on average.
+The first one comes at five minutes early, two minutes early, exactly on time, two minutes late and five minutes late.
+The second one comes an hour early, half an hour early, exactly on time, half an hour late and an hour late.
+Add up each set of arrivals and the early and late minutes cancel out.
+Both milkmen average exactly seven.
+On paper they look the same.
+But only one of them lets you plan your tea.
+The simplest measure of spread is the range.
+Take the largest value and subtract the smallest.
+For the first milkman, the range is ten minutes.
+For the second, it is two hours.
+The range is quick, but it only looks at the two most extreme values and ignores everything in between.
+A better measure uses every value.
+For each day, ask how far the arrival was from the average.
+Those distances are called deviations.
+If you simply add them up, the early ones and the late ones cancel, and you always get zero.
+So statisticians first square each deviation, which turns every distance into a positive number and gives big misses more weight.
+Then take the average of those squares.
+That is called the variance.
+Finally, take the square root, to bring the answer back into minutes.
+That is the standard deviation.
+For the first milkman, it comes to about three and a half minutes.
+For the second, it is about forty two minutes.
+Same average, about twelve times the spread.
+You might ask why we square, instead of simply ignoring the minus signs.
+That also works, and it is called the mean absolute deviation.
+Statisticians usually prefer the standard deviation, because it gives extra weight to big misses, and it fits neatly into the tools that come later in this series, such as tests and regression.
+In plain words, the standard deviation is the typical distance between a value and the average.
+A small standard deviation means the values huddle close to the average.
+A large one means they wander far from it.
+Take one month to see what a deviation looks like with real prices.
+In October twenty twenty four, vegetables were forty two percent above the year before.
+Their average was six and a half, so that month sat about thirty six points above the average.
+Cereals that month were about seven percent, less than one and a half points above theirs.
+Now back to prices.
+For cereals, the standard deviation of the twenty four monthly rates is about two point seven percentage points.
+For vegetables, it is about twenty two and a half.
+The averages were only one point apart, but vegetables swing about eight times as much as cereals.
+A quick word on units.
+The rates are percentages, so their spread is measured in percentage points.
+A standard deviation of two point seven means a typical month for cereals sat about two point seven points away from the average of five and a half percent.
+Here is a helpful picture.
+Draw a band around each average, one standard deviation above and one below.
+For cereals, the band runs from about three percent to about eight percent.
+For vegetables, it runs from about minus sixteen percent to about plus twenty nine percent.
+More than half the months sit inside their band.
+The rest sit outside, and those are the months people remember.
+The ranges tell the same story, only louder.
+For cereals, the highest month and the lowest month were about nine points apart.
+For vegetables, they were about seventy points apart, from plus forty two to minus twenty seven and a half.
+Why do vegetables swing so much more?
+Vegetables spoil within days, so they cannot be stored for long.
+A heavy rain or a hot spell shows up in prices almost at once.
+Grains can be stored for months, and the government holds large stocks of them, so their prices move slowly.
+One detail you will meet in exams.
+Some textbooks divide by one less than the number of values when the data is a sample.
+With twenty four months, it hardly matters.
+The standard deviations become about two point eight and twenty three.
+Analysts use standard deviation all the time.
+When they compare two investments, they look at the average return and the standard deviation together.
+The standard deviation is often called volatility.
+Two funds with the same average return can feel very different to hold, just like our two milkmen.
+So here is the common mistake.
+People judge two things by their averages alone.
+Vegetables rose six and a half percent on average over these two years, so they sound almost as calm as cereals.
+They were not.
+A family cooking every day felt every jump and every drop.
+Try this one yourself.
+Two trains both reach on time on average.
+One is never more than two minutes off.
+The other is sometimes forty minutes early and sometimes forty minutes late.
+Which one has the bigger standard deviation, and which one would you rather catch?
+When you see an average, ask a second question.
+How much do the numbers swing around it?
+Always ask how much the numbers swing, not only where they sit.
+Next time, we will look at the whole shape of a set of numbers, using the ages of the one hundred and twenty one crore people counted in the twenty eleven Census.
+That is the third episode of Statistics in plain words.
