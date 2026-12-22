@@ -55,8 +55,30 @@ def targets(stats, lens):
         o = np.argsort(v[ok]); cw = np.cumsum(w[ok][o]); out.append(float(v[ok][o][np.searchsorted(cw, cw[-1] / 2)]))
     return out
 
-def match(takes, sr, tgt=None):
-    """takes: list of float32 arrays. Returns (new takes, report rows, targets)."""
+def voiced_seconds(a, sr):
+    fr = int(0.01 * sr); n = len(a) // fr
+    if n < 10: return len(a) / sr
+    db = 20 * np.log10(np.sqrt((a[: n * fr].reshape(n, fr) ** 2).mean(1)) + 1e-9)
+    return float((db > db.max() - 35).sum()) / 100
+
+def slow_down(a, sr, factor):
+    """Rubber Band tempo change (pitch and formants kept), speech level kept."""
+    from scipy.io import wavfile
+    with tempfile.TemporaryDirectory() as d:
+        wavfile.write(f"{d}/i.wav", sr, np.asarray(a, np.float32))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{d}/i.wav", "-af",
+                        f"rubberband=tempo={factor:.4f}:pitchq=quality:transients=smooth:formant=preserved", "-c:a", "pcm_f32le", f"{d}/o.wav"], check=True)
+        b = wavfile.read(f"{d}/o.wav")[1].astype(np.float32)
+    la, lb = measure(a, sr)[2], measure(b, sr)[2]
+    if not np.isnan(la) and not np.isnan(lb): b = b * 10 ** ((la - lb) / 20)
+    return b
+
+def match(takes, sr, tgt=None, texts=None):
+    """takes: list of float32 arrays; texts: the words of each take (to find takes the model rushed).
+    Returns (new takes, report rows, targets)."""
+    if texts:   # a take spoken 20% faster than the rest (characters per second of voice) is slowed to 1.1 times the median
+        rate = [len(t) / max(0.5, voiced_seconds(a, sr)) for a, t in zip(takes, texts)]; m = float(np.median(rate))
+        takes = [slow_down(a, sr, max(1 / 1.25, 1.1 * m / r)) if r > 1.2 * m else a for a, r in zip(takes, rate)]
     stats = [measure(a, sr) for a in takes]
     tgt = tgt or targets(stats, [len(a) for a in takes])
     out, rep = [], []

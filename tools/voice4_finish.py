@@ -38,7 +38,7 @@ MATCH = {}
 def even_out():
     """Tone, level and pitch of every take matched to the median of all takes (voice4_match.py), so the voice does not
     jump where takes meet. Re-run after any take is re-made."""
-    new, rep, tgt = VM.match([t["raw"] for t in takes], sr)
+    new, rep, tgt = VM.match([t["raw"] for t in takes], sr, texts=[t["text"] for t in takes])
     for t, a, r in zip(takes, new, rep): t["audio"], t["match"] = a, r
     MATCH["target"] = tgt
     return sum(1 for r in rep if r.get("pitch_shift"))
@@ -138,6 +138,14 @@ for rnd in range(ROUNDS + 1):
         t["raw"] = new
         print(f"  re-made lines {t['lines']} (try {t['tries']}): {bad[k][0][:90]}", flush=True)
 
+# rushed pauses between sentences inside a take are widened (voice4_pauses.py); words and takes are shifted with it
+json.dump({"takes": marks}, open("/tmp/marks.json", "w"))
+r = subprocess.run([sys.executable, f"{HERE}/voice4_pauses.py", mp3, words, "/tmp/marks.json", script, "/tmp/paused.mp3"], capture_output=True, text=True)
+if r.returncode == 0:
+    os.replace("/tmp/paused.mp3", mp3); marks = json.load(open("/tmp/marks.json"))["takes"]; lufs, tp = loudness(mp3)
+    print(r.stdout.strip(), flush=True)
+else:
+    print("pause widening skipped:", r.stderr[-300:], flush=True)
 listen_here = [{"time": f"{int(marks[k]['s'] // 60)}:{int(marks[k]['s'] % 60):02d}", "lines": [i + 1 for i in marks[k]["lines"]],
                 "why": v} for k, v in sorted(bad.items())]
 minor = [{"time": f["time"], "kind": f["kind"], "note": f["note"]} for f in vs["flags"] if f["kind"] not in SERIOUS]

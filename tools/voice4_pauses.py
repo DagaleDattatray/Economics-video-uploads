@@ -35,16 +35,16 @@ def main():
         for v in q: cur = cur + 1 if v else 0; best = max(best, cur)
         p = best / 100
         if p >= MIN_PAUSE: continue
-        a0, b0 = int(e * 100) - 5, int(s * 100) + 5   # quietest frame between the two sentences
+        a0, b0 = max(0, int(e * 100) - 5), min(n, int(s * 100) + 5)   # quietest frame between the two sentences
         if b0 <= a0: continue
         k = a0 + int(np.argmin(db[a0:b0]))
         if db[k] > ref - 30:   # no quiet spot: adding silence here would chop a sound, so leave it
             skipped.append(i); continue
         inserts.append((k * fr + fr // 2, TARGET - p, i))
-    inserts.sort(); pieces, pos = [], 0; f = int(0.004 * SR)
+    inserts.sort(); pieces, pos = [], 0; f = int(0.015 * SR); rng = np.random.default_rng(7)
     for at, add, i in inserts:
         seg = a[pos:at].copy(); seg[-f:] *= np.linspace(1, 0, f); pieces.append(seg)
-        pieces.append(np.zeros(int(add * SR), np.float32)); pos = at
+        pieces.append((rng.standard_normal(int(add * SR)) * 1e-5).astype(np.float32)); pos = at   # near-silent, not digital zero
         nxt = a[pos:pos + f].copy()   # fade back in
         a[pos:pos + f] = nxt * np.linspace(0, 1, f)
     pieces.append(a[pos:]); b = np.concatenate(pieces)
@@ -54,7 +54,8 @@ def main():
     W["duration"] = len(b) / SR
     for t in T["takes"]: t["s"], t["e"] = shift(t["s"]), shift(t["e"])
     json.dump(W, open(wpath, "w"), indent=0); json.dump(T, open(tpath, "w"), indent=0)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "192k", out],
+    enc = ["-c:a", "pcm_f32le"] if out.endswith(".wav") else ["-b:a", "192k"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-"] + enc + [out],
                    input=b.tobytes(), check=True)
     print(f"widened {len(inserts)} pauses, +{sum(x[1] for x in inserts):.1f} s; left {len(skipped)} with no quiet spot (lines {[i + 1 for i in skipped]})")
 if __name__ == "__main__": main()
