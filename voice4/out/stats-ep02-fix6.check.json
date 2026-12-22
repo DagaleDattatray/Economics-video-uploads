@@ -1,0 +1,23 @@
+{
+ "name": "stats-ep02-fix6",
+ "passed": true,
+ "loudness_lufs": -16.1,
+ "true_peak_dbfs": -1.9,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 0,
+   "lufs": -16.1,
+   "true_peak": -1.9
+  }
+ ],
+ "listeners_match": [
+  1.0,
+  1.0
+ ],
+ "listen_here": [],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [],
+ "minor_sound_notes": [],
+ "takes_remade": 0
+}
