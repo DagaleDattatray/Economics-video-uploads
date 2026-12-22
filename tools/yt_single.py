@@ -44,6 +44,14 @@ if run["mode"] == "upload":
     rec["thumbnail"] = "set" if st == 200 else {"status": st, **Y.api_error(raw)}
     save(); sys.exit(0)
 
+if run["mode"] == "probe":   # same privacy (private) sent back: changes nothing, shows whether the key may update videos
+    vid = rec.get("youtube_id")
+    body = {"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True,
+                                  "containsSyntheticMedia": bool(meta.get("contains_synthetic_media", False))}}
+    st, _, raw = Y.http("PUT", Y.API + "/videos?part=status", tok, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    rec["update_probe"] = {"time_utc": now(), "scope": info.get("scope"), "status": st, **({} if st == 200 else Y.api_error(raw))}
+    save(); sys.exit(0)
+
 if run["mode"] == "public":
     vid = rec.get("youtube_id")
     if not vid or run.get("youtube_id") != vid or run.get("approved_by_him") is not True:
