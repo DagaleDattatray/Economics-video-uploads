@@ -1,26 +1,41 @@
-name: Voice 4 finish again
-# Re-runs only the join + check + fix step on the voice parts of an earlier Voice 4 run (public repo, free minutes).
+name: Voice 4 re-finish (re-check and re-make takes from an earlier run's spoken parts)
+# Push voice4/refinish-N.txt with one line: "<run id> <script name>". The finish step (tools/voice4_finish.py, as it is
+# on this commit) runs again on the raw takes that run's speak jobs saved (artifacts kept 2 days), so a change to the
+# finish step does not need every line spoken again. Public repo: free minutes.
 on:
-  workflow_dispatch:
-    inputs:
-      run_id: {description: "Voice 4 run id with the speak artifacts", required: true}
-      names: {description: 'JSON list of script names, e.g. ["test-video-47"]', required: true}
+  push:
+    paths: ["voice4/refinish-*.txt"]
 permissions:
-  contents: write
+  contents: read
   actions: read
 env:
   REF: private/voice-ref/clean/ref-sent.wav
 jobs:
+  plan:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.s.outputs.run }}
+      names: ${{ steps.s.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2, persist-credentials: false}
+      - id: s
+        run: |
+          L=$(git diff --name-only HEAD~1 HEAD -- 'voice4/refinish-*.txt' | head -1); test -f "$L"; read RUN NAME < "$L"
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"; echo "names=[\"$NAME\"]" >> "$GITHUB_OUTPUT"; cat "$GITHUB_OUTPUT"
   finish:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:
       contents: write
+      actions: read
     strategy:
       fail-fast: false
       max-parallel: 4
       matrix:
-        name: ${{ fromJSON(inputs.names) }}
+        name: ${{ fromJSON(needs.plan.outputs.names) }}
     steps:
       - uses: actions/checkout@v4
       - name: Fetch private voice reference (only for re-making flagged takes)
@@ -35,9 +50,9 @@ jobs:
             voice-ref/clean/ref-sent.wav
             voice-ref/clean/ref-sent.txt
       - uses: actions/download-artifact@v4
-        with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+        with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ needs.plan.outputs.run }}", github-token: "${{ github.token }}"}
       - uses: actions/download-artifact@v4
-        with: {name: parts, path: /tmp/parts, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+        with: {name: parts, path: /tmp/parts, run-id: "${{ needs.plan.outputs.run }}", github-token: "${{ github.token }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - uses: actions/cache@v4
@@ -48,8 +63,9 @@ jobs:
           W=$(ls /tmp/audio/$NAME--p*.wav | wc -l); P=$(ls /tmp/parts/$NAME--p*.txt | wc -l)
           echo "$NAME: $W of $P parts"; test "$W" = "$P"
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -hide_banner -filters | grep -q rubberband || { echo "ffmpeg has no rubberband filter (needed to even out pitch)"; exit 1; }
           IDX="--extra-index-url https://download.pytorch.org/whl/cpu"
-          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1 soundfile numpy faster-whisper
+          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1 soundfile numpy scipy faster-whisper
           pip install -q $IDX voxcpm==2.0.3 torch==2.15.0 torchaudio==2.11.1
           python tools/voice4_finish.py "$NAME" /tmp/audio $REF voice4/out
       - name: Delete private voice files

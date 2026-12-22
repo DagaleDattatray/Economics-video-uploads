@@ -1,4 +1,7 @@
-"""Even out voice 4 takes so the voice does not change where one take meets the next (his report, 22 Dec 2026:
+"""NOTE (22 Dec 2026): match() made the voice sound robotic (his words: "completely robotic voice"). voice4_finish.py no longer
+calls it; only measure(), targets(), distance() and join_problems() are used, to find and re-make takes that jump.
+
+Even out voice 4 takes so the voice does not change where one take meets the next (his report, 22 Dec 2026:
 "so many glitch in voice" in Stats Ep 2; the glitch was a jump in pitch and tone at joins between takes).
 Each take gets three small corrections towards the median of all takes in the voiceover:
   pitch: shifted with Rubber Band, formants kept, only when it is more than PITCH_MIN semitones off, at most PITCH_MAX;
@@ -10,7 +13,7 @@ import json, os, subprocess, sys, tempfile, numpy as np
 from scipy.signal import lfilter, resample_poly
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import voice_scan as VS
-PITCH_MIN, PITCH_MAX, JOIN_PITCH, JOIN_TONE, JOIN_LEVEL = 0.8, 3.5, 2.0, 1.2, 2.5
+PITCH_MIN, PITCH_MAX, JOIN_PITCH, JOIN_TONE, JOIN_LEVEL = 0.8, 3.5, 2.5, 1.25, 3.0
 
 def _to24(a, sr):
     return a if sr == VS.SR else resample_poly(a, VS.SR, sr).astype(np.float32)

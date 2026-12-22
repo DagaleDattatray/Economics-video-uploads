@@ -5,9 +5,9 @@ Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
 3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
    (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
 4. Every take with a spot that BOTH listeners heard wrong, a serious sound flag, a last word cut short, or a join where the
-   voice still changes pitch (2 semitones), tone (20%) or level (2.5 dB) after evening out, is re-made with a new seed and
-   spliced in. Before each check every take is evened out to the median pitch, tone and level (voice4_match.py; his
-   report 22 Dec 2026: "so many glitch in voice", the voice jumped where takes met; the old scan only listed joins as notes). Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
+   voice jumps in pitch (2.5 semitones), tone (25%) or level (3 dB), is re-made with a new seed and spliced in (his report
+   22 Dec 2026: "so many glitch in voice", the voice jumped where takes met; the old scan only listed joins as notes). The
+   voice itself is never pitch-shifted or filtered per take (his words the same day: "completely robotic voice"). Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
 Writes OUT_DIR/NAME.mp3, NAME.words.json (captions), NAME.takes.json, NAME.check.json."""
 import json, os, re, subprocess, sys, glob, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -36,12 +36,13 @@ def ff(args): return subprocess.run(["ffmpeg", "-hide_banner", "-nostdin"] + arg
 
 MATCH = {}
 def even_out():
-    """Tone, level and pitch of every take matched to the median of all takes (voice4_match.py), so the voice does not
-    jump where takes meet. Re-run after any take is re-made."""
-    new, rep, tgt = VM.match([t["raw"] for t in takes], sr, texts=[t["text"] for t in takes])
-    for t, a, r in zip(takes, new, rep): t["audio"], t["match"] = a, r
-    MATCH["target"] = tgt
-    return sum(1 for r in rep if r.get("pitch_shift"))
+    """No processing of the voice (his words, 22 Dec 2026: "no you messed up this - its completely robotic voice" after
+    pitch and tone matching with Rubber Band). Takes are used as the model made them, as in Stats Ep 1. This only works out
+    the median pitch, tone and level of all takes, which the join check uses to pick which take of a jumping pair to re-make."""
+    for t in takes: t["audio"] = t["raw"]
+    st = [VM.measure(t["raw"], sr) for t in takes]
+    MATCH["target"] = VM.targets(st, [len(t["raw"]) for t in takes])
+    return 0
 
 def build(out):
     pieces, marks, pos = [], [], 0
@@ -100,7 +101,7 @@ loaded = False
 mp3 = f"{odir}/{name}.mp3"; words = f"{odir}/{name}.words.json"; asr = f"/tmp/{name}.asr.json"
 history = []
 for rnd in range(ROUNDS + 1):
-    shifted = even_out()
+    even_out()
     marks = build(mp3)
     sc, vs = listen(mp3, words, asr)
     lufs, tp = loudness(mp3)
@@ -122,8 +123,8 @@ for rnd in range(ROUNDS + 1):
         if V.cut_at_end(t["raw"], sr): bad.setdefault(k, []).append("last word cut short (voice stops mid-word)")
     joins, jstats, jtgt = VM.join_problems([t["audio"] for t in takes], sr)   # join check (22 Dec 2026): a fail, not a note
     for k0, kb, why in joins: bad.setdefault(kb, []).append(why)
-    history.append({"round": rnd, "takes_flagged": len(bad), "joins_changing": len(joins), "takes_pitch_matched": shifted, "lufs": lufs, "true_peak": tp})
-    print(f"round {rnd}: {len(bad)} takes flagged ({len(joins)} joins still change), {shifted} takes pitch-matched, {lufs} LUFS, peak {tp} dBFS", flush=True)
+    history.append({"round": rnd, "takes_flagged": len(bad), "joins_changing": len(joins), "lufs": lufs, "true_peak": tp})
+    print(f"round {rnd}: {len(bad)} takes flagged ({len(joins)} joins change), {lufs} LUFS, peak {tp} dBFS", flush=True)
     fixable = [k for k in bad if takes[k]["tries"] < ROUNDS]
     if not fixable or rnd == ROUNDS: break
     if not loaded: V.load(ref); loaded = True
@@ -155,8 +156,7 @@ json.dump({"name": name, "passed": ok, "loudness_lufs": lufs, "true_peak_dbfs": 
            "names_listeners_spell_differently": names,
            "possible_spots_one_listener": [{"time": s["time"], "said": s["said"], "heard": s["heard"]} for s in sc["spots"] if s["level"] != "likely"],
            "minor_sound_notes": minor, "takes_remade": sum(t["tries"] for t in takes),
-           "evening_out": {"target_pitch_st": MATCH["target"][0], "target_bright_hz": MATCH["target"][1], "target_level_db": MATCH["target"][2],
-                           "takes": [dict(lines=t["lines"], **t["match"]) for t in takes]}},
+           "median_take": {"pitch_st": MATCH["target"][0], "bright_hz": MATCH["target"][1], "level_db": MATCH["target"][2]}},
           open(f"{odir}/{name}.check.json", "w"), indent=1, ensure_ascii=False)
 json.dump({"tempo": TEMPO, "takes": marks}, open(f"{odir}/{name}.takes.json", "w"), indent=0)
 print("PASSED" if ok else "NEEDS A LISTEN", name, flush=True)
