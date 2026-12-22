@@ -16,5 +16,15 @@
     "reasons": [
       "insufficientPermissions"
     ]
+  },
+  "public_copy": {
+    "youtube_id": "idZ-JuQBqcs",
+    "title": "Most Indians Spend Less Than the Average. Here Is Why",
+    "privacy": "public",
+    "channel_id": "UCUdaIrWyAh6ZCfv25HRcyMA",
+    "channel_ok": true,
+    "uploaded_utc": "2026-12-22T08:04:51Z",
+    "file_sha256": "9abde05452411a45aaa94c1287491dbd0fa40e2b487fdb70b18eeb0d7c1229e3",
+    "thumbnail": "set"
   }
 }
