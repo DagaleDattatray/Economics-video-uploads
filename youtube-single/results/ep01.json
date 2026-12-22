@@ -6,5 +6,15 @@
   "channel_ok": true,
   "uploaded_utc": "2026-12-22T07:55:09Z",
   "file_sha256": "9abde05452411a45aaa94c1287491dbd0fa40e2b487fdb70b18eeb0d7c1229e3",
-  "thumbnail": "set"
+  "thumbnail": "set",
+  "update_probe": {
+    "time_utc": "2026-12-22T07:56:13Z",
+    "scope": "https://www.googleapis.com/auth/youtube.upload",
+    "status": 403,
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "reasons": [
+      "insufficientPermissions"
+    ]
+  }
 }
