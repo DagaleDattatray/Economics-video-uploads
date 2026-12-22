@@ -1,6 +1,6 @@
 name: Render series episode (Remotion, split across runners)
-# Push render-ep/job-N.txt with one line: "<composition> <total frames> <chunks>", e.g. "Ep1 16395 24".
-# Each runner renders one frame range of remotion/stats-s1 to H.264; the collect job puts the chunks on branch
+# Push render-ep/job-N.txt with one line: "<composition> <total frames> <chunks> [project]", e.g. "Ep1 16395 24" or "Ep2 17000 32 stats-s2".
+# Each runner renders one frame range of remotion/<project> to H.264; the collect job puts the chunks on branch
 # render-out/<composition> (each file under 100 MB) so they can be joined with ffmpeg's concat demuxer.
 # Public repo: these minutes are free and do not use his GitHub Pro allowance.
 on:
@@ -15,6 +15,7 @@ jobs:
     outputs:
       chunks: ${{ steps.s.outputs.chunks }}
       comp: ${{ steps.s.outputs.comp }}
+      proj: ${{ steps.s.outputs.proj }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,7 +26,7 @@ jobs:
             render-ep/
       - id: s
         run: |
-          L=$(git diff --name-only HEAD~1 HEAD -- 'render-ep/job-*.txt' | head -1); test -f "$L"; read COMP TOTAL N < "$L"
+          L=$(git diff --name-only HEAD~1 HEAD -- 'render-ep/job-*.txt' | head -1); test -f "$L"; read COMP TOTAL N PROJ < "$L"; PROJ=${PROJ:-stats-s1}; echo "proj=$PROJ" >> "$GITHUB_OUTPUT"
           python3 -c "
           import json,sys; c,t,n=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); s=-(-t//n)
           print('chunks='+json.dumps([{'i':f'{k:02d}','a':k*s,'b':min(t,(k+1)*s)-1} for k in range(n) if k*s<t]))
@@ -49,10 +50,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - name: Install
-        working-directory: remotion/stats-s1
+        working-directory: remotion/${{ needs.plan.outputs.proj }}
         run: npm ci --no-audit --no-fund
       - name: Render frames ${{ matrix.a }}-${{ matrix.b }}
-        working-directory: remotion/stats-s1
+        working-directory: remotion/${{ needs.plan.outputs.proj }}
         run: npx remotion render ${{ needs.plan.outputs.comp }} /tmp/c${{ matrix.i }}.mp4 --frames=${{ matrix.a }}-${{ matrix.b }} --crf=17 --concurrency=4 --log=error
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: "/tmp/c${{ matrix.i }}.mp4", retention-days: 2}
