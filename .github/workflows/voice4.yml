@@ -115,8 +115,9 @@ jobs:
           W=$(ls /tmp/audio/$NAME--p*.wav | wc -l); P=$(ls /tmp/parts/$NAME--p*.txt | wc -l)
           echo "$NAME: $W of $P parts"; test "$W" = "$P"
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -hide_banner -filters | grep -q rubberband || { echo "ffmpeg has no rubberband filter (needed to even out pitch)"; exit 1; }
           IDX="--extra-index-url https://download.pytorch.org/whl/cpu"
-          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1 soundfile numpy faster-whisper
+          pip install -q $IDX torch==2.15.0 torchaudio==2.11.1 soundfile numpy scipy faster-whisper
           pip install -q $IDX voxcpm==2.0.3 torch==2.15.0 torchaudio==2.11.1
           python tools/voice4_finish.py "$NAME" /tmp/audio $REF voice4/out
       - name: Delete private voice files

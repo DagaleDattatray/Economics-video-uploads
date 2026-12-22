@@ -4,18 +4,21 @@ Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
 2. Finish: 6% slower (pitch kept), light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
 3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
    (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
-4. Every take with a spot that BOTH listeners heard wrong, a serious sound flag, or a last word cut short, is re-made with a new seed and
-   spliced in. Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
+4. Every take with a spot that BOTH listeners heard wrong, a serious sound flag, a last word cut short, or a join where the
+   voice still changes pitch (2 semitones), tone (20%) or level (2.5 dB) after evening out, is re-made with a new seed and
+   spliced in. Before each check every take is evened out to the median pitch, tone and level (voice4_match.py; his
+   report 22 Dec 2026: "so many glitch in voice", the voice jumped where takes met; the old scan only listed joins as notes). Up to 3 fix rounds. What is still flagged after that is listed in NAME.check.json as "listen here".
 Writes OUT_DIR/NAME.mp3, NAME.words.json (captions), NAME.takes.json, NAME.check.json."""
 import json, os, re, subprocess, sys, glob, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import voice4_speak as V
+import voice4_match as VM
 name, pdir, ref, odir = sys.argv[1:5]
 os.makedirs(odir, exist_ok=True)
 TEMPO, ROUNDS = 0.94, 3
 POLISH = ("highpass=f=70,equalizer=f=250:t=q:w=1.0:g=-1.5,treble=g=3.5:f=6000,deesser=i=0.25:m=0.5:f=0.5,"
           "acompressor=threshold=-20dB:ratio=1.8:attack=12:release=200:makeup=1.5")
-SERIOUS = {"cut_end", "click", "mumble", "stray", "after_end", "clipping", "stretched"}
+SERIOUS = {"cut_end", "click", "mumble", "stray", "after_end", "clipping", "stretched", "join_jump"}
 script = f"voice4/scripts/{name}.txt"
 lines = [l.strip() for l in open(script, encoding="utf-8") if l.strip()]
 
@@ -26,10 +29,19 @@ for f in sorted(glob.glob(f"{pdir}/{name}--p*.wav")):
     for t in m["takes"]:
         s, e = int(round(t["s"] * sr)), int(round(t["e"] * sr))
         text = t.get("text") or " ".join(lines[i] for i in t["lines"])
-        takes.append({"lines": t["lines"], "text": text, "audio": a[s:e], "tries": 0})
+        takes.append({"lines": t["lines"], "text": text, "raw": a[s:e], "tries": 0})
 print(name, len(takes), "takes", flush=True)
 
 def ff(args): return subprocess.run(["ffmpeg", "-hide_banner", "-nostdin"] + args, capture_output=True, text=True)
+
+MATCH = {}
+def even_out():
+    """Tone, level and pitch of every take matched to the median of all takes (voice4_match.py), so the voice does not
+    jump where takes meet. Re-run after any take is re-made."""
+    new, rep, tgt = VM.match([t["raw"] for t in takes], sr)
+    for t, a, r in zip(takes, new, rep): t["audio"], t["match"] = a, r
+    MATCH["target"] = tgt
+    return sum(1 for r in rep if r.get("pitch_shift"))
 
 def build(out):
     pieces, marks, pos = [], [], 0
@@ -37,7 +49,9 @@ def build(out):
         marks.append({"lines": t["lines"], "s": pos / sr / TEMPO, "e": (pos + len(t["audio"])) / sr / TEMPO})
         g = np.zeros(int(sr * V.gap_after(t["text"])), np.float32)
         pieces += [t["audio"], g]; pos += len(t["audio"]) + len(g)
-    sf.write("/tmp/joined.wav", np.concatenate(pieces), sr)
+    a = np.concatenate(pieces); pk = float(np.abs(a).max())
+    if pk > 0.99: a = a * (0.99 / pk)   # evening out can lift a take; loudnorm sets the final level
+    sf.write("/tmp/joined.wav", a, sr, subtype="FLOAT")
     pre = f"atempo={TEMPO},{POLISH}"
     r = ff(["-i", "/tmp/joined.wav", "-af", pre + ",loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
     m = json.loads(r.stderr[r.stderr.rfind("{"):r.stderr.rfind("}") + 1])
@@ -86,6 +100,7 @@ loaded = False
 mp3 = f"{odir}/{name}.mp3"; words = f"{odir}/{name}.words.json"; asr = f"/tmp/{name}.asr.json"
 history = []
 for rnd in range(ROUNDS + 1):
+    shifted = even_out()
     marks = build(mp3)
     sc, vs = listen(mp3, words, asr)
     lufs, tp = loudness(mp3)
@@ -104,15 +119,23 @@ for rnd in range(ROUNDS + 1):
             k = take_at(marks, t=f["t"])
             if k is not None: bad.setdefault(k, []).append(f["note"])
     for k, t in enumerate(takes):   # guard (22 Dec 2026): last word of a take cut short by the model
-        if V.cut_at_end(t["audio"], sr): bad.setdefault(k, []).append("last word cut short (voice stops mid-word)")
-    history.append({"round": rnd, "takes_flagged": len(bad), "lufs": lufs, "true_peak": tp})
-    print(f"round {rnd}: {len(bad)} takes flagged, {lufs} LUFS, peak {tp} dBFS", flush=True)
+        if V.cut_at_end(t["raw"], sr): bad.setdefault(k, []).append("last word cut short (voice stops mid-word)")
+    joins, jstats, jtgt = VM.join_problems([t["audio"] for t in takes], sr)   # join check (22 Dec 2026): a fail, not a note
+    for k0, kb, why in joins: bad.setdefault(kb, []).append(why)
+    history.append({"round": rnd, "takes_flagged": len(bad), "joins_changing": len(joins), "takes_pitch_matched": shifted, "lufs": lufs, "true_peak": tp})
+    print(f"round {rnd}: {len(bad)} takes flagged ({len(joins)} joins still change), {shifted} takes pitch-matched, {lufs} LUFS, peak {tp} dBFS", flush=True)
     fixable = [k for k in bad if takes[k]["tries"] < ROUNDS]
     if not fixable or rnd == ROUNDS: break
     if not loaded: V.load(ref); loaded = True
+    tg = MATCH["target"]
     for k in fixable:
         t = takes[k]; t["tries"] += 1
-        t["audio"] = V.take(t["text"], t["lines"][0], 4242 + 977 * t["tries"])
+        new = V.take(t["text"], t["lines"][0], 4242 + 977 * t["tries"])
+        only_join = all(w.startswith("voice changes at the join") for w in bad[k])
+        if only_join:   # keep the new take only if it sits nearer the voiceover's median pitch and tone
+            if VM.distance(VM.measure(new, sr), tg) >= VM.distance(VM.measure(t["raw"], sr), tg):
+                print(f"  re-made lines {t['lines']} (try {t['tries']}): kept the old take, the new one was no closer", flush=True); continue
+        t["raw"] = new
         print(f"  re-made lines {t['lines']} (try {t['tries']}): {bad[k][0][:90]}", flush=True)
 
 listen_here = [{"time": f"{int(marks[k]['s'] // 60)}:{int(marks[k]['s'] % 60):02d}", "lines": [i + 1 for i in marks[k]["lines"]],
@@ -123,7 +146,9 @@ json.dump({"name": name, "passed": ok, "loudness_lufs": lufs, "true_peak_dbfs": 
            "listeners_match": sc["match"], "listen_here": listen_here,
            "names_listeners_spell_differently": names,
            "possible_spots_one_listener": [{"time": s["time"], "said": s["said"], "heard": s["heard"]} for s in sc["spots"] if s["level"] != "likely"],
-           "minor_sound_notes": minor, "takes_remade": sum(t["tries"] for t in takes)},
+           "minor_sound_notes": minor, "takes_remade": sum(t["tries"] for t in takes),
+           "evening_out": {"target_pitch_st": MATCH["target"][0], "target_bright_hz": MATCH["target"][1], "target_level_db": MATCH["target"][2],
+                           "takes": [dict(lines=t["lines"], **t["match"]) for t in takes]}},
           open(f"{odir}/{name}.check.json", "w"), indent=1, ensure_ascii=False)
 json.dump({"tempo": TEMPO, "takes": marks}, open(f"{odir}/{name}.takes.json", "w"), indent=0)
 print("PASSED" if ok else "NEEDS A LISTEN", name, flush=True)

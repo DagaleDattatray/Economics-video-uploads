@@ -1,5 +1,5 @@
 """Voice 4 (his pick, 20 Dec 2026): his own voice with VoxCPM2 (Apache-2.0, 48 kHz), hi-fi clone from his
-"New voice sample" reference, two script lines per take (smoother pitch than one sentence per take), cfg 2.0,
+"New voice sample" reference, up to three script lines per take (fewer joins, smoother pitch), cfg 2.0,
 16 steps, hard words respelled (voice4/respell.json), silence and stray sounds trimmed, 0.7 s between takes.
 A take that is far too short or long for its text is re-made (up to 3 tries).
 Guard (his yes, 22 Dec 2026): a take where the model stopped while still sounding (last word cut short, as with
@@ -9,6 +9,7 @@ Writes OUT_WAV and OUT_WAV.json (start/end of each take with its line numbers).
 Prints nothing about the private reference (logs in this repo are public)."""
 import os, re, sys, json, time, numpy as np, soundfile as sf
 CFG, STEPS, MAXC = 2.0, 16, 300
+TAKE_LINES, TAKE_CHARS = 3, 330
 HERE = os.path.dirname(os.path.abspath(__file__))
 table = json.load(open(os.path.join(HERE, "..", "voice4", "respell.json")))
 M = {}
@@ -67,19 +68,27 @@ def take(text, first_line, seed0):
         print(f"line {first_line}: retake {attempt + 1} ({'last word cut short' if cut else 'length off'})", flush=True)
     return best
 def plan_takes(rows):
-    """Two lines per take unless together too long; a question ends a take; a short line (6 words or fewer,
-    like a heading "Third, what the risks are.") is its own take, because the model rushes it when it leads
-    into a long sentence. rows: [(line_no, text)]"""
+    """Longer takes (his report, 22 Dec 2026: the voice jumped in pitch and tone where takes met, most after short
+    lines spoken alone): up to TAKE_LINES lines and TAKE_CHARS characters per take, so there are fewer joins. A short
+    line (6 words or fewer) is never a take of its own: it closes the take before it, or opens the next one when that
+    take would be too long. rows: [(line_no, text)]"""
     short = lambda x: len(x.split()) <= 6
-    takes, i = [], 0
-    while i < len(rows):
-        ln, t = rows[i]
-        if (i + 1 < len(rows) and len(t) + len(rows[i + 1][1]) <= MAXC and not t.rstrip().endswith("?")
-                and not short(t) and not short(rows[i + 1][1])):
-            takes.append(([int(ln), int(rows[i + 1][0])], t + " " + rows[i + 1][1])); i += 2
-        else:
-            takes.append(([int(ln)], t)); i += 1
-    return takes
+    takes, cur = [], []
+    size = lambda c: sum(len(t) + 1 for _, t in c)
+    for ln, t in rows:
+        if cur and (len(cur) >= TAKE_LINES or size(cur) + len(t) > TAKE_CHARS) and not (short(t) and size(cur) + len(t) <= TAKE_CHARS + 60):
+            takes.append(cur); cur = []
+        cur.append((ln, t))
+    if cur: takes.append(cur)
+    # a take that is only one short line joins its neighbour
+    i = 0
+    while i < len(takes):
+        if len(takes) > 1 and len(takes[i]) == 1 and short(takes[i][0][1]):
+            j = i + 1 if i + 1 < len(takes) else i - 1
+            takes[min(i, j)] = takes[min(i, j)] + takes[max(i, j)] if j > i else takes[j] + takes[i]
+            del takes[max(i, j)]; continue
+        i += 1
+    return [([int(ln) for ln, _ in c], " ".join(t for _, t in c)) for c in takes]
 gap_after = lambda text: 0.75 if text.rstrip().endswith("?") else 0.7
 
 if __name__ == "__main__":

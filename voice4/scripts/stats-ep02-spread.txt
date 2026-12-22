@@ -5,7 +5,7 @@ Yet on average, the two rose by similar amounts.
 How can that be?
 This is the second episode of Statistics in plain words.
 Last time, we saw that an average can hide where most people stand.
-Today we look at something else an average hides.
+Today we look at another thing that an average hides.
 It is called spread.
 It tells you how much the numbers swing around their average.
 The numbers come from the consumer price index, which the statistics ministry publishes every month.
