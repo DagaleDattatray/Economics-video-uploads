@@ -1,0 +1,51 @@
+{
+ "name": "stats-ep02-fix5",
+ "passed": false,
+ "loudness_lufs": -16.2,
+ "true_peak_dbfs": -1.8,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 1,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 2,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 3,
+   "takes_flagged": 1,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  }
+ ],
+ "listeners_match": [
+  1.0,
+  1.0
+ ],
+ "listen_here": [
+  {
+   "time": "0:00",
+   "lines": [
+    1
+   ],
+   "why": [
+    "About 0.8 s of voice sound after the script ends at 0:05.0; listener hears \".5%.\""
+   ]
+  }
+ ],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [],
+ "minor_sound_notes": [],
+ "takes_remade": 3
+}
