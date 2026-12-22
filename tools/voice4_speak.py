@@ -46,11 +46,13 @@ def trim(w):
 def cut_at_end(w, sr=None):
     """True when the model's output stops while the voice is still sounding, so the last word is cut short.
     trim() keeps 0.12 s after the last frame within 42 dB of the loudest; on a natural end that tail is quiet. If a
-    frame 40 to 110 ms before the end (before the 30 ms fade) is still that loud, the output ran out mid-word."""
+    frame 40 to 110 ms before the end (before the 30 ms fade) is still within 25 dB of the loudest, the voice was
+    still going when the output ran out. Tested on the Stats Ep 1 raw takes (63): it flags the take with the cut
+    "that range" (-17.6 dB) and 3 others between -19 and -22 dB; natural ends sit at -27 dB or lower."""
     sr = sr or M["sr"]; hop = int(0.01 * sr); n = len(w) // hop
     if n < 20: return False
     e = 20 * np.log10(np.sqrt((w[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
-    return bool(e[-11:-4].max() > e.max() - 42)
+    return bool(e[-11:-4].max() > e.max() - 25)
 def sane(w, text):
     exp = max(0.8, len(text) / 15.0); d = len(w) / M["sr"]
     return 0.45 * exp < d < 2.0 * exp
