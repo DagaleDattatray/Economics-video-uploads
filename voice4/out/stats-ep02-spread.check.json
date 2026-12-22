@@ -1,518 +1,71 @@
 {
  "name": "stats-ep02-spread",
  "passed": true,
- "loudness_lufs": -16.2,
- "true_peak_dbfs": -1.7,
+ "loudness_lufs": -16.5,
+ "true_peak_dbfs": -1.8,
  "rounds": [
   {
    "round": 0,
-   "takes_flagged": 1,
-   "joins_changing": 0,
-   "takes_pitch_matched": 17,
+   "takes_flagged": 3,
+   "joins_changing": 3,
    "lufs": -16.2,
    "true_peak": -1.7
   },
   {
    "round": 1,
+   "takes_flagged": 2,
+   "joins_changing": 1,
+   "lufs": -16.2,
+   "true_peak": -1.6
+  },
+  {
+   "round": 2,
    "takes_flagged": 0,
    "joins_changing": 0,
-   "takes_pitch_matched": 16,
    "lufs": -16.2,
    "true_peak": -1.7
   }
  ],
  "listeners_match": [
-  1.0,
-  0.998
+  0.999,
+  0.999
  ],
  "listen_here": [],
  "names_listeners_spell_differently": [],
  "possible_spots_one_listener": [
   {
-   "time": "6:14",
-   "said": "minus",
+   "time": "4:42",
+   "said": "this",
    "heard": [
-    "minus",
-    "minus"
+    "the",
+    "(as written)"
    ]
   },
   {
-   "time": "6:38",
-   "said": "plus",
+   "time": "5:59",
+   "said": "Draw",
    "heard": [
-    "plus",
-    "plus"
+    "Draw",
+    "draw"
    ]
   }
  ],
  "minor_sound_notes": [
   {
-   "time": "1:29.4",
+   "time": "4:45.2",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.01 s of silence) before \"In\""
+  },
+  {
+   "time": "6:24.3",
    "kind": "odd_piece",
-   "note": "Voice piece 1:29.4 to 1:35.8 differs: speed +40% vs the rest"
+   "note": "Voice piece 6:24.3 to 6:27.1 differs: pitch +2.5 semitones vs the rest"
   }
  ],
- "takes_remade": 1,
- "evening_out": {
-  "target_pitch_st": 5.271420546306255,
-  "target_bright_hz": 950.3164457518875,
-  "target_level_db": -18.302745624057216,
-  "takes": [
-   {
-    "lines": [
-     0,
-     1,
-     2
-    ],
-    "pitch_off": 1.59,
-    "shelf_db": -1.5,
-    "gain_db": 4.5,
-    "pitch_shift": -1.59
-   },
-   {
-    "lines": [
-     3,
-     4,
-     5
-    ],
-    "pitch_off": null,
-    "shelf_db": -2.0,
-    "gain_db": 1.2
-   },
-   {
-    "lines": [
-     6
-    ],
-    "pitch_off": -1.85,
-    "shelf_db": -3.5,
-    "gain_db": 3.3,
-    "pitch_shift": 1.85
-   },
-   {
-    "lines": [
-     7,
-     8,
-     9
-    ],
-    "pitch_off": null,
-    "shelf_db": -1.5,
-    "gain_db": 0.4
-   },
-   {
-    "lines": [
-     10,
-     11,
-     12
-    ],
-    "pitch_off": null,
-    "shelf_db": -1.5,
-    "gain_db": -0.2
-   },
-   {
-    "lines": [
-     13,
-     14,
-     15,
-     16
-    ],
-    "pitch_off": null,
-    "shelf_db": 0.5,
-    "gain_db": -0.2
-   },
-   {
-    "lines": [
-     17,
-     18,
-     19
-    ],
-    "pitch_off": 1.11,
-    "shelf_db": -3.0,
-    "gain_db": 4.0,
-    "pitch_shift": -1.11
-   },
-   {
-    "lines": [
-     20
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.5,
-    "gain_db": -0.4
-   },
-   {
-    "lines": [
-     21,
-     22,
-     23
-    ],
-    "pitch_off": null,
-    "shelf_db": -1.5,
-    "gain_db": 1.0
-   },
-   {
-    "lines": [
-     24,
-     25,
-     26,
-     27
-    ],
-    "pitch_off": 2.08,
-    "shelf_db": 3.0,
-    "gain_db": 3.5,
-    "pitch_shift": -2.08
-   },
-   {
-    "lines": [
-     28
-    ],
-    "pitch_off": null,
-    "shelf_db": 4.0,
-    "gain_db": -0.5
-   },
-   {
-    "lines": [
-     29,
-     30,
-     31
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.0,
-    "gain_db": -0.0
-   },
-   {
-    "lines": [
-     32,
-     33
-    ],
-    "pitch_off": null,
-    "shelf_db": 0.5,
-    "gain_db": -0.3
-   },
-   {
-    "lines": [
-     34,
-     35,
-     36
-    ],
-    "pitch_off": null,
-    "shelf_db": 2.5,
-    "gain_db": 1.4
-   },
-   {
-    "lines": [
-     37,
-     38,
-     39
-    ],
-    "pitch_off": null,
-    "shelf_db": -2.0,
-    "gain_db": -0.1
-   },
-   {
-    "lines": [
-     40,
-     41
-    ],
-    "pitch_off": -2.2,
-    "shelf_db": -5.0,
-    "gain_db": 5.4,
-    "pitch_shift": 2.2
-   },
-   {
-    "lines": [
-     42,
-     43,
-     44,
-     45
-    ],
-    "pitch_off": null,
-    "shelf_db": -0.5,
-    "gain_db": -0.9
-   },
-   {
-    "lines": [
-     46,
-     47,
-     48
-    ],
-    "pitch_off": -1.04,
-    "shelf_db": -6.5,
-    "gain_db": 4.9,
-    "pitch_shift": 1.04
-   },
-   {
-    "lines": [
-     49
-    ],
-    "pitch_off": null,
-    "shelf_db": -1.5,
-    "gain_db": 0.8
-   },
-   {
-    "lines": [
-     50,
-     51,
-     52
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.0,
-    "gain_db": 0.2
-   },
-   {
-    "lines": [
-     53,
-     54,
-     55
-    ],
-    "pitch_off": null,
-    "shelf_db": -2.0,
-    "gain_db": 0.2
-   },
-   {
-    "lines": [
-     56
-    ],
-    "pitch_off": -1.14,
-    "shelf_db": -6.0,
-    "gain_db": 4.7,
-    "pitch_shift": 1.14
-   },
-   {
-    "lines": [
-     57,
-     58,
-     59,
-     60
-    ],
-    "pitch_off": null,
-    "shelf_db": -0.5,
-    "gain_db": 0.1
-   },
-   {
-    "lines": [
-     61,
-     62,
-     63
-    ],
-    "pitch_off": null,
-    "shelf_db": -0.5,
-    "gain_db": 0.9
-   },
-   {
-    "lines": [
-     64,
-     65
-    ],
-    "pitch_off": null,
-    "shelf_db": 0.5,
-    "gain_db": 0.4
-   },
-   {
-    "lines": [
-     66,
-     67
-    ],
-    "pitch_off": null,
-    "shelf_db": 0.0,
-    "gain_db": 0.4
-   },
-   {
-    "lines": [
-     68,
-     69
-    ],
-    "pitch_off": null,
-    "shelf_db": 2.0,
-    "gain_db": -0.9
-   },
-   {
-    "lines": [
-     70,
-     71,
-     72
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.5,
-    "gain_db": 0.4
-   },
-   {
-    "lines": [
-     73,
-     74,
-     75
-    ],
-    "pitch_off": null,
-    "shelf_db": -0.5,
-    "gain_db": 0.3
-   },
-   {
-    "lines": [
-     76,
-     77,
-     78
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.5,
-    "gain_db": -0.1
-   },
-   {
-    "lines": [
-     79,
-     80
-    ],
-    "pitch_off": null,
-    "shelf_db": -0.5,
-    "gain_db": -0.1
-   },
-   {
-    "lines": [
-     81,
-     82,
-     83
-    ],
-    "pitch_off": -1.14,
-    "shelf_db": -4.0,
-    "gain_db": 4.1,
-    "pitch_shift": 1.14
-   },
-   {
-    "lines": [
-     84,
-     85,
-     86
-    ],
-    "pitch_off": null,
-    "shelf_db": 0.0,
-    "gain_db": 0.3
-   },
-   {
-    "lines": [
-     87
-    ],
-    "pitch_off": 2.3,
-    "shelf_db": -2.5,
-    "gain_db": 4.4,
-    "pitch_shift": -2.3
-   },
-   {
-    "lines": [
-     88,
-     89,
-     90
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.5,
-    "gain_db": -0.8
-   },
-   {
-    "lines": [
-     91,
-     92,
-     93
-    ],
-    "pitch_off": -1.14,
-    "shelf_db": 0.0,
-    "gain_db": 4.3,
-    "pitch_shift": 1.14
-   },
-   {
-    "lines": [
-     94,
-     95,
-     96
-    ],
-    "pitch_off": -2.03,
-    "shelf_db": -2.0,
-    "gain_db": 3.1,
-    "pitch_shift": 2.03
-   },
-   {
-    "lines": [
-     97,
-     98,
-     99
-    ],
-    "pitch_off": -1.0,
-    "shelf_db": -3.0,
-    "gain_db": 3.5,
-    "pitch_shift": 1.0
-   },
-   {
-    "lines": [
-     100
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.5,
-    "gain_db": 0.3
-   },
-   {
-    "lines": [
-     101,
-     102,
-     103
-    ],
-    "pitch_off": null,
-    "shelf_db": 1.0,
-    "gain_db": 0.4
-   },
-   {
-    "lines": [
-     104,
-     105,
-     106,
-     107
-    ],
-    "pitch_off": null,
-    "shelf_db": -3.5,
-    "gain_db": -0.1
-   },
-   {
-    "lines": [
-     108
-    ],
-    "pitch_off": -1.85,
-    "shelf_db": -3.5,
-    "gain_db": 5.2,
-    "pitch_shift": 1.85
-   },
-   {
-    "lines": [
-     109,
-     110,
-     111
-    ],
-    "pitch_off": 1.22,
-    "shelf_db": 0.5,
-    "gain_db": 4.0,
-    "pitch_shift": -1.22
-   },
-   {
-    "lines": [
-     112,
-     113,
-     114
-    ],
-    "pitch_off": -1.14,
-    "shelf_db": -3.0,
-    "gain_db": 3.8,
-    "pitch_shift": 1.14
-   },
-   {
-    "lines": [
-     115
-    ],
-    "pitch_off": null,
-    "shelf_db": 4.0,
-    "gain_db": -0.4
-   },
-   {
-    "lines": [
-     116
-    ],
-    "pitch_off": 1.11,
-    "shelf_db": -3.5,
-    "gain_db": 4.8,
-    "pitch_shift": -1.11
-   }
-  ]
+ "takes_remade": 5,
+ "median_take": {
+  "pitch_st": 5.173885975705451,
+  "bright_hz": 935.228911796174,
+  "level_db": -18.302745624057216
  }
 }
