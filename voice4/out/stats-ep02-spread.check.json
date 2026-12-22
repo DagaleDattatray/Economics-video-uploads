@@ -2,38 +2,34 @@
  "name": "stats-ep02-spread",
  "passed": true,
  "loudness_lufs": -16.2,
- "true_peak_dbfs": -1.6,
+ "true_peak_dbfs": -1.7,
  "rounds": [
   {
    "round": 0,
    "takes_flagged": 1,
+   "joins_changing": 0,
+   "takes_pitch_matched": 17,
    "lufs": -16.2,
-   "true_peak": -1.5
+   "true_peak": -1.7
   },
   {
    "round": 1,
    "takes_flagged": 0,
+   "joins_changing": 0,
+   "takes_pitch_matched": 16,
    "lufs": -16.2,
-   "true_peak": -1.6
+   "true_peak": -1.7
   }
  ],
  "listeners_match": [
-  0.999,
-  0.999
+  1.0,
+  0.998
  ],
  "listen_here": [],
  "names_listeners_spell_differently": [],
  "possible_spots_one_listener": [
   {
-   "time": "4:58",
-   "said": "this",
-   "heard": [
-    "the",
-    "(as written)"
-   ]
-  },
-  {
-   "time": "6:29",
+   "time": "6:14",
    "said": "minus",
    "heard": [
     "minus",
@@ -41,7 +37,7 @@
    ]
   },
   {
-   "time": "6:53",
+   "time": "6:38",
    "said": "plus",
    "heard": [
     "plus",
@@ -51,240 +47,472 @@
  ],
  "minor_sound_notes": [
   {
-   "time": "0:00.0",
+   "time": "1:29.4",
    "kind": "odd_piece",
-   "note": "Voice piece 0:00.0 to 0:10.1 differs: speed -31% vs the rest"
-  },
-  {
-   "time": "0:19.6",
-   "kind": "odd_piece",
-   "note": "Voice piece 0:19.6 to 0:20.6 differs: pitch +3.1 semitones vs the rest"
-  },
-  {
-   "time": "0:30.1",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets brighter (+25%)"
-  },
-  {
-   "time": "0:30.1",
-   "kind": "odd_piece",
-   "note": "Voice piece 0:30.1 to 0:33.2 differs: tone +36% brighter/duller"
-  },
-  {
-   "time": "0:33.9",
-   "kind": "odd_piece",
-   "note": "Voice piece 0:33.9 to 0:35.2 differs: pitch +4.3 semitones vs the rest, tone +35% brighter/duller"
-  },
-  {
-   "time": "0:36.0",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 5.0 semitones, tone gets duller (-31%)"
-  },
-  {
-   "time": "1:01.9",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 2.9 semitones, tone gets duller (-21%)"
-  },
-  {
-   "time": "1:15.0",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 4.2 semitones, tone gets brighter (+65%)"
-  },
-  {
-   "time": "1:15.0",
-   "kind": "odd_piece",
-   "note": "Voice piece 1:15.0 to 1:17.1 differs: pitch +2.7 semitones vs the rest, tone +52% brighter/duller"
-  },
-  {
-   "time": "1:17.8",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 2.8 semitones, tone gets duller (-34%)"
-  },
-  {
-   "time": "1:25.9",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: loudness drops 3.5 dB, tone gets brighter (+56%)"
-  },
-  {
-   "time": "1:25.9",
-   "kind": "odd_piece",
-   "note": "Voice piece 1:25.9 to 1:27.7 differs: loudness -3.4 dB vs the rest, tone +57% brighter/duller"
-  },
-  {
-   "time": "1:28.5",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets duller (-38%)"
-  },
-  {
-   "time": "1:38.5",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.3 semitones, loudness jumps up 3.0 dB, tone gets duller (-21%)"
-  },
-  {
-   "time": "1:38.5",
-   "kind": "odd_piece",
-   "note": "Voice piece 1:38.5 to 1:46.4 differs: pitch +2.8 semitones vs the rest"
-  },
-  {
-   "time": "1:55.9",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.7 semitones, tone gets duller (-21%)"
-  },
-  {
-   "time": "1:55.9",
-   "kind": "odd_piece",
-   "note": "Voice piece 1:55.9 to 1:57.8 differs: pitch +4.2 semitones vs the rest"
-  },
-  {
-   "time": "1:58.5",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 4.1 semitones"
-  },
-  {
-   "time": "2:16.2",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 10.3 semitones, tone gets brighter (+32%)"
-  },
-  {
-   "time": "2:16.2",
-   "kind": "odd_piece",
-   "note": "Voice piece 2:16.2 to 2:17.7 differs: pitch +8.2 semitones vs the rest"
-  },
-  {
-   "time": "2:18.4",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 9.0 semitones, tone gets duller (-35%)"
-  },
-  {
-   "time": "2:18.4",
-   "kind": "odd_piece",
-   "note": "Voice piece 2:18.4 to 2:29.5 differs: speed -39% vs the rest"
-  },
-  {
-   "time": "2:30.3",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.4 semitones, tone gets brighter (+29%)"
-  },
-  {
-   "time": "2:30.3",
-   "kind": "odd_piece",
-   "note": "Voice piece 2:30.3 to 2:36.5 differs: pitch +2.7 semitones vs the rest"
-  },
-  {
-   "time": "2:53.9",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 3.8 semitones"
-  },
-  {
-   "time": "2:53.9",
-   "kind": "odd_piece",
-   "note": "Voice piece 2:53.9 to 2:55.5 differs: pitch -3.1 semitones vs the rest"
-  },
-  {
-   "time": "3:24.4",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.2 semitones"
-  },
-  {
-   "time": "3:24.4",
-   "kind": "odd_piece",
-   "note": "Voice piece 3:24.4 to 3:26.0 differs: pitch +3.4 semitones vs the rest"
-  },
-  {
-   "time": "3:26.8",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 4.1 semitones"
-  },
-  {
-   "time": "4:26.6",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.0 semitones, tone gets brighter (+41%)"
-  },
-  {
-   "time": "4:26.6",
-   "kind": "odd_piece",
-   "note": "Voice piece 4:26.6 to 4:28.2 differs: tone +38% brighter/duller"
-  },
-  {
-   "time": "4:29.0",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets duller (-25%)"
-  },
-  {
-   "time": "5:26.6",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: tone gets brighter (+29%)"
-  },
-  {
-   "time": "6:14.9",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.6 semitones"
-  },
-  {
-   "time": "6:14.9",
-   "kind": "odd_piece",
-   "note": "Voice piece 6:14.9 to 6:16.2 differs: pitch +3.4 semitones vs the rest"
-  },
-  {
-   "time": "6:17.0",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 3.4 semitones"
-  },
-  {
-   "time": "7:52.5",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 4.4 semitones, tone gets brighter (+28%)"
-  },
-  {
-   "time": "7:52.5",
-   "kind": "odd_piece",
-   "note": "Voice piece 7:52.5 to 7:54.4 differs: pitch +3.4 semitones vs the rest"
-  },
-  {
-   "time": "7:55.1",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 3.3 semitones, tone gets duller (-21%)"
-  },
-  {
-   "time": "8:06.8",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 3.0 semitones"
-  },
-  {
-   "time": "8:06.8",
-   "kind": "odd_piece",
-   "note": "Voice piece 8:06.8 to 8:07.6 differs: pitch +3.1 semitones vs the rest"
-  },
-  {
-   "time": "8:08.4",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 3.7 semitones"
-  },
-  {
-   "time": "8:13.6",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 4.2 semitones"
-  },
-  {
-   "time": "8:13.6",
-   "kind": "odd_piece",
-   "note": "Voice piece 8:13.6 to 8:15.0 differs: pitch +3.7 semitones vs the rest"
-  },
-  {
-   "time": "8:15.7",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes down 5.1 semitones"
-  },
-  {
-   "time": "8:19.2",
-   "kind": "join_jump",
-   "note": "Voice changes at a join between voice pieces: voice pitch goes up 2.9 semitones"
-  },
-  {
-   "time": "8:51.9",
-   "kind": "long_pause",
-   "note": "Long silence of 1.6 s between sentences"
+   "note": "Voice piece 1:29.4 to 1:35.8 differs: speed +40% vs the rest"
   }
  ],
- "takes_remade": 1
+ "takes_remade": 1,
+ "evening_out": {
+  "target_pitch_st": 5.271420546306255,
+  "target_bright_hz": 950.3164457518875,
+  "target_level_db": -18.302745624057216,
+  "takes": [
+   {
+    "lines": [
+     0,
+     1,
+     2
+    ],
+    "pitch_off": 1.59,
+    "shelf_db": -1.5,
+    "gain_db": 4.5,
+    "pitch_shift": -1.59
+   },
+   {
+    "lines": [
+     3,
+     4,
+     5
+    ],
+    "pitch_off": null,
+    "shelf_db": -2.0,
+    "gain_db": 1.2
+   },
+   {
+    "lines": [
+     6
+    ],
+    "pitch_off": -1.85,
+    "shelf_db": -3.5,
+    "gain_db": 3.3,
+    "pitch_shift": 1.85
+   },
+   {
+    "lines": [
+     7,
+     8,
+     9
+    ],
+    "pitch_off": null,
+    "shelf_db": -1.5,
+    "gain_db": 0.4
+   },
+   {
+    "lines": [
+     10,
+     11,
+     12
+    ],
+    "pitch_off": null,
+    "shelf_db": -1.5,
+    "gain_db": -0.2
+   },
+   {
+    "lines": [
+     13,
+     14,
+     15,
+     16
+    ],
+    "pitch_off": null,
+    "shelf_db": 0.5,
+    "gain_db": -0.2
+   },
+   {
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "pitch_off": 1.11,
+    "shelf_db": -3.0,
+    "gain_db": 4.0,
+    "pitch_shift": -1.11
+   },
+   {
+    "lines": [
+     20
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.5,
+    "gain_db": -0.4
+   },
+   {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "pitch_off": null,
+    "shelf_db": -1.5,
+    "gain_db": 1.0
+   },
+   {
+    "lines": [
+     24,
+     25,
+     26,
+     27
+    ],
+    "pitch_off": 2.08,
+    "shelf_db": 3.0,
+    "gain_db": 3.5,
+    "pitch_shift": -2.08
+   },
+   {
+    "lines": [
+     28
+    ],
+    "pitch_off": null,
+    "shelf_db": 4.0,
+    "gain_db": -0.5
+   },
+   {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.0,
+    "gain_db": -0.0
+   },
+   {
+    "lines": [
+     32,
+     33
+    ],
+    "pitch_off": null,
+    "shelf_db": 0.5,
+    "gain_db": -0.3
+   },
+   {
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "pitch_off": null,
+    "shelf_db": 2.5,
+    "gain_db": 1.4
+   },
+   {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "pitch_off": null,
+    "shelf_db": -2.0,
+    "gain_db": -0.1
+   },
+   {
+    "lines": [
+     40,
+     41
+    ],
+    "pitch_off": -2.2,
+    "shelf_db": -5.0,
+    "gain_db": 5.4,
+    "pitch_shift": 2.2
+   },
+   {
+    "lines": [
+     42,
+     43,
+     44,
+     45
+    ],
+    "pitch_off": null,
+    "shelf_db": -0.5,
+    "gain_db": -0.9
+   },
+   {
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "pitch_off": -1.04,
+    "shelf_db": -6.5,
+    "gain_db": 4.9,
+    "pitch_shift": 1.04
+   },
+   {
+    "lines": [
+     49
+    ],
+    "pitch_off": null,
+    "shelf_db": -1.5,
+    "gain_db": 0.8
+   },
+   {
+    "lines": [
+     50,
+     51,
+     52
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.0,
+    "gain_db": 0.2
+   },
+   {
+    "lines": [
+     53,
+     54,
+     55
+    ],
+    "pitch_off": null,
+    "shelf_db": -2.0,
+    "gain_db": 0.2
+   },
+   {
+    "lines": [
+     56
+    ],
+    "pitch_off": -1.14,
+    "shelf_db": -6.0,
+    "gain_db": 4.7,
+    "pitch_shift": 1.14
+   },
+   {
+    "lines": [
+     57,
+     58,
+     59,
+     60
+    ],
+    "pitch_off": null,
+    "shelf_db": -0.5,
+    "gain_db": 0.1
+   },
+   {
+    "lines": [
+     61,
+     62,
+     63
+    ],
+    "pitch_off": null,
+    "shelf_db": -0.5,
+    "gain_db": 0.9
+   },
+   {
+    "lines": [
+     64,
+     65
+    ],
+    "pitch_off": null,
+    "shelf_db": 0.5,
+    "gain_db": 0.4
+   },
+   {
+    "lines": [
+     66,
+     67
+    ],
+    "pitch_off": null,
+    "shelf_db": 0.0,
+    "gain_db": 0.4
+   },
+   {
+    "lines": [
+     68,
+     69
+    ],
+    "pitch_off": null,
+    "shelf_db": 2.0,
+    "gain_db": -0.9
+   },
+   {
+    "lines": [
+     70,
+     71,
+     72
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.5,
+    "gain_db": 0.4
+   },
+   {
+    "lines": [
+     73,
+     74,
+     75
+    ],
+    "pitch_off": null,
+    "shelf_db": -0.5,
+    "gain_db": 0.3
+   },
+   {
+    "lines": [
+     76,
+     77,
+     78
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.5,
+    "gain_db": -0.1
+   },
+   {
+    "lines": [
+     79,
+     80
+    ],
+    "pitch_off": null,
+    "shelf_db": -0.5,
+    "gain_db": -0.1
+   },
+   {
+    "lines": [
+     81,
+     82,
+     83
+    ],
+    "pitch_off": -1.14,
+    "shelf_db": -4.0,
+    "gain_db": 4.1,
+    "pitch_shift": 1.14
+   },
+   {
+    "lines": [
+     84,
+     85,
+     86
+    ],
+    "pitch_off": null,
+    "shelf_db": 0.0,
+    "gain_db": 0.3
+   },
+   {
+    "lines": [
+     87
+    ],
+    "pitch_off": 2.3,
+    "shelf_db": -2.5,
+    "gain_db": 4.4,
+    "pitch_shift": -2.3
+   },
+   {
+    "lines": [
+     88,
+     89,
+     90
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.5,
+    "gain_db": -0.8
+   },
+   {
+    "lines": [
+     91,
+     92,
+     93
+    ],
+    "pitch_off": -1.14,
+    "shelf_db": 0.0,
+    "gain_db": 4.3,
+    "pitch_shift": 1.14
+   },
+   {
+    "lines": [
+     94,
+     95,
+     96
+    ],
+    "pitch_off": -2.03,
+    "shelf_db": -2.0,
+    "gain_db": 3.1,
+    "pitch_shift": 2.03
+   },
+   {
+    "lines": [
+     97,
+     98,
+     99
+    ],
+    "pitch_off": -1.0,
+    "shelf_db": -3.0,
+    "gain_db": 3.5,
+    "pitch_shift": 1.0
+   },
+   {
+    "lines": [
+     100
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.5,
+    "gain_db": 0.3
+   },
+   {
+    "lines": [
+     101,
+     102,
+     103
+    ],
+    "pitch_off": null,
+    "shelf_db": 1.0,
+    "gain_db": 0.4
+   },
+   {
+    "lines": [
+     104,
+     105,
+     106,
+     107
+    ],
+    "pitch_off": null,
+    "shelf_db": -3.5,
+    "gain_db": -0.1
+   },
+   {
+    "lines": [
+     108
+    ],
+    "pitch_off": -1.85,
+    "shelf_db": -3.5,
+    "gain_db": 5.2,
+    "pitch_shift": 1.85
+   },
+   {
+    "lines": [
+     109,
+     110,
+     111
+    ],
+    "pitch_off": 1.22,
+    "shelf_db": 0.5,
+    "gain_db": 4.0,
+    "pitch_shift": -1.22
+   },
+   {
+    "lines": [
+     112,
+     113,
+     114
+    ],
+    "pitch_off": -1.14,
+    "shelf_db": -3.0,
+    "gain_db": 3.8,
+    "pitch_shift": 1.14
+   },
+   {
+    "lines": [
+     115
+    ],
+    "pitch_off": null,
+    "shelf_db": 4.0,
+    "gain_db": -0.4
+   },
+   {
+    "lines": [
+     116
+    ],
+    "pitch_off": 1.11,
+    "shelf_db": -3.5,
+    "gain_db": 4.8,
+    "pitch_shift": -1.11
+   }
+  ]
+ }
 }
