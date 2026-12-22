@@ -17,8 +17,11 @@ tok, info = Y.access_token()
 if not tok:
     rec["last_error"] = {"time_utc": now(), "token_refresh": info}; save(); sys.exit(1)
 
-if run["mode"] == "upload":
-    if rec.get("youtube_id"):
+if run["mode"] in ("upload", "upload_public"):
+    pub = run["mode"] == "upload_public"
+    if pub and (run.get("approved_by_him") is not True or rec.get("public_copy")):
+        print("public copy needs his approval in run.json and is uploaded once"); sys.exit(0 if rec.get("public_copy") else 1)
+    if not pub and rec.get("youtube_id"):
         print("already uploaded:", rec["youtube_id"]); sys.exit(0)
     path = "/tmp/" + item + ".mp4"
     with open(path, "wb") as f:
@@ -30,18 +33,20 @@ if run["mode"] == "upload":
     desc = open(os.path.join(D, "files", meta["description_file"]), encoding="utf-8").read().strip()
     body = {"snippet": {"title": meta["title"], "description": desc, "tags": meta.get("tags", []), "categoryId": "27",
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True,
+            "status": {"privacyStatus": "public" if pub else "private", "selfDeclaredMadeForKids": False, "embeddable": True,
                        "containsSyntheticMedia": bool(meta.get("contains_synthetic_media", False))}}
     res, err = Y.resumable_upload(tok, path, body)
     if err:
         rec["last_error"] = {"time_utc": now(), **err}; save(); sys.exit(1)
-    rec.update({"youtube_id": res["id"], "title": meta["title"], "privacy": res["status"]["privacyStatus"],
-                "channel_id": res["snippet"]["channelId"], "channel_ok": res["snippet"]["channelId"] == CHANNEL,
-                "uploaded_utc": now(), "file_sha256": h})
+    r = {"youtube_id": res["id"], "title": meta["title"], "privacy": res["status"]["privacyStatus"],
+         "channel_id": res["snippet"]["channelId"], "channel_ok": res["snippet"]["channelId"] == CHANNEL,
+         "uploaded_utc": now(), "file_sha256": h}
     th = os.path.join(D, "files", meta["thumbnail"])
     st, _, raw = Y.http("POST", Y.UPLOAD + "/thumbnails/set?videoId=" + res["id"], tok, data=open(th, "rb").read(),
                         headers={"Content-Type": "image/png"})
-    rec["thumbnail"] = "set" if st == 200 else {"status": st, **Y.api_error(raw)}
+    r["thumbnail"] = "set" if st == 200 else {"status": st, **Y.api_error(raw)}
+    if pub: rec["public_copy"] = r
+    else: rec.update(r)
     save(); sys.exit(0)
 
 if run["mode"] == "probe":   # same privacy (private) sent back: changes nothing, shows whether the key may update videos
