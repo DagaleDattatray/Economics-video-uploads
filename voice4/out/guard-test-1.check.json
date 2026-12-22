@@ -1,0 +1,34 @@
+{
+ "name": "guard-test-1",
+ "passed": true,
+ "loudness_lufs": -16.2,
+ "true_peak_dbfs": -1.8,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  }
+ ],
+ "listeners_match": [
+  1.0,
+  1.0
+ ],
+ "listen_here": [],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [],
+ "minor_sound_notes": [
+  {
+   "time": "0:08.2",
+   "kind": "join_jump",
+   "note": "Voice changes at a join between voice pieces: tone gets duller (-38%)"
+  },
+  {
+   "time": "0:08.2",
+   "kind": "odd_piece",
+   "note": "Voice piece 0:08.2 to 0:17.6 differs: tone -23% brighter/duller"
+  }
+ ],
+ "takes_remade": 0
+}
