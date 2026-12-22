@@ -1,0 +1,44 @@
+name: YouTube single upload
+# Change youtube-single/run.json and push. {"mode":"upload","item":"ep01"} uploads that video PRIVATE with its
+# thumbnail. {"mode":"public",...} makes it public and needs "approved_by_him": true and the uploaded id.
+# Public repo: the three YT_ secrets are never printed; no pull_request trigger.
+on:
+  push:
+    paths: ["youtube-single/run.json"]
+permissions:
+  contents: read
+concurrency:
+  group: youtube-single
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /youtube-single/
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Run
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 tools/yt_single.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add youtube-single/results || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "YouTube single results [skip ci]"
+          for i in 1 2 3 4 5; do if git pull --rebase -q && git push; then exit 0; fi; sleep 7; done; exit 1

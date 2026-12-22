@@ -1,0 +1,43 @@
+The average person in an Indian city spent Rs 6,996 a month in 2023-24, yet more than half spent less. This first episode of Statistics in plain words explains the mean, the median and the mode in everyday words, then tests them on India's household spending survey.
+
+Chapters
+0:00 How can most people be below average?
+0:34 Where the number comes from
+1:24 The mean
+2:16 A cricket example and outliers
+3:10 The median
+3:46 The mode
+4:06 Mean and median, side by side
+4:34 A long tail
+4:52 India's spending, group by group
+5:37 Finding the middle person
+6:30 Taking away the top 5%
+7:02 A quick check
+7:35 When to use the mean, when to use the median
+8:40 One idea to keep
+
+The words, in plain English
+- Mean: add up all the values and divide by how many there are. If everything were shared equally, each would get the mean.
+- Median: the value of the person exactly in the middle when everyone is lined up from smallest to largest.
+- Mode: the most common value.
+- Outlier: a value far away from all the others.
+- Long tail: most values sit low, and a few stretch far out to the high end.
+- Per capita: per head.
+
+The numbers in this video
+- Average monthly spending per person, 2023-24: Rs 4,122 in villages, Rs 6,996 in cities, without the value of free items from welfare schemes (with them: Rs 4,247 and Rs 7,078). Survey of 2,61,953 households. (MoSPI, HCES 2023-24)
+- Cities: poorest 5% spent Rs 2,376 on average, richest 5% Rs 20,310. Villages: Rs 1,677 and Rs 10,137. (MoSPI, HCES 2023-24 fact sheet)
+- The groups either side of the middle spent Rs 5,622 and Rs 6,334 in cities, Rs 3,498 and Rs 3,866 in villages. (MoSPI, HCES 2023-24 fact sheet)
+- Without the richest 5%, the city mean would be about Rs 6,296. Worked out from MoSPI's group averages.
+
+Sources
+- MoSPI, Household Consumption Expenditure Survey 2023-24, fact sheet: https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf
+- PIB press release, 27 December 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088390
+
+The cricket innings, the three people, the family of four, the glasses, the shoe shop and the headline are made-up examples to explain the idea. They are marked EXAMPLE on screen.
+
+Next in the series: Episode 2, spread.
+
+For learning only, not financial advice.
+
+Narration is my own voice, made with a voice model that copies my voice from my own recording. All graphics, music and sound effects are made in code for this channel.
