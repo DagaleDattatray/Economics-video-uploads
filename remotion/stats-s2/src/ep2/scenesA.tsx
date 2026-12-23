@@ -190,8 +190,8 @@ export const Escalator: React.FC<{t: number}> = ({t}) => {
     <>
       <KLine t={t} at={s - 0.1} y={160} size={54} text="The average says nothing about the ride" hi={['ride']} until={tSp - 0.4} />
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
-        <path d={`M160,700 L${lerp(160, 820, e)},${lerp(700, 470, e)}`} stroke={CERC} strokeWidth={10} strokeLinecap="round" />
-        {Array.from({length: 11}, (_, i) => i / 10).filter((k) => k <= e).map((k, i) => <line key={i} x1={160 + 660 * k} y1={700 - 230 * k} x2={160 + 660 * k} y2={720 - 230 * k} stroke={CERC} strokeWidth={4} opacity={0.6} />)}
+        {e > 0.005 && <path d={`M160,700 L${lerp(160, 820, e)},${lerp(700, 470, e)}`} stroke={CERC} strokeWidth={10} strokeLinecap="round" />}
+        {Array.from({length: 11}, (_, i) => i / 10).filter((k) => e > 0.005 && k <= e).map((k, i) => <line key={i} x1={160 + 660 * k} y1={700 - 230 * k} x2={160 + 660 * k} y2={720 - 230 * k} stroke={CERC} strokeWidth={4} opacity={0.6} />)}
         <path d={coaster(r)} fill="none" stroke={VEGC} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
       </svg>
       <Lbl x={490} y={800} text="cereals: a slow escalator" size={40} w="K" color={CERC} o={e} />
