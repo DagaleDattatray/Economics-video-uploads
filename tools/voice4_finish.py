@@ -13,6 +13,7 @@ import json, os, re, subprocess, sys, glob, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import voice4_speak as V
 import voice4_match as VM
+from voice4_pauses import room_tone
 name, pdir, ref, odir = sys.argv[1:5]
 os.makedirs(odir, exist_ok=True)
 TEMPO, ROUNDS = 0.94, 3
@@ -48,7 +49,10 @@ def build(out):
     pieces, marks, pos = [], [], 0
     for t in takes:
         marks.append({"lines": t["lines"], "s": pos / sr / TEMPO, "e": (pos + len(t["audio"])) / sr / TEMPO})
-        g = np.zeros(int(sr * V.gap_after(t["text"])), np.float32)
+        # pause between takes: the voice's own room tone, 0.40 s (0.50 after a question), so it matches the pauses
+        # inside takes (24 Dec 2026, his words: "there are gaps and voice is cutted out" - joins were 0.7 s of zeros)
+        g = room_tone(t["raw"], int(sr * (0.50 if t["text"].rstrip().endswith("?") else 0.40)), sr)
+        f = int(0.01 * sr); g[:f] *= np.linspace(0, 1, f); g[-f:] *= np.linspace(1, 0, f)
         pieces += [t["audio"], g]; pos += len(t["audio"]) + len(g)
     a = np.concatenate(pieces); pk = float(np.abs(a).max())
     if pk > 0.99: a = a * (0.99 / pk)   # evening out can lift a take; loudnorm sets the final level
