@@ -1,0 +1,1 @@
+In plain words, the standard deviation is the typical distance between a value and the average.

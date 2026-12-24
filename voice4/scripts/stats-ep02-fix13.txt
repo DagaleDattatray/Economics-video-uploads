@@ -1,0 +1,2 @@
+Statisticians usually prefer the standard deviation, because it gives extra weight to big misses, and it fits neatly into the tools that come later in this series, such as tests and regression.
+In plain words, the standard deviation is the typical distance between a value and the average.
