@@ -1,0 +1,49 @@
+Cereal prices and vegetable prices in India rose at almost the same average rate over the last two years. One was a calm escalator. The other was a roller coaster. This episode explains spread: the range, the variance and the standard deviation, step by step, with official price data and a simple milkman example.
+
+Episode 2 of Statistics in plain words.
+
+Chapters
+0:00 Same average, very different ride
+0:37 Where the numbers come from
+1:39 The ride, month by month
+2:24 Why the average misses it
+2:40 Two milkmen
+3:14 The range
+3:32 Standard deviation, step by step
+5:15 Back to prices
+5:50 The band of one standard deviation
+6:31 Why vegetables swing
+6:51 Divide by n or n minus 1
+7:05 Where analysts use it
+7:23 The common mistake
+7:41 A quick check
+7:58 One idea to keep
+
+The words, in plain English
+- Average (mean): add up all the values and divide by how many there are.
+- Spread: how far the values sit from each other and from the average.
+- Range: the largest value minus the smallest value.
+- Deviation: how far one value is from the average.
+- Variance: the average of the squared deviations.
+- Standard deviation: the square root of the variance, the typical distance from the average.
+- Percentage point: the gap between two percentages.
+- Volatility: what investors call the standard deviation of returns.
+
+The numbers in this video (Jan 2024 to Dec 2025, 24 months, yearly change in prices)
+- Cereals: average rise about 5.5%, standard deviation about 2.7 percentage points, range about 9.1 points (from 8.75% in June 2024 to minus 0.35% in December 2025).
+- Vegetables: average rise about 6.5%, standard deviation about 22.6 percentage points, range about 69.8 points (from plus 42.2% in October 2024 to minus 27.6% in October 2025).
+- Vegetables: 2024 average about 26.8%, 2025 average about minus 13.9%.
+- Inside one standard deviation of the average: 15 of 24 months for cereals, 13 of 24 for vegetables.
+- Standard deviations here divide by n (all 24 months). Dividing by n minus 1 gives 2.8 and 23.0, almost the same.
+
+Sources
+- Ministry of Statistics and Programme Implementation (MoSPI), Consumer Price Index (base 2012), monthly press releases for January 2024 to December 2025, Annex: all-India year-on-year inflation by group, Combined. Rates are as first published (provisional) in each month's release.
+- MoSPI, CPI press release for November 2025: all-India price index for vegetables, Combined, November 2024 (278.8) and November 2025 (216.9).
+
+The milkmen and the two trains are made-up examples to explain the idea. They are marked EXAMPLE on screen. The two funds are an illustration, not real funds.
+
+Watch next: Episode 1, what an average hides (mean, median and mode with India's household spending survey).
+Next episode: the shape of data, histograms, with the ages of India's people from Census 2011.
+
+For learning only, not financial advice.
+Narration is my own voice, made with a voice model that copies my voice from my own recording. All graphics, music and sound effects are made in code for this channel.
