@@ -1,0 +1,10 @@
+{
+  "last_error": {
+    "time_utc": "2026-12-25T08:19:27Z",
+    "token_refresh": {
+      "status": 400,
+      "error": "invalid_grant",
+      "error_description": "Token has been expired or revoked."
+    }
+  }
+}
