@@ -1,0 +1,96 @@
+In twenty eleven, India counted about one hundred and twenty one crore people.
+About three crore of them said they were thirty years old.
+But only about one and a half crore said twenty nine, and fewer still said thirty one.
+Twice as many thirty year olds as twenty nine year olds.
+Were twice as many babies born in one single year?
+No. Something else happened, and one simple picture shows it.
+This is the third episode of Statistics in plain words.
+In the first episode, we saw that an average can hide where most people stand.
+In the second, we saw that two sets of numbers can share an average and still swing very differently.
+Today we look at the whole shape of a set of numbers at once.
+The picture that shows a shape is called a histogram.
+Let us build one from scratch.
+Here is a made up example.
+Thirty students write a test, marked out of one hundred.
+A list of thirty marks is hard to read.
+So we cut the marks into equal slices, called bins.
+Zero to ten, ten to twenty, twenty to thirty, and so on, up to one hundred.
+Then we count how many students fall in each bin.
+Each count becomes a bar, and the height of the bar is the count.
+Two students scored between thirty and forty, so that bar is two high.
+Nine students scored between sixty and seventy, so that bar is nine high.
+Put the bars side by side, with no gaps, and you have a histogram.
+One look tells you where most students sit, how spread out they are, and whether a few are far away from the rest.
+A histogram is not the same as an ordinary bar chart.
+In a bar chart, each bar is a separate thing, like a state or a crop.
+In a histogram, the bars are slices of one number line, so they touch, and their order matters.
+There is one choice you have to make, and it matters a lot.
+How wide should each bin be?
+If the bins are too wide, every detail melts into a few big blocks.
+If the bins are too narrow, the picture turns into noise.
+Keep that in mind, because the census is about to prove it.
+Now the real data.
+The twenty eleven Census asked every person their age in completed years.
+Let us draw a histogram with one bar for each age, from zero to one hundred.
+That is one hundred and one bars, for about one hundred and twenty one crore people.
+First, look at the overall shape.
+The bars are tall on the left and get shorter as you move right, with a long thin tail of older people.
+A shape like this, with the long tail on the right, is called right skewed.
+It is the shape of a young country.
+Half of all Indians counted in twenty eleven were twenty four or younger.
+That is the median age.
+The mean age was about twenty eight.
+The long tail of older people pulls the mean to the right of the median, just like the few rich households did in the first episode.
+Whenever the tail is on the right, expect the mean to sit above the median.
+Now look closer, at the tops of the bars.
+They do not fall smoothly.
+Every ten years there is a giant spike, at thirty, forty, fifty, sixty and seventy.
+And every ten years, halfway between, there is a smaller spike, at thirty five, forty five, fifty five and sixty five.
+At sixty, the bar holds almost one point eight crore people.
+The ages on either side, fifty nine and sixty one, hold only about half a crore each.
+Real births do not jump like that from one year to the next.
+What jumps is the way people answer.
+Many people, often older people and people without a birth certificate, do not know their exact age.
+So they give a round number.
+About forty. Around sixty. Thirty five or so.
+Sometimes the person counting writes down a round number too.
+Statisticians call this age heaping, because the answers heap up on round numbers.
+Here is a simple way to measure it.
+If people reported their ages exactly, ages ending in zero or five would hold about one person in five, because they are two of every ten ages.
+Between the ages of twenty three and sixty two, they held about one person in three.
+That gap is the rounding, made visible.
+Now remember the choice of bin width.
+Let us redraw the same census with five year bins instead.
+Zero to four, five to nine, ten to fourteen, and so on.
+The spikes vanish.
+Each five year bin holds exactly one age ending in zero and one ending in five, so the rounding is shared out evenly and disappears.
+What is left is a smooth staircase.
+About thirteen crore people aged ten to fourteen, down to about four crore aged fifty five to fifty nine.
+Both pictures are honest.
+They just answer different questions.
+The five year picture shows the broad shape of the population.
+The one year picture shows how people reported their age.
+If you only ever saw the five year version, you would never know the rounding was there.
+This is why analysts draw a histogram before they do anything else with a column of numbers.
+Spikes at round values, like prices that bunch at ninety nine or salaries at round lakhs, tell you how the data was collected.
+A tall bar far away from the rest points to an outlier or a typing mistake.
+Two humps instead of one often means two different groups were mixed together.
+And the skew tells you whether the mean or the median is the better summary.
+In finance, analysts draw histograms of daily returns, to see how often big losses really happen.
+In operations, they draw histograms of waiting times, to see how many customers wait far longer than the average.
+So here is the common mistake.
+People draw a histogram with bins of different widths, and then judge it by the heights of the bars.
+Suppose one bin covers ages zero to fourteen and the next covers only fifteen to nineteen.
+The first bar looks huge, partly because it simply covers three times as many ages.
+If your bins are unequal, compare the count per year of age, not the raw bar height.
+Easiest of all, keep the bins equal.
+Try this one yourself.
+A shop records the time each customer waits.
+Most wait two or three minutes, but a few wait twenty minutes or more.
+What shape will the histogram have, and which will be bigger, the mean wait or the median wait?
+Pause and think, then write your answer in the comments.
+When you see a set of numbers, draw its shape before you summarise it.
+Ask where the bulk sits, how far the tail runs, and whether any bars look too tall to be true.
+Always look at the shape of the data, not only at its average and its spread.
+Next time, we will ask how unusual one number really is, using the z score, with this year's monsoon rainfall.
+That is the fourth episode of Statistics in plain words.
