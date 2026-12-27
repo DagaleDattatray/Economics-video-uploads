@@ -1,0 +1,2 @@
+Let us draw a histogram with one bar for each age, from zero to one hundred.
+That is one hundred and one bars, for about one hundred and twenty one crore people.
