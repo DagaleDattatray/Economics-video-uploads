@@ -1,0 +1,2 @@
+What shape will the histogram have, and which will be bigger, the mean wait or the median wait?
+Pause and think, then write your answer in the comments.
