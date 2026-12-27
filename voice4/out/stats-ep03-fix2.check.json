@@ -1,0 +1,63 @@
+{
+ "name": "stats-ep03-fix2",
+ "passed": false,
+ "loudness_lufs": -16.5,
+ "true_peak_dbfs": -2.0,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 1,
+   "joins_changing": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 1,
+   "takes_flagged": 1,
+   "joins_changing": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 2,
+   "takes_flagged": 1,
+   "joins_changing": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  },
+  {
+   "round": 3,
+   "takes_flagged": 1,
+   "joins_changing": 0,
+   "lufs": -16.2,
+   "true_peak": -1.8
+  }
+ ],
+ "listeners_match": [
+  0.929,
+  0.929
+ ],
+ "listen_here": [
+  {
+   "time": "0:00",
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    "heard \"weight / weight\" for \"wait\"",
+    "heard \"weight? / weight?\" for \"wait?\""
+   ]
+  }
+ ],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [],
+ "minor_sound_notes": [],
+ "takes_remade": 3,
+ "median_take": {
+  "pitch_st": 3.3304077063469073,
+  "bright_hz": 911.1461414536013,
+  "level_db": -18.611441915862052
+ }
+}
