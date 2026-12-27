@@ -1,0 +1,29 @@
+{
+ "name": "stats-ep03-fix4",
+ "passed": true,
+ "loudness_lufs": -16.3,
+ "true_peak_dbfs": -2.9,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 0,
+   "joins_changing": 0,
+   "lufs": -16.1,
+   "true_peak": -2.6
+  }
+ ],
+ "listeners_match": [
+  0.929,
+  1.0
+ ],
+ "listen_here": [],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [],
+ "minor_sound_notes": [],
+ "takes_remade": 0,
+ "median_take": {
+  "pitch_st": 5.767510090877045,
+  "bright_hz": 987.7524882794214,
+  "level_db": -18.550376983354674
+ }
+}
