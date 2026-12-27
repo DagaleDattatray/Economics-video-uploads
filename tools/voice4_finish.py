@@ -91,6 +91,14 @@ def name_heard_close(said, heard):
                 return True
     return False
 
+# words that sound the same: a listener writing one for the other heard the voice right (27 Dec 2026: "wait" heard as
+# "weight" made one take be re-made three times for nothing)
+HOMOPHONES = [{"wait", "weight"}, {"weigh", "way"}, {"their", "there"}, {"two", "to", "too"}, {"four", "for"}, {"right", "write"},
+              {"whole", "hole"}, {"sum", "some"}, {"mean", "mien"}, {"fair", "fare"}, {"rows", "rose"}, {"site", "sight"}, {"z", "zed", "zee"}]
+def homophone(said, heard):
+    s = letters(said)
+    return all(h == "(as written)" or any(s in g and letters(h) in g for g in HOMOPHONES) for h in heard)
+
 def click_in_word(t, words_path):
     W = json.load(open(words_path))["words"]
     return any(w["s"] - 0.08 <= t <= w["e"] + 0.02 for w in W)
@@ -113,6 +121,7 @@ for rnd in range(ROUNDS + 1):
     for s in sc["spots"]:
         dropped = "(nothing)" in s["heard"] and len(s["said"].split()) >= 2
         if s["level"] == "likely" or dropped:
+            if not dropped and homophone(s["said"], s["heard"]): continue
             if not dropped and name_heard_close(s["said"], s["heard"]):
                 names.append({"time": s["time"], "said": s["said"], "heard": s["heard"]}); continue
             k = take_at(marks, line=s["line"] - 1)
