@@ -1,0 +1,21 @@
+name: India in Numbers test run
+on:
+  push:
+    branches: [india-in-numbers-test]
+    paths: ["tools/**", "indicators.json", "explainers/**", ".github/workflows/iin-test.yml"]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch.py
+      - run: python3 tools/build.py
+      - run: python3 tools/blogger.py
+      - run: |
+          git config user.name "india-in-numbers bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data pages
+          git diff --cached --quiet || (git commit -m "Test run figures" && git push)

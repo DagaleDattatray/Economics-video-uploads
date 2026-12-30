@@ -1,0 +1,57 @@
+{
+  "site": {
+    "name": "India in Numbers",
+    "hub_title": "India in Numbers: the economy in plain words",
+    "blog_name": "Economics in Plain Words"
+  },
+  "indicators": [
+    {
+      "id": "inflation",
+      "title": "India's inflation rate, explained in plain words",
+      "short": "Inflation",
+      "wb_code": "FP.CPI.TOTL.ZG",
+      "unit": "percent",
+      "chart": "bar",
+      "from_year": 2010,
+      "year_label": "calendar",
+      "value_label": "Prices rose by",
+      "source_line": "Consumer price index for India, compiled by MoSPI, published by the World Bank (indicator FP.CPI.TOTL.ZG)"
+    },
+    {
+      "id": "gdp-growth",
+      "title": "India's GDP growth rate, explained in plain words",
+      "short": "GDP growth",
+      "wb_code": "NY.GDP.MKTP.KD.ZG",
+      "unit": "percent",
+      "chart": "bar",
+      "from_year": 2010,
+      "year_label": "fiscal",
+      "value_label": "The economy grew by",
+      "source_line": "National accounts of India (MoSPI), at constant prices, published by the World Bank (indicator NY.GDP.MKTP.KD.ZG)"
+    },
+    {
+      "id": "unemployment",
+      "title": "India's unemployment rate, explained in plain words",
+      "short": "Unemployment",
+      "wb_code": "SL.UEM.TOTL.NE.ZS",
+      "unit": "percent",
+      "chart": "bar",
+      "from_year": 2018,
+      "year_label": "calendar",
+      "value_label": "People looking for work but without a job",
+      "source_line": "Periodic Labour Force Survey (MoSPI), national estimate, published by the World Bank (indicator SL.UEM.TOTL.NE.ZS)"
+    },
+    {
+      "id": "forex-reserves",
+      "title": "India's foreign exchange reserves, explained in plain words",
+      "short": "Forex reserves",
+      "wb_code": "FI.RES.TOTL.CD",
+      "unit": "usd_billion",
+      "chart": "line",
+      "from_year": 2010,
+      "year_label": "calendar",
+      "value_label": "Reserves held",
+      "source_line": "Total reserves including gold, end of year, from the Reserve Bank of India's reports to the IMF, published by the World Bank (indicator FI.RES.TOTL.CD)"
+    }
+  ]
+}
