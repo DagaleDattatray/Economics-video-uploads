@@ -1,57 +1,64 @@
 {
   "site": {
     "name": "India in Numbers",
-    "hub_title": "India in Numbers: the economy in plain words",
-    "blog_name": "Economics in Plain Words"
+    "hub_title": "India in Numbers: the economy in plain words"
   },
   "indicators": [
     {
       "id": "inflation",
       "title": "India's inflation rate, explained in plain words",
       "short": "Inflation",
-      "wb_code": "FP.CPI.TOTL.ZG",
+      "source": "mospi_cpi",
+      "frequency": "monthly",
       "unit": "percent",
       "chart": "bar",
-      "from_year": 2010,
-      "year_label": "calendar",
-      "value_label": "Prices rose by",
-      "source_line": "Consumer price index for India, compiled by MoSPI, published by the World Bank (indicator FP.CPI.TOTL.ZG)"
+      "show_last": 24,
+      "value_label": "Retail inflation",
+      "axis_note": "percent change from the same month a year before",
+      "source_line": "Consumer Price Index (Combined, All India), MoSPI. Base year 2024 from January 2026, base year 2012 before that"
     },
     {
       "id": "gdp-growth",
       "title": "India's GDP growth rate, explained in plain words",
       "short": "GDP growth",
+      "source": "mospi_nas_plus_wb",
       "wb_code": "NY.GDP.MKTP.KD.ZG",
+      "from_year": 2012,
+      "frequency": "fiscal",
       "unit": "percent",
       "chart": "bar",
-      "from_year": 2010,
-      "year_label": "fiscal",
-      "value_label": "The economy grew by",
-      "source_line": "National accounts of India (MoSPI), at constant prices, published by the World Bank (indicator NY.GDP.MKTP.KD.ZG)"
+      "show_last": 14,
+      "value_label": "Real GDP growth",
+      "axis_note": "percent growth at constant prices",
+      "source_line": "National Accounts Statistics, MoSPI (base year 2022-23, from 2023-24). Earlier years: India's official older series as published by the World Bank (indicator NY.GDP.MKTP.KD.ZG)"
     },
     {
       "id": "unemployment",
       "title": "India's unemployment rate, explained in plain words",
       "short": "Unemployment",
-      "wb_code": "SL.UEM.TOTL.NE.ZS",
+      "source": "mospi_plfs",
+      "frequency": "monthly",
       "unit": "percent",
       "chart": "bar",
-      "from_year": 2018,
-      "year_label": "calendar",
-      "value_label": "People looking for work but without a job",
-      "source_line": "Periodic Labour Force Survey (MoSPI), national estimate, published by the World Bank (indicator SL.UEM.TOTL.NE.ZS)"
+      "show_last": 24,
+      "value_label": "Unemployment rate",
+      "axis_note": "percent of the labour force, age 15 and above",
+      "source_line": "Periodic Labour Force Survey, monthly bulletin, MoSPI (current weekly status, age 15 and above, rural and urban)"
     },
     {
       "id": "forex-reserves",
       "title": "India's foreign exchange reserves, explained in plain words",
       "short": "Forex reserves",
+      "source": "worldbank",
       "wb_code": "FI.RES.TOTL.CD",
+      "from_year": 2010,
+      "frequency": "calendar",
       "unit": "usd_billion",
       "chart": "line",
-      "from_year": 2010,
-      "year_label": "calendar",
+      "show_last": 16,
       "value_label": "Reserves held",
-      "source_line": "Total reserves including gold, end of year, from the Reserve Bank of India's reports to the IMF, published by the World Bank (indicator FI.RES.TOTL.CD)"
+      "axis_note": "billion US dollars, end of year",
+      "source_line": "Total reserves including gold, end of year, Reserve Bank of India figures as reported to the IMF and published by the World Bank (indicator FI.RES.TOTL.CD)"
     }
   ]
 }
