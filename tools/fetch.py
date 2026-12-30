@@ -42,10 +42,19 @@ def get_json(url, tries=3):
     raise RuntimeError(f"could not read {url}: {last}")
 
 
-def rows_of(res):
-    if isinstance(res, dict) and isinstance(res.get("data"), list):
-        return res["data"]
-    raise RuntimeError(f"unexpected MoSPI reply: {str(res)[:300]}")
+def mospi_rows(dataset, filters, tries=4):
+    """MoSPI's service sometimes answers a good request with an error, so ask again."""
+    last = None
+    for i in range(tries):
+        try:
+            res = mospi().tool("get_data", dataset=dataset, filters=filters)
+            if isinstance(res, dict) and isinstance(res.get("data"), list) and res["data"]:
+                return res["data"]
+            last = f"unexpected MoSPI reply: {str(res)[:300]}"
+        except Exception as e:
+            last = str(e)
+        time.sleep(15 * (i + 1))
+    raise RuntimeError(last)
 
 
 def month_point(year, month_name, value, note=None):
@@ -77,12 +86,12 @@ def worldbank(code, from_year, fiscal=False):
 
 def pull_cpi(ind):
     this_year = datetime.now(timezone.utc).year
-    old = rows_of(mospi().tool("get_data", dataset="CPI", filters={
+    old = mospi_rows("CPI", {
         "base_year": "2012", "series": "Current", "year": ",".join(str(y) for y in range(this_year - 3, 2026)),
-        "state_code": "99", "sector_code": "3", "group_code": "0", "limit": "100"}))
-    new = rows_of(mospi().tool("get_data", dataset="CPI", filters={
+        "state_code": "99", "sector_code": "3", "group_code": "0", "limit": "100"})
+    new = mospi_rows("CPI", {
         "base_year": "2024", "series": "Current", "year": ",".join(str(y) for y in range(2025, this_year + 1)),
-        "state_code": "1", "sector_code": "3", "division_code": "0", "limit": "100"}))
+        "state_code": "1", "sector_code": "3", "division_code": "0", "limit": "100"})
     pts = {}
     for r in old:
         if r.get("inflation") not in (None, "") and r.get("group") == "General":
@@ -96,9 +105,9 @@ def pull_cpi(ind):
 
 
 def pull_plfs(ind):
-    rows = rows_of(mospi().tool("get_data", dataset="PLFS", filters={
+    rows = mospi_rows("PLFS", {
         "indicator_code": "3", "frequency_code": "3", "year": "all", "age_code": "1",
-        "gender_code": "3", "sector_code": "3", "limit": "100"}))
+        "gender_code": "3", "sector_code": "3", "limit": "100"})
     pts = {}
     for r in rows:
         if r.get("value") in (None, ""):
@@ -112,9 +121,9 @@ def pull_plfs(ind):
 
 def pull_gdp(ind):
     hist, wb_date = worldbank(ind["wb_code"], ind["from_year"], fiscal=True)
-    rows = rows_of(mospi().tool("get_data", dataset="NAS", filters={
+    rows = mospi_rows("NAS", {
         "base_year": "2022-23", "series": "Current", "frequency_code": "Annually",
-        "indicator_code": "22", "limit": "100"}))
+        "indicator_code": "22", "limit": "100"})
     official = {}
     for r in rows:
         if r.get("constant_price") in (None, ""):
