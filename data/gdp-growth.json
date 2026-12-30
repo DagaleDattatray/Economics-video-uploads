@@ -1,0 +1,92 @@
+{
+ "id": "gdp-growth",
+ "source": "MoSPI; World Bank 2026-12-16",
+ "checked_at": "2026-12-30",
+ "updated_at": "2026-12-30",
+ "points": [
+  {
+   "key": "2012",
+   "label": "2012-13",
+   "value": 5.45638755164772,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2013",
+   "label": "2013-14",
+   "value": 6.38610640091713,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2014",
+   "label": "2014-15",
+   "value": 7.41022760516977,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2015",
+   "label": "2015-16",
+   "value": 7.99625378567987,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2016",
+   "label": "2016-17",
+   "value": 8.25630550176662,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2017",
+   "label": "2017-18",
+   "value": 6.79538341902422,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2018",
+   "label": "2018-19",
+   "value": 6.45385134495295,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2019",
+   "label": "2019-20",
+   "value": 3.87143694070524,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2020",
+   "label": "2020-21",
+   "value": -5.77772470687303,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2021",
+   "label": "2021-22",
+   "value": 9.68959249191741,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2022",
+   "label": "2022-23",
+   "value": 7.85399867475213,
+   "note": "older series, via World Bank"
+  },
+  {
+   "key": "2023",
+   "label": "2023-24",
+   "value": 7.3,
+   "note": "MoSPI, base 2022-23, Final Estimates"
+  },
+  {
+   "key": "2024",
+   "label": "2024-25",
+   "value": 7.2,
+   "note": "MoSPI, base 2022-23, First Revised Estimates"
+  },
+  {
+   "key": "2025",
+   "label": "2025-26",
+   "value": 7.8,
+   "note": "MoSPI, base 2022-23, Provisional Estimates"
+  }
+ ]
+}
