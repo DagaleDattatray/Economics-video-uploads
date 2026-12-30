@@ -1,0 +1,78 @@
+{
+ "id": "forex-reserves",
+ "wb_code": "FI.RES.TOTL.CD",
+ "source_last_updated": "2026-12-16",
+ "checked_at": "2026-12-30",
+ "points": [
+  {
+   "year": 2010,
+   "value": 300480168786.345
+  },
+  {
+   "year": 2011,
+   "value": 298739463090.872
+  },
+  {
+   "year": 2012,
+   "value": 300425517446.546
+  },
+  {
+   "year": 2013,
+   "value": 298092478740.58
+  },
+  {
+   "year": 2014,
+   "value": 325081035127.89
+  },
+  {
+   "year": 2015,
+   "value": 353319061013.224
+  },
+  {
+   "year": 2016,
+   "value": 361694321972.035
+  },
+  {
+   "year": 2017,
+   "value": 412613792019.923
+  },
+  {
+   "year": 2018,
+   "value": 399167159226.681
+  },
+  {
+   "year": 2019,
+   "value": 463469902152.507
+  },
+  {
+   "year": 2020,
+   "value": 590227359928.896
+  },
+  {
+   "year": 2021,
+   "value": 638484779930.835
+  },
+  {
+   "year": 2022,
+   "value": 567298153917.14
+  },
+  {
+   "year": 2023,
+   "value": 627792750126.715
+  },
+  {
+   "year": 2024,
+   "value": 643042560625.54
+  },
+  {
+   "year": 2025,
+   "value": 700073798240.701
+  }
+ ],
+ "definition": {
+  "name": "Total reserves (includes gold, current US$)",
+  "source_note": "Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.",
+  "source_org": "International Financial Statistics database, International Monetary Fund (IMF)"
+ },
+ "api_url": "https://api.worldbank.org/v2/country/IND/indicator/FI.RES.TOTL.CD?format=json&per_page=200&date=2010:2100"
+}
