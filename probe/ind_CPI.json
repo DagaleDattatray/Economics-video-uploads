@@ -1,0 +1,40 @@
+{
+ "data": {
+  "base_year": [
+   {
+    "base_year": "2010"
+   },
+   {
+    "base_year": "2012"
+   },
+   {
+    "base_year": "2024"
+   }
+  ],
+  "level": [
+   {
+    "level": "Group",
+    "viz": "line,hbar,vbar,map"
+   },
+   {
+    "level": "Item",
+    "viz": "line,hbar,vbar,map"
+   }
+  ],
+  "series": [
+   {
+    "series": "Current",
+    "viz": "line"
+   },
+   {
+    "series": "Back",
+    "viz": "line"
+   }
+  ]
+ },
+ "msg": "Data fetched successfully",
+ "statusCode": true,
+ "_note": "CPI has multiple base years with different data coverage. Latest base_year is '2024'. base_year='2024': Latest data (2026+), new hierarchical structure (division/class/sub_class). base_year='2012': Data up to 2025. base_year='2010': Historical data. Each base year covers a different time period. This list is the same whatever base_year or level is passed. For divisions, groups, classes, sub-classes and items call get_metadata(dataset='CPI', base_year=..., level=...); use the codes it returns (division_code 0 = CPI (General), the overall index).",
+ "next_step": "get_metadata(dataset='CPI', base_year=..., level='Group' or 'Item') with a base year listed above. Then call get_data with the returned filter values.",
+ "related_datasets": "Datasets with overlapping coverage: IIP (production index, growth rates) vs ASI (factory financials: capital, wages, GVA). IIP (industrial production) vs ISP (services production). CPI (consumer inflation) vs WPI (wholesale price index)."
+}

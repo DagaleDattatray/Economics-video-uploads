@@ -1,0 +1,4 @@
+{
+ "error": "frequency_code is required for PLFS: 1=Annual, 2=Quarterly bulletin, 3=Monthly.",
+ "suggestion": "Pass the same frequency_code that was used in get_indicators."
+}
