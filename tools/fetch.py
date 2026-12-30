@@ -71,6 +71,7 @@ def worldbank(code, from_year, fiscal=False):
         y = int(row["date"])
         label = f"{y}-{str(y + 1)[2:]}" if fiscal else str(y)
         pts.append({"key": f"{y}", "label": label, "value": float(row["value"])})
+    pts.sort(key=lambda p: p["key"])
     return pts, body[0].get("lastupdated")
 
 
@@ -78,10 +79,10 @@ def pull_cpi(ind):
     this_year = datetime.now(timezone.utc).year
     old = rows_of(mospi().tool("get_data", dataset="CPI", filters={
         "base_year": "2012", "series": "Current", "year": ",".join(str(y) for y in range(this_year - 3, 2026)),
-        "state_code": "99", "sector_code": "3", "group_code": "0", "limit": "200"}))
+        "state_code": "99", "sector_code": "3", "group_code": "0", "limit": "100"}))
     new = rows_of(mospi().tool("get_data", dataset="CPI", filters={
-        "base_year": "2024", "series": "Current", "year": ",".join(str(y) for y in range(2026, this_year + 1)),
-        "state_code": "1", "sector_code": "3", "division_code": "0", "limit": "200"}))
+        "base_year": "2024", "series": "Current", "year": ",".join(str(y) for y in range(2025, this_year + 1)),
+        "state_code": "1", "sector_code": "3", "division_code": "0", "limit": "100"}))
     pts = {}
     for r in old:
         if r.get("inflation") not in (None, "") and r.get("group") == "General":
@@ -97,7 +98,7 @@ def pull_cpi(ind):
 def pull_plfs(ind):
     rows = rows_of(mospi().tool("get_data", dataset="PLFS", filters={
         "indicator_code": "3", "frequency_code": "3", "year": "all", "age_code": "1",
-        "gender_code": "3", "sector_code": "3", "limit": "200"}))
+        "gender_code": "3", "sector_code": "3", "limit": "100"}))
     pts = {}
     for r in rows:
         if r.get("value") in (None, ""):
