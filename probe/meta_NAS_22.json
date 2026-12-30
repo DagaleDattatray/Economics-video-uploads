@@ -1,0 +1,186 @@
+{
+ "data": {
+  "year": [
+   {
+    "year": "2025-26"
+   },
+   {
+    "year": "2024-25"
+   },
+   {
+    "year": "2023-24"
+   }
+  ],
+  "revision": [
+   {
+    "revision_code": 3,
+    "revision_name": "Provisional Estimates"
+   },
+   {
+    "revision_code": 4,
+    "revision_name": "First Revised Estimates"
+   },
+   {
+    "revision_code": 8,
+    "revision_name": "Final Estimates"
+   }
+  ]
+ },
+ "msg": "Data fetched successfully",
+ "statusCode": true,
+ "api_params": [
+  {
+   "name": "base_year",
+   "required": true,
+   "in": "query",
+   "description": "Select the Base Year (2011-12 supports Current & Back series, 2022-23 supports Current only)",
+   "schema": {
+    "type": "string",
+    "default": "2022-23",
+    "enum": [
+     "2022-23",
+     "2011-12"
+    ]
+   }
+  },
+  {
+   "name": "series",
+   "required": true,
+   "in": "query",
+   "description": "Select the Series type.\n- If base_year = 2011-12 → Allowed values: Current, Back\n- If base_year = 2022-23 → Allowed value: Current only\n",
+   "schema": {
+    "type": "string",
+    "default": "Current",
+    "enum": [
+     "Current",
+     "Back"
+    ]
+   }
+  },
+  {
+   "name": "frequency_code",
+   "required": true,
+   "in": "query",
+   "schema": {
+    "default": "Annually",
+    "enum": [
+     "Annually",
+     "Quarterly"
+    ]
+   }
+  },
+  {
+   "name": "indicator_code",
+   "required": true,
+   "in": "query",
+   "description": "Enter the Indicator code(s). Comma separated for multiple values: the data API takes one code at a time,\nso the MCP server calls it once per code and merges the rows.\n- Codes 1–22: National-level indicators (e.g. GDP, GVA, PFCE) — no state_code needed. Comma separated for multiple values\n- Codes 23–31, 33, 34: State-level indicators (e.g. GSDP, NSDP, GSVA) — requires state_code, base_year 2011-12 only. Code 32 is not offered. Comma separated for multiple values\n",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "quarterly_code",
+   "in": "query",
+   "description": "Enter the Quarterly code (from 1 to 4. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "state_code",
+   "in": "query",
+   "description": "Enter the State code (comma separated for multiple values). Used only with the state-level indicators (23-31, 33, 34), which have rows for states only; there is no All-India row (state_code=37 returns no data). For an All-India figure use the national indicators 1-22 without state_code.\n",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "year",
+   "in": "query",
+   "description": "Enter the Year (format YYYY-YY. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "approach_code",
+   "in": "query",
+   "description": "Enter the Approach code (from 01 to 03. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "revision_code",
+   "in": "query",
+   "description": "Revision (estimate stage) code, for Annual data only. 1=First Advance Estimates, 2=Second Advance Estimates, 3=Provisional Estimates, 4=First Revised Estimates, 5=Second Revised Estimates, 6=Third Revised Estimates, 7=Additional Revision, 8=Final Estimates. Not every code exists for every indicator and base year; call get_metadata for the list valid for the indicator. Quarterly data has no revision stage. Comma-separated for multiple values.\n",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "account_code",
+   "in": "query",
+   "description": "Enter the Account code (from 01 to 02. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "institutional_code",
+   "in": "query",
+   "description": "Enter the Institutional code (from 01 to 11. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "industry_code",
+   "in": "query",
+   "description": "Enter the Industry code (from 01 to 17. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "subindustry_code",
+   "in": "query",
+   "description": "Enter the Subindustry code (from 01 to 18. Comma separated for multiple values)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "limit",
+   "in": "query",
+   "description": "Number of records per page (default 10)",
+   "schema": {
+    "type": "integer"
+   }
+  },
+  {
+   "name": "page",
+   "in": "query",
+   "description": "Enter the page no. (from 1 to n.)",
+   "schema": {
+    "type": "string"
+   }
+  },
+  {
+   "name": "Format",
+   "required": true,
+   "in": "query",
+   "description": "Select the Output format",
+   "schema": {
+    "type": "string",
+    "default": "JSON",
+    "enum": [
+     "JSON",
+     "CSV"
+    ]
+   }
+  }
+ ],
+ "parameter_notes": "base_year='2011-12' supports series Current and Back; base_year='2022-23' supports Current only. indicator_code accepts comma-separated values in get_data (1-31, 33, 34; code 32 is not offered); the data API takes one code at a time, so get_data calls it once per code and merges the rows. Codes 1-22 are national-level; 23-31, 33 and 34 are state-level, require state_code and exist only in base_year='2011-12'. 33/34 are the state-level Taxes/Subsidies on Products (national: 3/4). New filter: account_code (01-02) for applicable indicators. Filter metadata API uses frequency_code 1=Annually, 2=Quarterly; get_data accepts 'Annually'/'Quarterly' (or 1/2). The year and revision lists depend on frequency_code: without it they are for Annual data, so for quarterly questions call get_metadata with frequency_code=2 (quarterly years can be newer than annual years). revision_code values differ by indicator (e.g. 8 = Final Estimates); use only the revision list returned here. Quarterly data has no revision stage (revision=null, also not shown on the portal), so do not pass revision_code for quarterly data.",
+ "next_step": "get_data(dataset, filters) using the filter values returned above."
+}
