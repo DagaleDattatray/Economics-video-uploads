@@ -1,0 +1,290 @@
+{
+ "id": "inflation",
+ "source": "MoSPI",
+ "checked_at": "2026-12-30",
+ "updated_at": "2026-12-30",
+ "points": [
+  {
+   "key": "2023-01",
+   "label": "January 2023",
+   "value": 6.52,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-02",
+   "label": "February 2023",
+   "value": 6.44,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-03",
+   "label": "March 2023",
+   "value": 5.66,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-04",
+   "label": "April 2023",
+   "value": 4.7,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-05",
+   "label": "May 2023",
+   "value": 4.31,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-06",
+   "label": "June 2023",
+   "value": 4.87,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-07",
+   "label": "July 2023",
+   "value": 7.44,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-08",
+   "label": "August 2023",
+   "value": 6.83,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-09",
+   "label": "September 2023",
+   "value": 5.02,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-10",
+   "label": "October 2023",
+   "value": 4.87,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-11",
+   "label": "November 2023",
+   "value": 5.55,
+   "note": "base 2012"
+  },
+  {
+   "key": "2023-12",
+   "label": "December 2023",
+   "value": 5.69,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-01",
+   "label": "January 2024",
+   "value": 5.1,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-02",
+   "label": "February 2024",
+   "value": 5.09,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-03",
+   "label": "March 2024",
+   "value": 4.85,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-04",
+   "label": "April 2024",
+   "value": 4.83,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-05",
+   "label": "May 2024",
+   "value": 4.8,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-06",
+   "label": "June 2024",
+   "value": 5.08,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-07",
+   "label": "July 2024",
+   "value": 3.6,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-08",
+   "label": "August 2024",
+   "value": 3.65,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-09",
+   "label": "September 2024",
+   "value": 5.49,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-10",
+   "label": "October 2024",
+   "value": 6.21,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-11",
+   "label": "November 2024",
+   "value": 5.48,
+   "note": "base 2012"
+  },
+  {
+   "key": "2024-12",
+   "label": "December 2024",
+   "value": 5.22,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-01",
+   "label": "January 2025",
+   "value": 4.26,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-02",
+   "label": "February 2025",
+   "value": 3.61,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-03",
+   "label": "March 2025",
+   "value": 3.34,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-04",
+   "label": "April 2025",
+   "value": 3.16,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-05",
+   "label": "May 2025",
+   "value": 2.82,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-06",
+   "label": "June 2025",
+   "value": 2.1,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-07",
+   "label": "July 2025",
+   "value": 1.61,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-08",
+   "label": "August 2025",
+   "value": 2.07,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-09",
+   "label": "September 2025",
+   "value": 1.44,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-10",
+   "label": "October 2025",
+   "value": 0.25,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-11",
+   "label": "November 2025",
+   "value": 0.71,
+   "note": "base 2012"
+  },
+  {
+   "key": "2025-12",
+   "label": "December 2025",
+   "value": 1.33,
+   "note": "base 2012"
+  },
+  {
+   "key": "2026-01",
+   "label": "January 2026",
+   "value": 2.74,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-02",
+   "label": "February 2026",
+   "value": 3.21,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-03",
+   "label": "March 2026",
+   "value": 3.4,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-04",
+   "label": "April 2026",
+   "value": 3.48,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-05",
+   "label": "May 2026",
+   "value": 3.93,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-06",
+   "label": "June 2026",
+   "value": 4.38,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-07",
+   "label": "July 2026",
+   "value": 4.45,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-08",
+   "label": "August 2026",
+   "value": 4.83,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-09",
+   "label": "September 2026",
+   "value": 5.54,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-10",
+   "label": "October 2026",
+   "value": 6.09,
+   "note": "base 2024"
+  },
+  {
+   "key": "2026-11",
+   "label": "November 2026",
+   "value": 6.17,
+   "note": "base 2024"
+  }
+ ]
+}
