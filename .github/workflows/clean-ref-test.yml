@@ -1,0 +1,47 @@
+name: Clean voice sample test (clips are encrypted)
+on:
+  push:
+    branches: [clean-ref-test]
+    paths: ["cleantest/run.txt"]
+permissions:
+  contents: read
+jobs:
+  speak:
+    if: github.repository == 'DagaleDattatray/Economics-video-uploads'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [cleanA, realB]
+        seed: [42, 7]
+        para: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, sparse-checkout: cleantest}
+      - name: Fetch private voice files
+        uses: actions/checkout@v4
+        with:
+          repository: DagaleDattatray/voice-clone-test
+          ref: clean-ref-test
+          token: ${{ secrets.VOICE_REPO_TOKEN }}
+          path: private
+          persist-credentials: false
+          sparse-checkout: cleantest
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install
+        run: |
+          free -g; nproc
+          IDX="--extra-index-url https://download.pytorch.org/whl/cpu"
+          pip install -q $IDX voxcpm==2.0.3 torch==2.15.0 torchaudio==2.11.1 soundfile
+      - name: Speak
+        run: python cleantest/speak_test.py private/cleantest/${{ matrix.ref }}.wav private/cleantest/p${{ matrix.para }}.txt out ${{ matrix.seed }}
+      - name: Encrypt clip
+        run: |
+          mkdir enc; for f in out/*.wav; do openssl smime -encrypt -binary -aes256 -outform DER -in "$f" -out "enc/$(basename $f).p7" cleantest/pub.pem; done
+      - name: Delete private voice files
+        if: always()
+        run: rm -rf private out
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.ref }}-${{ matrix.seed }}-p${{ matrix.para }}", path: enc, retention-days: 2}
