@@ -1,6 +1,6 @@
 name: Voice 4 (new series voice)
-# His pick on 20 Dec 2026: VoxCPM2 hi-fi clone of his own voice, two lines per take, 6% slower, light polish,
-# two-pass loudness. Push voice4/batch-N.txt (one script name per line; scripts in voice4/scripts/NAME.txt,
+# His pick on 31 Dec 2026 (clip 2-A): VoxCPM2 clone from a CLEAN reference (no music ever in it), about one paragraph
+# per take, natural speed, no EQ polish, two-pass loudness. Push voice4/batch-N.txt (one script name per line; scripts in voice4/scripts/NAME.txt,
 # one spoken line per row) -> voice4/out/NAME.mp3 + NAME.words.json + NAME.takes.json + NAME.check.json.
 # The finish job checks with two listeners + a sound scan and re-makes flagged takes (tools/voice4_finish.py).
 # Public repo: GitHub Actions minutes here are free and do not use his GitHub Pro allowance.
@@ -12,7 +12,7 @@ on:
 permissions:
   contents: read
 env:
-  REF: private/voice-ref/clean/ref-sent.wav
+  REF: private/voice-ref/clean/ref-clean-a.wav
 jobs:
   plan:
     if: github.repository == 'DagaleDattatray/Economics-video-uploads'
@@ -52,8 +52,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            voice-ref/clean/ref-sent.wav
-            voice-ref/clean/ref-sent.txt
+            voice-ref/clean/ref-clean-a.wav
+            voice-ref/clean/ref-clean-a.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - uses: actions/cache@v4   # public base model only
@@ -99,8 +99,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            voice-ref/clean/ref-sent.wav
-            voice-ref/clean/ref-sent.txt
+            voice-ref/clean/ref-clean-a.wav
+            voice-ref/clean/ref-clean-a.txt
       - uses: actions/download-artifact@v4
         with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio}
       - uses: actions/download-artifact@v4

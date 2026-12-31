@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 env:
-  REF: private/voice-ref/clean/ref-sent.wav
+  REF: private/voice-ref/clean/ref-clean-a.wav
 jobs:
   plan:
     if: github.repository == 'DagaleDattatray/Economics-video-uploads'
@@ -47,8 +47,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            voice-ref/clean/ref-sent.wav
-            voice-ref/clean/ref-sent.txt
+            voice-ref/clean/ref-clean-a.wav
+            voice-ref/clean/ref-clean-a.txt
       - uses: actions/download-artifact@v4
         with: {pattern: "a--${{ matrix.name }}--p*", merge-multiple: true, path: /tmp/audio, run-id: "${{ needs.plan.outputs.run }}", github-token: "${{ github.token }}"}
       - uses: actions/download-artifact@v4

@@ -1,5 +1,5 @@
 """Voice 4 (his pick, 20 Dec 2026): his own voice with VoxCPM2 (Apache-2.0, 48 kHz), hi-fi clone from his
-"New voice sample" reference, up to three script lines per take (fewer joins, smoother pitch), cfg 2.0,
+clean reference ref-clean-a (31 Dec 2026), about one paragraph per take (fewer joins, smoother pitch), cfg 2.0,
 16 steps, hard words respelled (voice4/respell.json), silence and stray sounds trimmed, 0.7 s between takes.
 A take that is far too short or long for its text is re-made (up to 3 tries).
 Guard (his yes, 22 Dec 2026): a take where the model stopped while still sounding (last word cut short, as with
@@ -9,7 +9,7 @@ Writes OUT_WAV and OUT_WAV.json (start/end of each take with its line numbers).
 Prints nothing about the private reference (logs in this repo are public)."""
 import os, re, sys, json, time, numpy as np, soundfile as sf
 CFG, STEPS, MAXC = 2.0, 16, 300
-TAKE_LINES, TAKE_CHARS = 3, 330
+TAKE_LINES, TAKE_CHARS = 9, 560   # 31 Dec 2026, his pick 2-A: a paragraph per take, fewer joins (was 3, 330)
 HERE = os.path.dirname(os.path.abspath(__file__))
 table = json.load(open(os.path.join(HERE, "..", "voice4", "respell.json")))
 M = {}

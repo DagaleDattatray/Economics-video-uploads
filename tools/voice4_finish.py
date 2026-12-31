@@ -1,7 +1,7 @@
 """Finish a voice 4 voiceover with automatic checks and fixes (his rule, 20 Dec 2026: no mistakes in sound).
 Usage: python tools/voice4_finish.py NAME PARTS_DIR REF_WAV OUT_DIR
 1. Join the raw parts (VoxCPM2 takes from voice4_speak.py).
-2. Finish: 6% slower (pitch kept), light polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
+2. Finish: natural speed, no polish, two-pass loudness to -16 LUFS, 48 kHz MP3.
 3. Check: two listeners (Whisper medium.en and large-v3-turbo) against the script (speech_check.py) and a sound scan
    (voice_scan.py: clicks, cut words, mumbles, stray sounds, odd pauses, clipping), plus loudness and true peak.
 4. Every take with a spot that BOTH listeners heard wrong, a serious sound flag, a last word cut short, or a join where the
@@ -16,9 +16,8 @@ import voice4_match as VM
 from voice4_pauses import room_tone
 name, pdir, ref, odir = sys.argv[1:5]
 os.makedirs(odir, exist_ok=True)
-TEMPO, ROUNDS = 0.94, 3
-POLISH = ("highpass=f=70,equalizer=f=250:t=q:w=1.0:g=-1.5,treble=g=3.5:f=6000,deesser=i=0.25:m=0.5:f=0.5,"
-          "acompressor=threshold=-20dB:ratio=1.8:attack=12:release=200:makeup=1.5")
+TEMPO, ROUNDS = 1.0, 3   # 31 Dec 2026, his pick 2-A: natural speed (was 0.94)
+POLISH = "highpass=f=70"   # 31 Dec 2026, his pick 2-A: no EQ, de-esser or compressor
 SERIOUS = {"cut_end", "click", "mumble", "stray", "after_end", "clipping", "stretched", "join_jump"}
 script = f"voice4/scripts/{name}.txt"
 lines = [l.strip() for l in open(script, encoding="utf-8") if l.strip()]
