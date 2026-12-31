@@ -1,0 +1,98 @@
+{
+ "name": "stats-ep02-clean",
+ "passed": true,
+ "loudness_lufs": -16.6,
+ "true_peak_dbfs": -2.0,
+ "rounds": [
+  {
+   "round": 0,
+   "takes_flagged": 2,
+   "joins_changing": 1,
+   "lufs": -16.3,
+   "true_peak": -1.7
+  },
+  {
+   "round": 1,
+   "takes_flagged": 1,
+   "joins_changing": 1,
+   "lufs": -16.3,
+   "true_peak": -1.7
+  },
+  {
+   "round": 2,
+   "takes_flagged": 1,
+   "joins_changing": 1,
+   "lufs": -16.3,
+   "true_peak": -1.7
+  },
+  {
+   "round": 3,
+   "takes_flagged": 0,
+   "joins_changing": 0,
+   "lufs": -16.3,
+   "true_peak": -1.7
+  }
+ ],
+ "listeners_match": [
+  1.0,
+  0.999
+ ],
+ "listen_here": [],
+ "names_listeners_spell_differently": [],
+ "possible_spots_one_listener": [
+  {
+   "time": "1:59",
+   "said": "minus",
+   "heard": [
+    "minus",
+    "minus"
+   ]
+  },
+  {
+   "time": "5:47",
+   "said": "minus",
+   "heard": [
+    "minus",
+    "minus"
+   ]
+  }
+ ],
+ "minor_sound_notes": [
+  {
+   "time": "1:45.4",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.01 s of silence) before \"For\""
+  },
+  {
+   "time": "1:50.7",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.00 s of silence) before \"And\""
+  },
+  {
+   "time": "4:31.4",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.00 s of silence) before \"A\""
+  },
+  {
+   "time": "4:36.0",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.00 s of silence) before \"A\""
+  },
+  {
+   "time": "5:54.3",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.05 s of silence) before \"The\""
+  },
+  {
+   "time": "5:58.0",
+   "kind": "no_pause",
+   "note": "Next sentence starts with almost no pause (0.00 s of silence) before \"The\""
+  }
+ ],
+ "takes_remade": 4,
+ "median_take": {
+  "pitch_st": 5.076897820131144,
+  "bright_hz": 814.2171685463112,
+  "level_db": -18.40007406396616
+ }
+}
